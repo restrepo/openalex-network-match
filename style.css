@@ -54,3 +54,7 @@ details.more .paper{border-color:var(--line);background:var(--bg)}
 footer{font-size:13px;color:var(--fg-3);display:grid;gap:6px}
 footer p{margin:0;max-width:110ch}
 @media (max-width:600px){.share{grid-template-columns:1fr 70px 3.2em}.bar{grid-template-columns:1fr 50px}}
+.late{background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:10px;padding:16px 20px;display:grid;gap:8px;min-width:0;overflow-wrap:anywhere}
+.late ol{margin:0;padding-left:0;list-style:none;display:grid;gap:4px}
+.late a{display:grid;grid-template-columns:2.4em 1fr;gap:8px;text-decoration:none}
+.tag{font-family:var(--f-mono);font-size:11px;color:var(--fg-3);border:1px solid var(--line);border-radius:4px;padding:0 4px;white-space:nowrap}
