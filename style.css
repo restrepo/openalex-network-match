@@ -1,0 +1,56 @@
+/* Shared by the index and the daily pages: header, cards for the works above the threshold, folded lists, notes. */
+:root{--bg:#f6f7f9;--surface:#fff;--fg:#14171c;--fg-2:#4a5160;--fg-3:#6f7686;--line:#dde1e8;--accent:#c2410c;--track:#eceff3;
+ --f-display:"Spectral",Georgia,"Times New Roman",serif;--f-body:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+ --f-mono:"IBM Plex Mono",ui-monospace,Menlo,monospace}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#111317;--surface:#181b20;--fg:#eceef2;--fg-2:#b4bac6;--fg-3:#8b92a0;--line:#2a2f37;--accent:#f0803c;--track:#262b33}}
+:root[data-theme="dark"]{--bg:#111317;--surface:#181b20;--fg:#eceef2;--fg-2:#b4bac6;--fg-3:#8b92a0;--line:#2a2f37;--accent:#f0803c;--track:#262b33}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--f-body);font-size:15px;line-height:1.55}
+a{color:inherit;text-decoration-color:var(--fg-3);text-underline-offset:2px}
+a:hover{color:var(--accent)}
+.wrap{max-width:1040px;margin:0 auto;padding:24px 16px 48px;display:grid;gap:24px}
+.wrap>*{min-width:0}
+.paper,.toc,.day,.profile,details.more{min-width:0;overflow-wrap:anywhere}
+mjx-container{display:inline-block;max-width:100%;overflow-x:auto;overflow-y:hidden;vertical-align:middle}
+header{display:grid;gap:6px}
+.eyebrow{font-family:var(--f-mono);font-size:12px;color:var(--fg-3);letter-spacing:.04em}
+h1{font-family:var(--f-display);font-weight:600;font-size:clamp(1.5rem,3.2vw,2.2rem);line-height:1.15;margin:0;text-wrap:balance}
+h2,h3{font-family:var(--f-display);font-weight:600;margin:0}
+h3{font-size:1.2rem;margin-bottom:8px}
+.dek{color:var(--fg-2);max-width:80ch;margin:0}
+.list{display:grid;grid-template-columns:minmax(0,1fr);gap:14px}
+.paper{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:18px 20px;display:grid;grid-template-columns:minmax(0,1fr);gap:8px}
+.paper h2{font-size:1.25rem;line-height:1.3;text-wrap:balance}
+.paper h2 a{text-decoration:none}
+.role{font-size:12px;letter-spacing:.08em;text-transform:uppercase;font-weight:600;color:var(--accent);font-variant-numeric:tabular-nums}
+.authors{font-family:var(--f-mono);font-size:13px;color:var(--fg-2)}
+.authors b{color:var(--fg)}
+.meta{font-size:13px;color:var(--fg-3)}
+.abs{margin:0;max-width:95ch}
+.why{margin:0;font-size:13px;color:var(--fg-2);border-top:1px solid var(--line);padding-top:8px}
+.bars{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:4px 16px;font-size:12px;color:var(--fg-3)}
+.bar{display:grid;grid-template-columns:1fr 70px;gap:8px;align-items:center}
+.mb{height:6px;background:var(--track);border-radius:3px;overflow:hidden}
+.mb i{display:block;height:100%;background:var(--accent)}
+.toc{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:16px 20px}
+.toc ol,.rest{margin:0;padding-left:0;list-style:none;display:grid;gap:4px}
+.toc a{display:grid;grid-template-columns:2.4em 1fr;gap:8px;text-decoration:none}
+.sc{font-family:var(--f-mono);font-size:13px;color:var(--accent);font-variant-numeric:tabular-nums}
+.rest li{display:grid;grid-template-columns:3.4em 1fr;gap:8px}
+details.more{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:12px 16px}
+details.more summary{cursor:pointer;font-weight:600}
+details.more[open] .list{margin-top:12px}
+details.more .paper{border-color:var(--line);background:var(--bg)}
+.days{display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(300px,1fr))}
+.day{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:16px 18px;display:grid;gap:8px;align-content:start}
+.day ol{margin:0;padding-left:0;list-style:none;display:grid;gap:4px;font-size:14px}
+.day li{display:grid;grid-template-columns:2.2em 1fr;gap:6px}
+.open{font-size:14px;font-weight:600}
+.profile{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:16px 20px;display:grid;gap:12px}
+.shares{display:grid;gap:4px;font-size:14px}
+.share{display:grid;grid-template-columns:1fr 120px 3.5em;gap:10px;align-items:center}
+.share .n{font-family:var(--f-mono);font-size:13px;text-align:right;color:var(--fg-2)}
+.share.main{font-weight:600}
+footer{font-size:13px;color:var(--fg-3);display:grid;gap:6px}
+footer p{margin:0;max-width:110ch}
+@media (max-width:600px){.share{grid-template-columns:1fr 70px 3.2em}.bar{grid-template-columns:1fr 50px}}

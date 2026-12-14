@@ -1,0 +1,101 @@
+[
+ {
+  "date": "2026-12-13",
+  "page": "day-2026-12-13.html",
+  "built": "2026-12-14",
+  "code": "a830eea5424e",
+  "nlist": 138,
+  "nrel": 0,
+  "top": []
+ },
+ {
+  "date": "2026-12-12",
+  "page": "day-2026-12-12.html",
+  "built": "2026-12-14",
+  "code": "a830eea5424e",
+  "nlist": 147,
+  "nrel": 1,
+  "top": [
+   {
+    "title": "Radiative Neutrino Mass in a Nonholomorphic T′ Modular Invariant Model",
+    "score": 60.3,
+    "url": "https://doi.org/10.1093/ptep/ptag209"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-11",
+  "page": "day-2026-12-11.html",
+  "built": "2026-12-14",
+  "code": "a830eea5424e",
+  "nlist": 235,
+  "nrel": 13,
+  "top": [
+   {
+    "title": "LZ nuclear recoil event from inelastic singlet-doublet scalar dark matter",
+    "score": 66.6,
+    "url": "https://doi.org/10.1103/63br-dltl"
+   },
+   {
+    "title": "Probing first-generation doublet vectorlike leptons via single production at the 3 TeV CLIC",
+    "score": 49.2,
+    "url": "https://doi.org/10.1103/911w-7zgt"
+   },
+   {
+    "title": "Signatures of leptophilic baryogenesis at muon colliders",
+    "score": 33.9,
+    "url": "https://doi.org/10.1103/m62n-4h54"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-10",
+  "page": "day-2026-12-10.html",
+  "built": "2026-12-14",
+  "code": "a830eea5424e",
+  "nlist": 348,
+  "nrel": 27,
+  "top": [
+   {
+    "title": "Probing Blazar-Boosted Dark Matter with Paleodetectors",
+    "score": 45.4,
+    "url": "https://doi.org/10.48550/arxiv.2612.16850"
+   },
+   {
+    "title": "Dark Matter Production during Pauli-Blocked Seesaw Cosmology",
+    "score": 37.9,
+    "url": "https://openalex.org/W7251523338"
+   },
+   {
+    "title": "Lepton Double Charge Exchange Reactions as Probes for Lepton Number Violation",
+    "score": 36.4,
+    "url": "https://doi.org/10.1103/fyv5-zmx4"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-09",
+  "page": "day-2026-12-09.html",
+  "built": "2026-12-14",
+  "code": "a830eea5424e",
+  "nlist": 319,
+  "nrel": 35,
+  "top": [
+   {
+    "title": "Symmetry-protected scalar-fermion portal to sub-dominant warm dark matter in U(1)N extended 3-3-1 models",
+    "score": 52.5,
+    "url": "https://doi.org/10.1088/1361-6471/aecc63"
+   },
+   {
+    "title": "Boson-fermion atomic dark matter",
+    "score": 52.0,
+    "url": "https://doi.org/10.1103/5nyk-p54d"
+   },
+   {
+    "title": "Phase-space relic density for a secluded dark sector with no large mass hierarchy",
+    "score": 46.1,
+    "url": "https://doi.org/10.48550/arxiv.2612.15642"
+   }
+  ]
+ }
+]
