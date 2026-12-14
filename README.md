@@ -23,10 +23,10 @@ the arXiv hep-ph listing with INSPIRE data. It works in any field OpenAlex cover
    author; the id is the `A…` part of the URL, for example `A5049648126`. An ORCID (`0000-0002-…`) also works.
 3. In the fork, **Settings → Secrets and variables → Actions**:
    - *Variables*: add `OPENALEX_AUTHOR` with the id or ORCID.
-   - *Secrets*: add `OPENALEX_API_KEY` with your free OpenAlex API key
-     ([openalex.org/settings/api](https://openalex.org/settings/api)). Without a key, requests share the
-     GitHub runner's IP budget (0.10 USD a day), which other users may already have spent; a daily run uses
-     about 20 requests, and rebuilding the network about 10–50.
+   - *Secrets* (required): add `OPENALEX_API_KEY` with your free OpenAlex API key
+     ([openalex.org/settings/api](https://openalex.org/settings/api)). OpenAlex needs a key to page through
+     results; the free key's daily budget (1 USD) is far more than a daily run (about 20 requests) or a
+     network rebuild (about 10–50) uses.
 4. **Settings → Pages → Source: GitHub Actions.**
 5. **Actions → OpenAlex network pages → Run workflow.** The first run builds the network and creates the
    branch `site`, which holds the network file and the pages; `main` never receives generated files, so the

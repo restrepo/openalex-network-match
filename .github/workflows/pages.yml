@@ -67,7 +67,10 @@ jobs:
 
       - name: Check out the site branch (created on the first run)
         run: |
-          [ -n "$OPENALEX_API_KEY" ] || echo "::warning::No OPENALEX_API_KEY secret: requests share the runner's free OpenAlex budget and may fail."
+          if [ -z "$OPENALEX_API_KEY" ]; then
+            echo "::error::Add the repository secret OPENALEX_API_KEY (free key from https://openalex.org/settings/api): OpenAlex needs it to page through results."
+            exit 1
+          fi
           echo "NETWORK=site/network_$(printf %s "$AUTHOR" | tr -c 'A-Za-z0-9' '_').json" >> "$GITHUB_ENV"
           git config user.name "github-actions[bot]"
           git config user.email "41898299+github-actions[bot]@users.noreply.github.com"
