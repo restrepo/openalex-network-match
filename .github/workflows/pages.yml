@@ -47,6 +47,7 @@ env:
   NEXT_PAPERS: ${{ vars.NEXT_PAPERS || '20' }}             # ...and at least this many works in the folded list
   DAYS: ${{ vars.DAYS || '5' }}                            # publication days shown
   SETTLE: ${{ vars.SETTLE || '7' }}                        # a day's page is rebuilt until this many days old
+  LATE_DAYS: ${{ vars.LATE_DAYS || '30' }}                 # earlier publication days scanned for newly indexed works (0: off)
   TIMEZONE: ${{ vars.TIMEZONE || 'America/Bogota' }}       # decides which day is "today"
   SITE_BRANCH: site
 
@@ -96,7 +97,7 @@ jobs:
               want = {"max_authors": int(E["MAX_AUTHORS"]), "recent_years": int(E["RECENT_YEARS"]), "min_shared": int(E["MIN_SHARED"]),
                       "half_life": float(E["HALF_LIFE"]), "main_share": float(E["MAIN_SHARE"])}
               age = (datetime.date.today() - datetime.date.fromisoformat(n["built"])).days
-              diff = [k for k, v in want.items() if q.get(k) != v]
+              diff = [k for k, v in want.items() if q.get(k) != v] + ([] if "topic_index" in n else ["topics per work"])
               print(f"settings changed: {diff}" if diff else f"{age} days old" if age > int(E["NETWORK_MAX_AGE"]) else "no")
           PY
           )
@@ -111,7 +112,7 @@ jobs:
 
       - name: Build the daily pages and the index
         run: |
-          python3 -I tools/build_site.py --network "$NETWORK" --site site --days "$DAYS" --settle "$SETTLE" --tz "$TIMEZONE" \
+          python3 -I tools/build_site.py --network "$NETWORK" --site site --days "$DAYS" --settle "$SETTLE" --late-days "$LATE_DAYS" --tz "$TIMEZONE" \
             --subfields "$SUBFIELDS" --threshold "$SCORE_THRESHOLD" --next "$NEXT_PAPERS" --next-min-score "$NEXT_MIN_SCORE"
 
       - name: Save the site on its branch

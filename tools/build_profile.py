@@ -18,7 +18,7 @@ from collections import Counter
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import oa  # noqa: E402
 
-SEL = "id,doi,title,publication_year,publication_date,type,cited_by_count,referenced_works,topics,authorships"
+SEL = "id,doi,title,publication_year,publication_date,type,cited_by_count,referenced_works,topics,primary_topic,authorships"
 SKIP_TYPES = {"paratext", "erratum", "retraction", "editorial", "letter", "peer-review", "other"}
 
 
@@ -35,7 +35,18 @@ def compact(w, kind):
     return {"id": oa.short(w["id"]), "k": kind, "t": w.get("title") or "", "doi": (w.get("doi") or "").replace("https://doi.org/", ""),
             "y": w.get("publication_year") or 0, "c": w.get("cited_by_count") or 0,
             "f": (au[0]["author"].get("display_name") or "?").split()[-1] if au else "?", "n": len(au),
-            "r": sorted({oa.short(x) for x in w.get("referenced_works") or []})}
+            "r": sorted({oa.short(x) for x in w.get("referenced_works") or []}),
+            "tp": oa.short((w.get("primary_topic") or {}).get("id"))}
+
+
+def topic_index(works):
+    """{topic id: {name, subfield, subfield_name}} for the primary topics of the works."""
+    out = {}
+    for w in works:
+        t = w.get("primary_topic")
+        if t: out[oa.short(t["id"])] = {"name": t["display_name"], "subfield": oa.short(t["subfield"]["id"]),
+                                        "subfield_name": t["subfield"]["display_name"]}
+    return out
 
 
 def main():
@@ -102,6 +113,7 @@ def main():
            "topics": [{"id": k, "name": names[k], "subfield": sub_of[k], "share": round(v, 5)} for k, v in topics.items()],
            "subfields": [{"id": k, "name": subname[k], "share": round(v, 5), "main": k in main} for k, v in subs.most_common()],
            "coauthors": co,
+           "topic_index": topic_index(list(seed) + list(E.values())),
            "papers": [compact(w, "R") for w in seed] + [compact(w, "E") for k, w in E.items() if k not in ownid]}
     with open(a.out, "w") as f: json.dump(net, f, ensure_ascii=False, separators=(",", ":"))
     log(f"wrote {a.out}: {len(seed)} own + {len(net['papers']) - len(seed)} other works, "

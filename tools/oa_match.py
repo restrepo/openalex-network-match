@@ -14,17 +14,22 @@ cosine of referenced works, 0.6 best + 0.4 mean of the top three, 0.30 = full ma
 the other network works (0.35 = full marks); 10% authorship (the author 1, each co-author 0.5); 10% topics: the
 work's OpenAlex topics, each counting min(1, the author's share / 0.05). The topics part alone gives 10, so the
 default threshold (15) asks for some citation link too.
+Newly indexed works: --late names a JSON list of work ids dated before the listed days that OpenAlex added too
+late for their own day's page (build_site.py finds them); they are scored the same way and shown in a section of
+their own. Journal articles that OpenAlex links to an arXiv preprint are marked as journal versions.
 Writes the page and <out>.json (every work with its score, parts and reasons).
 """
-import argparse, html, json, math, os, sys, time
+import argparse, html, json, math, os, re, sys, time
 from collections import Counter
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import oa  # noqa: E402
 
 SEL = ("id,doi,title,publication_date,type,cited_by_count,referenced_works,topics,primary_topic,authorships,"
-       "primary_location,abstract_inverted_index")
+       "primary_location,locations,created_date,abstract_inverted_index")
 SKIP = "type:!paratext,type:!erratum,type:!retraction,is_retracted:false"
+SKIP_TYPES = {"paratext", "erratum", "retraction"}
+ARXIV = re.compile(r"arxiv\.org/(?:abs|pdf)/([a-z-]+/\d{7}|\d{4}\.\d{4,5})|10\.48550/arxiv\.([a-z-]+/\d{7}|\d{4}\.\d{4,5})", re.I)
 HERE = os.path.dirname(os.path.abspath(__file__))
 
 
@@ -77,11 +82,20 @@ def score_all(rows, d, net, topic_full=0.05):
     rows.sort(key=lambda r: -r["score"])
 
 
+def arxiv_id(w):
+    """The arXiv id of the work (from its DOI or any of its locations), else ''."""
+    for u in [w.get("doi") or ""] + [l.get("landing_page_url") or "" for l in w.get("locations") or []]:
+        m = ARXIV.search(u)
+        if m: return m.group(1) or m.group(2)
+    return ""
+
+
 def rows_from(works):
     out = []
     for w in works:
         au = w.get("authorships") or []
         loc = w.get("primary_location") or {}
+        ax = arxiv_id(w); doi = (w.get("doi") or "").lower()
         out.append({"id": oa.short(w["id"]), "doi": (w.get("doi") or "").replace("https://doi.org/", ""),
                     "title": w.get("title") or "(no title)", "date": w.get("publication_date"), "type": w.get("type"),
                     "venue": ((loc.get("source") or {}).get("display_name")) or "", "url": loc.get("landing_page_url") or "",
@@ -89,7 +103,9 @@ def rows_from(works):
                     "author_ids": [oa.short(x["author"].get("id")) for x in au],
                     "refs": {oa.short(x) for x in w.get("referenced_works") or []},
                     "topics": [(oa.short(t["id"]), t["display_name"], t.get("score") or 0) for t in w.get("topics") or []],
-                    "abstract": oa.abstract(w.get("abstract_inverted_index"))})
+                    "abstract": oa.abstract(w.get("abstract_inverted_index")),
+                    "arxiv": ax, "journal_version": bool(ax) and "10.48550/arxiv" not in doi,
+                    "created": (w.get("created_date") or "")[:10]})
     return out
 
 
@@ -117,7 +133,12 @@ def why(r, net):
 PARTS = ["Direct citations", "Coupling to your works", "Coupling to network", "Authorship", "Your topics"]
 
 
-def page(rows, d, net, date, th, nnext, nmin, subs, out):
+def arxiv_month(ax):
+    m = re.match(r"(\d{2})(\d{2})\.", ax) or re.match(r".*/(\d{2})(\d{2})", ax)
+    return f"{'19' if m.group(1) >= '91' else '20'}{m.group(1)}-{m.group(2)}" if m else ""
+
+
+def page(rows, d, net, date, th, nnext, nmin, subs, out, late=()):
     e = html.escape
     rel = [r for r in rows if r["score"] >= th]
     below = [r for r in rows if r["score"] < th]
@@ -132,20 +153,40 @@ def page(rows, d, net, date, th, nnext, nmin, subs, out):
                  for n, k in zip(r["authors"], r["author_ids"])]
         return ", ".join(names[:12]) + (f" … (+{len(names) - 12})" if len(names) > 12 else "")
 
+    def jv(r):
+        return (f' · journal version of <a href="https://arxiv.org/abs/{e(r["arxiv"])}">arXiv:{e(r["arxiv"])}</a>'
+                f' ({arxiv_month(r["arxiv"])})' if r.get("journal_version") else "")
+
     def card(i, r, full=True):
         bars = "".join(f'<span class="bar"><span class="pl">{p}</span><span class="mb"><i style="width:{round(v * 100)}%"></i></span></span>'
                        for p, v in zip(PARTS, r["parts"]))
         absb = f'<p class="abs">{e(r["abstract"])}</p>' if full and r["abstract"] else ""
         return (f'<article class="paper" id="w{i}"><div class="role">#{i} · score {r["score"]:.1f}'
-                f'{" · " + e(r["type"]) if r["type"] and r["type"] != "article" else ""}</div>'
+                f'{" · " + e(r["type"]) if r["type"] and r["type"] != "article" else ""}{" · journal version" if r.get("journal_version") else ""}'
+                f'{" · newly indexed" if r.get("late") else ""}</div>'
                 f'<h2><a href="{e(link(r))}">{e(r["title"])}</a></h2><div class="authors">{authors(r)}</div>'
                 f'<div class="meta">{e(r["venue"])}{" · " if r["venue"] else ""}{e(r["date"] or "")} · '
-                f'<a href="https://openalex.org/{r["id"]}">OpenAlex</a> · {len(r["refs"])} references</div>'
+                f'<a href="https://openalex.org/{r["id"]}">OpenAlex</a> · {len(r["refs"])} references{jv(r)}'
+                f'{" · added to OpenAlex " + e(r["created"]) if r.get("late") else ""}</div>'
                 f'{absb}<p class="why">{why(r, net)}</p><div class="bars">{bars}</div></article>')
 
     subnames = {s["id"]: s["name"] for s in d["subfields"]}
     A = d["author"]
-    toc = "".join(f'<li><a href="#w{i}"><span class="sc">{r["score"]:.0f}</span><span>{e(r["title"])}</span></a></li>' for i, r in enumerate(rel, 1))
+    def toc_item(i, r):
+        return (f'<li><a href="#w{i}"><span class="sc">{r["score"]:.0f}</span><span>{e(r["title"])}'
+                f'{" <small class=tag>journal version</small>" if r.get("journal_version") else ""}</span></a></li>')
+    toc = "".join(toc_item(i, r) for i, r in enumerate(rel, 1))
+    late = list(late)
+    lrel = [r for r in late if r["score"] >= th]; lrest = [r for r in late if r["score"] < th]
+    n0 = len(rel) + len(nxt)
+    late_sec = "" if not late else (
+        f'<section class="late"><h3>Newly indexed</h3><p class="dek">{len(late)} work{"s" if len(late) != 1 else ""} dated before the days '
+        f'listed here, added to OpenAlex too late for {"their" if len(late) != 1 else "its"} own day\'s page. {len(lrel)} score{"s" if len(lrel) == 1 else ""} {th:g} or more.</p>'
+        + (f'<ol class="toc-l">{"".join(toc_item(n0 + i, r) for i, r in enumerate(lrel, 1))}</ol>' if lrel else "") + '</section>'
+        + (f'<section class="list">{"".join(card(n0 + i, r) for i, r in enumerate(lrel, 1))}</section>' if lrel else "")
+        + (f'<details class="more"><summary>The other {len(lrest)} newly indexed works, by score</summary><ol class="rest">'
+           + "".join(f'<li><span class="sc">{r["score"]:.1f}</span><span><a href="{e(link(r))}">{e(r["title"])}</a> <small>({e(r["date"] or "")})</small></span></li>' for r in lrest)
+           + "</ol></details>" if lrest else ""))
     body = f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{e(date)} · OpenAlex Network Match</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Spectral:wght@600&family=IBM+Plex+Sans:wght@400;600&family=IBM+Plex+Mono:wght@400&display=swap">
@@ -161,6 +202,7 @@ and the {d["counts"]["external"]} works around them. Highest score first.</p></h
 <section class="list">{"".join(card(i, r) for i, r in enumerate(rel, 1))}</section>
 {f'<details class="more"><summary>The next {len(nxt)} works by score</summary><section class="list">{"".join(card(len(rel) + j, r, False) for j, r in enumerate(nxt, 1))}</section></details>' if nxt else ""}
 {f'<details class="more"><summary>All the other {len(rest)} works of the day, by score</summary><ol class="rest">' + "".join(f'<li><span class="sc">{r["score"]:.1f}</span><span><a href="{e(link(r))}">{e(r["title"])}</a></span></li>' for r in rest) + "</ol></details>" if rest else ""}
+{late_sec}
 <footer><p><b>Score (0–100).</b> 35% direct citations of network works (your works 1, other network works 0.6, works with over 1,000
 citations 0.06; saturating as 1 − e<sup>−x</sup>); 30% bibliographic coupling with your works (idf-weighted cosine of OpenAlex referenced
 works, best match and mean of the top three, 0.30 = full marks); 15% best coupling with the other network works (0.35 = full marks); 10%
@@ -170,7 +212,7 @@ topic shares).</p>
 </div></body></html>"""
     open(out, "w").write(body)
     json.dump([{k: (sorted(v) if isinstance(v, set) else v) for k, v in r.items() if k not in ("refs",)} | {"nrefs": len(r["refs"])}
-               for r in rows], open(os.path.splitext(out)[0] + ".json", "w"), ensure_ascii=False, indent=0)
+               for r in list(rows) + late], open(os.path.splitext(out)[0] + ".json", "w"), ensure_ascii=False, indent=0)
     return len(rel)
 
 
@@ -180,13 +222,22 @@ def main():
     ap.add_argument("--subfields", default="", help="comma-separated subfield ids; default: the network's main subfields")
     ap.add_argument("--threshold", type=float, default=15); ap.add_argument("--next", type=int, default=20)
     ap.add_argument("--next-min-score", type=float, default=10)
+    ap.add_argument("--late", default="", help="JSON file with the ids of newly indexed works to add in their own section")
     a = ap.parse_args()
     d, net = load_network(a.network)
     subs = [s.strip() for s in a.subfields.split(",") if s.strip()] or [s["id"] for s in d["subfields"] if s["main"]]
     rows = rows_from(listing(subs, a.date))
     score_all(rows, d, net)
-    n = page(rows, d, net, a.date, a.threshold, a.next, a.next_min_score, subs, a.out)
-    print(f"{a.date}: {n} of {len(rows)} works with score >= {a.threshold:g} -> {a.out} ({oa.requests_made()} requests)", file=sys.stderr)
+    late = []
+    if a.late:
+        ids = set(json.load(open(a.late))) - {r["id"] for r in rows}
+        late = [r for r in rows_from(w for w in oa.by_ids(ids, SEL).values() if w.get("type") not in SKIP_TYPES and not w.get("is_retracted"))]
+        score_all(late, d, net)
+        for r in late: r["late"] = True
+    n = page(rows, d, net, a.date, a.threshold, a.next, a.next_min_score, subs, a.out, late)
+    print(f"{a.date}: {n} of {len(rows)} works with score >= {a.threshold:g}"
+          + (f", {sum(r['score'] >= a.threshold for r in late)} of {len(late)} newly indexed" if late else "")
+          + f" -> {a.out} ({oa.requests_made()} requests)", file=sys.stderr)
     for r in rows[:n + 5]:
         print(f"{r['score']:5.1f}  {r['id']:12s} {r['title'][:85]}")
 

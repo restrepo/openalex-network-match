@@ -6,15 +6,37 @@ the author's main subfields and topics.
 
 OpenAlex keeps adding a day's works for days afterwards, so a day's page is rebuilt at every run until it was
 built --settle days after its date; pages made by older code or other settings are rebuilt too.
+
+Newly indexed works: a work whose OpenAlex record was created --days or more days after its publication date never
+appeared on its own day's page (rebuilt only while among the last --days days). Each run scans the --late-days
+publication days before the listed ones (id and dates only) and adds each such work to the page of the day before
+its record was created, in a section of its own.
 """
-import argparse, hashlib, html, json, os, shutil, subprocess, sys, time
+import argparse, hashlib, html, json, os, shutil, subprocess, sys, tempfile, time, urllib.parse
+from collections import Counter, defaultdict
 from datetime import date, datetime, timedelta
 from zoneinfo import ZoneInfo
 
 HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, HERE)
+import oa  # noqa: E402
 
 
-def index(site, man, net, args):
+def late_works(subs, today, days, late_days):
+    """{page day: [work ids]}: works dated in the --late-days days before the listed ones whose record was created at
+    least --days days after their date, each assigned to the day before its record was created."""
+    if late_days <= 0: return {}
+    lo, hi = today - timedelta(days=days + late_days), today - timedelta(days=days + 1)
+    out = {}
+    for w in oa.works(f"primary_topic.subfield.id:{'|'.join(subs)},from_publication_date:{lo},to_publication_date:{hi},"
+                      "type:!paratext,type:!erratum,type:!retraction,is_retracted:false", "id,publication_date,created_date"):
+        p, c = date.fromisoformat(w["publication_date"]), date.fromisoformat(w["created_date"][:10])
+        if (c - p).days >= days:
+            out.setdefault((c - timedelta(days=1)).isoformat(), []).append(oa.short(w["id"]))
+    return {k: sorted(v) for k, v in out.items()}
+
+
+def index(site, man, net, args, vos=""):
     e = html.escape
     A = net["author"]; c = net["counts"]
     days = sorted(man.values(), key=lambda d: d["date"], reverse=True)
@@ -22,7 +44,8 @@ def index(site, man, net, args):
         f'<article class="day"><div class="eyebrow">{e(d["date"])} · {e(time.strftime("%A", time.strptime(d["date"], "%Y-%m-%d")))}</div>'
         f'<h2><a href="{e(d["page"])}">{d["nrel"]} of {d["nlist"]} works match</a></h2><ol>'
         + "".join(f'<li><span class="sc">{x["score"]:.0f}</span><span><a href="{e(x["url"])}">{e(x["title"])}</a></span></li>' for x in d["top"])
-        + f'</ol><a class="open" href="{e(d["page"])}">Open the ranked listing →</a></article>' for d in days)
+        + "</ol>" + (f'<p class="meta">+ {d["nlate_rel"]} of {d["nlate"]} newly indexed works from earlier days</p>' if d.get("nlate") else "")
+        + f'<a class="open" href="{e(d["page"])}">Open the ranked listing →</a></article>' for d in days)
     subs = "".join(f'<div class="share{" main" if s["main"] else ""}"><span>{e(s["name"])}{" (listed)" if s["id"] in man_subs(args, net) else ""}</span>'
                    f'<span class="mb"><i style="width:{round(100 * s["share"])}%"></i></span><span class="n">{100 * s["share"]:.0f}%</span></div>'
                    for s in net["subfields"][:6])
@@ -38,14 +61,16 @@ def index(site, man, net, args):
 <script async src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script></head><body><div class="wrap">
 <header><div class="eyebrow">OpenAlex network match</div><h1>New works close to {e(A["name"])}</h1>
 <p class="dek">Each day's works in {e(A["name"])}'s main subfields, as indexed by OpenAlex, ranked by how strongly they belong to the citation
-network and topics of their work. One page per publication day; recent days are rebuilt for a week while OpenAlex adds works.</p></header>
+network and topics of their work. One page per publication day; recent days are rebuilt while OpenAlex adds works, and works
+it adds too late for their own day appear as "newly indexed" on the page of the day they were added.</p></header>
 <section class="days">{cards or "<p>No day built yet.</p>"}</section>
 <section class="profile"><h3>Profile</h3>
 <p class="dek"><a href="https://openalex.org/{e(A["id"])}">{e(A["name"])}</a>{orcid}{" · " + e(A["institution"]) if A.get("institution") else ""} ·
 {A["works"]} works, {A["cited_by"]:,} citations, h-index {A.get("h_index")}. Shares from {c["own"]} works with at most
 {net["params"]["max_authors"]} authors, each counting half as much every {net["params"]["half_life"]:g} years.</p>
 <div><h3>Subfields</h3><div class="shares">{subs}</div></div>
-<div><h3>Topics</h3><div class="shares">{tops}</div></div></section>
+<div><h3>Topics</h3><div class="shares">{tops}</div></div>
+{f'<p class="meta"><a href="{e(vos_url(args, vos))}">See the citation network in VOSviewer Online →</a> One circle per work, sized by its citations and grouped into clusters by VOSviewer; lines are citations. <i>Color → Yours</i> marks your works.</p>' if vos else ""}</section>
 <footer><p><b>Network.</b> {c["own"]} of the author's works, the {c["core_refs"]} works they cite at least {net["params"]["min_shared"]} times and
 {c["citing"]} works since {int(net["built"][:4]) - net["params"]["recent_years"]} citing them, from OpenAlex on {e(net["built"])}.
 File: <a href="{e(os.path.basename(args.network))}">{e(os.path.basename(args.network))}</a>.</p>
@@ -55,14 +80,43 @@ Actions workflow. Updated {time.strftime("%Y-%m-%d %H:%M UTC", time.gmtime())}.<
     open(os.path.join(site, "index.html"), "w").write(body)
 
 
+def vosviewer(net):
+    """The citation network for VOSviewer Online: one circle per work (size: its citations; the author's works can be
+    coloured apart with Color -> Yours), lines for the citations between them. VOSviewer computes the layout and the
+    clusters; hovering shows the title and the work's OpenAlex topic."""
+    P = net["papers"]; ids = {p["id"]: i for i, p in enumerate(P, 1)}
+    ti = net.get("topic_index") or {}
+    links = {tuple(sorted((ids[p["id"]], ids[r]))) for p in P for r in p["r"] if r in ids and r != p["id"]}
+    deg = Counter(x for l in links for x in l)
+    e = html.escape
+    items = [{"id": ids[p["id"]], "label": f'{p["f"]} {p["y"]}', "url": f"https://openalex.org/{p['id']}",
+              "description": f"<b>{e(p['t'])}</b><br>{e(p['f'])}{' et al.' if p['n'] > 1 else ''} {p['y']} · {p['c']:,} citations"
+                             f"{'<br>' + e(ti[p['tp']]['name']) if p.get('tp') in ti else ''}{'<br><i>your work</i>' if p['k'] == 'R' else ''}",
+              "weights": {"Citations": p["c"], "Links": deg[ids[p["id"]]]},
+              "scores": {"Year": p["y"], "Yours": int(p["k"] == "R")}}
+             for p in P if deg[ids[p["id"]]]]
+    return {"network": {"items": items, "links": [{"source_id": a, "target_id": b, "strength": 1} for a, b in sorted(links)]},
+            "config": {"terminology": {"item": "work", "items": "works", "link": "citation", "links": "citations"}},
+            "info": {"title": f"Citation network of {e(net['author']['name'])}",
+                     "description": f"The {net['counts']['own']} works of {e(net['author']['name'])} used for the profile, the works they cite "
+                                    f"at least {net['params']['min_shared']} times and the works since {int(net['built'][:4]) - net['params']['recent_years']} "
+                                    f"citing them, from OpenAlex on {net['built']}, with the citations between them."}}
+
+
+def vos_url(args, name):
+    owner, repo = args.repo.split("/", 1)
+    return "https://app.vosviewer.com/?json=" + urllib.parse.quote(f"https://{owner.lower()}.github.io/{repo}/{name}", safe="")
+
+
 def man_subs(args, net):
     return [s.strip() for s in args.subfields.split(",") if s.strip()] or [s["id"] for s in net["subfields"] if s["main"]]
 
 
 def summary(js, th):
-    rows = json.load(open(js))
+    rows = json.load(open(js)); late = [r for r in rows if r.get("late")]; rows = [r for r in rows if not r.get("late")]
     url = lambda r: f"https://doi.org/{r['doi']}" if r["doi"] else f"https://openalex.org/{r['id']}"
     return {"nlist": len(rows), "nrel": sum(r["score"] >= th for r in rows),
+            "nlate": len(late), "nlate_rel": sum(r["score"] >= th for r in late),
             "top": [{"title": r["title"], "score": r["score"], "url": url(r)} for r in rows if r["score"] >= th][:3]}
 
 
@@ -73,6 +127,7 @@ def main():
     ap.add_argument("--tz", default="America/Bogota"); ap.add_argument("--subfields", default="")
     ap.add_argument("--threshold", type=float, default=15); ap.add_argument("--next", type=int, default=20)
     ap.add_argument("--next-min-score", type=float, default=10)
+    ap.add_argument("--late-days", type=int, default=30, help="publication days scanned for newly indexed works (0: off)")
     ap.add_argument("--repo", default=os.environ.get("GITHUB_REPOSITORY", "restrepo/openalex-network-match"))
     args = ap.parse_args()
     os.makedirs(args.site, exist_ok=True)
@@ -87,24 +142,39 @@ def main():
     cand = [today - timedelta(days=i) for i in range(1, args.days + 1)]
     code = hashlib.sha256(b"".join(open(os.path.join(HERE, f), "rb").read() for f in ("oa_match.py", "oa.py", "build_site.py")) +
                           f"{args.threshold:g}|{args.next}|{args.next_min_score:g}|{args.subfields}|{net['built']}".encode()).hexdigest()[:12]
+    late = late_works(man_subs(args, net), today, args.days, args.late_days)
+    print(f"newly indexed works: {sum(map(len, late.values()))} in the {args.late_days} days before the listed ones "
+          f"({oa.requests_made()} requests)", file=sys.stderr)
+    tmp = tempfile.mkdtemp()
     for d in cand:
         ds = d.isoformat(); page = f"day-{ds}.html"; out = os.path.join(args.site, page)
         old = man.get(ds)
-        if old and os.path.exists(out) and old.get("code") == code and (date.fromisoformat(old["built"]) - d).days >= args.settle:
+        # late ids are only ever added (a scan keeps finding them while their date is in range)
+        lids = sorted(set(late.get(ds, [])) | set((old or {}).get("late", []))) if old and old.get("code") == code else late.get(ds, [])
+        if old and os.path.exists(out) and old.get("code") == code and old.get("late", []) == lids \
+                and (date.fromisoformat(old["built"]) - d).days >= args.settle:
             print(f"{ds}: settled", file=sys.stderr); continue
+        lf = os.path.join(tmp, f"late-{ds}.json"); json.dump(lids, open(lf, "w"))
         p = subprocess.run([sys.executable, "-I", os.path.join(HERE, "oa_match.py"), "--network", args.network, "--date", ds,
                             "--out", out, "--subfields", args.subfields, "--threshold", str(args.threshold), "--next", str(args.next),
-                            "--next-min-score", str(args.next_min_score)], stdout=subprocess.DEVNULL, stderr=subprocess.PIPE, text=True)
+                            "--next-min-score", str(args.next_min_score)] + (["--late", lf] if lids else []),
+                           stdout=subprocess.DEVNULL, stderr=subprocess.PIPE, text=True)
         sys.stderr.write(p.stderr)
         if p.returncode != 0: print(f"{ds}: not built", file=sys.stderr); continue
-        man[ds] = {"date": ds, "page": page, "built": today.isoformat(), "code": code, **summary(os.path.splitext(out)[0] + ".json", args.threshold)}
+        man[ds] = {"date": ds, "page": page, "built": today.isoformat(), "code": code, "late": lids,
+                   **summary(os.path.splitext(out)[0] + ".json", args.threshold)}
     keep = {d.isoformat() for d in cand}
     for ds in [k for k in man if k not in keep]:        # only the last --days days are kept
         for f in (f"day-{ds}.html", f"day-{ds}.json"):
             if os.path.exists(os.path.join(args.site, f)): os.remove(os.path.join(args.site, f))
         del man[ds]
     json.dump(sorted(man.values(), key=lambda x: x["date"], reverse=True), open(mpath, "w"), ensure_ascii=False, indent=1)
-    index(args.site, man, net, args)
+    vos = vosviewer(net); vname = ""
+    if vos:
+        vname = f"vosviewer_{net['author']['id']}.json"
+        json.dump(vos, open(os.path.join(args.site, vname), "w"), ensure_ascii=False, separators=(",", ":"))
+        print(f"VOSviewer: {len(vos['network']['items'])} works, {len(vos['network']['links'])} links -> {vname}", file=sys.stderr)
+    index(args.site, man, net, args, vname)
     print(f"index: {len(man)} days -> {args.site}/index.html", file=sys.stderr)
 
 

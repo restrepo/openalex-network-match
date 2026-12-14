@@ -13,6 +13,13 @@ The result is a static site, one page per publication day for the last five days
 profile, rebuilt every day by GitHub Actions and published on GitHub Pages:
 **https://restrepo.github.io/openalex-network-match/** (for [Diego Restrepo](https://openalex.org/A5049648126)).
 
+**See the citation network** of Diego Restrepo
+[in VOSviewer Online](https://app.vosviewer.com/?json=https%3A%2F%2Frestrepo.github.io%2Fopenalex-network-match%2Fvosviewer_A5049648126.json):
+one circle per work of the network (own works, references cited at least twice, recent citing works), sized by
+its citations, with lines for the citations between them; VOSviewer groups the works into clusters, hovering
+shows the title and OpenAlex topic, and *Color → Yours* marks the author's own works. The site's index links to
+the graph of whichever author the site is for (`vosviewer_<author id>.json`, rebuilt at every run).
+
 This is the OpenAlex sibling of [restrepo/hep-ph](https://github.com/restrepo/hep-ph), which does the same for
 the arXiv hep-ph listing with INSPIRE data. It works in any field OpenAlex covers.
 
@@ -44,6 +51,7 @@ Repository variables, all optional:
 | `NEXT_PAPERS`, `NEXT_MIN_SCORE` | `20`, `10` | folded list under the cards |
 | `DAYS` | `5` | publication days shown |
 | `SETTLE` | `7` | a day's page is rebuilt until it is this many days old (OpenAlex keeps adding works) |
+| `LATE_DAYS` | `30` | earlier publication days scanned for newly indexed works (`0`: off) |
 | `TIMEZONE` | `America/Bogota` | decides which day is "yesterday" |
 | `MAX_AUTHORS` | `10` | own works with more authors are left out of the profile |
 | `RECENT_YEARS` | `5` | years of citing works kept in the network |
@@ -74,7 +82,17 @@ citing them, each with its reference list.
 Every page explains, for each work, what made it score.
 
 **Publication days.** OpenAlex adds a day's works over the following days (a day has fewer works when
-first listed), so pages are rebuilt until they are `SETTLE` days old.
+first listed), so pages are rebuilt while the day is among the last `DAYS` days.
+
+**Newly indexed works.** About 5% of works get their OpenAlex record `DAYS` or more days after their publication
+date (in December 2026, about 15 a day in Nuclear and High Energy Physics, most within 12 days), too late for
+their own day's page. Each run scans the `LATE_DAYS` publication days before the listed ones (ids and dates only,
+about 50 requests) and shows each such work, scored the same way, in a "Newly indexed" section of the page of the
+day before its record was created. For example, an arXiv preprint dated 2026-12-02 whose record was created on
+2026-12-11 appears on the page of 2026-12-10.
+
+**Journal versions.** A journal article that OpenAlex links to an arXiv preprint is marked *journal version*,
+with the preprint's id and month: its content was on arXiv before.
 
 ## Run it locally
 
