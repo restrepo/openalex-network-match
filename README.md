@@ -16,7 +16,7 @@ profile, rebuilt every day by GitHub Actions and published on GitHub Pages:
 **See the citation network** of Diego Restrepo
 [in VOSviewer Online](https://app.vosviewer.com/?json=https%3A%2F%2Frestrepo.github.io%2Fopenalex-network-match%2Fvosviewer_A5049648126.json):
 one circle per work of the network (own works, references cited at least twice, recent citing works), sized by
-its citations, with lines for the citations between them; VOSviewer groups the works into clusters, hovering
+its links in the network (*Size → Citations* for its citations), with lines for the citations between them; VOSviewer groups the works into clusters, hovering
 shows the title and OpenAlex topic, and *Color → Yours* marks the author's own works. The site's index links to
 the graph of whichever author the site is for (`vosviewer_<author id>.json`, rebuilt at every run).
 

@@ -70,7 +70,7 @@ it adds too late for their own day appear as "newly indexed" on the page of the 
 {net["params"]["max_authors"]} authors, each counting half as much every {net["params"]["half_life"]:g} years.</p>
 <div><h3>Subfields</h3><div class="shares">{subs}</div></div>
 <div><h3>Topics</h3><div class="shares">{tops}</div></div>
-{f'<p class="meta"><a href="{e(vos_url(args, vos))}">See the citation network in VOSviewer Online →</a> One circle per work, sized by its citations and grouped into clusters by VOSviewer; lines are citations. <i>Color → Yours</i> marks your works.</p>' if vos else ""}</section>
+{f'<p class="meta"><a href="{e(vos_url(args, vos))}">See the citation network in VOSviewer Online →</a> One circle per work, sized by its links in the network and grouped into clusters by VOSviewer; lines are citations. <i>Color → Yours</i> marks your works.</p>' if vos else ""}</section>
 <footer><p><b>Network.</b> {c["own"]} of the author's works, the {c["core_refs"]} works they cite at least {net["params"]["min_shared"]} times and
 {c["citing"]} works since {int(net["built"][:4]) - net["params"]["recent_years"]} citing them, from OpenAlex on {e(net["built"])}.
 File: <a href="{e(os.path.basename(args.network))}">{e(os.path.basename(args.network))}</a>.</p>
@@ -81,18 +81,31 @@ Actions workflow. Updated {time.strftime("%Y-%m-%d %H:%M UTC", time.gmtime())}.<
 
 
 def vosviewer(net):
-    """The citation network for VOSviewer Online: one circle per work (size: its citations; the author's works can be
-    coloured apart with Color -> Yours), lines for the citations between them. VOSviewer computes the layout and the
-    clusters; hovering shows the title and the work's OpenAlex topic."""
+    """The citation network for VOSviewer Online: one circle per work of its largest connected part (size: its links in
+    the network, or its citations with Size -> Citations; the author's works can be coloured apart with Color ->
+    Yours), lines for the citations between them. VOSviewer computes the layout and the clusters; hovering shows the
+    title and the work's OpenAlex topic."""
     P = net["papers"]; ids = {p["id"]: i for i, p in enumerate(P, 1)}
     ti = net.get("topic_index") or {}
     links = {tuple(sorted((ids[p["id"]], ids[r]))) for p in P for r in p["r"] if r in ids and r != p["id"]}
+    adj = defaultdict(set)
+    for a, b in links: adj[a].add(b); adj[b].add(a)
+    comp, todo = set(), set(adj)            # largest connected part
+    while todo:
+        c, st = set(), [todo.pop()]
+        while st:
+            x = st.pop()
+            if x in c: continue
+            c.add(x); st.extend(adj[x] - c)
+        todo -= c
+        if len(c) > len(comp): comp = c
+    links = {l for l in links if l[0] in comp}
     deg = Counter(x for l in links for x in l)
     e = html.escape
     items = [{"id": ids[p["id"]], "label": f'{p["f"]} {p["y"]}', "url": f"https://openalex.org/{p['id']}",
               "description": f"<b>{e(p['t'])}</b><br>{e(p['f'])}{' et al.' if p['n'] > 1 else ''} {p['y']} · {p['c']:,} citations"
                              f"{'<br>' + e(ti[p['tp']]['name']) if p.get('tp') in ti else ''}{'<br><i>your work</i>' if p['k'] == 'R' else ''}",
-              "weights": {"Citations": p["c"], "Links": deg[ids[p["id"]]]},
+              "weights": {"Links": deg[ids[p["id"]]], "Citations": p["c"]},
               "scores": {"Year": p["y"], "Yours": int(p["k"] == "R")}}
              for p in P if deg[ids[p["id"]]]]
     return {"network": {"items": items, "links": [{"source_id": a, "target_id": b, "strength": 1} for a, b in sorted(links)]},
