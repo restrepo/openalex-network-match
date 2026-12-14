@@ -1,0 +1,142 @@
+name: OpenAlex network pages
+
+# Builds and publishes the site (GitHub Pages, source "GitHub Actions"): one ranked listing per
+# publication day for the last 5 days, of the works OpenAlex has in the main subfields of the author
+# in the repository variable OPENALEX_AUTHOR (default A5049648126), matched against the author's
+# citation network and topics, plus an index with the author's subfields and topics.
+#
+# Generated files never go to main: the network file and the pages are kept on the branch `site`,
+# which this workflow creates on its first run. A fork therefore only sets OPENALEX_AUTHOR (and the
+# secret OPENALEX_API_KEY) and can "Sync fork" without conflicts.
+on:
+  schedule:
+    # 01:17 Bogotá (06:17 UTC) every day, after the day's works have started to appear in OpenAlex.
+    - cron: "17 6 * * *"
+    # Backup run at 13:17 Bogotá: GitHub starts scheduled runs late and sometimes not at all.
+    - cron: "17 18 * * *"
+  workflow_dispatch:
+    inputs:
+      rebuild_network:
+        description: "Rebuild the profile and network file even if it is recent"
+        type: boolean
+        default: false
+  push:
+    branches: [main]
+    paths: ["tools/**", ".github/workflows/pages.yml"]
+
+concurrency:
+  group: openalex-pages
+  cancel-in-progress: false
+
+# Settings: repository variables (Settings -> Secrets and variables -> Actions -> Variables), each
+# with its default here. See README, "Use it for another author".
+env:
+  AUTHOR: ${{ vars.OPENALEX_AUTHOR || 'A5049648126' }}    # OpenAlex author id, URL or ORCID
+  OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}       # free key from openalex.org/settings/api
+  # profile and network (a change rebuilds them on the next run)
+  MAX_AUTHORS: ${{ vars.MAX_AUTHORS || '10' }}             # max authors of the author's own works used
+  RECENT_YEARS: ${{ vars.RECENT_YEARS || '5' }}            # years of citing works kept
+  MIN_SHARED: ${{ vars.MIN_SHARED || '2' }}                # a reference must be cited by this many own works
+  HALF_LIFE: ${{ vars.HALF_LIFE || '5' }}                  # years for a work's weight in the topic shares to halve
+  MAIN_SHARE: ${{ vars.MAIN_SHARE || '0.25' }}             # subfield share needed to be listed
+  NETWORK_MAX_AGE: ${{ vars.NETWORK_MAX_AGE || '7' }}      # days before the network is rebuilt
+  # listing (a change rebuilds the pages on the next run)
+  SUBFIELDS: ${{ vars.SUBFIELDS || '' }}                   # e.g. '3106,3103' (empty: the main subfields)
+  SCORE_THRESHOLD: ${{ vars.SCORE_THRESHOLD || '15' }}
+  NEXT_MIN_SCORE: ${{ vars.NEXT_MIN_SCORE || '10' }}       # folded list: every work scoring at least this...
+  NEXT_PAPERS: ${{ vars.NEXT_PAPERS || '20' }}             # ...and at least this many works in the folded list
+  DAYS: ${{ vars.DAYS || '5' }}                            # publication days shown
+  SETTLE: ${{ vars.SETTLE || '7' }}                        # a day's page is rebuilt until this many days old
+  TIMEZONE: ${{ vars.TIMEZONE || 'America/Bogota' }}       # decides which day is "today"
+  SITE_BRANCH: site
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Check out the site branch (created on the first run)
+        run: |
+          [ -n "$OPENALEX_API_KEY" ] || echo "::warning::No OPENALEX_API_KEY secret: requests share the runner's free OpenAlex budget and may fail."
+          echo "NETWORK=site/network_$(printf %s "$AUTHOR" | tr -c 'A-Za-z0-9' '_').json" >> "$GITHUB_ENV"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898299+github-actions[bot]@users.noreply.github.com"
+          if git ls-remote --exit-code --heads origin "$SITE_BRANCH" >/dev/null; then
+            git worktree add --detach site "origin/$SITE_BRANCH"
+          else
+            git worktree add --orphan -b "$SITE_BRANCH" site
+          fi
+
+      - name: Build the profile and citation network
+        run: |
+          # A fork that copied all branches has the original author's site: start over for this author.
+          if [ ! -e "$NETWORK" ] && ls site/network_*.json >/dev/null 2>&1; then
+            echo "site branch belongs to another author; starting it over for $AUTHOR"
+            git -C site rm -rqf .
+          fi
+          stale=$(python3 - <<'PY'
+          import json, os, datetime
+          E = os.environ; p = E["NETWORK"]
+          if not os.path.exists(p): print("missing")
+          else:
+              n = json.load(open(p)); q = n.get("params", {})
+              want = {"max_authors": int(E["MAX_AUTHORS"]), "recent_years": int(E["RECENT_YEARS"]), "min_shared": int(E["MIN_SHARED"]),
+                      "half_life": float(E["HALF_LIFE"]), "main_share": float(E["MAIN_SHARE"])}
+              age = (datetime.date.today() - datetime.date.fromisoformat(n["built"])).days
+              diff = [k for k, v in want.items() if q.get(k) != v]
+              print(f"settings changed: {diff}" if diff else f"{age} days old" if age > int(E["NETWORK_MAX_AGE"]) else "no")
+          PY
+          )
+          if [ "$stale" != "no" ] || [ "${{ inputs.rebuild_network }}" = "true" ]; then
+            echo "rebuilding the network ($stale)"
+            python3 -I tools/build_profile.py --author "$AUTHOR" --max-authors "$MAX_AUTHORS" --recent-years "$RECENT_YEARS" \
+              --min-shared "$MIN_SHARED" --half-life "$HALF_LIFE" --main-share "$MAIN_SHARE" --out "$NETWORK.tmp"
+            mv "$NETWORK.tmp" "$NETWORK"
+          else
+            echo "network file is recent; keeping it"
+          fi
+
+      - name: Build the daily pages and the index
+        run: |
+          python3 -I tools/build_site.py --network "$NETWORK" --site site --days "$DAYS" --settle "$SETTLE" --tz "$TIMEZONE" \
+            --subfields "$SUBFIELDS" --threshold "$SCORE_THRESHOLD" --next "$NEXT_PAPERS" --next-min-score "$NEXT_MIN_SCORE"
+
+      - name: Save the site on its branch
+        working-directory: site
+        run: |
+          git add -A
+          if git diff --cached --quiet; then echo "nothing to commit"; exit 0; fi
+          git commit -q -m "Update OpenAlex network pages ($(date -u +%Y-%m-%d))"
+          for i in 1 2 3; do
+            git push origin "HEAD:refs/heads/$SITE_BRANCH" && exit 0
+            git fetch origin "$SITE_BRANCH"
+            git merge --no-edit -X ours "origin/$SITE_BRANCH"
+          done
+          exit 1
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

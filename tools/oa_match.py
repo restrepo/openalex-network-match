@@ -1,0 +1,195 @@
+#!/usr/bin/env python3
+"""Rank one day's OpenAlex works in an author's main subfields by how strongly each belongs to the author's citation
+network and topics, and write a page.
+
+  python3 oa_match.py --network network_A5049648126.json --date 2026-12-11 --out site/day-2026-12-11.html
+         [--subfields 3106,3309] [--threshold 15] [--next 20] [--next-min-score 10]
+
+Listing: works with publication_date = --date whose primary topic is in the author's main subfields (from the
+network file, or --subfields), without paratext, errata and retractions. OpenAlex keeps adding a day's works for
+days afterwards, so a day's page is rebuilt for a week (see build_site.py).
+Score (0-100): 35% direct citations of network works (own works 1, other network works 0.6, works with over
+1,000 citations 0.06; saturating as 1 - e^-x); 30% bibliographic coupling with the own works (idf-weighted
+cosine of referenced works, 0.6 best + 0.4 mean of the top three, 0.30 = full marks); 15% best coupling with
+the other network works (0.35 = full marks); 10% authorship (the author 1, each co-author 0.5); 10% topics: the
+work's OpenAlex topics, each counting min(1, the author's share / 0.05). The topics part alone gives 10, so the
+default threshold (15) asks for some citation link too.
+Writes the page and <out>.json (every work with its score, parts and reasons).
+"""
+import argparse, html, json, math, os, sys, time
+from collections import Counter
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import oa  # noqa: E402
+
+SEL = ("id,doi,title,publication_date,type,cited_by_count,referenced_works,topics,primary_topic,authorships,"
+       "primary_location,abstract_inverted_index")
+SKIP = "type:!paratext,type:!erratum,type:!retraction,is_retracted:false"
+HERE = os.path.dirname(os.path.abspath(__file__))
+
+
+def listing(subs, date):
+    return oa.works(f"primary_topic.subfield.id:{'|'.join(subs)},publication_date:{date},{SKIP}", SEL)
+
+
+def load_network(path):
+    d = json.load(open(path))
+    net = {p["id"]: {"kind": p["k"], "refs": set(p["r"]), "title": p["t"], "year": p["y"], "cites": p["c"],
+                     "first": p["f"], "nauth": p["n"], "doi": p.get("doi", "")} for p in d["papers"]}
+    return d, net
+
+
+def score_all(rows, d, net, topic_full=0.05):
+    A = d["author"]["id"]; co = d.get("coauthors", {})
+    share = {t["id"]: t["share"] for t in d["topics"]}
+    D = len(net); df = Counter()
+    for v in net.values(): df.update(v["refs"])
+    idf = lambda x: math.log((D + 1) / (df.get(x, 0) + 1)) + 1.0
+    NV = {k: {x: idf(x) for x in v["refs"]} for k, v in net.items()}
+    NN = {k: math.sqrt(sum(w * w for w in v.values())) or 1 for k, v in NV.items()}
+    inv = {}
+    for k, v in NV.items():
+        for x, w in v.items(): inv.setdefault(x, []).append((k, w))
+    for r in rows:
+        refs = r["refs"]; v = {x: idf(x) for x in refs}; vn = math.sqrt(sum(w * w for w in v.values())) or 1
+        acc = Counter()
+        for x, w in v.items():
+            for k, wk in inv.get(x, ()): acc[k] += w * wk
+        cs = {k: s / (vn * NN[k]) for k, s in acc.items()}
+        citR = [k for k in refs if k in net and net[k]["kind"] == "R"]
+        citE = sorted((k for k in refs if k in net and net[k]["kind"] == "E"), key=lambda k: -idf(k))
+        topR = sorted(((c, k) for k, c in cs.items() if net[k]["kind"] == "R"), reverse=True)[:3]
+        topE = sorted(((c, k) for k, c in cs.items() if net[k]["kind"] == "E"), reverse=True)[:3]
+        wE = sum(0.1 if net[k]["cites"] > 1000 else 1.0 for k in citE)
+        s_dir = 1 - math.exp(-(1.0 * len(citR) + 0.6 * wE))
+        cR = topR[0][0] if topR else 0; mR = sum(c for c, _ in topR) / 3
+        s_cpl = min(1, (0.6 * cR + 0.4 * mR) / 0.30)
+        s_cplE = min(1, (topE[0][0] if topE else 0) / 0.35)
+        isme = A in r["author_ids"]; coa = [co[k] for k in r["author_ids"] if k in co]
+        s_auth = 1.0 if isme else min(1, 0.5 * len(coa))
+        tot = sum(s for _, _, s in r["topics"]) or 1
+        s_top = sum(s / tot * min(1, share.get(t, 0) / topic_full) for t, _, s in r["topics"])
+        parts = (s_dir, s_cpl, s_cplE, s_auth, s_top)
+        r.update(citR=citR, citE=citE, topR=topR, topE=topE, isme=isme, coauthors=coa,
+                 your_topics=[n for t, n, _ in r["topics"] if share.get(t, 0) >= 0.01],
+                 parts=[round(x, 2) for x in parts],
+                 score=round(100 * sum(w * x for w, x in zip((0.35, 0.30, 0.15, 0.10, 0.10), parts)), 1))
+    rows.sort(key=lambda r: -r["score"])
+
+
+def rows_from(works):
+    out = []
+    for w in works:
+        au = w.get("authorships") or []
+        loc = w.get("primary_location") or {}
+        out.append({"id": oa.short(w["id"]), "doi": (w.get("doi") or "").replace("https://doi.org/", ""),
+                    "title": w.get("title") or "(no title)", "date": w.get("publication_date"), "type": w.get("type"),
+                    "venue": ((loc.get("source") or {}).get("display_name")) or "", "url": loc.get("landing_page_url") or "",
+                    "authors": [x["author"].get("display_name") or "" for x in au],
+                    "author_ids": [oa.short(x["author"].get("id")) for x in au],
+                    "refs": {oa.short(x) for x in w.get("referenced_works") or []},
+                    "topics": [(oa.short(t["id"]), t["display_name"], t.get("score") or 0) for t in w.get("topics") or []],
+                    "abstract": oa.abstract(w.get("abstract_inverted_index"))})
+    return out
+
+
+def label(net, k):
+    v = net[k]
+    return f'<a href="https://openalex.org/{k}" title="{html.escape(v["title"])}">{html.escape(v["first"])} {v["year"]}</a>'
+
+
+def why(r, net):
+    bits = []
+    if r["isme"]: bits.append("You are an author.")
+    if r["coauthors"]: bits.append("Co-authors of yours: " + ", ".join(html.escape(c) for c in r["coauthors"][:6]) + ".")
+    if r["citR"]: bits.append("Cites your works: " + ", ".join(label(net, k) for k in r["citR"]) + ".")
+    spec = [k for k in r["citE"] if net[k]["cites"] <= 1000]
+    if spec: bits.append(f"Cites {len(spec)} network work{'s' if len(spec) > 1 else ''}: " +
+                         ", ".join(label(net, k) for k in spec[:6]) + ("…" if len(spec) > 6 else "") + ".")
+    for lst, who in ((r["topR"], "Closest of your works"), (r["topE"], "Closest network work")):
+        if lst and lst[0][0] > 0:
+            c, b = lst[0]
+            bits.append(f"{who}: {label(net, b)} (coupling {c:.2f}, {len(r['refs'] & net[b]['refs'])} shared references).")
+    if r["your_topics"]: bits.append("Your topics: " + ", ".join(html.escape(t) for t in r["your_topics"]) + ".")
+    return " ".join(bits)
+
+
+PARTS = ["Direct citations", "Coupling to your works", "Coupling to network", "Authorship", "Your topics"]
+
+
+def page(rows, d, net, date, th, nnext, nmin, subs, out):
+    e = html.escape
+    rel = [r for r in rows if r["score"] >= th]
+    below = [r for r in rows if r["score"] < th]
+    nxt = [r for j, r in enumerate(below, 1) if j <= nnext or r["score"] >= nmin]
+    rest = below[len(nxt):]
+
+    def link(r):
+        return f"https://doi.org/{r['doi']}" if r["doi"] else f"https://openalex.org/{r['id']}"
+
+    def authors(r):
+        names = [f"<b>{e(n)}</b>" if (k == d["author"]["id"] or k in d.get("coauthors", {})) else e(n)
+                 for n, k in zip(r["authors"], r["author_ids"])]
+        return ", ".join(names[:12]) + (f" … (+{len(names) - 12})" if len(names) > 12 else "")
+
+    def card(i, r, full=True):
+        bars = "".join(f'<span class="bar"><span class="pl">{p}</span><span class="mb"><i style="width:{round(v * 100)}%"></i></span></span>'
+                       for p, v in zip(PARTS, r["parts"]))
+        absb = f'<p class="abs">{e(r["abstract"])}</p>' if full and r["abstract"] else ""
+        return (f'<article class="paper" id="w{i}"><div class="role">#{i} · score {r["score"]:.1f}'
+                f'{" · " + e(r["type"]) if r["type"] and r["type"] != "article" else ""}</div>'
+                f'<h2><a href="{e(link(r))}">{e(r["title"])}</a></h2><div class="authors">{authors(r)}</div>'
+                f'<div class="meta">{e(r["venue"])}{" · " if r["venue"] else ""}{e(r["date"] or "")} · '
+                f'<a href="https://openalex.org/{r["id"]}">OpenAlex</a> · {len(r["refs"])} references</div>'
+                f'{absb}<p class="why">{why(r, net)}</p><div class="bars">{bars}</div></article>')
+
+    subnames = {s["id"]: s["name"] for s in d["subfields"]}
+    A = d["author"]
+    toc = "".join(f'<li><a href="#w{i}"><span class="sc">{r["score"]:.0f}</span><span>{e(r["title"])}</span></a></li>' for i, r in enumerate(rel, 1))
+    body = f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{e(date)} · OpenAlex Network Match</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Spectral:wght@600&family=IBM+Plex+Sans:wght@400;600&family=IBM+Plex+Mono:wght@400&display=swap">
+<link rel="stylesheet" href="style.css">
+<script>window.MathJax={{tex:{{inlineMath:[['$','$'],['\\\\(','\\\\)']]}}}};</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script></head><body><div class="wrap">
+<header><div class="eyebrow"><a href="index.html">OpenAlex network match</a> · {e(", ".join(subnames.get(s, s) for s in subs))}</div>
+<h1>Published {e(time.strftime("%A, %d %B %Y", time.strptime(date, "%Y-%m-%d")))}</h1>
+<p class="dek">{len(rel)} of the {len(rows)} works published this day in {e(", ".join(subnames.get(s, s) for s in subs))} (as indexed by
+OpenAlex so far) score {th:g} or more for belonging to the citation network and topics of {e(A["name"])}'s {d["counts"]["own"]} works
+and the {d["counts"]["external"]} works around them. Highest score first.</p></header>
+<nav class="toc"><h3>In this listing</h3><ol>{toc or "<li>No work reaches the threshold.</li>"}</ol></nav>
+<section class="list">{"".join(card(i, r) for i, r in enumerate(rel, 1))}</section>
+{f'<details class="more"><summary>The next {len(nxt)} works by score</summary><section class="list">{"".join(card(len(rel) + j, r, False) for j, r in enumerate(nxt, 1))}</section></details>' if nxt else ""}
+{f'<details class="more"><summary>All the other {len(rest)} works of the day, by score</summary><ol class="rest">' + "".join(f'<li><span class="sc">{r["score"]:.1f}</span><span><a href="{e(link(r))}">{e(r["title"])}</a></span></li>' for r in rest) + "</ol></details>" if rest else ""}
+<footer><p><b>Score (0–100).</b> 35% direct citations of network works (your works 1, other network works 0.6, works with over 1,000
+citations 0.06; saturating as 1 − e<sup>−x</sup>); 30% bibliographic coupling with your works (idf-weighted cosine of OpenAlex referenced
+works, best match and mean of the top three, 0.30 = full marks); 15% best coupling with the other network works (0.35 = full marks); 10%
+authorship (you, or your co-authors); 10% your topics (the work's OpenAlex topics, each counting fully when it holds at least 5% of your
+topic shares).</p>
+<p><b>Data.</b> <a href="https://openalex.org">OpenAlex</a>, read {time.strftime("%Y-%m-%d %H:%M UTC", time.gmtime())}; network built {e(d["built"])}.</p></footer>
+</div></body></html>"""
+    open(out, "w").write(body)
+    json.dump([{k: (sorted(v) if isinstance(v, set) else v) for k, v in r.items() if k not in ("refs",)} | {"nrefs": len(r["refs"])}
+               for r in rows], open(os.path.splitext(out)[0] + ".json", "w"), ensure_ascii=False, indent=0)
+    return len(rel)
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--network", required=True); ap.add_argument("--date", required=True); ap.add_argument("--out", required=True)
+    ap.add_argument("--subfields", default="", help="comma-separated subfield ids; default: the network's main subfields")
+    ap.add_argument("--threshold", type=float, default=15); ap.add_argument("--next", type=int, default=20)
+    ap.add_argument("--next-min-score", type=float, default=10)
+    a = ap.parse_args()
+    d, net = load_network(a.network)
+    subs = [s.strip() for s in a.subfields.split(",") if s.strip()] or [s["id"] for s in d["subfields"] if s["main"]]
+    rows = rows_from(listing(subs, a.date))
+    score_all(rows, d, net)
+    n = page(rows, d, net, a.date, a.threshold, a.next, a.next_min_score, subs, a.out)
+    print(f"{a.date}: {n} of {len(rows)} works with score >= {a.threshold:g} -> {a.out} ({oa.requests_made()} requests)", file=sys.stderr)
+    for r in rows[:n + 5]:
+        print(f"{r['score']:5.1f}  {r['id']:12s} {r['title'][:85]}")
+
+
+if __name__ == "__main__":
+    main()
