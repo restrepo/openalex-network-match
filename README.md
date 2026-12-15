@@ -6,12 +6,24 @@ A daily reading list for any researcher with an [OpenAlex](https://openalex.org)
    recent work;
 2. build their **citation network**: their own works, the references they cite repeatedly, and the recent works
    that cite them;
-3. take every work OpenAlex has **published on a given day** in the author's main subfields, and rank it by how
+3. group the network and the works it cites into **citation topics** with
+   [citation-topics](https://github.com/restrepo/citation-topics), once a year, as hep-ph does;
+4. take every work OpenAlex has **published on a given day** in the author's main subfields, and rank it by how
    strongly it belongs to that network and those topics.
 
-The result is a static site, one page per publication day for the last five days plus an index with the
-profile, rebuilt every day by GitHub Actions and published on GitHub Pages:
+The result is a static site, one page per publication day for five days plus an index with the profile, rebuilt every day by GitHub Actions and published on GitHub Pages:
 **https://restrepo.github.io/openalex-network-match/** (for [Diego Restrepo](https://openalex.org/A5049648126)).
+
+> **The newest page is 4 weekdays old.** OpenAlex needs at least 3 days to add a day's arXiv preprints, so by
+> default the newest page is the day 4 weekdays before today (on a Tuesday, the Wednesday of the week before).
+> To list up to yesterday, set the repository variable `DELAY` to `0` (Settings → Secrets and variables →
+> Actions → Variables); the newest pages then hold mostly journal articles until the preprints arrive.
+
+**See the citation topics** of Diego Restrepo
+[in VOSviewer Online](https://app.vosviewer.com/?json=https%3A%2F%2Frestrepo.github.io%2Fopenalex-network-match%2Ftopics_A5049648126_vosviewer.json):
+one circle per citation topic, sized by its works and coloured by area (groups of related topics); lines join
+topics as strongly as their works cite each other. Each topic is named after the work most cited inside it, and
+hovering shows the author's share and its most cited works (*Color → Your share (%)* colours the map by it).
 
 **See the citation network** of Diego Restrepo
 [in VOSviewer Online](https://app.vosviewer.com/?json=https%3A%2F%2Frestrepo.github.io%2Fopenalex-network-match%2Fvosviewer_A5049648126.json):
@@ -50,6 +62,7 @@ Repository variables, all optional:
 | `SCORE_THRESHOLD` | `20` | score for a work to get a card |
 | `NEXT_PAPERS`, `NEXT_MIN_SCORE` | `20`, `13` | folded list under the cards |
 | `DAYS` | `5` | publication days shown |
+| `DELAY` | `4` | the newest page is this many weekdays before today (`0`: yesterday) |
 | `SETTLE` | `7` | a day's page is rebuilt until it is this many days old (OpenAlex keeps adding works) |
 | `LATE_DAYS` | `30` | earlier publication days scanned for newly indexed works (`0`: off) |
 | `TIMEZONE` | `America/Bogota` | decides which day is "yesterday" |
@@ -59,6 +72,8 @@ Repository variables, all optional:
 | `HALF_LIFE` | `5` | years for a work's weight in the topic shares to halve |
 | `MAIN_SHARE` | `0.25` | subfield share needed to be a main subfield (at most 3; the largest always) |
 | `NETWORK_MAX_AGE` | `7` | days before the network is rebuilt |
+| `TOPIC_GATE` | `0.1` | topic gate: scores times min(1, topic fit / this) (`0`: no gate, no topic map) |
+| `TOPICS_MAX_AGE` | `365` | days before the citation-topic map is rebuilt |
 
 ## Method
 
@@ -79,19 +94,32 @@ citing them, each with its reference list.
 | 10% | an author of the work is the author or a co-author |
 | 10% | topic overlap: $\sum_t p_t \min(1, s_t/0.05)$, with $p_t$ the work's topic scores and $s_t$ the author's shares |
 
+**Topic gate**, as in hep-ph. The network works and every work cited by at least two of them are grouped into
+topics by their citation links with citation-topics (Leiden clustering, resolution 4, smallest topic 15 works).
+OpenAlex's own topics are too coarse for this: 710 of the 990 works of Diego Restrepo's network share one. The
+map is rebuilt once a year (`TOPICS_MAX_AGE`; about 150 OpenAlex requests and `pip install citation-topics
+python-igraph leidenalg`; the daily runs need neither). The author's share of each topic is recomputed at every
+run from the current network: for each own work, the fraction of its links (references and network works citing
+it) in each topic, recent works weighing more (half-life 5 years). A work's *topic fit* is the cosine between
+those shares and its references per topic, times $1-e^{-n/5}$ for its $n$ references with a topic; its score is
+multiplied by $\min(1, \mathrm{fit}/0.1)$, unless the author or a co-author wrote it or none of its references
+has a topic. The gate is 0.1 here, not hep-ph's 0.05: on 2026-12-08 to 12-10, compared with the hep-ph listings,
+0.1 removed 3 of the 8 cards that hep-ph scores below 6 and lost 1 of the 18 it scores 10 or more, while 0.05
+changed no card.
+
 Every page explains, for each work, what made it score.
 
 **Publication days.** OpenAlex adds a day's works over the following days (a day has fewer works when
-first listed), so pages are rebuilt while the day is among the last `DAYS` days. arXiv preprints, more than a
-quarter of the works in Nuclear and High Energy Physics, arrive 3–4 days after their date, so the newest one or two
-pages hold mostly journal articles until then (and say so); weekend days have about 40% fewer works.
+first listed), so pages are rebuilt while the day is listed. arXiv preprints, more than a quarter of the works in
+Nuclear and High Energy Physics, arrive at least 3 days after their date; hence `DELAY`: the newest page is the day
+4 weekdays before today, and the `DAYS` pages go back from it. With `DELAY` 0 the newest one or two pages hold
+mostly journal articles until the preprints arrive (and say so). Weekend days have about 40% fewer works.
 
-**Newly indexed works.** About 5% of works get their OpenAlex record `DAYS` or more days after their publication
-date (in December 2026, about 15 a day in Nuclear and High Energy Physics, most within 12 days), too late for
-their own day's page. Each run scans the `LATE_DAYS` publication days before the listed ones (ids and dates only,
-about 50 requests) and shows each such work, scored the same way, in a "Newly indexed" section of the page of the
-day before its record was created. For example, an arXiv preprint dated 2026-12-02 whose record was created on
-2026-12-11 appears on the page of 2026-12-10.
+**Newly indexed works.** Some works get their OpenAlex record after their day has left the listed days (with
+`DELAY` 0, about 5% of the works, some 15 a day in Nuclear and High Energy Physics, most within 12 days), too
+late for their own day's page. Each run scans the `LATE_DAYS` publication days before the listed ones (ids and
+dates only, about 50 requests) and shows each such work, scored the same way, in a "Newly indexed" section of
+the page that was the newest when its record was created.
 
 **Journal versions.** A journal article that OpenAlex links to an arXiv preprint is marked *journal version*,
 with the preprint's id and month: its content was on arXiv before.
@@ -102,10 +130,12 @@ with the preprint's id and month: its content was on arXiv before.
 export OPENALEX_API_KEY=...    # or put it in ~/.config/openalex/apikey
 python3 tools/build_profile.py --author A5049648126 --out network.json
 python3 tools/oa_match.py --network network.json --date 2026-12-09 --out day.html
-python3 tools/build_site.py --network network.json --site site
+pip install citation-topics python-igraph leidenalg     # only for the topic map
+python3 tools/build_topics.py --network network.json --out topics.json
+python3 tools/build_site.py --network network.json --topics topics.json --site site
 ```
 
-Only the Python standard library is needed (3.9 or newer).
+Apart from the topic map, only the Python standard library is needed (3.9 or newer).
 
 ## Data
 

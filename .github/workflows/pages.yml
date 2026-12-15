@@ -20,6 +20,10 @@ on:
         description: "Rebuild the profile and network file even if it is recent"
         type: boolean
         default: false
+      rebuild_topics:
+        description: "Rebuild the citation-topic map even if it is recent"
+        type: boolean
+        default: false
   push:
     branches: [main]
     paths: ["tools/**", ".github/workflows/pages.yml"]
@@ -46,9 +50,14 @@ env:
   NEXT_MIN_SCORE: ${{ vars.NEXT_MIN_SCORE || '13' }}       # folded list: every work scoring at least this...
   NEXT_PAPERS: ${{ vars.NEXT_PAPERS || '20' }}             # ...and at least this many works in the folded list
   DAYS: ${{ vars.DAYS || '5' }}                            # publication days shown
+  DELAY: ${{ vars.DELAY || '4' }}                          # newest page: this many weekdays before today (0: yesterday);
+                                                           # OpenAlex needs at least 3 days to add a day's arXiv preprints
   SETTLE: ${{ vars.SETTLE || '7' }}                        # a day's page is rebuilt until this many days old
   LATE_DAYS: ${{ vars.LATE_DAYS || '30' }}                 # earlier publication days scanned for newly indexed works (0: off)
   TIMEZONE: ${{ vars.TIMEZONE || 'America/Bogota' }}       # decides which day is "today"
+  # topic gate (citation-topics): scores times min(1, topic fit / TOPIC_GATE)
+  TOPIC_GATE: ${{ vars.TOPIC_GATE || '0.1' }}             # 0: no gate (and no topic map)
+  TOPICS_MAX_AGE: ${{ vars.TOPICS_MAX_AGE || '365' }}      # days before the topic map is rebuilt
   SITE_BRANCH: site
 
 jobs:
@@ -72,7 +81,9 @@ jobs:
             echo "::error::Add the repository secret OPENALEX_API_KEY (free key from https://openalex.org/settings/api): OpenAlex needs it to page through results."
             exit 1
           fi
-          echo "NETWORK=site/network_$(printf %s "$AUTHOR" | tr -c 'A-Za-z0-9' '_').json" >> "$GITHUB_ENV"
+          A=$(printf %s "$AUTHOR" | tr -c 'A-Za-z0-9' '_')
+          echo "NETWORK=site/network_$A.json" >> "$GITHUB_ENV"
+          echo "TOPICS=site/topics_$A.json" >> "$GITHUB_ENV"
           git config user.name "github-actions[bot]"
           git config user.email "41898299+github-actions[bot]@users.noreply.github.com"
           if git ls-remote --exit-code --heads origin "$SITE_BRANCH" >/dev/null; then
@@ -110,9 +121,35 @@ jobs:
             echo "network file is recent; keeping it"
           fi
 
+      - name: Build the citation-topic map, once a year
+        if: env.TOPIC_GATE != '0'
+        # if it fails, the pages are still built (with the previous map, or without the gate)
+        continue-on-error: true
+        run: |
+          stale=$(python3 - <<'PY'
+          import json, os, datetime
+          E = os.environ; p = E["TOPICS"]
+          if not os.path.exists(p): print("missing")
+          elif not os.path.exists(p[:-5] + "_vosviewer.json"): print("no VOSviewer file")
+          else:
+              t = json.load(open(p))
+              age = (datetime.date.today() - datetime.date.fromisoformat(t["built"])).days
+              print(f"{age} days old" if age > int(E["TOPICS_MAX_AGE"]) else "no")
+          PY
+          )
+          if [ "$stale" != "no" ] || [ "${{ inputs.rebuild_topics }}" = "true" ]; then
+            echo "rebuilding the topic map ($stale)"
+            python3 -m pip install --quiet citation-topics python-igraph leidenalg
+            python3 tools/build_topics.py --network "$NETWORK" --out "$TOPICS.tmp"
+            mv "$TOPICS.tmp" "$TOPICS"; mv "${TOPICS%.json}_vosviewer.json.tmp" "${TOPICS%.json}_vosviewer.json"
+          else
+            echo "topic map is recent; keeping it"
+          fi
+
       - name: Build the daily pages and the index
         run: |
           python3 -I tools/build_site.py --network "$NETWORK" --site site --days "$DAYS" --settle "$SETTLE" --late-days "$LATE_DAYS" --tz "$TIMEZONE" \
+            --delay "$DELAY" --topics "$TOPICS" --topic-gate "$TOPIC_GATE" \
             --subfields "$SUBFIELDS" --threshold "$SCORE_THRESHOLD" --next "$NEXT_PAPERS" --next-min-score "$NEXT_MIN_SCORE"
 
       - name: Save the site on its branch
