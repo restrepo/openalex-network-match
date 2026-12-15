@@ -1,9 +1,10 @@
 [
  {
   "date": "2026-12-08",
+  "from": "2026-12-08",
   "page": "day-2026-12-08.html",
   "built": "2026-12-14",
-  "code": "37d9ee97044f",
+  "code": "389a9d572ee5",
   "late": [
    "W7250330655",
    "W7250331275",
@@ -58,26 +59,18 @@
  },
  {
   "date": "2026-12-07",
+  "from": "2026-12-05",
   "page": "day-2026-12-07.html",
   "built": "2026-12-14",
-  "code": "37d9ee97044f",
+  "code": "389a9d572ee5",
   "late": [
-   "W7250205910",
-   "W7250208161",
-   "W7250220523",
-   "W7250232890",
-   "W7250235298",
-   "W7250238810",
-   "W7250244532",
    "W7250247969",
-   "W7250263058",
-   "W7250265537",
-   "W7250276767"
+   "W7250265537"
   ],
-  "nlist": 404,
-  "nrel": 16,
-  "nlate": 11,
-  "nlate_rel": 1,
+  "nlist": 885,
+  "nrel": 18,
+  "nlate": 2,
+  "nlate_rel": 0,
   "top": [
    {
     "title": "Spontaneous scotoleptogenesis",
@@ -97,46 +90,11 @@
   ]
  },
  {
-  "date": "2026-12-06",
-  "page": "day-2026-12-06.html",
-  "built": "2026-12-14",
-  "code": "37d9ee97044f",
-  "late": [],
-  "nlist": 235,
-  "nrel": 1,
-  "nlate": 0,
-  "nlate_rel": 0,
-  "top": [
-   {
-    "title": "Probing reheating temperature in non-thermal leptogenesis from inflaton decay",
-    "score": 22.7,
-    "url": "https://doi.org/10.48550/arxiv.2612.10002"
-   }
-  ]
- },
- {
-  "date": "2026-12-05",
-  "page": "day-2026-12-05.html",
-  "built": "2026-12-14",
-  "code": "37d9ee97044f",
-  "late": [],
-  "nlist": 246,
-  "nrel": 1,
-  "nlate": 0,
-  "nlate_rel": 0,
-  "top": [
-   {
-    "title": "Accelerated Monte Carlo simulation of gamma and neutron backgrounds in liquid xenon detectors with Geant4",
-    "score": 34.1,
-    "url": "https://doi.org/10.48550/arxiv.2612.08792"
-   }
-  ]
- },
- {
   "date": "2026-12-04",
+  "from": "2026-12-04",
   "page": "day-2026-12-04.html",
   "built": "2026-12-14",
-  "code": "37d9ee97044f",
+  "code": "389a9d572ee5",
   "late": [
    "W7250166254"
   ],
@@ -159,6 +117,74 @@
     "title": "Who Ordered Multiple Axions?",
     "score": 37.7,
     "url": "https://doi.org/10.48550/arxiv.2612.06703"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-03",
+  "from": "2026-12-03",
+  "page": "day-2026-12-03.html",
+  "built": "2026-12-14",
+  "code": "389a9d572ee5",
+  "late": [
+   "W7248754338",
+   "W7248795440",
+   "W7248809660",
+   "W7248856175",
+   "W7248869540",
+   "W7248869873",
+   "W7248880568"
+  ],
+  "nlist": 323,
+  "nrel": 19,
+  "nlate": 7,
+  "nlate_rel": 0,
+  "top": [
+   {
+    "title": "Inelastic signatures of electroweak dark matter",
+    "score": 66.8,
+    "url": "https://doi.org/10.1103/yw24-xqlk"
+   },
+   {
+    "title": "Probing new physics with muon and missing energy plus b-jet at the LHC",
+    "score": 62.4,
+    "url": "https://doi.org/10.48550/arxiv.2612.04825"
+   },
+   {
+    "title": "Light and heavy Z′ from flavored chiral U(1)X gauge symmetries: purely axial and mixed vector-axial couplings",
+    "score": 56.7,
+    "url": "https://doi.org/10.1007/jhep12(2026)029"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-02",
+  "from": "2026-12-02",
+  "page": "day-2026-12-02.html",
+  "built": "2026-12-14",
+  "code": "389a9d572ee5",
+  "late": [
+   "W7247602035"
+  ],
+  "nlist": 402,
+  "nrel": 15,
+  "nlate": 1,
+  "nlate_rel": 0,
+  "top": [
+   {
+    "title": "Neutrinoless double beta decay in a flipped trinification model with left-right symmetry",
+    "score": 50.5,
+    "url": "https://doi.org/10.1103/2rgp-z58n"
+   },
+   {
+    "title": "Heavy neutrino mixing prospects at hadron colliders: A machine learning study",
+    "score": 48.7,
+    "url": "https://doi.org/10.1103/q4yt-ygkq"
+   },
+   {
+    "title": "Production of Heavy Neutral Lepton via Charged Higgs at Muon Collider",
+    "score": 47.8,
+    "url": "https://doi.org/10.48550/arxiv.2612.03373"
    }
   ]
  }
