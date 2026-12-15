@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build the site: one page per publication day for the last --days days (yesterday back, in --tz) and an index with
+"""Build the site: one page per weekday for the last --days weekdays (a Monday page also lists its weekend), in --tz, and an index with
 the author's main subfields and topics.
 
   python3 build_site.py --network network_A5049648126.json --site site [--days 5] [--settle 7] [--subfields ...]
@@ -8,7 +8,8 @@ OpenAlex keeps adding a day's works for days afterwards, so a day's page is rebu
 built --settle days after its date; pages made by older code or other settings are rebuilt too.
 
 Delay: OpenAlex needs at least 3 days to add a day's arXiv preprints, so the newest page is the day --delay weekdays
-before today (default 4; 0: yesterday), and the --days pages go back from it.
+before today (default 4; 0: the last weekday before today), and the --days pages go back from it, one per weekday:
+there are no weekend pages, and each Monday page also lists the works of the Saturday and Sunday before it.
 
 Newly indexed works: a work whose OpenAlex record was created after its day had left the listed days never appeared
 on its own day's page. Each run scans the --late-days publication days before the listed ones (id and dates only)
@@ -28,28 +29,41 @@ import oa  # noqa: E402
 from oa_match import load_network, topic_profile  # noqa: E402
 
 
-def newest(t, delay):
-    """The newest listed day on date t: yesterday for delay 0, else the delay-th weekday before t."""
-    if not delay: return t - timedelta(days=1)
-    d = t
-    for _ in range(delay):
+def back(d, n):
+    """The n-th weekday before d (d itself for n = 0)."""
+    for _ in range(n):
         d -= timedelta(days=1)
         while d.weekday() >= 5: d -= timedelta(days=1)
     return d
+
+
+def newest(t, delay):
+    """The newest listed day on date t: the delay-th weekday before t (delay 0: the last weekday before t)."""
+    return back(t, max(delay, 1))
+
+
+def first(d):
+    """The first publication day on d's page: the Saturday before a Monday, else d."""
+    return d - timedelta(days=2) if d.weekday() == 0 else d
+
+
+def page_of(p):
+    """The page listing works published on p: p itself on a weekday, the next Monday on a weekend."""
+    return p + timedelta(days=7 - p.weekday()) if p.weekday() >= 5 else p
 
 
 def late_works(subs, today, days, late_days, delay):
     """{page day: [work ids]}: works dated in the --late-days days before the listed ones whose record was created when
     their day was no longer listed, each assigned to the newest day listed on the date its record was created."""
     if late_days <= 0: return {}
-    oldest = newest(today, delay) - timedelta(days=days - 1)
-    lo, hi = oldest - timedelta(days=late_days), oldest - timedelta(days=1)
+    oldest = back(newest(today, delay), days - 1)
+    lo, hi = first(oldest) - timedelta(days=late_days), first(oldest) - timedelta(days=1)
     out = {}
     for w in oa.works(f"primary_topic.subfield.id:{'|'.join(subs)},from_publication_date:{lo},to_publication_date:{hi},"
                       "type:!paratext,type:!erratum,type:!retraction,is_retracted:false", "id,publication_date,created_date"):
         p, c = date.fromisoformat(w["publication_date"]), date.fromisoformat(w["created_date"][:10])
         pg = newest(c, delay)
-        if p <= pg - timedelta(days=days) and pg >= oldest:     # its day had left the listing; that page is still listed
+        if page_of(p) < back(pg, days - 1) and pg >= oldest:     # its page had left the listing; that page is still listed
             out.setdefault(pg.isoformat(), []).append(oa.short(w["id"]))
     return {k: sorted(v) for k, v in out.items()}
 
@@ -57,10 +71,10 @@ def late_works(subs, today, days, late_days, delay):
 def delay_note(delay):
     if delay:
         return (f"The newest page is the day {delay} weekday{'s' if delay != 1 else ''} before today, because OpenAlex needs at least 3 days "
-                "to add a day's arXiv preprints. To list up to yesterday, set the repository variable <code>DELAY</code> to <code>0</code> "
+                "to add a day's arXiv preprints. To list up to the last weekday, set the repository variable <code>DELAY</code> to <code>0</code> "
                 "(Settings → Secrets and variables → Actions → Variables); the newest pages then hold mostly journal articles until "
                 "the preprints arrive.")
-    return ("The newest page is yesterday. OpenAlex needs at least 3 days to add a day's arXiv preprints, so the newest pages hold "
+    return ("The newest page is the last weekday before today. OpenAlex needs at least 3 days to add a day's arXiv preprints, so the newest pages hold "
             "mostly journal articles until then; the repository variable <code>DELAY</code> (weekdays, default 4) moves the newest page back.")
 
 
@@ -69,7 +83,8 @@ def index(site, man, net, args, vos="", tm=None, tvos=""):
     A = net["author"]; c = net["counts"]
     days = sorted(man.values(), key=lambda d: d["date"], reverse=True)
     cards = "".join(
-        f'<article class="day"><div class="eyebrow">{e(d["date"])} · {e(time.strftime("%A", time.strptime(d["date"], "%Y-%m-%d")))}</div>'
+        f'<article class="day"><div class="eyebrow">{e(d["date"])} · {e(time.strftime("%A", time.strptime(d["date"], "%Y-%m-%d")))}'
+        f'{" (with the weekend)" if d.get("from", d["date"]) != d["date"] else ""}</div>'
         f'<h2><a href="{e(d["page"])}">{d["nrel"]} of {d["nlist"]} works match</a></h2><ol>'
         + "".join(f'<li><span class="sc">{x["score"]:.0f}</span><span><a href="{e(x["url"])}">{e(x["title"])}</a></span></li>' for x in d["top"])
         + "</ol>" + (f'<p class="meta">+ {d["nlate_rel"]} of {d["nlate"]} newly indexed works from earlier days</p>' if d.get("nlate") else "")
@@ -89,7 +104,7 @@ def index(site, man, net, args, vos="", tm=None, tvos=""):
 <script async src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script></head><body><div class="wrap">
 <header><div class="eyebrow">OpenAlex network match</div><h1>New works close to {e(A["name"])}</h1>
 <p class="dek">Each day's works in {e(A["name"])}'s main subfields, as indexed by OpenAlex, ranked by how strongly they belong to the citation
-network and topics of their work. One page per publication day; recent days are rebuilt while OpenAlex adds works, and works
+network and topics of their work. One page per weekday (Monday's also lists the weekend's works); recent days are rebuilt while OpenAlex adds works, and works
 it adds too late for their own day appear as "newly indexed" on a later page.</p>
 <p class="dek note">{delay_note(args.delay)}</p></header>
 <section class="days">{cards or "<p>No day built yet.</p>"}</section>
@@ -197,7 +212,7 @@ def main():
     mpath = os.path.join(args.site, "days.json")
     man = {d["date"]: d for d in json.load(open(mpath))} if os.path.exists(mpath) else {}
     today = datetime.now(ZoneInfo(args.tz)).date()
-    cand = [newest(today, args.delay) - timedelta(days=i) for i in range(args.days)]
+    cand = [back(newest(today, args.delay), i) for i in range(args.days)]      # weekdays only
     tm = json.load(open(args.topics)) if args.topics and os.path.exists(args.topics) and args.topic_gate > 0 else None
     if tm and tm["author"]["id"] != net["author"]["id"]: tm = None
     tvos = ""
@@ -226,11 +241,12 @@ def main():
                             "--out", out, "--subfields", args.subfields, "--threshold", str(args.threshold), "--next", str(args.next),
                             "--next-min-score", str(args.next_min_score)] + (["--late", lf] if lids else [])
                            + (["--topics", args.topics, "--topic-gate", str(args.topic_gate)] if tm else [])
-                           + (["--note", delay_note(args.delay)] if d == cand[0] else []),
+                           + (["--note", delay_note(args.delay)] if d == cand[0] else [])
+                           + (["--from", first(d).isoformat()] if first(d) != d else []),
                            stdout=subprocess.DEVNULL, stderr=subprocess.PIPE, text=True)
         sys.stderr.write(p.stderr)
         if p.returncode != 0: print(f"{ds}: not built", file=sys.stderr); continue
-        man[ds] = {"date": ds, "page": page, "built": today.isoformat(), "code": code, "late": lids,
+        man[ds] = {"date": ds, "from": first(d).isoformat(), "page": page, "built": today.isoformat(), "code": code, "late": lids,
                    **summary(os.path.splitext(out)[0] + ".json", args.threshold)}
     keep = {d.isoformat() for d in cand}
     for ds in [k for k in man if k not in keep]:        # only the last --days days are kept

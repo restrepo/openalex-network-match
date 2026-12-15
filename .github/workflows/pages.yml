@@ -49,8 +49,8 @@ env:
   SCORE_THRESHOLD: ${{ vars.SCORE_THRESHOLD || '20' }}
   NEXT_MIN_SCORE: ${{ vars.NEXT_MIN_SCORE || '13' }}       # folded list: every work scoring at least this...
   NEXT_PAPERS: ${{ vars.NEXT_PAPERS || '20' }}             # ...and at least this many works in the folded list
-  DAYS: ${{ vars.DAYS || '5' }}                            # publication days shown
-  DELAY: ${{ vars.DELAY || '4' }}                          # newest page: this many weekdays before today (0: yesterday);
+  DAYS: ${{ vars.DAYS || '5' }}                            # weekday pages shown (Monday's includes the weekend)
+  DELAY: ${{ vars.DELAY || '4' }}                          # newest page: this many weekdays before today (0: the last weekday);
                                                            # OpenAlex needs at least 3 days to add a day's arXiv preprints
   SETTLE: ${{ vars.SETTLE || '7' }}                        # a day's page is rebuilt until this many days old
   LATE_DAYS: ${{ vars.LATE_DAYS || '30' }}                 # earlier publication days scanned for newly indexed works (0: off)

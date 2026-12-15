@@ -36,8 +36,10 @@ ARXIV = re.compile(r"arxiv\.org/(?:abs|pdf)/([a-z-]+/\d{7}|\d{4}\.\d{4,5})|10\.4
 HERE = os.path.dirname(os.path.abspath(__file__))
 
 
-def listing(subs, date):
-    return oa.works(f"primary_topic.subfield.id:{'|'.join(subs)},publication_date:{date},{SKIP}", SEL)
+def listing(subs, date, frm=""):
+    """The works published on date (or from frm to date: a Monday page also lists the weekend)."""
+    when = f"from_publication_date:{frm},to_publication_date:{date}" if frm and frm != date else f"publication_date:{date}"
+    return oa.works(f"primary_topic.subfield.id:{'|'.join(subs)},{when},{SKIP}", SEL)
 
 
 def load_network(path):
@@ -172,7 +174,7 @@ def arxiv_month(ax):
     return f"{'19' if m.group(1) >= '91' else '20'}{m.group(1)}-{m.group(2)}" if m else ""
 
 
-def page(rows, d, net, date, th, nnext, nmin, subs, out, late=(), tm=None, gate=0, note=""):
+def page(rows, d, net, date, th, nnext, nmin, subs, out, late=(), tm=None, gate=0, note="", frm=""):
     e = html.escape
     rel = [r for r in rows if r["score"] >= th]
     below = [r for r in rows if r["score"] < th]
@@ -212,6 +214,8 @@ def page(rows, d, net, date, th, nnext, nmin, subs, out, late=(), tm=None, gate=
     toc = "".join(toc_item(i, r) for i, r in enumerate(rel, 1))
     # OpenAlex adds arXiv preprints 3-4 days after their date: say so while a recent day has none yet
     age = (time.time() - time.mktime(time.strptime(date, "%Y-%m-%d"))) / 86400
+    fmt = lambda x, f: time.strftime(f, time.strptime(x, "%Y-%m-%d"))
+    when = (f'{fmt(frm, "%A %d")} to {fmt(date, "%A %d %B %Y")}' if frm and frm != date else fmt(date, "%A, %d %B %Y"))
     pending = ('<p class="dek note">No arXiv preprint dated this day is in OpenAlex yet: they usually arrive 3–4 days after their date, '
                'and this page is rebuilt meanwhile, so for now it holds mostly journal articles.</p>'
                if age < 6 and not any("10.48550/arxiv" in (r["doi"] or "").lower() for r in rows) else "")
@@ -233,14 +237,14 @@ def page(rows, d, net, date, th, nnext, nmin, subs, out, late=(), tm=None, gate=
 <script>window.MathJax={{tex:{{inlineMath:[['$','$'],['\\\\(','\\\\)']]}}}};</script>
 <script async src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script></head><body><div class="wrap">
 <header><div class="eyebrow"><a href="index.html">OpenAlex network match</a> · {e(", ".join(subnames.get(s, s) for s in subs))}</div>
-<h1>Published {e(time.strftime("%A, %d %B %Y", time.strptime(date, "%Y-%m-%d")))}</h1>
-<p class="dek">{len(rel)} of the {len(rows)} works published this day in {e(", ".join(subnames.get(s, s) for s in subs))} (as indexed by
+<h1>Published {e(when)}</h1>
+<p class="dek">{len(rel)} of the {len(rows)} works published {"on these days" if frm and frm != date else "this day"} in {e(", ".join(subnames.get(s, s) for s in subs))} (as indexed by
 OpenAlex so far) score {th:g} or more for belonging to the citation network and topics of {e(A["name"])}'s {d["counts"]["own"]} works
 and the {d["counts"]["external"]} works around them. Highest score first.</p>{pending}{f'<p class="dek note">{note}</p>' if note else ""}</header>
 <nav class="toc"><h3>In this listing</h3><ol>{toc or "<li>No work reaches the threshold.</li>"}</ol></nav>
 <section class="list">{"".join(card(i, r) for i, r in enumerate(rel, 1))}</section>
 {f'<details class="more"><summary>The next {len(nxt)} works by score</summary><section class="list">{"".join(card(len(rel) + j, r, False) for j, r in enumerate(nxt, 1))}</section></details>' if nxt else ""}
-{f'<details class="more"><summary>All the other {len(rest)} works of the day, by score</summary><ol class="rest">' + "".join(f'<li><span class="sc">{r["score"]:.1f}</span><span><a href="{e(link(r))}">{e(r["title"])}</a></span></li>' for r in rest) + "</ol></details>" if rest else ""}
+{f'<details class="more"><summary>All the other {len(rest)} works, by score</summary><ol class="rest">' + "".join(f'<li><span class="sc">{r["score"]:.1f}</span><span><a href="{e(link(r))}">{e(r["title"])}</a></span></li>' for r in rest) + "</ol></details>" if rest else ""}
 {late_sec}
 <footer><p><b>Score (0–100).</b> 35% direct citations of network works (your works 1, other network works 0.6, works with over 1,000
 citations 0.06; saturating as 1 − e<sup>−x</sup>); 30% bibliographic coupling with your works (idf-weighted cosine of OpenAlex referenced
@@ -263,6 +267,7 @@ def main():
     ap.add_argument("--next-min-score", type=float, default=13)
     ap.add_argument("--topics", default="", help="citation-topic map made by build_topics.py: turns on the topic gate")
     ap.add_argument("--topic-gate", type=float, default=0.1, help="with --topics, scores are multiplied by min(1, topic fit / this) (0: no gate)")
+    ap.add_argument("--from", dest="frm", default="", help="list the works from this date to --date (a Monday with its weekend)")
     ap.add_argument("--note", default="", help="HTML note shown under the page's header")
     ap.add_argument("--late", default="", help="JSON file with the ids of newly indexed works to add in their own section")
     a = ap.parse_args()
@@ -272,7 +277,7 @@ def main():
     if tm and tm["author"]["id"] != d["author"]["id"]:
         print(f"[warn] {a.topics} is for author {tm['author']['id']}, not {d['author']['id']}: no topic gate", file=sys.stderr); tm = None
     T = tm and tm["topic"]
-    rows = rows_from(listing(subs, a.date))
+    rows = rows_from(listing(subs, a.date, a.frm))
     score_all(rows, d, net, topics=T, gate=a.topic_gate)
     late = []
     if a.late:
@@ -280,7 +285,7 @@ def main():
         late = [r for r in rows_from(w for w in oa.by_ids(ids, SEL).values() if w.get("type") not in SKIP_TYPES and not w.get("is_retracted"))]
         score_all(late, d, net, topics=T, gate=a.topic_gate)
         for r in late: r["late"] = True
-    n = page(rows, d, net, a.date, a.threshold, a.next, a.next_min_score, subs, a.out, late, tm, a.topic_gate, a.note)
+    n = page(rows, d, net, a.date, a.threshold, a.next, a.next_min_score, subs, a.out, late, tm, a.topic_gate, a.note, a.frm)
     print(f"{a.date}: {n} of {len(rows)} works with score >= {a.threshold:g}"
           + (f", {sum(r['score'] >= a.threshold for r in late)} of {len(late)} newly indexed" if late else "")
           + f" -> {a.out} ({oa.requests_made()} requests)", file=sys.stderr)

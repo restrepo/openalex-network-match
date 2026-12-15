@@ -11,12 +11,13 @@ A daily reading list for any researcher with an [OpenAlex](https://openalex.org)
 4. take every work OpenAlex has **published on a given day** in the author's main subfields, and rank it by how
    strongly it belongs to that network and those topics.
 
-The result is a static site, one page per publication day for five days plus an index with the profile, rebuilt every day by GitHub Actions and published on GitHub Pages:
+The result is a static site, one page per weekday for five weekdays (no weekend pages: each Monday page also
+lists the Saturday and Sunday works) plus an index with the profile, rebuilt every day by GitHub Actions and published on GitHub Pages:
 **https://restrepo.github.io/openalex-network-match/** (for [Diego Restrepo](https://openalex.org/A5049648126)).
 
 > **The newest page is 4 weekdays old.** OpenAlex needs at least 3 days to add a day's arXiv preprints, so by
 > default the newest page is the day 4 weekdays before today (on a Tuesday, the Wednesday of the week before).
-> To list up to yesterday, set the repository variable `DELAY` to `0` (Settings → Secrets and variables →
+> To list up to the last weekday, set the repository variable `DELAY` to `0` (Settings → Secrets and variables →
 > Actions → Variables); the newest pages then hold mostly journal articles until the preprints arrive.
 
 **See the citation topics** of Diego Restrepo
@@ -61,8 +62,8 @@ Repository variables, all optional:
 | `SUBFIELDS` | *(main subfields)* | subfield ids to list, comma separated, e.g. `3106,3103` |
 | `SCORE_THRESHOLD` | `20` | score for a work to get a card |
 | `NEXT_PAPERS`, `NEXT_MIN_SCORE` | `20`, `13` | folded list under the cards |
-| `DAYS` | `5` | publication days shown |
-| `DELAY` | `4` | the newest page is this many weekdays before today (`0`: yesterday) |
+| `DAYS` | `5` | weekday pages shown (a Monday page includes the weekend) |
+| `DELAY` | `4` | the newest page is this many weekdays before today (`0`: the last weekday) |
 | `SETTLE` | `7` | a day's page is rebuilt until it is this many days old (OpenAlex keeps adding works) |
 | `LATE_DAYS` | `30` | earlier publication days scanned for newly indexed works (`0`: off) |
 | `TIMEZONE` | `America/Bogota` | decides which day is "yesterday" |
@@ -112,8 +113,9 @@ Every page explains, for each work, what made it score.
 **Publication days.** OpenAlex adds a day's works over the following days (a day has fewer works when
 first listed), so pages are rebuilt while the day is listed. arXiv preprints, more than a quarter of the works in
 Nuclear and High Energy Physics, arrive at least 3 days after their date; hence `DELAY`: the newest page is the day
-4 weekdays before today, and the `DAYS` pages go back from it. With `DELAY` 0 the newest one or two pages hold
-mostly journal articles until the preprints arrive (and say so). Weekend days have about 40% fewer works.
+4 weekdays before today, and the `DAYS` pages go back from it, one per weekday. Weekend days have about 40% fewer
+works, so they get no page of their own: the Monday page lists the Saturday, Sunday and Monday works together.
+With `DELAY` 0 the newest one or two pages hold mostly journal articles until the preprints arrive (and say so).
 
 **Newly indexed works.** Some works get their OpenAlex record after their day has left the listed days (with
 `DELAY` 0, about 5% of the works, some 15 a day in Nuclear and High Energy Physics, most within 12 days), too
