@@ -1,9 +1,67 @@
 [
  {
+  "date": "2026-12-09",
+  "from": "2026-12-09",
+  "page": "day-2026-12-09.html",
+  "built": "2026-12-15",
+  "code": "389a9d572ee5",
+  "late": [
+   "W7251601247",
+   "W7251623982",
+   "W7251633931",
+   "W7251642671",
+   "W7251654143",
+   "W7251706556",
+   "W7251737722",
+   "W7251739118",
+   "W7251786329",
+   "W7251822671",
+   "W7251827454",
+   "W7251871037",
+   "W7251890533",
+   "W7251915784",
+   "W7251921549",
+   "W7251933769",
+   "W7251937268",
+   "W7251959001",
+   "W7252001362",
+   "W7252030460",
+   "W7252039614",
+   "W7252049411",
+   "W7252151725",
+   "W7252179450",
+   "W7252215011",
+   "W7252231628",
+   "W7252282105",
+   "W7252306458"
+  ],
+  "nlist": 321,
+  "nrel": 26,
+  "nlate": 28,
+  "nlate_rel": 0,
+  "top": [
+   {
+    "title": "Symmetry-protected scalar-fermion portal to sub-dominant warm dark matter in U(1)N extended 3-3-1 models",
+    "score": 52.5,
+    "url": "https://doi.org/10.1088/1361-6471/aecc63"
+   },
+   {
+    "title": "Boson-fermion atomic dark matter",
+    "score": 52.0,
+    "url": "https://doi.org/10.1103/5nyk-p54d"
+   },
+   {
+    "title": "Phase-space relic density for a secluded dark sector with no large mass hierarchy",
+    "score": 46.1,
+    "url": "https://doi.org/10.48550/arxiv.2612.15642"
+   }
+  ]
+ },
+ {
   "date": "2026-12-08",
   "from": "2026-12-08",
   "page": "day-2026-12-08.html",
-  "built": "2026-12-14",
+  "built": "2026-12-15",
   "code": "389a9d572ee5",
   "late": [
    "W7250330655",
@@ -154,37 +212,6 @@
     "title": "Light and heavy Z′ from flavored chiral U(1)X gauge symmetries: purely axial and mixed vector-axial couplings",
     "score": 56.7,
     "url": "https://doi.org/10.1007/jhep12(2026)029"
-   }
-  ]
- },
- {
-  "date": "2026-12-02",
-  "from": "2026-12-02",
-  "page": "day-2026-12-02.html",
-  "built": "2026-12-14",
-  "code": "389a9d572ee5",
-  "late": [
-   "W7247602035"
-  ],
-  "nlist": 402,
-  "nrel": 15,
-  "nlate": 1,
-  "nlate_rel": 0,
-  "top": [
-   {
-    "title": "Neutrinoless double beta decay in a flipped trinification model with left-right symmetry",
-    "score": 50.5,
-    "url": "https://doi.org/10.1103/2rgp-z58n"
-   },
-   {
-    "title": "Heavy neutrino mixing prospects at hadron colliders: A machine learning study",
-    "score": 48.7,
-    "url": "https://doi.org/10.1103/q4yt-ygkq"
-   },
-   {
-    "title": "Production of Heavy Neutral Lepton via Charged Higgs at Muon Collider",
-    "score": 47.8,
-    "url": "https://doi.org/10.48550/arxiv.2612.03373"
    }
   ]
  }

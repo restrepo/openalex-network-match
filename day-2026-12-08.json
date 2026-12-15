@@ -63,11 +63,11 @@
 ],
 "topR": [
 [
-0.07478007681135988,
+0.07478007681135987,
 "W3151647418"
 ],
 [
-0.044355504387491085,
+0.04435550438749109,
 "W4404120433"
 ],
 [
@@ -85,7 +85,7 @@
 "W4294631228"
 ],
 [
-0.10361785751613958,
+0.1036178575161396,
 "W7171688574"
 ]
 ],
@@ -167,7 +167,7 @@
 ],
 "topR": [
 [
-0.10815257571862155,
+0.10815257571862154,
 "W2601386398"
 ],
 [
@@ -175,7 +175,7 @@
 "W4409501049"
 ],
 [
-0.04247915493814157,
+0.04247915493814158,
 "W2951068726"
 ]
 ],
@@ -189,7 +189,7 @@
 "W4391574638"
 ],
 [
-0.07746114504053161,
+0.07746114504053163,
 "W7213939616"
 ]
 ],
@@ -313,7 +313,7 @@
 "title": "Natural dark matter in generalized no-scale F-SU(5) at the HL-LHC and LUX-ZEPLIN experiment",
 "date": "2026-12-08",
 "type": "article",
-"venue": "Physical review. D/Physical review. D.",
+"venue": "Physical Review D",
 "url": "https://doi.org/10.1103/fhzx-7qfz",
 "authors": [
 "Tianjun Li",
@@ -409,7 +409,7 @@
 "title": "Dirac-seesaw assisted formation and collapse of 𝒵 2 domain-wall networks",
 "date": "2026-12-08",
 "type": "article",
-"venue": "Physical review. D/Physical review. D.",
+"venue": "Physical Review D",
 "url": "https://doi.org/10.1103/djqw-8sjg",
 "authors": [
 "Debasish Borah",
@@ -557,7 +557,7 @@
 "W7212004725"
 ],
 [
-0.078570625874843,
+0.07857062587484298,
 "W7241946600"
 ],
 [
@@ -588,7 +588,7 @@
 "title": "Renormalization-group running of neutrino mixing is undetectable",
 "date": "2026-12-08",
 "type": "article",
-"venue": "Physical review. D/Physical review. D.",
+"venue": "Physical Review D",
 "url": "https://doi.org/10.1103/3dnt-vyr6",
 "authors": [
 "Gabriela Barenboim",
@@ -654,15 +654,15 @@
 ],
 "topE": [
 [
-0.05621084121967441,
+0.056210841219674394,
 "W4414536694"
 ],
 [
-0.045868794041504346,
+0.04586879404150434,
 "W2060692272"
 ],
 [
-0.04316454084154084,
+0.04316454084154083,
 "W4416245732"
 ]
 ],
@@ -688,7 +688,7 @@
 "title": "New constraints on nonunitary neutrino mixing from 8 years of IceCube DeepCore atmospheric neutrino data",
 "date": "2026-12-08",
 "type": "article",
-"venue": "Physical review. D/Physical review. D.",
+"venue": "Physical Review D",
 "url": "https://doi.org/10.1103/266n-9qrs",
 "authors": [
 "S Chattopadhyay",
@@ -739,7 +739,7 @@
 "W2943814470"
 ],
 [
-0.025597857051039726,
+0.025597857051039723,
 "W2100199192"
 ],
 [
@@ -749,15 +749,15 @@
 ],
 "topE": [
 [
-0.11791639745838602,
+0.11791639745838603,
 "W4414536694"
 ],
 [
-0.07129701008082953,
+0.07129701008082955,
 "W2798378541"
 ],
 [
-0.05696088706974908,
+0.05696088706974909,
 "W2148306653"
 ]
 ],
@@ -842,11 +842,11 @@
 ],
 "topE": [
 [
-0.07576783492182682,
+0.0757678349218268,
 "W7152441357"
 ],
 [
-0.0748988228243129,
+0.07489882282431289,
 "W4353061343"
 ],
 [
@@ -932,11 +932,11 @@
 ],
 "topE": [
 [
-0.23625194012292552,
+0.23625194012292547,
 "W4417016781"
 ],
 [
-0.20932038385394564,
+0.20932038385394558,
 "W4281262608"
 ],
 [
@@ -966,7 +966,7 @@
 "title": "Proton-proton to antinucleon cross sections for cosmic ray applications",
 "date": "2026-12-08",
 "type": "article",
-"venue": "Physical review. D/Physical review. D.",
+"venue": "Physical Review D",
 "url": "https://doi.org/10.1103/3pm5-23gm",
 "authors": [
 "M. Boglione",
@@ -1036,7 +1036,7 @@
 "W2131115769"
 ],
 [
-0.022652275495456647,
+0.022652275495456644,
 "W7150877465"
 ]
 ],
@@ -1118,11 +1118,11 @@
 "W2203805679"
 ],
 [
-0.023621566140592944,
+0.023621566140592937,
 "W4285044823"
 ],
 [
-0.02256656959176051,
+0.022566569591760503,
 "W4206020582"
 ]
 ],
@@ -1309,7 +1309,7 @@
 "W7151038682"
 ],
 [
-0.060424203342625216,
+0.060424203342625195,
 "W3216470316"
 ],
 [
@@ -1385,11 +1385,11 @@
 ],
 "topR": [
 [
-0.01078443295846303,
+0.010784432958463028,
 "W2758844066"
 ],
 [
-0.007544649691568798,
+0.0075446496915687975,
 "W2345517140"
 ],
 [
@@ -1399,11 +1399,11 @@
 ],
 "topE": [
 [
-0.1134751243837315,
+0.11347512438373152,
 "W4407989238"
 ],
 [
-0.05270021940332549,
+0.0527002194033255,
 "W4402760783"
 ],
 [
@@ -1748,11 +1748,11 @@
 ],
 "topE": [
 [
-0.13285545116965197,
+0.13285545116965194,
 "W7239394136"
 ],
 [
-0.08899934250013394,
+0.08899934250013393,
 "W4403602948"
 ],
 [
@@ -1782,7 +1782,7 @@
 "title": "Vacuum decay and baryogenesis associated with primordial black holes at finite temperature",
 "date": "2026-12-08",
 "type": "article",
-"venue": "Physical review. D/Physical review. D.",
+"venue": "Physical Review D",
 "url": "https://doi.org/10.1103/p3xx-7wlj",
 "authors": [
 "Qi Sun",
@@ -1837,11 +1837,11 @@
 ],
 "topE": [
 [
-0.07080695806704582,
+0.07080695806704583,
 "W4225795256"
 ],
 [
-0.07040246615583341,
+0.07040246615583343,
 "W4410367357"
 ],
 [
@@ -1916,7 +1916,7 @@
 ],
 "topR": [
 [
-0.039000827551242054,
+0.03900082755124206,
 "W4409501049"
 ],
 [
@@ -2023,7 +2023,7 @@
 "W4407989238"
 ],
 [
-0.04480930584102606,
+0.044809305841026055,
 "W4402760783"
 ],
 [
@@ -2052,7 +2052,7 @@
 "title": "Axial U A (1) L μ − L τ: UV completion and experimental searches",
 "date": "2026-12-08",
 "type": "article",
-"venue": "Physical review. D/Physical review. D.",
+"venue": "Physical Review D",
 "url": "https://doi.org/10.1103/vjtg-6jnd",
 "authors": [
 "Rundong Fang",
@@ -2118,11 +2118,11 @@
 "W7167840846"
 ],
 [
-0.05776413560421852,
+0.05776413560421851,
 "W4414627430"
 ],
 [
-0.04970393714117908,
+0.04970393714117907,
 "W2543917711"
 ]
 ],
@@ -2462,11 +2462,11 @@
 "W4402984395"
 ],
 [
-0.05347389277649314,
+0.05347389277649316,
 "W2056878789"
 ],
 [
-0.046063902569006436,
+0.04606390256900643,
 "W4391450537"
 ]
 ],
@@ -2631,7 +2631,7 @@
 ],
 "topE": [
 [
-0.016030359584627608,
+0.01603035958462761,
 "W7221537607"
 ],
 [
@@ -2664,7 +2664,7 @@
 "title": "Closing the knowledge gap in semileptonic B → X c ℓ ν decays",
 "date": "2026-12-08",
 "type": "article",
-"venue": "Physical review. D/Physical review. D.",
+"venue": "Physical Review D",
 "url": "https://doi.org/10.1103/lmp7-7c6d",
 "authors": [
 "Florian Herren",
@@ -2717,7 +2717,7 @@
 "W4403247932"
 ],
 [
-0.02673057595146325,
+0.026730575951463248,
 "W4388833180"
 ],
 [
@@ -2746,7 +2746,7 @@
 "title": "Detectable small primordial black holes as dark matter",
 "date": "2026-12-08",
 "type": "article",
-"venue": "Physical review. D/Physical review. D.",
+"venue": "Physical Review D",
 "url": "https://doi.org/10.1103/zqyr-tnpj",
 "authors": [
 "Gia Dvali",
@@ -2894,11 +2894,11 @@
 "W7155399845"
 ],
 [
-0.057971163067044654,
+0.05797116306704466,
 "W4404288111"
 ],
 [
-0.056266761212337014,
+0.05626676121233702,
 "W4415849730"
 ]
 ],
@@ -2977,7 +2977,7 @@
 ],
 "topE": [
 [
-0.04423345074966461,
+0.044233450749664616,
 "W2003148232"
 ],
 [
@@ -3010,7 +3010,7 @@
 "title": "Earth-sized tests of long-range neutrino interactions",
 "date": "2026-12-08",
 "type": "article",
-"venue": "Physical review. D/Physical review. D.",
+"venue": "Physical Review D",
 "url": "https://doi.org/10.1103/646l-vfgq",
 "authors": [
 "Dyer F. Cardenas",
@@ -3950,7 +3950,7 @@
 "title": "Vortex nucleation through binary mergers in Bose-Einstein condensate dark matter",
 "date": "2026-12-08",
 "type": "article",
-"venue": "Physical review. D/Physical review. D.",
+"venue": "Physical Review D",
 "url": "https://doi.org/10.1103/pjs6-rh7j",
 "authors": [
 "Iván Álvarez-Rios",
@@ -4175,6 +4175,94 @@
 "nrefs": 0
 },
 {
+"id": "W7248816105",
+"doi": "10.59324/ejaset.2026.4(6).18",
+"title": "The 2026 Nobel Prize in Physics: Historical Development, Scientific Breakthroughs, and Future Applications of High-Energy Neutrino Astronomy",
+"date": "2026-12-08",
+"type": "article",
+"venue": "European Journal of Applied Science Engineering and Technology",
+"url": "https://doi.org/10.59324/ejaset.2026.4(6).18",
+"authors": [
+"Nguyen Thanh Tung",
+"Mai Thị Hảo"
+],
+"author_ids": [
+"A5123215205",
+"A5162299793"
+],
+"topics": [
+[
+"T10818",
+"Astrophysics and Cosmic Phenomena",
+0.9038000106811523
+],
+[
+"T10921",
+"Neutrino Physics Research",
+0.0934000015258789
+],
+[
+"T11090",
+"Dark Matter and Cosmic Phenomena",
+0.0013000000035390258
+]
+],
+"abstract": "The 2026 Nobel Prize in Physics was awarded to Francis Halzen for his decisive contributions to the IceCube Neutrino Observatory and the discovery of high-energy neutrinos of astrophysical origin. This achievement represents a fundamental milestone in modern astrophysics, establishing neutrino astronomy as an observational discipline capable of investigating energetic processes that cannot be fully understood through electromagnetic radiation alone. This review examines the historical evolution of neutrino physics, the conceptual and technological development of IceCube, the physical principles underlying Cherenkov-based neutrino detection, and the major experimental discoveries that culminated in the 2026 Nobel recognition. Particular attention is devoted to the detection of PeV-energy astrophysical neutrinos, the identification of candidate extragalactic neutrino sources, and the observation of high-energy neutrino emission from the Galactic plane. The review further evaluates prospective applications in multimessenger astronomy, cosmic-ray astrophysics, fundamental particle physics, advanced optical sensing, computational methods, and next-generation neutrino observatories. Despite considerable progress, significant challenges remain in source identification, background suppression, event reconstruction, detector calibration, and the interpretation of diffuse neutrino spectra. Future developments in detector instrumentation, statistical inference, machine learning, and international observational networks are expected to improve sensitivity and enable increasingly precise investigations of the high-energy universe. The scientific legacy of the 2026 Nobel Prize therefore extends beyond a single experimental discovery, illustrating how fundamental physics, large-scale instrumentation, and interdisciplinary collaboration can collectively establish new approaches to exploring the universe.",
+"arxiv": "",
+"journal_version": false,
+"created": "2026-12-09",
+"fit": 0.114,
+"gate": 1.0,
+"citR": [],
+"citE": [
+"W1983987483",
+"W2134803267"
+],
+"topR": [
+[
+0.020120018692481076,
+"W2047997675"
+],
+[
+0.018561496952103584,
+"W2742667923"
+],
+[
+0.014115504332023849,
+"W3151647418"
+]
+],
+"topE": [
+[
+0.06533602592798964,
+"W4381325687"
+],
+[
+0.03259234486765985,
+"W2019094263"
+],
+[
+0.031498113040721136,
+"W3208026273"
+]
+],
+"isme": false,
+"coauthors": [],
+"your_topics": [
+"Neutrino Physics Research",
+"Dark Matter and Cosmic Phenomena"
+],
+"parts": [
+0.11,
+0.06,
+0.19,
+0.0,
+0.03
+],
+"score": 8.9,
+"nrefs": 26
+},
+{
 "id": "W7248849965",
 "doi": "10.5281/zenodo.24967848",
 "title": "Exact Zero-Float Particle Physics Symmetries: SU(3) Flavor Eightfold Way, Gell-Mann-Okubo Mass Laws, Decuplet Omega- Equal-Spacing Prediction, Coleman-Glashow Sum Rule, and Kobayashi-Maskawa / CKM Jarlskog CP Invariance",
@@ -4236,7 +4324,7 @@
 "title": "Composite worldline instantons and the nonperturbative particle decay in constant external electric and magnetic fields",
 "date": "2026-12-08",
 "type": "article",
-"venue": "Physical review. D/Physical review. D.",
+"venue": "Physical Review D",
 "url": "https://doi.org/10.1103/6wkg-r7vr",
 "authors": [
 "A. Gorsky",
@@ -4469,7 +4557,7 @@
 ],
 "topE": [
 [
-0.06142763774712422,
+0.0614276377471242,
 "W4362736477"
 ],
 [
@@ -4477,7 +4565,7 @@
 "W3165616004"
 ],
 [
-0.052816151792627934,
+0.05281615179262792,
 "W3099348904"
 ]
 ],
@@ -5177,7 +5265,7 @@
 "title": "Probing neutrino-energy reconstruction with new superscaling-based observables",
 "date": "2026-12-08",
 "type": "article",
-"venue": "Physical review. D/Physical review. D.",
+"venue": "Physical Review D",
 "url": "https://doi.org/10.1103/ppm5-l6x6",
 "authors": [
 "Lounès Amziane",
@@ -5307,6 +5395,62 @@
 0.56
 ],
 "score": 5.6,
+"nrefs": 0
+},
+{
+"id": "W7248865851",
+"doi": "10.5281/zenodo.24968102",
+"title": "KANON v1.1.5 — Paper I REV6 Mathematical Corrections and Reproducibility",
+"date": "2026-12-08",
+"type": "software",
+"venue": "Zenodo (CERN European Organization for Nuclear Research)",
+"url": "https://doi.org/10.5281/zenodo.24968102",
+"authors": [
+"Panagiotis Karmiris"
+],
+"author_ids": [
+"A5133309957"
+],
+"topics": [
+[
+"T10048",
+"Particle physics theoretical and experimental studies",
+0.35989999771118164
+],
+[
+"T10224",
+"Quantum Chromodynamics and Particle Interactions",
+0.1873999983072281
+],
+[
+"T10025",
+"Black Holes and Theoretical Physics",
+0.11129999905824661
+]
+],
+"abstract": "This release contains the mathematically revised Paper I REV6, incorporating corrections to the Lorentzian propagator sign, native EOM-square theorem scope, nonresonance conditions, decay-manifold compactness, sunrise topology, correlated fakeon continuation and essential operator classification. The weighted power-counting identity, spectral sum rules, resonant distributional coefficients and general-N EOM-square Yang-Mills beta function have been independently recomputed within the documented assumptions. The release constitutes internal mathematical and computational verification, not independent human peer review or unconditional UV completion. Paper II REV6 and Paper III final REV4.1 are preserved unchanged; Paper IV is excluded. Third-party material retains its original terms.",
+"arxiv": "",
+"journal_version": false,
+"created": "2026-12-09",
+"fit": 0.0,
+"gate": 1.0,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [],
+"isme": false,
+"coauthors": [],
+"your_topics": [
+"Particle physics theoretical and experimental studies"
+],
+"parts": [
+0.0,
+0.0,
+0.0,
+0.0,
+0.55
+],
+"score": 5.5,
 "nrefs": 0
 },
 {
@@ -5487,11 +5631,11 @@
 "topR": [],
 "topE": [
 [
-0.10903487665696897,
+0.10903487665696895,
 "W4410367357"
 ],
 [
-0.10376270597543175,
+0.10376270597543176,
 "W4405494428"
 ],
 [
@@ -6108,7 +6252,7 @@
 "title": "Decay properties of two- and three-gluon glueballs",
 "date": "2026-12-08",
 "type": "article",
-"venue": "Physical review. D/Physical review. D.",
+"venue": "Physical Review D",
 "url": "https://doi.org/10.1103/vtkd-8nz5",
 "authors": [
 "Wei-Han Tan",
@@ -6238,11 +6382,11 @@
 "W3109995216"
 ],
 [
-0.02514604188191206,
+0.025146041881912065,
 "W7125705324"
 ],
 [
-0.020153989017530745,
+0.02015398901753075,
 "W4399404957"
 ]
 ],
@@ -6268,7 +6412,7 @@
 "title": "Comprehensive study of spectroscopic properties of D (s) mesons",
 "date": "2026-12-08",
 "type": "article",
-"venue": "Physical review. D/Physical review. D.",
+"venue": "Physical Review D",
 "url": "https://doi.org/10.1103/kmq3-kssx",
 "authors": [
 "Janki. J. Patel",
@@ -6325,7 +6469,7 @@
 ],
 "topE": [
 [
-0.051322335624378074,
+0.05132233562437806,
 "W7225829134"
 ],
 [
@@ -6735,7 +6879,7 @@
 "title": "Beyond black hole spectroscopy: Quasinormal mode contamination by massless scalars",
 "date": "2026-12-08",
 "type": "article",
-"venue": "Physical review. D/Physical review. D.",
+"venue": "Physical Review D",
 "url": "https://doi.org/10.1103/s1c3-p83s",
 "authors": [
 "Miguel Yulo Asuncion",
@@ -7128,7 +7272,7 @@
 "title": "Scalar D (*) K (*) and D (*) π (ρ) molecular states from B meson decays",
 "date": "2026-12-08",
 "type": "article",
-"venue": "Physical review. D/Physical review. D.",
+"venue": "Physical Review D",
 "url": "https://doi.org/10.1103/155m-5g7c",
 "authors": [
 "J. Y. Shi",
@@ -7593,7 +7737,7 @@
 "title": "Analysis of S -wave ω π dynamics behavior in multibody B ℓ 4 and B ℓ 6 decays",
 "date": "2026-12-08",
 "type": "article",
-"venue": "Physical review. D/Physical review. D.",
+"venue": "Physical Review D",
 "url": "https://doi.org/10.1103/19bd-gyqv",
 "authors": [
 "Yanting Yang",
@@ -7670,7 +7814,7 @@
 "title": "Transverse distributions of the energy-momentum tensor for a spin-3/2 baryon",
 "date": "2026-12-08",
 "type": "article",
-"venue": "Physical review. D/Physical review. D.",
+"venue": "Physical Review D",
 "url": "https://doi.org/10.1103/8qw6-z7wv",
 "authors": [
 "Hui-Jae Lee",
@@ -8101,7 +8245,7 @@
 "title": "Ruling out matter-induced bumps in black-hole effective potentials",
 "date": "2026-12-08",
 "type": "article",
-"venue": "Physical review. D/Physical review. D.",
+"venue": "Physical Review D",
 "url": "https://doi.org/10.1103/3czn-cksx",
 "authors": [
 "Matteo Della Rocca",
@@ -9397,8 +9541,8 @@
 ]
 ],
 "abstract": "",
-"arxiv": "",
-"journal_version": false,
+"arxiv": "2612.09529",
+"journal_version": true,
 "created": "2026-12-09",
 "fit": 0.0,
 "gate": 1.0,
@@ -9752,7 +9896,7 @@
 "title": "Kerr-Schild solutions in multigravity and the classical double copy",
 "date": "2026-12-08",
 "type": "article",
-"venue": "Physical review. D/Physical review. D.",
+"venue": "Physical Review D",
 "url": "https://doi.org/10.1103/6d43-rxzv",
 "authors": [
 "Hugo García‐Compeán",
@@ -9814,6 +9958,77 @@
 ],
 "score": 0.3,
 "nrefs": 98
+},
+{
+"id": "W7250142378",
+"doi": "10.48550/arxiv.2612.13853",
+"title": "Nonlinear dynamics of black-hole microstates",
+"date": "2026-12-08",
+"type": "preprint",
+"venue": "arXiv",
+"url": "https://arxiv.org/abs/2612.13853",
+"authors": [
+"Alexandru Dima",
+"M Melis",
+"Paolo Pani"
+],
+"author_ids": [
+"A5154544414",
+"A5111461389",
+"A5166120723"
+],
+"topics": [
+[
+"T10025",
+"Black Holes and Theoretical Physics",
+0.9990000128746033
+],
+[
+"T10463",
+"Pulsars and Gravitational Waves Research",
+0.0005000000237487257
+],
+[
+"T10744",
+"Astrophysical Phenomena and Observations",
+9.999999747378752e-05
+]
+],
+"abstract": "The fuzzball paradigm of string theory replaces the black-hole horizon with an ensemble of smooth, horizonless microstate geometries, accounting for the Bekenstein-Hawking entropy without singularities or information loss. For this picture to describe real black holes, microstates must not only share the charges of a black hole but also be dynamically viable, a question so far addressed only at the linear level. We perform the first nonlinear evolutions of black-hole microstate geometries in supergravity, combining numerical-relativity simulations of five-dimensional solitons with new solutions and an analytic turning-point criterion for their stability. All known non-supersymmetric solitons that share the charges of a black hole are unstable: their Kaluza-Klein bubble expands, migrates to a stable horizonless branch, or collapses into a black string, in some cases with universal growth rates and end states fixed by hidden dualities of the reduced theory. These fast, burst-like instabilities reveal the highly coherent nature of these states, which makes them poor models of long-lived black holes. We then construct and evolve axion-dressed topological stars in five-dimensional Einstein-Maxwell theory, which include, to our knowledge, the first non-supersymmetric microstate geometries that share the conserved charges of a black string and are radially stable. When ultracompact, they ring down with long-lived modes and echoes. Their Chern-Simons counterpart in minimal supergravity is analytical and lies just outside the black-string region. Unstable microstates emit strong monopolar scalar bursts, forbidden in General Relativity, which source a breathing-mode gravitational-wave signal potentially observable by current and future detectors. These results open a new frontier for numerical relativity in supergravity, from stability surveys of microstates to their binary coalescence.",
+"arxiv": "2612.13853",
+"journal_version": false,
+"created": "2026-12-10",
+"fit": 0.023,
+"gate": 0.23,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [
+[
+0.025027733901001444,
+"W4412900192"
+],
+[
+0.005962038001577916,
+"W7221537607"
+],
+[
+0.005880344535182546,
+"W4400823509"
+]
+],
+"isme": false,
+"coauthors": [],
+"your_topics": [],
+"parts": [
+0.0,
+0.0,
+0.07,
+0.0,
+0.0
+],
+"score": 0.3,
+"nrefs": 116
 },
 {
 "id": "W7110805905",
@@ -9888,7 +10103,7 @@
 "title": "Limits to computational acceleration imposed by quantum field theory and quantum gravity",
 "date": "2026-12-08",
 "type": "article",
-"venue": "Physical review. D/Physical review. D.",
+"venue": "Physical Review D",
 "url": "https://doi.org/10.1103/w3ls-3khn",
 "authors": [
 "L. Borsten",
@@ -9996,65 +10211,6 @@
 "coauthors": [],
 "your_topics": [
 "Particle physics theoretical and experimental studies"
-],
-"parts": [
-0.0,
-0.0,
-0.0,
-0.0,
-0.03
-],
-"score": 0.3,
-"nrefs": 0
-},
-{
-"id": "W7248816105",
-"doi": "10.59324/ejaset.2026.4(6).18",
-"title": "The 2026 Nobel Prize in Physics: Historical Development, Scientific Breakthroughs, and Future Applications of High-Energy Neutrino Astronomy",
-"date": "2026-12-08",
-"type": "article",
-"venue": "HAL",
-"url": "https://hal.science/hal-05899216v1",
-"authors": [
-"Nguyen Thanh Tung",
-"Mai Thị Hảo"
-],
-"author_ids": [
-"A5123215205",
-"A5162299793"
-],
-"topics": [
-[
-"T10818",
-"Astrophysics and Cosmic Phenomena",
-0.9038000106811523
-],
-[
-"T10921",
-"Neutrino Physics Research",
-0.0934000015258789
-],
-[
-"T11090",
-"Dark Matter and Cosmic Phenomena",
-0.0013000000035390258
-]
-],
-"abstract": "The 2026 Nobel Prize in Physics was awarded to Francis Halzen for his decisive contributions to the IceCube Neutrino Observatory and the discovery of high-energy neutrinos of astrophysical origin. This achievement represents a fundamental milestone in modern astrophysics, establishing neutrino astronomy as an observational discipline capable of investigating energetic processes that cannot be fully understood through electromagnetic radiation alone. This review examines the historical evolution of neutrino physics, the conceptual and technological development of IceCube, the physical principles underlying Cherenkov-based neutrino detection, and the major experimental discoveries that culminated in the 2026 Nobel recognition. Particular attention is devoted to the detection of PeV-energy astrophysical neutrinos, the identification of candidate extragalactic neutrino sources, and the observation of high-energy neutrino emission from the Galactic plane. The review further evaluates prospective applications in multimessenger astronomy, cosmic-ray astrophysics, fundamental particle physics, advanced optical sensing, computational methods, and next-generation neutrino observatories. Despite considerable progress, significant challenges remain in source identification, background suppression, event reconstruction, detector calibration, and the interpretation of diffuse neutrino spectra. Future developments in detector instrumentation, statistical inference, machine learning, and international observational networks are expected to improve sensitivity and enable increasingly precise investigations of the high-energy universe. The scientific legacy of the 2026 Nobel Prize therefore extends beyond a single experimental discovery, illustrating how fundamental physics, large-scale instrumentation, and interdisciplinary collaboration can collectively establish new approaches to exploring the universe.",
-"arxiv": "",
-"journal_version": false,
-"created": "2026-12-09",
-"fit": 0.0,
-"gate": 1.0,
-"citR": [],
-"citE": [],
-"topR": [],
-"topE": [],
-"isme": false,
-"coauthors": [],
-"your_topics": [
-"Neutrino Physics Research",
-"Dark Matter and Cosmic Phenomena"
 ],
 "parts": [
 0.0,
@@ -10328,77 +10484,6 @@
 "nrefs": 82
 },
 {
-"id": "W7250142378",
-"doi": "10.48550/arxiv.2612.13853",
-"title": "Nonlinear dynamics of black-hole microstates",
-"date": "2026-12-08",
-"type": "preprint",
-"venue": "arXiv",
-"url": "https://arxiv.org/abs/2612.13853",
-"authors": [
-"Alexandru Dima",
-"M Melis",
-"Paolo Pani"
-],
-"author_ids": [
-"A5154544414",
-"A5111461389",
-"A5166120723"
-],
-"topics": [
-[
-"T10025",
-"Black Holes and Theoretical Physics",
-0.9990000128746033
-],
-[
-"T10463",
-"Pulsars and Gravitational Waves Research",
-0.0005000000237487257
-],
-[
-"T10744",
-"Astrophysical Phenomena and Observations",
-9.999999747378752e-05
-]
-],
-"abstract": "The fuzzball paradigm of string theory replaces the black-hole horizon with an ensemble of smooth, horizonless microstate geometries, accounting for the Bekenstein-Hawking entropy without singularities or information loss. For this picture to describe real black holes, microstates must not only share the charges of a black hole but also be dynamically viable, a question so far addressed only at the linear level. We perform the first nonlinear evolutions of black-hole microstate geometries in supergravity, combining numerical-relativity simulations of five-dimensional solitons with new solutions and an analytic turning-point criterion for their stability. All known non-supersymmetric solitons that share the charges of a black hole are unstable: their Kaluza-Klein bubble expands, migrates to a stable horizonless branch, or collapses into a black string, in some cases with universal growth rates and end states fixed by hidden dualities of the reduced theory. These fast, burst-like instabilities reveal the highly coherent nature of these states, which makes them poor models of long-lived black holes. We then construct and evolve axion-dressed topological stars in five-dimensional Einstein-Maxwell theory, which include, to our knowledge, the first non-supersymmetric microstate geometries that share the conserved charges of a black string and are radially stable. When ultracompact, they ring down with long-lived modes and echoes. Their Chern-Simons counterpart in minimal supergravity is analytical and lies just outside the black-string region. Unstable microstates emit strong monopolar scalar bursts, forbidden in General Relativity, which source a breathing-mode gravitational-wave signal potentially observable by current and future detectors. These results open a new frontier for numerical relativity in supergravity, from stability surveys of microstates to their binary coalescence.",
-"arxiv": "2612.13853",
-"journal_version": false,
-"created": "2026-12-10",
-"fit": 0.023,
-"gate": 0.23,
-"citR": [],
-"citE": [],
-"topR": [],
-"topE": [
-[
-0.025027733901001444,
-"W4412900192"
-],
-[
-0.005962038001577916,
-"W7221537607"
-],
-[
-0.005880344535182546,
-"W4400823509"
-]
-],
-"isme": false,
-"coauthors": [],
-"your_topics": [],
-"parts": [
-0.0,
-0.0,
-0.07,
-0.0,
-0.0
-],
-"score": 0.3,
-"nrefs": 116
-},
-{
 "id": "W7250142392",
 "doi": "10.48550/arxiv.2612.13929",
 "title": "Holographic Krylov Complexity in Taub--NUT--AdS$_4$: Particle and String Probes",
@@ -10465,7 +10550,7 @@
 "title": "Nucleon strange electromagnetic form factors from N f = 2 + 1 + 1 lattice QCD",
 "date": "2026-12-08",
 "type": "article",
-"venue": "Physical review. D/Physical review. D.",
+"venue": "Physical Review D",
 "url": "https://doi.org/10.1103/pj96-dv45",
 "authors": [
 "Constantia Alexandrou",
@@ -10552,7 +10637,7 @@
 "title": "Parity selection rule for regular black holes",
 "date": "2026-12-08",
 "type": "article",
-"venue": "Physical review. D/Physical review. D.",
+"venue": "Physical Review D",
 "url": "https://doi.org/10.1103/fcg7-mfbv",
 "authors": [
 "Farid Thaalba",
@@ -10615,7 +10700,7 @@
 "title": "Scalar quasinormal modes of rotating black holes in parity-violating gravity",
 "date": "2026-12-08",
 "type": "article",
-"venue": "Physical review. D/Physical review. D.",
+"venue": "Physical Review D",
 "url": "https://doi.org/10.1103/2fj5-3n1t",
 "authors": [
 "Hiroaki W. H. Tahara",
@@ -10775,7 +10860,7 @@
 "title": "Energy estimation of direct and reflected cosmic-ray events aboard balloon-borne radio detectors",
 "date": "2026-12-08",
 "type": "article",
-"venue": "Physical review. D/Physical review. D.",
+"venue": "Physical Review D",
 "url": "https://doi.org/10.1103/rs1j-1pjs",
 "authors": [
 "Sergio Cabana-Freire",
@@ -11591,7 +11676,7 @@
 "title": "Scalaron quasinormal and quasibound modes of Schwarzschild black holes in the Bondi-Sachs formulation of metric f (R) gravity",
 "date": "2026-12-08",
 "type": "article",
-"venue": "Physical review. D/Physical review. D.",
+"venue": "Physical Review D",
 "url": "https://doi.org/10.1103/67yp-nhqx",
 "authors": [
 "Bishop Mongwane",
@@ -11920,7 +12005,7 @@
 "title": "Finite-Q 2 effective logarithmic-slope scales of the proton Sachs form factors and a preferred two-region split",
 "date": "2026-12-08",
 "type": "article",
-"venue": "Physical review. D/Physical review. D.",
+"venue": "Physical Review D",
 "url": "https://doi.org/10.1103/fmgm-r44w",
 "authors": [
 "I. A. Qattan"
@@ -13181,7 +13266,7 @@
 "title": "Generalized black holes with fully nonaligned electromagnetic fields",
 "date": "2026-12-08",
 "type": "article",
-"venue": "Physical review. D/Physical review. D.",
+"venue": "Physical Review D",
 "url": "https://doi.org/10.1103/bdtb-hcnr",
 "authors": [
 "Hideo Furugori",
@@ -13250,7 +13335,7 @@
 "title": "Quasinormal-mode encounters: Pseudospectra near Kerr-Newman exceptional points",
 "date": "2026-12-08",
 "type": "article",
-"venue": "Physical review. D/Physical review. D.",
+"venue": "Physical Review D",
 "url": "https://doi.org/10.1103/c3f9-pdk4",
 "authors": [
 "Kyriakos Destounis"
@@ -13304,7 +13389,7 @@
 "title": "Strongly hyperbolic viscous relativistic hydrodynamics theory with first-order charge current",
 "date": "2026-12-08",
 "type": "article",
-"venue": "Physical review. D/Physical review. D.",
+"venue": "Physical Review D",
 "url": "https://doi.org/10.1103/4w71-8l93",
 "authors": [
 "Federico Schianchi",
@@ -13360,7 +13445,7 @@
 "title": "Hierarchy of angular instabilities in scalarized black holes",
 "date": "2026-12-08",
 "type": "article",
-"venue": "Physical review. D/Physical review. D.",
+"venue": "Physical Review D",
 "url": "https://doi.org/10.1103/ny3d-rlcv",
 "authors": [
 "José Luis Blázquez-Salcedo",
@@ -13476,7 +13561,7 @@
 "title": "Relational quantum dynamics of the black hole interior: Singularity resolution and quantum bounce",
 "date": "2026-12-08",
 "type": "article",
-"venue": "Physical review. D/Physical review. D.",
+"venue": "Physical Review D",
 "url": "https://doi.org/10.1103/38m3-9y26",
 "authors": [
 "Paolo Fragolino",
@@ -13525,6 +13610,60 @@
 ],
 "score": 0.0,
 "nrefs": 37
+},
+{
+"id": "W7248755163",
+"doi": "10.5281/zenodo.24974710",
+"title": "What Black-Hole Extremality Does Not Determine",
+"date": "2026-12-08",
+"type": "article",
+"venue": "Zenodo (CERN European Organization for Nuclear Research)",
+"url": "https://doi.org/10.5281/zenodo.24974710",
+"authors": [
+"Amos Jay Maley Maley"
+],
+"author_ids": [
+"A5133322015"
+],
+"topics": [
+[
+"T10025",
+"Black Holes and Theoretical Physics",
+0.9980000257492065
+],
+[
+"T11960",
+"Relativity and Gravitational Theory",
+0.0007999999797903001
+],
+[
+"T10744",
+"Astrophysical Phenomena and Observations",
+0.00019999999494757503
+]
+],
+"abstract": "What Black-Hole Extremality Does Not Determine An AASC Extension of Valentino Dore’s Lean Gravity Bootstrap Overview This paper extends Valentino Dore’s Lean-formalized calculation of first-order dyonic black-hole extremality, using AASC constraint theory to determine which physical tests fix that response and which additional tests distinguish effective laws that realize it. Dore’s tagged v1.0 construction establishes agreement between the linearized metric calculation and the radial thermodynamic calculation for the dyonic Reissner–Nordström family within the specified effective operator class. The present paper retains that calibrated extremality response and extends the comparison in several directions: signed work and polarization measurements; finite reconstruction of extremality profiles; near-extremal response; two-center static balance; horizon regularity; multiphoton scattering; electromagnetic duality; and the distinction between isolated black-hole data and composed or dynamical response. The central result is a limitation theorem: even exact agreement on an isolated black-hole family need not determine the larger physical law governing composition, perturbations, horizon continuation, or scattering. Relation to Dore’s Lean construction The paper begins from Valentino Dore’s Gravitational S-Matrix Bootstrap in Lean 4, specifically the tagged v1.0 dyonic Reissner–Nordström construction. The Dore result supplies the calibrated first-order extremality calculation. This paper does not claim to modify the Lean theorem or to extend the Lean source-code declarations directly. Its new results are analytic extensions of the calibrated response into broader comparison classes and additional physical tests. The distinction is important: Dore’s Lean construction establishes a result in its declared formal operator class; this paper determines what that result does and does not fix when the physical comparison class is enlarged; AASC identifies the source, retained tests, admissible continuations, and additional warrants required to promote agreement on one record into a stronger physical conclusion. The paper therefore treats the Dore construction as the precise starting point for a broader source-accounted analysis. AASC comparison principle Let D be the admitted class of effective laws and calibrations, R the retained record, and T an original target such as two-center balance, horizon regularity, or a scattering coefficient. An exact reader of R can determine T precisely when equal retained records always imply equal target values. Additional original readouts are sufficient exactly when their joint fibres refine the fibres of the target. This criterion is elementary as a set-theoretic statement. Its physical content lies in constructing the distinguishing fields, tests, controls, continuation domains, and comparison warrants that separate the candidate laws. A spanning family of calibrated readouts provides a positive forcing result. A pair of admissible laws with the same retained record but different original responses provides a negative forcing result, showing that the retained record alone is insufficient. Principal results 1. Calibrated dyonic extremality response The paper reproduces the signed first-order dyonic extremality response in the matched convention, including the electric, magnetic, mixed, Weyl–photon, and curvature-squared contributions. For fixed electric and magnetic fluxes, the extremality reading is expressed in terms of the dyonic angle and the effective operator coefficients. The derivation keeps the distinction between: the conserved displacement flux; the Maxwell field flux; the asymptotic mass tag; the reference extremal radius; and the corrected first-order extremality reading. The reference radius and mass are fixed by the leading double root rather than by substituting a corrected horizon radius into the calibration. 2. Signed polarization and tidal tests The paper shows that polarization intensities alone can leave the signs of mixed couplings undetermined. Independently calibrated signed Stokes channels and oriented tidal work supply the additional information needed to distinguish those signs. A matched tidal–extremal contrast relates the difference between purely electric and purely magnetic extremality readings to a signed Weyl–photon work measurement in a neutral tidal preparation. Thus, two laws can agree on the unsigned extremality record while differing on an independently signed physical test. 3. Finite reconstruction and uncertainty Within a specified finite Einstein–Maxwell effective operator class, the paper determines which finite family of independent measurements reconstructs the extremality profile. The reconstruction uses: angular dependence over the dyonic charge sphere; radial and tidal work; signed polarization; and calibrated response data. The resulting support-function margin provides sharp uncertainty and remainder conditions identifying when the sign or value of an extremality correction is forced. This is a positive result within the declared finite coefficient class. It does not imply that an exact extremality profile determines an unrestricted effective theory. 4. Near-extremal ambiguity The complete extremal mass and entropy record does not necessarily determine the first near-extremal thermal response. The paper constructs derivative rivals that agree on the extremal record while differing in a fixed-charge low-temperature coefficient. This demonstrates that agreement at extremality is weaker than agreement on the nearby family of physical states. 5. Agreement on the entire isolated equilibrium family The paper constructs covariant curvature–photon interactions that leave unchanged: the entire dyonic Kerr–Newman family; its isolated metric and electromagnetic fields; conserved charges; entropy; rotation; equilibrium history; and any prescribed finite order of perturbative response. Nevertheless, these interactions alter the response to a joint or composed test. The result is stronger than a finite-radius counterexample. Even exhaustive agreement across the isolated rotating and nonextremal equilibrium family need not determine the larger law. 6. Two-center Majumdar–Papapetrou balance The strongest classical distinction arises under composition. The same covariant correction that vanishes on the isolated black-hole family contributes to the fixed-flux work of a two-center configuration through relative tidal and electric directions. The unmodified two-center Majumdar–Papapetrou exterior can therefore fail the corrected Maxwell equation even though every isolated black-hole field and equilibrium record remains unchanged. This provides a fixed-source exclusion based on the original two-center configuration rather than on the introduction of a new extremality definition. 7. Fixed-flux work identity and force reversal For the relevant deformation, the paper derives a fixed-flux work identity for the two-center configuration. The projected first-order force changes sign across the separation domain. Under the stated regularity hypotheses, an open interval of unsupported static equilibria cannot persist with regular extremal boundary conditions. The work profile can possess a stationary point. For the first interaction, that force zero permits a strut-free, charge-preserving first-order exterior at a critical separation. This positive result is limited to the declared first-order branch and does not establish a fully corrected nonlinear two-center solution. 8. Horizon regularity obstruction The existence of a first-order force zero does not guarantee a smooth continuation through both extremal horizons. An invariant measured at fixed electric potential acquires a logarithmic term in the first variation. Under the stated perturbative and regularity assumptions, this obstructs C² horizon regularity at both ends. The paper therefore separates two different requirements on the same static source: exterior force balance; smooth continuation through the extremal horizon boundaries. Passing one does not imply passing the other. 9. Interactions invisible on classical vacuum histories The same class of interactions can remain undetectable on every classical Einstein vacuum history while producing a positive multiphoton discontinuity in a pure-external-graviton amplitude. This shows that classical vacuum agreement does not determine the full quantum effective response. The resulting cut is a nonlocal, scheme-independent scattering distinction in the stated comparison. It is not an all-orders claim about quantum gravity or a complete renormalized amplitude. 10. Electromagnetic duality and hidden signs Odd members of the interaction family admit completed opposite-sign laws related by electromagnetic duality. Unmarked cuts assembled from tree amplitudes do not distinguish those completed laws without an independently specified reference. A calibrated second interaction restores a relative-sign test through interference while preserving the same external graviton states. The paper therefore distinguishes: equality of unmarked tree-level cuts; electromagnetic-duality-related completed laws; and signed interference measurements with a calibrated reference. 11. What fixes the sign of a hidden interaction The sign of an effective interaction is not automatically an invariant of an unmarked experiment. To determine it, the source must retain an orientation, polarization, or interference reference that is itself independently calibrated. The additional reference changes which transformations count as preserving the original experiment. It does not retroactively turn an unmarked test into a signed measurement. 12. Limits of extremality as a physical rec",
+"arxiv": "",
+"journal_version": false,
+"created": "2026-12-09",
+"fit": 0.0,
+"gate": 1.0,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [],
+"isme": false,
+"coauthors": [],
+"your_topics": [],
+"parts": [
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+],
+"score": 0.0,
+"nrefs": 0
 },
 {
 "id": "W7248765866",
@@ -13701,6 +13840,60 @@
 ],
 "score": 0.0,
 "nrefs": 1
+},
+{
+"id": "W7248854570",
+"doi": "10.5281/zenodo.24980704",
+"title": "The Quantum Gravity Frontier in Lean 4: Extremal Kerr Horizon Singularities, Stacked GWTC-5.0 Ringdown Bounds, Universal All-D >= 6 Unconditional Gravity, 1-Loop N=8 Obstructions, and the D=10 String-Theory Corner",
+"date": "2026-12-08",
+"type": "preprint",
+"venue": "Zenodo (CERN European Organization for Nuclear Research)",
+"url": "https://doi.org/10.5281/zenodo.24980704",
+"authors": [
+"Dore Valentino"
+],
+"author_ids": [
+"A5167003027"
+],
+"topics": [
+[
+"T10025",
+"Black Holes and Theoretical Physics",
+0.9848999977111816
+],
+[
+"T11960",
+"Relativity and Gravitational Theory",
+0.006500000134110451
+],
+[
+"T10463",
+"Pulsars and Gravitational Waves Research",
+0.0035000001080334187
+]
+],
+"abstract": "Companion to Paper #1 (DOI: 10.5281/zenodo.24944450). We extend the machine-verified Lean 4 gravitational S-matrix bootstrap library GravBootstrap to 27 modules totaling 55,074 lines of Lean 4.36 and Mathlib (1,580 theorems and lemmas, 7,306 lake build jobs green, 0 sorry, 0 custom axioms, 0 native_decide) and resolve four frontiers of gravitational effective field theory, black-hole phenomenology, and string-amplitude uniqueness: 1. First-Principles Schwarzschild Tidal Love-Number ODEs & Near-Extremal Kerr Horizon Tidal Singularity (TidalLoveAndExtremalKerr.lean, 1,811 LOC, 18 flagship theorems): We solve the static l=2 pure-GR and pure-R^4 (xi_1, xi_2, xi_3) Regge-Wheeler, Zerilli, and parity-mixing ODEs directly inside Lean 4, deriving exact (k_2^+, k_2^-, k_2^mix) end-to-end into the causality cone. Solving the near-horizon extremal Kerr (NHEK) AdS_2 and s=+2 Teukolsky radial ODEs and combining them with the Horowitz-Kolanowski-Remmen-Santos and Cano-David shifts, we prove that every nontrivial causal 4D pure-R^4 UV completion — including maximal CP violation (xi_3^2 = 4 xi_1 xi_2) and Type II, Heterotic/Type I, and Bosonic string theories — forces both NHEK scaling exponents below 2 (gamma_dom <= gamma_sub < 2), creating a horizon tidal singularity amplified at Cygnus X-1 (a/M > 0.9985) by 4.27x (gamma=3/2), 18.26x (gamma=1), and 10.71x linear (19.79x exact indicial) at u_1 = 10^-4. 2. World-Record Stacked GWTC-5.0 1/M^6 Quantum-Gravity Ringdown Bound & 391-Event Spin Census: Using exact row-by-row marginalization over all 31 official LVK GWTC-5.0 pSEOBNRv5PHM ringdown events (546,895 joint posterior rows, Zenodo DOI: 10.5281/zenodo.21454847) plus a SHA-256-pinned audit of all 391 GWTC-1 through GWTC-5.0 detections (280 remnants with official final spin), we exploit 1/M^6 light-black-hole leverage led by GW230927_153832 (36.59 M_sun, 27.2x spin-weighted leverage over GW250114). Stacking all 31 black holes yields the tightest gravitational-wave pure-R^4 bound to date: l_QG < 27.46 km (90% flat-xi_1) and l_QG < 23.76 km (90% flat-l) / 25.39 km (95% flat-l) in 1D q_1^+ — tightening Maenaut et al. (35.0 km) by 27.4% (6.9x in xi_1) — while 2D (df_220, dtau_220) stacking reaches 21.35 km (q_1^-) and 21.31 km (q_2^-) at 90% flat-l (10.23x tighter in xi_1 than GW250114 alone). The population remains GR-consistent (P(df_220 <= 0) = 9.79%, +1.35 sigma), and the fastest LVK remnant (GW190403_051519, chi_f = 0.910) is still 7.6x less extremal in epsilon than Cygnus X-1. 3. Universal All-D >= 6 Unconditional Infinite-Tower Gravity Bounds & First Formal 1-Loop 4D N=8 Graviton Dispersion Obstruction (SharpUnconditionalAndLoops.lean, 6,454 LOC, 28 flagship theorems): Proving the universal all-D >= 4 Gegenbauer product formula directly inside Lean 4 via the Sturm-Liouville ODE, we establish the first-ever unconditional D=6 gravity bound (g_0 <= (64 sqrt(2) - 72)/3 approx 6.170 < 56/9), exact single-shell floors through D=11, the universal rational bound g_0 <= (28/9)(D-4)/(D-5), and a positive-shell no-go theorem B(D) > 28/9 > 3. At one loop in 4D N=8 supergravity, we formalize the exact 3-box cancellation, closed-form Feynman angular integral matching 4D unitarity, forward non-differentiability of the Weinberg logarithm, linear IR divergence Im f^(1) -> +infinity, and exponential blow-up under Weinberg stripping. 4. The D=10 String-Theory Corner Siege (StringCornerSiege.lean, 6,162 LOC, 10 flagship theorems): Pure-integer Bernstein trees prove the continuum degree-24 + finite-interior-crossing bound g_3/g_0 <= 1220794113/1000000000 and prove the finite interior row (31/32, 1/512) is strictly required at the scalar gap; construct 18 charged gravity-island walls bending below Virasoro-Shapiro at x = 3.60 (r <= 1.1831); certify an adversarial finite-grid counterexample at (m^2 = 50, J = 0); and analyze the crossing-symmetric satellite f_sat(3/16) at g_3/g_0 = 1.2166755 > zeta(3) (13 top Regge trajectories proved in Lean 4, 180,300 exact waves positive through n=600, multi-satellite floor 1.2180534, 0.22% gap, honestly noting all-level intermediate-spin positivity for c > 0 remains open and conditional six-point separability isolates c = 0). Code, Lean 4 formal proofs, and SHA-256-pinned data pipelines (MIT License):https://github.com/tin0d0/grav-smatrix-bootstrap-lean",
+"arxiv": "",
+"journal_version": false,
+"created": "2026-12-09",
+"fit": 0.0,
+"gate": 1.0,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [],
+"isme": false,
+"coauthors": [],
+"your_topics": [],
+"parts": [
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+],
+"score": 0.0,
+"nrefs": 0
 },
 {
 "id": "W7248854582",
@@ -14745,7 +14938,7 @@
 "title": "Covariant kinetic theory of photons coupled to massive particles in curved spacetime",
 "date": "2026-12-08",
 "type": "article",
-"venue": "Physical review. D/Physical review. D.",
+"venue": "Physical Review D",
 "url": "https://doi.org/10.1103/3vj3-qjhh",
 "authors": [
 "Long Cui",
@@ -14805,7 +14998,7 @@
 "title": "Black holes and scalar propagation in three-dimensional Einstein-Gauss-Bonnet gravity",
 "date": "2026-12-08",
 "type": "article",
-"venue": "Physical review. D/Physical review. D.",
+"venue": "Physical Review D",
 "url": "https://doi.org/10.1103/fjmm-t543",
 "authors": [
 "Cendikiawan Suryaatmadja"
@@ -15875,60 +16068,6 @@
 "nrefs": 0
 },
 {
-"id": "W7248755163",
-"doi": "10.5281/zenodo.24974710",
-"title": "What Black-Hole Extremality Does Not Determine",
-"date": "2026-12-08",
-"type": "article",
-"venue": "Zenodo (CERN European Organization for Nuclear Research)",
-"url": "https://doi.org/10.5281/zenodo.24974710",
-"authors": [
-"Amos Jay Maley Maley"
-],
-"author_ids": [
-"A5133322015"
-],
-"topics": [
-[
-"T10025",
-"Black Holes and Theoretical Physics",
-0.9980000257492065
-],
-[
-"T11960",
-"Relativity and Gravitational Theory",
-0.0007999999797903001
-],
-[
-"T10744",
-"Astrophysical Phenomena and Observations",
-0.00019999999494757503
-]
-],
-"abstract": "What Black-Hole Extremality Does Not Determine An AASC Extension of Valentino Dore’s Lean Gravity Bootstrap Overview This paper extends Valentino Dore’s Lean-formalized calculation of first-order dyonic black-hole extremality, using AASC constraint theory to determine which physical tests fix that response and which additional tests distinguish effective laws that realize it. Dore’s tagged v1.0 construction establishes agreement between the linearized metric calculation and the radial thermodynamic calculation for the dyonic Reissner–Nordström family within the specified effective operator class. The present paper retains that calibrated extremality response and extends the comparison in several directions: signed work and polarization measurements; finite reconstruction of extremality profiles; near-extremal response; two-center static balance; horizon regularity; multiphoton scattering; electromagnetic duality; and the distinction between isolated black-hole data and composed or dynamical response. The central result is a limitation theorem: even exact agreement on an isolated black-hole family need not determine the larger physical law governing composition, perturbations, horizon continuation, or scattering. Relation to Dore’s Lean construction The paper begins from Valentino Dore’s Gravitational S-Matrix Bootstrap in Lean 4, specifically the tagged v1.0 dyonic Reissner–Nordström construction. The Dore result supplies the calibrated first-order extremality calculation. This paper does not claim to modify the Lean theorem or to extend the Lean source-code declarations directly. Its new results are analytic extensions of the calibrated response into broader comparison classes and additional physical tests. The distinction is important: Dore’s Lean construction establishes a result in its declared formal operator class; this paper determines what that result does and does not fix when the physical comparison class is enlarged; AASC identifies the source, retained tests, admissible continuations, and additional warrants required to promote agreement on one record into a stronger physical conclusion. The paper therefore treats the Dore construction as the precise starting point for a broader source-accounted analysis. AASC comparison principle Let D be the admitted class of effective laws and calibrations, R the retained record, and T an original target such as two-center balance, horizon regularity, or a scattering coefficient. An exact reader of R can determine T precisely when equal retained records always imply equal target values. Additional original readouts are sufficient exactly when their joint fibres refine the fibres of the target. This criterion is elementary as a set-theoretic statement. Its physical content lies in constructing the distinguishing fields, tests, controls, continuation domains, and comparison warrants that separate the candidate laws. A spanning family of calibrated readouts provides a positive forcing result. A pair of admissible laws with the same retained record but different original responses provides a negative forcing result, showing that the retained record alone is insufficient. Principal results 1. Calibrated dyonic extremality response The paper reproduces the signed first-order dyonic extremality response in the matched convention, including the electric, magnetic, mixed, Weyl–photon, and curvature-squared contributions. For fixed electric and magnetic fluxes, the extremality reading is expressed in terms of the dyonic angle and the effective operator coefficients. The derivation keeps the distinction between: the conserved displacement flux; the Maxwell field flux; the asymptotic mass tag; the reference extremal radius; and the corrected first-order extremality reading. The reference radius and mass are fixed by the leading double root rather than by substituting a corrected horizon radius into the calibration. 2. Signed polarization and tidal tests The paper shows that polarization intensities alone can leave the signs of mixed couplings undetermined. Independently calibrated signed Stokes channels and oriented tidal work supply the additional information needed to distinguish those signs. A matched tidal–extremal contrast relates the difference between purely electric and purely magnetic extremality readings to a signed Weyl–photon work measurement in a neutral tidal preparation. Thus, two laws can agree on the unsigned extremality record while differing on an independently signed physical test. 3. Finite reconstruction and uncertainty Within a specified finite Einstein–Maxwell effective operator class, the paper determines which finite family of independent measurements reconstructs the extremality profile. The reconstruction uses: angular dependence over the dyonic charge sphere; radial and tidal work; signed polarization; and calibrated response data. The resulting support-function margin provides sharp uncertainty and remainder conditions identifying when the sign or value of an extremality correction is forced. This is a positive result within the declared finite coefficient class. It does not imply that an exact extremality profile determines an unrestricted effective theory. 4. Near-extremal ambiguity The complete extremal mass and entropy record does not necessarily determine the first near-extremal thermal response. The paper constructs derivative rivals that agree on the extremal record while differing in a fixed-charge low-temperature coefficient. This demonstrates that agreement at extremality is weaker than agreement on the nearby family of physical states. 5. Agreement on the entire isolated equilibrium family The paper constructs covariant curvature–photon interactions that leave unchanged: the entire dyonic Kerr–Newman family; its isolated metric and electromagnetic fields; conserved charges; entropy; rotation; equilibrium history; and any prescribed finite order of perturbative response. Nevertheless, these interactions alter the response to a joint or composed test. The result is stronger than a finite-radius counterexample. Even exhaustive agreement across the isolated rotating and nonextremal equilibrium family need not determine the larger law. 6. Two-center Majumdar–Papapetrou balance The strongest classical distinction arises under composition. The same covariant correction that vanishes on the isolated black-hole family contributes to the fixed-flux work of a two-center configuration through relative tidal and electric directions. The unmodified two-center Majumdar–Papapetrou exterior can therefore fail the corrected Maxwell equation even though every isolated black-hole field and equilibrium record remains unchanged. This provides a fixed-source exclusion based on the original two-center configuration rather than on the introduction of a new extremality definition. 7. Fixed-flux work identity and force reversal For the relevant deformation, the paper derives a fixed-flux work identity for the two-center configuration. The projected first-order force changes sign across the separation domain. Under the stated regularity hypotheses, an open interval of unsupported static equilibria cannot persist with regular extremal boundary conditions. The work profile can possess a stationary point. For the first interaction, that force zero permits a strut-free, charge-preserving first-order exterior at a critical separation. This positive result is limited to the declared first-order branch and does not establish a fully corrected nonlinear two-center solution. 8. Horizon regularity obstruction The existence of a first-order force zero does not guarantee a smooth continuation through both extremal horizons. An invariant measured at fixed electric potential acquires a logarithmic term in the first variation. Under the stated perturbative and regularity assumptions, this obstructs C² horizon regularity at both ends. The paper therefore separates two different requirements on the same static source: exterior force balance; smooth continuation through the extremal horizon boundaries. Passing one does not imply passing the other. 9. Interactions invisible on classical vacuum histories The same class of interactions can remain undetectable on every classical Einstein vacuum history while producing a positive multiphoton discontinuity in a pure-external-graviton amplitude. This shows that classical vacuum agreement does not determine the full quantum effective response. The resulting cut is a nonlocal, scheme-independent scattering distinction in the stated comparison. It is not an all-orders claim about quantum gravity or a complete renormalized amplitude. 10. Electromagnetic duality and hidden signs Odd members of the interaction family admit completed opposite-sign laws related by electromagnetic duality. Unmarked cuts assembled from tree amplitudes do not distinguish those completed laws without an independently specified reference. A calibrated second interaction restores a relative-sign test through interference while preserving the same external graviton states. The paper therefore distinguishes: equality of unmarked tree-level cuts; electromagnetic-duality-related completed laws; and signed interference measurements with a calibrated reference. 11. What fixes the sign of a hidden interaction The sign of an effective interaction is not automatically an invariant of an unmarked experiment. To determine it, the source must retain an orientation, polarization, or interference reference that is itself independently calibrated. The additional reference changes which transformations count as preserving the original experiment. It does not retroactively turn an unmarked test into a signed measurement. 12. Limits of extremality as a physical rec",
-"arxiv": "",
-"journal_version": false,
-"created": "2026-12-09",
-"fit": 0.0,
-"gate": 1.0,
-"citR": [],
-"citE": [],
-"topR": [],
-"topE": [],
-"isme": false,
-"coauthors": [],
-"your_topics": [],
-"parts": [
-0.0,
-0.0,
-0.0,
-0.0,
-0.0
-],
-"score": 0.0,
-"nrefs": 0
-},
-{
 "id": "W7248755657",
 "doi": "10.5281/zenodo.24988080",
 "title": "Protocolo Experimental: Análogo Superconductor Terrestre (VH) como Modelo de Estabilización MAD y Dinámica de Segundo Pulso en M87*",
@@ -16907,10 +17046,12 @@
 "venue": "Zenodo (CERN European Organization for Nuclear Research)",
 "url": "https://doi.org/10.5281/zenodo.24968743",
 "authors": [
-"Adib Mahmud"
+"Adib Mahmud",
+"Istiak Hossain Saikot"
 ],
 "author_ids": [
-"A5135508165"
+"A5135508165",
+"A5164359421"
 ],
 "topics": [
 [
@@ -18320,7 +18461,7 @@
 0.007300000172108412
 ]
 ],
-"abstract": "",
+"abstract": "The Wendelstein 7-X (W7-X) Stellarator, designed for steady-state operation with pulses up to 30 min, imposes unprecedented demands on its control and data acquisition infrastructure. This paper presents the complete pathway from the initial concept to the deployed control architecture of the W7-X Control Station, a unified system that integrates data acquisition and real-time plasma control within a cohesive software framework. We detail the hierarchical control structure comprising the segment control system build on the Control Station AddOn framework. The W7-X control system architecture is designed around common interfaces for Signal Providers, Signal Consumers, and Routers, enabling both high-throughput data acquisition with 0.1 to 1 s exchange periods and deterministic real-time control with 1 millisecond cycle times. A distinguishing feature of the W7-X approach is the co-design of data acquisition and control using shared software infrastructure, currently transitioning from a partly Java-based implementation to a single modern C++ one to meet stringent real-time requirements. The system architecture and its implementation lessons are contextualised",
 "arxiv": "",
 "journal_version": false,
 "created": "2026-12-09",
@@ -20027,10 +20168,12 @@
 "venue": "Zenodo (CERN European Organization for Nuclear Research)",
 "url": "https://doi.org/10.5281/zenodo.24975108",
 "authors": [
-"Adib Mahmud"
+"Adib Mahmud",
+"Istiak Hossain Saikot"
 ],
 "author_ids": [
-"A5135508165"
+"A5135508165",
+"A5164359421"
 ],
 "topics": [
 [
@@ -20090,20 +20233,20 @@
 [
 "T10025",
 "Black Holes and Theoretical Physics",
-0.7656000256538391
+0.7792999744415283
 ],
 [
 "T10463",
 "Pulsars and Gravitational Waves Research",
-0.054499998688697815
+0.04910000041127205
 ],
 [
 "T10744",
 "Astrophysical Phenomena and Observations",
-0.012199999764561653
+0.010499999858438969
 ]
 ],
-"abstract": "Verification package for the paper \"Mode stability at the eikonal threshold: critical Einstein–Gauss–Bonnet black holes and the onset of instability\" by A. D. Ignatius. It contains the interval-arithmetic code (binary64 and decimal backends), the code that constructs and verifies the certificates, the symbolic proofs, an exact check of the comparison with the literature, the stored certificates for the 779 mass boxes of Theorems 6.1, 6.2 and 6.3 with a manifest of identifiers and SHA-256 checksums, the script that rebuilds and verifies the certificates of the onset table (Table 3), floating-point cross-checks, and the log of every run. It has three files: egbcert_v2_code_and_logs.zip, egbcert_v2_certificates.zip (Theorems 6.1 and 6.2) and egbcert_v2_certificates_below.zip (Theorem 6.3); unpack them so that the .npz files are in egbcert_v2/runs/. Requirements: Python 3 and NumPy. The commands python3 verify_bundle.py runs/d5_crit runs/d5r runs/m6_a runs/m6_b runs/m6_c runs/b6_e runs/b6_d runs/b6_c runs/b6_b runs/b6_a, python3 coverage_check.py and python3 exact_proofs.py re-prove the computer-assisted parts of Theorems 6.1, 6.2 and 6.3 from the stored data in a few minutes; each exits with a nonzero status if a check fails. See README.md. Code: MIT licence. Certificates, logs and documentation: CC BY 4.0.",
+"abstract": "Verification package for the paper \"Mode stability at the eikonal threshold: critical Einstein–Gauss–Bonnet black holes and the onset of instability\" by A. D. Ignatius. It contains the interval-arithmetic code (binary64 and decimal backends), the code that constructs and verifies the certificates, the symbolic proofs, an exact check of the comparison with the literature, the stored certificates for the 779 mass boxes of Theorems 6.1, 6.2 and 6.3 with a manifest of identifiers and SHA-256 checksums, the script that rebuilds and verifies the certificates of the onset table (Table 3), floating-point cross-checks, and the log of every run. It has three files: egbcert_v2_code_and_logs.zip, egbcert_v2_certificates.zip (Theorems 6.1 and 6.2) and egbcert_v2_certificates_below.zip (Theorem 6.3); unpack them so that the .npz files are in egbcert_v2/runs/. Requirements: Python 3 and NumPy. The commands python3 verify_bundle.py runs/d5_crit runs/d5r runs/m6_a runs/m6_b runs/m6_c runs/b6_e runs/b6_d runs/b6_c runs/b6_b runs/b6_a, python3 coverage_check.py and python3 exact_proofs.py re-prove the computer-assisted parts of Theorems 6.1, 6.2 and 6.3 from the stored data in a few minutes; each exits with a nonzero status if a check fails. See README.md.Version 3 adds supplementary_checks.zip: consistency checks written separately from the verification package and sharing no code or data with it. They comprise a second implementation of the uniform S-deformation condition (5.5) in double precision, with its output; checks of the Beroiz–Dotti–Gleiser potential, the Einstein limits, Table 4 and the Konoplya–Zhidenko fits; exact and 40-digit checks of identities used in the proofs, of the onset constants (7.3) and (7.5), and of the agreement of the Dotti–Gleiser tensor function with the tensor eikonal coefficient; and a numerical check of the monotonicity in Theorem 3.1(2). They are consistency checks, not proofs. The verification package itself is unchanged from version 2. Code: MIT licence. Certificates, logs and documentation: CC BY 4.0.",
 "arxiv": "",
 "journal_version": false,
 "created": "2026-12-09",
@@ -21217,60 +21360,6 @@
 "nrefs": 0
 },
 {
-"id": "W7248854570",
-"doi": "10.5281/zenodo.24980704",
-"title": "The Quantum Gravity Frontier in Lean 4: Extremal Kerr Horizon Singularities, Stacked GWTC-5.0 Ringdown Bounds, Universal All-D >= 6 Unconditional Gravity, 1-Loop N=8 Obstructions, and the D=10 String-Theory Corner",
-"date": "2026-12-08",
-"type": "preprint",
-"venue": "Zenodo (CERN European Organization for Nuclear Research)",
-"url": "https://doi.org/10.5281/zenodo.24980704",
-"authors": [
-"Dore Valentino"
-],
-"author_ids": [
-"A5167003027"
-],
-"topics": [
-[
-"T10025",
-"Black Holes and Theoretical Physics",
-0.9848999977111816
-],
-[
-"T11960",
-"Relativity and Gravitational Theory",
-0.006500000134110451
-],
-[
-"T10463",
-"Pulsars and Gravitational Waves Research",
-0.0035000001080334187
-]
-],
-"abstract": "Companion to Paper #1 (DOI: 10.5281/zenodo.24944450). We extend the machine-verified Lean 4 gravitational S-matrix bootstrap library GravBootstrap to 27 modules totaling 55,074 lines of Lean 4.36 and Mathlib (1,580 theorems and lemmas, 7,306 lake build jobs green, 0 sorry, 0 custom axioms, 0 native_decide) and resolve four frontiers of gravitational effective field theory, black-hole phenomenology, and string-amplitude uniqueness: 1. First-Principles Schwarzschild Tidal Love-Number ODEs & Near-Extremal Kerr Horizon Tidal Singularity (TidalLoveAndExtremalKerr.lean, 1,811 LOC, 18 flagship theorems): We solve the static l=2 pure-GR and pure-R^4 (xi_1, xi_2, xi_3) Regge-Wheeler, Zerilli, and parity-mixing ODEs directly inside Lean 4, deriving exact (k_2^+, k_2^-, k_2^mix) end-to-end into the causality cone. Solving the near-horizon extremal Kerr (NHEK) AdS_2 and s=+2 Teukolsky radial ODEs and combining them with the Horowitz-Kolanowski-Remmen-Santos and Cano-David shifts, we prove that every nontrivial causal 4D pure-R^4 UV completion — including maximal CP violation (xi_3^2 = 4 xi_1 xi_2) and Type II, Heterotic/Type I, and Bosonic string theories — forces both NHEK scaling exponents below 2 (gamma_dom <= gamma_sub < 2), creating a horizon tidal singularity amplified at Cygnus X-1 (a/M > 0.9985) by 4.27x (gamma=3/2), 18.26x (gamma=1), and 10.71x linear (19.79x exact indicial) at u_1 = 10^-4. 2. World-Record Stacked GWTC-5.0 1/M^6 Quantum-Gravity Ringdown Bound & 391-Event Spin Census: Using exact row-by-row marginalization over all 31 official LVK GWTC-5.0 pSEOBNRv5PHM ringdown events (546,895 joint posterior rows, Zenodo DOI: 10.5281/zenodo.21454847) plus a SHA-256-pinned audit of all 391 GWTC-1 through GWTC-5.0 detections (280 remnants with official final spin), we exploit 1/M^6 light-black-hole leverage led by GW230927_153832 (36.59 M_sun, 27.2x spin-weighted leverage over GW250114). Stacking all 31 black holes yields the tightest gravitational-wave pure-R^4 bound to date: l_QG < 27.46 km (90% flat-xi_1) and l_QG < 23.76 km (90% flat-l) / 25.39 km (95% flat-l) in 1D q_1^+ — tightening Maenaut et al. (35.0 km) by 27.4% (6.9x in xi_1) — while 2D (df_220, dtau_220) stacking reaches 21.35 km (q_1^-) and 21.31 km (q_2^-) at 90% flat-l (10.23x tighter in xi_1 than GW250114 alone). The population remains GR-consistent (P(df_220 <= 0) = 9.79%, +1.35 sigma), and the fastest LVK remnant (GW190403_051519, chi_f = 0.910) is still 7.6x less extremal in epsilon than Cygnus X-1. 3. Universal All-D >= 6 Unconditional Infinite-Tower Gravity Bounds & First Formal 1-Loop 4D N=8 Graviton Dispersion Obstruction (SharpUnconditionalAndLoops.lean, 6,454 LOC, 28 flagship theorems): Proving the universal all-D >= 4 Gegenbauer product formula directly inside Lean 4 via the Sturm-Liouville ODE, we establish the first-ever unconditional D=6 gravity bound (g_0 <= (64 sqrt(2) - 72)/3 approx 6.170 < 56/9), exact single-shell floors through D=11, the universal rational bound g_0 <= (28/9)(D-4)/(D-5), and a positive-shell no-go theorem B(D) > 28/9 > 3. At one loop in 4D N=8 supergravity, we formalize the exact 3-box cancellation, closed-form Feynman angular integral matching 4D unitarity, forward non-differentiability of the Weinberg logarithm, linear IR divergence Im f^(1) -> +infinity, and exponential blow-up under Weinberg stripping. 4. The D=10 String-Theory Corner Siege (StringCornerSiege.lean, 6,162 LOC, 10 flagship theorems): Pure-integer Bernstein trees prove the continuum degree-24 + finite-interior-crossing bound g_3/g_0 <= 1220794113/1000000000 and prove the finite interior row (31/32, 1/512) is strictly required at the scalar gap; construct 18 charged gravity-island walls bending below Virasoro-Shapiro at x = 3.60 (r <= 1.1831); certify an adversarial finite-grid counterexample at (m^2 = 50, J = 0); and analyze the crossing-symmetric satellite f_sat(3/16) at g_3/g_0 = 1.2166755 > zeta(3) (13 top Regge trajectories proved in Lean 4, 180,300 exact waves positive through n=600, multi-satellite floor 1.2180534, 0.22% gap, honestly noting all-level intermediate-spin positivity for c > 0 remains open and conditional six-point separability isolates c = 0). Code, Lean 4 formal proofs, and SHA-256-pinned data pipelines (MIT License):https://github.com/tin0d0/grav-smatrix-bootstrap-lean",
-"arxiv": "",
-"journal_version": false,
-"created": "2026-12-09",
-"fit": 0.0,
-"gate": 1.0,
-"citR": [],
-"citE": [],
-"topR": [],
-"topE": [],
-"isme": false,
-"coauthors": [],
-"your_topics": [],
-"parts": [
-0.0,
-0.0,
-0.0,
-0.0,
-0.0
-],
-"score": 0.0,
-"nrefs": 0
-},
-{
 "id": "W7248854625",
 "doi": "10.5281/zenodo.24971136",
 "title": "Blind Pre-Registered Predictions for Five Worldwide Superheavy Z = 119 and Z = 120 Campaigns and Zero-Parameter RMF Dirac-Slater Q_alpha Calibration",
@@ -21670,20 +21759,20 @@
 [
 "T11415",
 "Noncommutative and Quantum Gravity Theories",
-0.9452999830245972
+0.9560999870300293
 ],
 [
 "T11960",
 "Relativity and Gravitational Theory",
-0.0210999995470047
+0.03280000016093254
 ],
 [
-"T10095",
-"Cosmology and Gravitation Theories",
-0.01940000057220459
+"T12516",
+"Advanced Mathematical Theories and Applications",
+0.0027000000700354576
 ]
 ],
-"abstract": "We present a strictly background-independent, pre-geometric constructive framework—Incompressible Binary Network Theory (IBNT)—in which continuous spacetime, effective quantum field theory, Standard Model gauge-matter sectors, and gravitation emerge from a minimalist combinatorial substrate. The fundamental universe is modelled as a discrete, incompressible plasma consisting of a conserved number of proto elements governed by pure binary logic. By distinguishing fundamental combinatorial cardinality from emergent metric volume reconstructed via mutual information, and by coupling a second-order reversible cellular automaton to an adaptive triangulated topology, we demonstrate how the speed of light , the reduced Planck constant , the continuous phase , macroscopic Lorentz invariance protected against radiative loop violations, and the Einstein field equations (including an emergent cosmological constant ) arise statistically at large scales . Within the crystallized triangulated phase, odd-valence topological defects enclosed by odd-length cycles naturally generate the three-generation fermion mass hierarchy, while a ferro-chiral ordering transition of elementary tetrahedra spontaneously breaks parity symmetry, selects the chiral weak sector, and acts as an emergent Higgs condensate that endows both the bosons and fermionic defects with inertial mass. Furthermore, topological incompressibility erases Belinski–Khalatnikov–Lifshitz (BKL) anisotropies and resolves cosmological and black-hole singularities through cold synchronization and reversible second-order inertia, recovering a regularized Friedmann bounce dynamics. Deriving the primordial perturbation spectra under holographic defect scaling yields a red-tilted scalar spectrum driven by residual virial relaxation, a strongly suppressed tensor-to-scalar ratio , and a large-angle infrared power cutoff consistent with Cosmic Microwave Background (CMB) observations.",
+"abstract": "We present a strictly background-independent, pre-geometric constructive framework—Incompressible Binary Network Theory (IBNT)—in which continuous spacetime, effective quantum field theory, Standard Model gauge-matter sectors, and gravitation emerge from a minimalist combinatorial substrate. The fundamental universe is modelled as a discrete, incompressible plasma consisting of a conserved number N of proto elements governed by pure binary logic, uniting a discrete relational support with an evolving logical binary state . By distinguishing fundamental combinatorial cardinality from emergent metric volume reconstructed via mutual information, and by coupling a second-order reversible cellular automaton to an adaptive triangulated topology, we demonstrate how the speed of light c, the reduced Planck constant , the continuous phase , macroscopic Lorentz invariance protected against radiative loop violations, and the Einstein field equations (including an emergent cosmological constant ) arise statistically at large scales . Within the crystallized triangulated phase, odd-valence topological defects enclosed by odd-length cycles naturally generate the three-generation fermion mass hierarchy, while a ferro-chiral ordering transition of elementary tetrahedra spontaneously breaks parity symmetry, selects the chiral weak sector, and acts as an emergent Higgs condensate that endows both the bosons and fermionic defects with inertial mass. Furthermore, finite-subgraph binomial large-deviation statistics and Shannon configurational entropy embed the pre-geometric substrate directly into gravitation via a covariant additive solitonic condensate tensor : approaching complete-graph saturation triggers a logarithmic topological degeneracy repulsion ) that erases Belinski–Khalatnikov–Lifshitz (BKL) anisotropies and resolves both black-hole and cosmological singularities through regular Hayward-type de Sitter cores, cold synchronization ( ), and reversible second-order inertia, recovering a regularized Friedmann bounce dynamics. Deriving the primordial perturbation spectra under holographic defect scaling yields a red-tilted scalar spectrum driven by residual virial relaxation, a strongly suppressed tensor-to-scalar ratio , and a large-angle infrared power cutoff consistent with Cosmic Microwave Background (CMB) observations.",
 "arxiv": "",
 "journal_version": false,
 "created": "2026-12-09",
@@ -22166,60 +22255,6 @@
 ]
 ],
 "abstract": "Background: Investigations of heavy-ion-induced fission reactions at incident energies up to 10 MeV/nucleon demonstrates that the reaction dynamics are predominantly governed by mean field dominated reaction processes. An important open question is to determine the energy domain at which the mean field dominated regime begins to break down, giving way to incomplete momentum transfer (IMT) and other non-mean-field reaction mechanisms. Purpose: The present work aims to investigate the evolution of reaction dynamics at incident energies well above the Coulomb barrier. Particular emphasis is given on disentangling the different reaction mechanisms through experimental observables such as folding-angle and velocity distributions. Method: The experiment was performed using pulsed heavy-ion beams. Binary reaction fragments produced in the reactions 16O+205Tl, 16O+206Pb, and 16O+208Pb were detected using two position-sensitive multiwire proportional counters (MWPCs). The time-of-flight (TOF) and position information of the fragments were used to reconstruct folding-angle, velocity, and mass distributions. Results: A quantitative decomposition of the contributing reaction mechanisms was achieved for incident beam energies of 20.6 and 22.7 MeV/nucleon through a combined analysis of velocity and folding-angle distributions. The results reveal a substantial reduction in complete momentum transfer events and demonstrate the increasing importance of non-mean-field processes, particularly incomplete momentum transfer arising from prompt particle emission. Conclusions: The observed reaction dynamics cannot be adequately described within a purely mean-field framework. A satisfactory description requires modified momentum-transfer systematics that explicitly incorporate non equilibrium processes arising from both one-body and two-body collision mechanisms. The results provide clear evidence for the growing role of non-mean-field dynamics in heavy-ion-induced fission at intermediate energies.",
-"arxiv": "",
-"journal_version": false,
-"created": "2026-12-09",
-"fit": 0.0,
-"gate": 1.0,
-"citR": [],
-"citE": [],
-"topR": [],
-"topE": [],
-"isme": false,
-"coauthors": [],
-"your_topics": [],
-"parts": [
-0.0,
-0.0,
-0.0,
-0.0,
-0.0
-],
-"score": 0.0,
-"nrefs": 0
-},
-{
-"id": "W7248865851",
-"doi": "10.5281/zenodo.24968102",
-"title": "KANON: Factored Decic Gravity and a Coupled Higher-Derivative Quantum Gravity-Matter Framework (Papers I-III, v1.1.4)",
-"date": "2026-12-08",
-"type": "software",
-"venue": "Zenodo (CERN European Organization for Nuclear Research)",
-"url": "https://doi.org/10.5281/zenodo.24968102",
-"authors": [
-"Panagiotis Karmiris"
-],
-"author_ids": [
-"A5133309957"
-],
-"topics": [
-[
-"T11415",
-"Noncommutative and Quantum Gravity Theories",
-0.5898000001907349
-],
-[
-"T10095",
-"Cosmology and Gravitation Theories",
-0.35740000009536743
-],
-[
-"T11960",
-"Relativity and Gravitational Theory",
-0.030799999833106995
-]
-],
-"abstract": "Consolidated release of Paper I REV5, Paper II REV6 and Paper III final REV4.1. Includes manuscripts, LaTeX source packages, mathematical and numerical audits, cosmological and galactic evidence, and sixteen Paper III MCMC chains. Historical revisions and conditional scientific claims are preserved. Full standalone CLASS rebuild, unconditional ultraviolet completion and peer-review acceptance are not claimed. Paper IV is excluded. Third-party material retains its original terms.",
 "arxiv": "",
 "journal_version": false,
 "created": "2026-12-09",
@@ -24890,7 +24925,7 @@
 ],
 "topR": [
 [
-0.06363252770996865,
+0.06363252770996866,
 "W2601386398"
 ],
 [
@@ -24912,7 +24947,7 @@
 "W2037005531"
 ],
 [
-0.12825991740693796,
+0.12825991740693793,
 "W4226276855"
 ]
 ],
@@ -25267,8 +25302,8 @@
 ]
 ],
 "abstract": "A new microsecond isomer in 21 59 Sc 38 has been observed by the decay of three coincident γ -ray transitions at the Facility for Rare Isotope Beams (FRIB), and a previously known isomer in 21 58 Sc 37 is reinterpreted using γ - γ coincidences. Both states are interpreted as neutron excitations across N = 40 from the negative-parity fp shell into the positive-parity sdg shell, favoring occupation of the g 9/2 . As such, they provide constraints on the size of the pair-correlation energies and N = 40 gap near 20 60 Ca 40 , potentially the sole remaining double-magic nucleus to be discovered. The low-lying states of 59 Sc are found to be consistent with horizontal-systematic expectations of particle coupling to a spherical core, and an empirical analysis of the two isomer energies is consistent with a weak ∼ 2.5-MeV sub-shell closure. The experimental level schemes are also compared to the results of shell-model calculations with ab initio and semi-empirical interactions. Combined, one can conclude that (1) any potential N = 40 sub-shell closure at Z = 20 is weaker than that at Z = 28 and (2) 61 Ca should be bound.",
-"arxiv": "",
-"journal_version": false,
+"arxiv": "2612.18753",
+"journal_version": true,
 "created": "2026-12-14",
 "fit": 0.0,
 "gate": 1.0,
@@ -25277,7 +25312,7 @@
 "topR": [],
 "topE": [
 [
-0.030075267930397356,
+0.029602411227660712,
 "W4407385499"
 ]
 ],
@@ -25287,13 +25322,13 @@
 "parts": [
 0.0,
 0.0,
-0.09,
+0.08,
 0.0,
 0.0
 ],
 "score": 1.3,
 "late": true,
-"nrefs": 94
+"nrefs": 97
 },
 {
 "id": "W7250349724",
@@ -25556,8 +25591,8 @@
 {
 "id": "W7250331275",
 "doi": "10.1016/j.dark.2026.102549",
-"title": "Revisiting a Black Hole Embedded in a King Dark Matter Halo",
-"date": "2026-12-01",
+"title": "Revisiting a black hole embedded in a king dark matter halo",
+"date": "2026-12-11",
 "type": "article",
 "venue": "Physics of the Dark Universe",
 "url": "https://doi.org/10.1016/j.dark.2026.102549",
