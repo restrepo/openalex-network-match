@@ -3,7 +3,7 @@
 network and topics, and write a page.
 
   python3 oa_match.py --network network_A5049648126.json --date 2026-12-11 --out site/day-2026-12-11.html
-         [--subfields 3106,3309] [--threshold 15] [--next 20] [--next-min-score 10]
+         [--subfields 3106,3309] [--threshold 20] [--next 20] [--next-min-score 13]
 
 Listing: works with publication_date = --date whose primary topic is in the author's main subfields (from the
 network file, or --subfields), without paratext, errata and retractions. OpenAlex keeps adding a day's works for
@@ -13,7 +13,7 @@ Score (0-100): 35% direct citations of network works (own works 1, other network
 cosine of referenced works, 0.6 best + 0.4 mean of the top three, 0.30 = full marks); 15% best coupling with
 the other network works (0.35 = full marks); 10% authorship (the author 1, each co-author 0.5); 10% topics: the
 work's OpenAlex topics, each counting min(1, the author's share / 0.05). The topics part alone gives 10, so the
-default threshold (15) asks for some citation link too.
+default threshold (20) asks for a clear citation link too.
 Newly indexed works: --late names a JSON list of work ids dated before the listed days that OpenAlex added too
 late for their own day's page (build_site.py finds them); they are scored the same way and shown in a section of
 their own. Journal articles that OpenAlex links to an arXiv preprint are marked as journal versions.
@@ -176,6 +176,11 @@ def page(rows, d, net, date, th, nnext, nmin, subs, out, late=()):
         return (f'<li><a href="#w{i}"><span class="sc">{r["score"]:.0f}</span><span>{e(r["title"])}'
                 f'{" <small class=tag>journal version</small>" if r.get("journal_version") else ""}</span></a></li>')
     toc = "".join(toc_item(i, r) for i, r in enumerate(rel, 1))
+    # OpenAlex adds arXiv preprints 3-4 days after their date: say so while a recent day has none yet
+    age = (time.time() - time.mktime(time.strptime(date, "%Y-%m-%d"))) / 86400
+    pending = ('<p class="dek note">No arXiv preprint dated this day is in OpenAlex yet: they usually arrive 3–4 days after their date, '
+               'and this page is rebuilt meanwhile, so for now it holds mostly journal articles.</p>'
+               if age < 6 and not any("10.48550/arxiv" in (r["doi"] or "").lower() for r in rows) else "")
     late = list(late)
     lrel = [r for r in late if r["score"] >= th]; lrest = [r for r in late if r["score"] < th]
     n0 = len(rel) + len(nxt)
@@ -197,7 +202,7 @@ def page(rows, d, net, date, th, nnext, nmin, subs, out, late=()):
 <h1>Published {e(time.strftime("%A, %d %B %Y", time.strptime(date, "%Y-%m-%d")))}</h1>
 <p class="dek">{len(rel)} of the {len(rows)} works published this day in {e(", ".join(subnames.get(s, s) for s in subs))} (as indexed by
 OpenAlex so far) score {th:g} or more for belonging to the citation network and topics of {e(A["name"])}'s {d["counts"]["own"]} works
-and the {d["counts"]["external"]} works around them. Highest score first.</p></header>
+and the {d["counts"]["external"]} works around them. Highest score first.</p>{pending}</header>
 <nav class="toc"><h3>In this listing</h3><ol>{toc or "<li>No work reaches the threshold.</li>"}</ol></nav>
 <section class="list">{"".join(card(i, r) for i, r in enumerate(rel, 1))}</section>
 {f'<details class="more"><summary>The next {len(nxt)} works by score</summary><section class="list">{"".join(card(len(rel) + j, r, False) for j, r in enumerate(nxt, 1))}</section></details>' if nxt else ""}
@@ -220,8 +225,8 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--network", required=True); ap.add_argument("--date", required=True); ap.add_argument("--out", required=True)
     ap.add_argument("--subfields", default="", help="comma-separated subfield ids; default: the network's main subfields")
-    ap.add_argument("--threshold", type=float, default=15); ap.add_argument("--next", type=int, default=20)
-    ap.add_argument("--next-min-score", type=float, default=10)
+    ap.add_argument("--threshold", type=float, default=20); ap.add_argument("--next", type=int, default=20)
+    ap.add_argument("--next-min-score", type=float, default=13)
     ap.add_argument("--late", default="", help="JSON file with the ids of newly indexed works to add in their own section")
     a = ap.parse_args()
     d, net = load_network(a.network)

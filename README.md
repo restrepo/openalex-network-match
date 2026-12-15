@@ -47,8 +47,8 @@ Repository variables, all optional:
 |---|---|---|
 | `OPENALEX_AUTHOR` | `A5049648126` | author id, openalex.org URL or ORCID |
 | `SUBFIELDS` | *(main subfields)* | subfield ids to list, comma separated, e.g. `3106,3103` |
-| `SCORE_THRESHOLD` | `15` | score for a work to get a card |
-| `NEXT_PAPERS`, `NEXT_MIN_SCORE` | `20`, `10` | folded list under the cards |
+| `SCORE_THRESHOLD` | `20` | score for a work to get a card |
+| `NEXT_PAPERS`, `NEXT_MIN_SCORE` | `20`, `13` | folded list under the cards |
 | `DAYS` | `5` | publication days shown |
 | `SETTLE` | `7` | a day's page is rebuilt until it is this many days old (OpenAlex keeps adding works) |
 | `LATE_DAYS` | `30` | earlier publication days scanned for newly indexed works (`0`: off) |
@@ -82,7 +82,9 @@ citing them, each with its reference list.
 Every page explains, for each work, what made it score.
 
 **Publication days.** OpenAlex adds a day's works over the following days (a day has fewer works when
-first listed), so pages are rebuilt while the day is among the last `DAYS` days.
+first listed), so pages are rebuilt while the day is among the last `DAYS` days. arXiv preprints, more than a
+quarter of the works in Nuclear and High Energy Physics, arrive 3–4 days after their date, so the newest one or two
+pages hold mostly journal articles until then (and say so); weekend days have about 40% fewer works.
 
 **Newly indexed works.** About 5% of works get their OpenAlex record `DAYS` or more days after their publication
 date (in December 2026, about 15 a day in Nuclear and High Energy Physics, most within 12 days), too late for

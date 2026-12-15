@@ -42,8 +42,8 @@ env:
   NETWORK_MAX_AGE: ${{ vars.NETWORK_MAX_AGE || '7' }}      # days before the network is rebuilt
   # listing (a change rebuilds the pages on the next run)
   SUBFIELDS: ${{ vars.SUBFIELDS || '' }}                   # e.g. '3106,3103' (empty: the main subfields)
-  SCORE_THRESHOLD: ${{ vars.SCORE_THRESHOLD || '15' }}
-  NEXT_MIN_SCORE: ${{ vars.NEXT_MIN_SCORE || '10' }}       # folded list: every work scoring at least this...
+  SCORE_THRESHOLD: ${{ vars.SCORE_THRESHOLD || '20' }}
+  NEXT_MIN_SCORE: ${{ vars.NEXT_MIN_SCORE || '13' }}       # folded list: every work scoring at least this...
   NEXT_PAPERS: ${{ vars.NEXT_PAPERS || '20' }}             # ...and at least this many works in the folded list
   DAYS: ${{ vars.DAYS || '5' }}                            # publication days shown
   SETTLE: ${{ vars.SETTLE || '7' }}                        # a day's page is rebuilt until this many days old
