@@ -58,3 +58,4 @@ footer p{margin:0;max-width:110ch}
 .late ol{margin:0;padding-left:0;list-style:none;display:grid;gap:4px}
 .late a{display:grid;grid-template-columns:2.4em 1fr;gap:8px;text-decoration:none}
 .tag{font-family:var(--f-mono);font-size:11px;color:var(--fg-3);border:1px solid var(--line);border-radius:4px;padding:0 4px;white-space:nowrap}
+.note{font-size:13px;border-left:3px solid var(--accent);padding-left:10px}
