@@ -155,7 +155,7 @@
 "W2601386398"
 ],
 [
-0.027651253463098272,
+0.027651253463098276,
 "W2974772295"
 ]
 ],
@@ -165,7 +165,7 @@
 "W2112163704"
 ],
 [
-0.1115539112153325,
+0.11155391121533252,
 "W3128905710"
 ],
 [
@@ -352,7 +352,7 @@
 "W4393038713"
 ],
 [
-0.030227380879464083,
+0.03022738087946409,
 "W7125705324"
 ]
 ],
@@ -512,7 +512,7 @@
 ],
 "topR": [
 [
-0.027986296531622972,
+0.027986296531622976,
 "W4409501049"
 ],
 [
@@ -526,11 +526,11 @@
 ],
 "topE": [
 [
-0.048836703046641936,
+0.04883670304664193,
 "W7125705324"
 ],
 [
-0.046164887691180864,
+0.04616488769118086,
 "W4399404957"
 ],
 [
@@ -618,7 +618,7 @@
 "W3201280339"
 ],
 [
-0.0994368163248881,
+0.09943681632488811,
 "W4414627430"
 ],
 [
@@ -721,7 +721,7 @@
 "W4296901512"
 ],
 [
-0.03993692078817086,
+0.03993692078817087,
 "W4224269720"
 ]
 ],
@@ -808,7 +808,7 @@
 "W3204661749"
 ],
 [
-0.06763733661923498,
+0.06763733661923496,
 "W7172413302"
 ]
 ],
@@ -895,11 +895,11 @@
 ],
 "topE": [
 [
-0.2448069911289164,
+0.24480699112891635,
 "W4383066938"
 ],
 [
-0.2179698598606256,
+0.21796985986062553,
 "W4320915710"
 ],
 [
@@ -1454,7 +1454,7 @@
 ],
 "topR": [
 [
-0.03145169799649769,
+0.031451697996497684,
 "W2001373549"
 ],
 [
@@ -1734,11 +1734,11 @@
 ],
 "topE": [
 [
-0.12120774857795359,
+0.12120774857795362,
 "W7239394136"
 ],
 [
-0.06910387976218796,
+0.06910387976218797,
 "W7134967927"
 ],
 [
@@ -1890,7 +1890,7 @@
 "W4417215375"
 ],
 [
-0.02784145332035519,
+0.027841453320355185,
 "W7213398452"
 ],
 [
@@ -1983,7 +1983,7 @@
 ],
 "topE": [
 [
-0.09531411285560125,
+0.09531411285560126,
 "W3026823392"
 ],
 [
@@ -2074,7 +2074,7 @@
 ],
 "topE": [
 [
-0.09043921614902212,
+0.09043921614902209,
 "W2019094263"
 ],
 [
@@ -2082,7 +2082,7 @@
 "W4226276855"
 ],
 [
-0.0750349434265249,
+0.07503494342652493,
 "W7224711693"
 ]
 ],
@@ -2244,7 +2244,7 @@
 "W2036321523"
 ],
 [
-0.017442024850201014,
+0.017442024850201018,
 "W4404120433"
 ],
 [
@@ -2258,7 +2258,7 @@
 "W2118199673"
 ],
 [
-0.06615332380272393,
+0.06615332380272392,
 "W2124075924"
 ],
 [
@@ -2332,7 +2332,7 @@
 "W4383066938"
 ],
 [
-0.23773176405575822,
+0.23773176405575816,
 "W4320915710"
 ],
 [
@@ -2522,11 +2522,11 @@
 ],
 "topE": [
 [
-0.1110285177362086,
+0.11102851773620862,
 "W4407073277"
 ],
 [
-0.06175653233148135,
+0.06175653233148137,
 "W4407224923"
 ],
 [
@@ -2604,7 +2604,7 @@
 "W2951068726"
 ],
 [
-0.04051737304900593,
+0.040517373049005934,
 "W4409501049"
 ],
 [
@@ -2614,11 +2614,11 @@
 ],
 "topE": [
 [
-0.08868069789942121,
+0.0886806978994212,
 "W4200301300"
 ],
 [
-0.07085848889579711,
+0.07085848889579709,
 "W4411850085"
 ],
 [
@@ -2803,11 +2803,11 @@
 ],
 "topE": [
 [
-0.11589400855445812,
+0.11589400855445814,
 "W2110999179"
 ],
 [
-0.07762825916589099,
+0.07762825916589096,
 "W2125102738"
 ],
 [
@@ -2873,29 +2873,29 @@
 ],
 "topR": [
 [
-0.012646839631753464,
+0.012527607297204122,
 "W2345517140"
 ],
 [
-0.012317910849267972,
+0.012201779601454778,
 "W2742667923"
 ],
 [
-0.00920800455862506,
+0.009121192998422362,
 "W2758844066"
 ]
 ],
 "topE": [
 [
-0.15482160545702056,
+0.1533619726954119,
 "W4411717731"
 ],
 [
-0.12929735128724784,
+0.12807835701722345,
 "W3194505134"
 ],
 [
-0.10154067340705034,
+0.10058336455404354,
 "W3205977211"
 ]
 ],
@@ -2911,8 +2911,8 @@
 0.0,
 1.0
 ],
-"score": 19.9,
-"nrefs": 64
+"score": 19.8,
+"nrefs": 65
 },
 {
 "id": "W7250272040",
@@ -2981,7 +2981,7 @@
 "W3081308764"
 ],
 [
-0.041160848902753115,
+0.04116084890275311,
 "W4365446772"
 ]
 ],
@@ -3260,7 +3260,7 @@
 "W2131642595"
 ],
 [
-0.06131805267305084,
+0.061318052673050856,
 "W4415078217"
 ],
 [
@@ -3345,11 +3345,11 @@
 ],
 "topE": [
 [
-0.09176914689169609,
+0.09176914689169607,
 "W4402984395"
 ],
 [
-0.08656235168106872,
+0.08656235168106871,
 "W4391450537"
 ],
 [
@@ -3436,7 +3436,7 @@
 "W7242542452"
 ],
 [
-0.04187072360826399,
+0.041870723608264,
 "W2125102738"
 ],
 [
@@ -3606,11 +3606,11 @@
 ],
 "topE": [
 [
-0.06998703249041242,
+0.06998703249041241,
 "W2112163704"
 ],
 [
-0.05748656349883714,
+0.05748656349883715,
 "W3196246492"
 ],
 [
@@ -3940,11 +3940,11 @@
 "W7166563198"
 ],
 [
-0.03028254175853022,
+0.030282541758530217,
 "W7203489902"
 ],
 [
-0.029223906740773905,
+0.0292239067407739,
 "W7212064077"
 ]
 ],
@@ -4030,7 +4030,7 @@
 ],
 "topE": [
 [
-0.04870996219245228,
+0.048709962192452286,
 "W2148306653"
 ],
 [
@@ -4194,7 +4194,7 @@
 "W3214194901"
 ],
 [
-0.0600000613583405,
+0.06000006135834048,
 "W7155399845"
 ]
 ],
@@ -4263,11 +4263,11 @@
 ],
 "topE": [
 [
-0.08584489194743065,
+0.08584489194743067,
 "W2746829047"
 ],
 [
-0.08214253839608676,
+0.08214253839608675,
 "W7241946600"
 ],
 [
@@ -5596,7 +5596,7 @@
 "W2131642595"
 ],
 [
-0.05288044103601587,
+0.05288044103601588,
 "W4415078217"
 ],
 [
@@ -5985,7 +5985,7 @@
 "W4410367357"
 ],
 [
-0.09159685077481759,
+0.09159685077481758,
 "W4405494428"
 ],
 [
@@ -6077,7 +6077,7 @@
 "W4399404957"
 ],
 [
-0.022425386843004814,
+0.02242538684300482,
 "W7125705324"
 ]
 ],
@@ -6151,7 +6151,7 @@
 ],
 "topE": [
 [
-0.05353804912239953,
+0.05353804912239952,
 "W7104265079"
 ],
 [
@@ -6342,7 +6342,7 @@
 ],
 "topE": [
 [
-0.06546338742723272,
+0.0654633874272327,
 "W4311771933"
 ],
 [
@@ -6435,7 +6435,7 @@
 ],
 "topE": [
 [
-0.05016224821907536,
+0.050162248219075355,
 "W2734484308"
 ],
 [
@@ -6830,7 +6830,7 @@
 ],
 "topE": [
 [
-0.06685799475868821,
+0.0668579947586882,
 "W4300925895"
 ],
 [
@@ -6838,7 +6838,7 @@
 "W4242130214"
 ],
 [
-0.0445771997762779,
+0.044577199776277894,
 "W2037228718"
 ]
 ],
@@ -6924,7 +6924,7 @@
 "W4413072188"
 ],
 [
-0.018107820487751752,
+0.01810782048775175,
 "W4407385499"
 ]
 ],
@@ -9753,62 +9753,6 @@
 "nrefs": 85
 },
 {
-"id": "W7249989505",
-"doi": "10.5281/zenodo.25021119",
-"title": "Curvature, Signed Pairings, and the Ax-ionic String Ansatz — A source-resolved account of world-sheet pseudoscalar resonance, reciprocal angular spectra, and the disputed short-closed-string 0⁻⁺ identification",
-"date": "2026-12-09",
-"type": "preprint",
-"venue": "Zenodo (CERN European Organization for Nuclear Research)",
-"url": "https://doi.org/10.5281/zenodo.25021119",
-"authors": [
-"Jia ZhengLiu"
-],
-"author_ids": [
-"A5167395671"
-],
-"topics": [
-[
-"T10025",
-"Black Holes and Theoretical Physics",
-0.5400000214576721
-],
-[
-"T10224",
-"Quantum Chromodynamics and Particle Interactions",
-0.3278999924659729
-],
-[
-"T10048",
-"Particle physics theoretical and experimental studies",
-0.09799999743700027
-]
-],
-"abstract": "The author's research proposes an infrared conservation and source-classification program for Yang-Mills flux tubes and glueballs. The primitive data are the positive field energy and the independent, sign-sensitive quadratic pairings of the curvature two-form. A pair of real symmetric involutions generates an alternating orientation carrier; under canonical transport its symplectic pairing is preserved. In four spacetime dimensions the transverse normal bundle of a string has a one-dimensional exterior square, Λ²ℝ², permitting a single pseudoscalar world-sheet carrier coupled to normal-bundle curvature. This provides the author's geometric route to an axion-like resonance channel, preceding any short-string glueball assignment. The construction separates a local topological scalar tr(F ∧ F), conventionally coupled to 0⁻⁺, from a polarized charge-conjugation-odd cubic magnetic source supporting 1⁺⁻, 3⁺⁻, … . Its source dictionary uses D3-brane DBI/Wess-Zumino couplings, an antisymmetric two-form coupling studied by Das and Trivedi, Howe/Fock representations, and the established Jacob-Wick projection of helicities into definite total spin. Two quadratic field-value maps yield reciprocal angular openings, c₂₊₁ = 1/√2 and c₃₊₁ = √2. In the resulting leading spectral description, suitably defined even-C and odd-C angular increments in M², divided by a radial increment, are √2 and 1/√2, respectively. The author's \"empty chessboard\" compares these scale-free combinations to continuum-extrapolated lattice results. The critique of the Axionic String Ansatz (ASA) is specific: the original paper correctly includes 1⁺⁻ in its first excited tensor-square level, but separately proposes to account for the light 0⁻⁺ by attaching a zero-momentum massive world-sheet pseudoscalar to the 0⁺⁺ short-string vacuum. The author challenges this short-string identification because transverse pseudoscalarity alone does not identify a local four-dimensional F∧F source, whereas the proposed source-preserving construction assigns the orientation-sensitive resonance response to the polarized C=- family. The report closes with a source-level evidentiary audit and explicit discriminating observables. Principal research claim: The existence and orientation character of the world-sheet pseudoscalar channel are to be understood from the signed curvature pairing and normal-bundle geometry before making a phenomenological short-closed-string assignment. Within the author's source-resolved lift, 0⁻⁺ and 1⁺⁻ are not the same resonance source, and the inverse angular step sizes—not the particle masses or the literal Jᴾᶜ labels—obey the product law √2 × (1/√2) = 1.",
-"arxiv": "",
-"journal_version": false,
-"created": "2026-12-10",
-"fit": 0.0,
-"gate": 1.0,
-"citR": [],
-"citE": [],
-"topR": [],
-"topE": [],
-"isme": false,
-"coauthors": [],
-"your_topics": [
-"Particle physics theoretical and experimental studies"
-],
-"parts": [
-0.0,
-0.0,
-0.0,
-0.0,
-0.1
-],
-"score": 1.0,
-"nrefs": 0
-},
-{
 "id": "W7250072964",
 "doi": "10.5281/zenodo.25020137",
 "title": "Direct 4D SU(3) beta=6.0 Bad-Block Touching Correlations (56,000 GB10 Configs, L=8,12,16) and All-Block Dual-TI Resolution: B_b^96 Clears Cluster Bounds While Even-Reflection Cells Collapse onto Shared 2D Boundary Ridges",
@@ -9840,6 +9784,62 @@
 ]
 ],
 "abstract": "Motivated by an anonymous reader's note on Papers #573 (10.5281/zenodo.25010186), #576 (10.5281/zenodo.25013133), and #577 (10.5281/zenodo.25015897) questioning multi-block bad-block independence Pr(intersect_{b in T} B_b) <= c^{|T|} (c = 4573/136080 = 0.033605232, c^2 = 0.001129312) at beta=6.0 and warning of shared boundary plaquettes or site-reflection closures, I report two coupled pure seeded Omega (OM-2, zero C, zero gcc, zero Python, zero CUDA, zero Wolfram) studies plus standalone Lean 4. Part 1 (FULL_WORKLOAD_GPU_PASS, 48-SM Blackwell GB10 SM121 Zero-CUDA VFIO v6, payload_bytes=18874368, PID=201107, XID_DELTA=0, NVIDIA_MODS=0): Across 48 chains and 56,000 live configurations (L=8,12,16; 61,696,000 block samples; 8 HOT + 8 COLD per volume; unit_err <= 8.35e-7), the canonical disjoint 96-plaquette block event B_b^96 clears every cluster bound at L=16: P_1 = 0.015199 +/- 0.000025 (2.21x below c), P_{2,face} = 0.0002505 +/- 0.0000013 (4.51x below c^2, R_face = 1.0845 +/- 0.0059), C_3 = 4.236e-6 (8.96x below c^3), and C_4^{sq} = 7.6e-8 (16.7x below c^4), with 91.29% of 32,836 joint face-adjacent pairs strictly separated. Enclosing B_b^96 subset B_b^{cell} into the 216-plaquette even-site reflection-invariant cell fails at P_1 = 0.033788 (1.005c), P_{2,face} = 5.78 c^2 (R_face = 5.717), C_3 = 23.4 c^3, and C_4^{sq} = 554 c^4. Part 2 (CPU_ONLY, 0% GPU, 1,048 Spark Grace CPU runs, unit_errs=0, viol=0): Direct all-block M = L^4/16 Dual-TI (beta-TI from exact beta=0 2D Haar Migdal-Weyl quadrature q_0 = 0.1395714458 and lambda-wall TI agreeing within z_dual < 1 sigma at beta=6.0) shows OS-96 PASS_AT_BETA6 on both L=4 (p_wall = 0.02088 < c, beta* = 5.888) and L=8 (p_wall = 0.02564 < c, beta* = 5.941, n_uniq = n_ge, ridge_max <= 0.294), whereas OS-CELL is OBSTRUCTED_AT_BETA6 (p_wall = 0.2777 / 0.2437, beta* = 8.455 / 7.730) because 89.8% to 97.4% of defects collapse onto shared 2D boundary ridges (n_uniq = 0.275 to 0.341). Standalone Lean 4 proofs/Su3Beta6BadBlockLaw.lean (16 declarations, 7 negative controls, 0 sorry, 0 native_decide, standard core axioms) certifies the set inclusion, reflection invariance/breaking, and interface uniqueness for L >= 6. My live-parse witness src/omsci_su3_beta6_badblock_correlations.om computes FIPS 180-4 SHA-256 over the verbatim 559,430-byte bundle (dd45e4db...), passes omsci_literal_audit_gate (AUDIT_PASS) and 8/8 mutations, and seals a 3-node bit-exact 672-byte OMSC01 capsule (x0=0xb8d9f113e94cd30d, root=0xbd215f5501d6cb1a). Open / NOT_RUN: L > 16, an analytic zero-MC proof of B_b^96 decorrelation without ridge enlargement, and the Clay continuum mass gap remain explicitly OPEN. I thank the anonymous Paper #573/#576/#577 reader; M. Drake Stapleton is the sole human author; AI tooling is disclosed via provenance notes.",
+"arxiv": "",
+"journal_version": false,
+"created": "2026-12-10",
+"fit": 0.0,
+"gate": 1.0,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [],
+"isme": false,
+"coauthors": [],
+"your_topics": [
+"Particle physics theoretical and experimental studies"
+],
+"parts": [
+0.0,
+0.0,
+0.0,
+0.0,
+0.1
+],
+"score": 1.0,
+"nrefs": 0
+},
+{
+"id": "W7249989505",
+"doi": "10.5281/zenodo.25021119",
+"title": "Curvature, Signed Pairings, and the Ax-ionic String Ansatz — A source-resolved account of world-sheet pseudoscalar resonance, reciprocal angular spectra, and the disputed short-closed-string 0⁻⁺ identification",
+"date": "2026-12-09",
+"type": "preprint",
+"venue": "Zenodo (CERN European Organization for Nuclear Research)",
+"url": "https://doi.org/10.5281/zenodo.25021119",
+"authors": [
+"Jia ZhengLiu"
+],
+"author_ids": [
+"A5167395671"
+],
+"topics": [
+[
+"T10025",
+"Black Holes and Theoretical Physics",
+0.5400000214576721
+],
+[
+"T10224",
+"Quantum Chromodynamics and Particle Interactions",
+0.3278999924659729
+],
+[
+"T10048",
+"Particle physics theoretical and experimental studies",
+0.09799999743700027
+]
+],
+"abstract": "The author's research proposes an infrared conservation and source-classification program for Yang-Mills flux tubes and glueballs. The primitive data are the positive field energy and the independent, sign-sensitive quadratic pairings of the curvature two-form. A pair of real symmetric involutions generates an alternating orientation carrier; under canonical transport its symplectic pairing is preserved. In four spacetime dimensions the transverse normal bundle of a string has a one-dimensional exterior square, Λ²ℝ², permitting a single pseudoscalar world-sheet carrier coupled to normal-bundle curvature. This provides the author's geometric route to an axion-like resonance channel, preceding any short-string glueball assignment. The construction separates a local topological scalar tr(F ∧ F), conventionally coupled to 0⁻⁺, from a polarized charge-conjugation-odd cubic magnetic source supporting 1⁺⁻, 3⁺⁻, … . Its source dictionary uses D3-brane DBI/Wess-Zumino couplings, an antisymmetric two-form coupling studied by Das and Trivedi, Howe/Fock representations, and the established Jacob-Wick projection of helicities into definite total spin. Two quadratic field-value maps yield reciprocal angular openings, c₂₊₁ = 1/√2 and c₃₊₁ = √2. In the resulting leading spectral description, suitably defined even-C and odd-C angular increments in M², divided by a radial increment, are √2 and 1/√2, respectively. The author's \"empty chessboard\" compares these scale-free combinations to continuum-extrapolated lattice results. The critique of the Axionic String Ansatz (ASA) is specific: the original paper correctly includes 1⁺⁻ in its first excited tensor-square level, but separately proposes to account for the light 0⁻⁺ by attaching a zero-momentum massive world-sheet pseudoscalar to the 0⁺⁺ short-string vacuum. The author challenges this short-string identification because transverse pseudoscalarity alone does not identify a local four-dimensional F∧F source, whereas the proposed source-preserving construction assigns the orientation-sensitive resonance response to the polarized C=- family. The report closes with a source-level evidentiary audit and explicit discriminating observables. Principal research claim: The existence and orientation character of the world-sheet pseudoscalar channel are to be understood from the signed curvature pairing and normal-bundle geometry before making a phenomenological short-closed-string assignment. Within the author's source-resolved lift, 0⁻⁺ and 1⁺⁻ are not the same resonance source, and the inverse angular step sizes—not the particle masses or the literal Jᴾᶜ labels—obey the product law √2 × (1/√2) = 1.",
 "arxiv": "",
 "journal_version": false,
 "created": "2026-12-10",
@@ -10545,6 +10545,77 @@
 "nrefs": 121
 },
 {
+"id": "W7250277342",
+"doi": "10.48550/arxiv.2612.15662",
+"title": "2D Yang-Mills, topological string theory and the AdS/CFT correspondence",
+"date": "2026-12-09",
+"type": "preprint",
+"venue": "arXiv",
+"url": "https://arxiv.org/abs/2612.15662",
+"authors": [
+"Matthias R. Gaberdiel",
+"Bob Knighton",
+"Kiarash Naderi"
+],
+"author_ids": [
+"A5056302975",
+"A5031596493",
+"A5045697168"
+],
+"topics": [
+[
+"T10025",
+"Black Holes and Theoretical Physics",
+0.9994999766349792
+],
+[
+"T10287",
+"Algebraic structures and combinatorial models",
+0.00019999999494757503
+],
+[
+"T10224",
+"Quantum Chromodynamics and Particle Interactions",
+0
+]
+],
+"abstract": "The large-$N$ limit of two-dimensional Yang-Mills (YM) theory with gauge group $\\text{SU}(N)$ has long been known to be closely related to perturbative string theory. 2D YM theory admits a $1/N$ expansion whose coefficients can be organised into topological data of branched covering maps. We construct a topological string theory whose genus expansion recovers the $1/N$ expansion of free chiral 2D YM theory by relating the latter to a deformation of a symmetric product orbifold. We further show how this topological string theory can be understood in terms of a worldsheet sigma model on $\\text{AdS}_3$ in the limit of zero string tension, providing a holographic realisation of the worldsheet dual of 2D YM theory.",
+"arxiv": "2612.15662",
+"journal_version": false,
+"created": "2026-12-11",
+"fit": 0.044,
+"gate": 0.44,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [
+[
+0.02218809109038154,
+"W1994413830"
+],
+[
+0.014045047329339033,
+"W2990410656"
+],
+[
+0.011476751889647712,
+"W7165538949"
+]
+],
+"isme": false,
+"coauthors": [],
+"your_topics": [],
+"parts": [
+0.0,
+0.0,
+0.06,
+0.0,
+0.0
+],
+"score": 0.4,
+"nrefs": 74
+},
+{
 "id": "W7202382828",
 "doi": "10.1103/9l5n-4nhb",
 "title": "Four-neutron halo model from universal three-body wave functions",
@@ -10631,20 +10702,20 @@
 [
 "T10025",
 "Black Holes and Theoretical Physics",
-0.8726000189781189
+0.8496000170707703
 ],
 [
 "T10048",
 "Particle physics theoretical and experimental studies",
-0.033900000154972076
+0.03689999878406525
 ],
 [
 "T11415",
 "Noncommutative and Quantum Gravity Theories",
-0.030799999833106995
+0.03319999948143959
 ]
 ],
-"abstract": "We extend 5D Static Foliation Electrodynamics (5D-SFED) and its 11-dimensional M4 × K7/ℤ2 unification lift to audit three foundational questions across a five-tier verification ledger (formal, derived, assumption, observational, conjecture): quantum anomaly and renormalization-group (RG) consistency, curved-brane piercing and gravitational time-delay kinematics, and autonomous theory discovery. First, we formulate the Hořava–Witten anomaly-inflow assumption on K7/ℤ2 and prove exact cancellation of all four 4D Standard Model gauge/gravitational anomaly sums plus the Witten SU(2)L global anomaly (Ndoublets = 4), machine-checked in Lean 4. Second, we prove in Lean 4 the khronon stability region (cs2 > 0 ⇔ λ > 1 or λ < 1/3 for 0 < α < 2) and λ → 1+ ratio limit (cs2 → 1/κ), and evaluate the published 1-loop projectable Hořava–Lifshitz β-functions alongside three Lorentz-recovery rescue arms: all four finite UV fixed points in 3+1D projectable gravity sit at λ < 1/3 and βλ has a 1/(λ-1) pole, refuting naive smooth λ → 1 IR attraction in the projectable sector; standalone matter RG requires ≥ 1034 e-folds; strong coupling M* ≤ √(α) MPl precludes perturbative λ→ 1, α→ 0 recovery; and SUSY protects matter (mSUSY/M* ≤ 10-11) while obstructing khronon gravity, leaving IR Lorentz recovery (λ, β, α) → (1, 1, 0) and ceff → u0 as an open conditional conjecture. Third, we formalize curved-sphere piercing by a static higher-dimensional null ray, proving in Lean 4 topological double intersection with chord 2Rcosα and deriving the bounded delay Δ tpierce(R) = 2Rcosα/u0 + Δ ttunnel(Lw). Fourth, we prove in Lean 4 the Minkowski lightcone null and timelike equivalences (ds2 = 0 ⇒ dτ = 0), and show that differential foliation lapse N(r) = √(1 - rs/r) reproduces Schwarzschild coordinate slowdown ceff(r) = c0(1 - rs/r) and 1PN/2PN Shapiro delays consistent with solar grazing and meter-scale interferometric bounds. Fifth, we prove in Lean 4 the Gullstrand–Painlevé flat-slice identity (grrGP = -1) and Cholesky symmetric positive-definite metric structure (L L⊤ ≻ 0), and benchmark a self-supervised neural physics engine across five coordinate charts: in the areal chart it recovers Lz = r2φ̇ (p = 2.000000) and fθ(r) = 1 - rs/r, while multi-chart ablation establishes global-scale degeneracy, diffeomorphism dependence of (pang, w1, w2), and a measured 0.140 shift-induced lapse bias in Gullstrand–Painlevé coordinates.",
+"abstract": "We extend 5D Static Foliation Electrodynamics (5D-SFED) and its 11-dimensional M4 × K7/ℤ2 unification lift to audit three foundational questions across a five-tier verification ledger (formal, derived, assumption, observational, conjecture): quantum anomaly and renormalization-group (RG) consistency, curved-brane piercing and gravitational time-delay kinematics, and autonomous theory discovery. First, we formulate the Hořava–Witten anomaly-inflow assumption on K7/ℤ2 and prove exact cancellation of all four 4D Standard Model gauge/gravitational anomaly sums plus the Witten SU(2)L global anomaly (Ndoublets = 4), machine-checked in Lean 4. Second, we prove in Lean 4 the khronon stability region (cs2 > 0 ⇔ λ > 1 or λ < 1/3 for 0 < α < 2) and λ → 1+ ratio limit (cs2 → 1/κ), and evaluate the published 1-loop projectable Hořava–Lifshitz β-functions (arXiv:2110.14688, arXiv:1706.06809) alongside three Lorentz-recovery rescue arms: all four finite UV fixed points in 3+1D projectable gravity sit at λ < 1/3 and βλ has a 1/(λ − 1) pole, refuting naive smooth λ → 1 IR attraction in the projectable sector; standalone matter RG requires ≥ 1034 e-folds; strong coupling M* ≤ √(α) MPl precludes perturbative λ → 1, α → 0 recovery; and SUSY protects matter (mSUSY/M* ≤ 10−11) while obstructing khronon gravity, leaving IR Lorentz recovery (λ, β, α) → (1, 1, 0) and ceff → u0 as an open conditional conjecture. Third, we formalize curved-sphere piercing by a static higher-dimensional null ray, proving in Lean 4 topological double intersection with chord 2R cos(α) and deriving the bounded delay Δtpierce(R) = 2R cos(α)/u0 + Δttunnel(Lw). Fourth, we prove in Lean 4 the Minkowski lightcone null and timelike equivalences (ds2 = 0 ⇒ dτ = 0), and show that differential foliation lapse N(r) = √(1 − rs/r) reproduces Schwarzschild coordinate slowdown ceff(r) = c0(1 − rs/r) and 1PN/2PN Shapiro delays consistent with solar grazing and meter-scale interferometric bounds. Fifth, we prove in Lean 4 the Gullstrand–Painlevé flat-slice identity (grrGP = −1) and Cholesky symmetric positive-definite metric structure (L L⊤ ≻ 0), and benchmark a self-supervised neural physics engine across five coordinate charts: in the areal chart it recovers Lz = r2 φ̇ (p = 2.000000) and fθ(r) = 1 − rs/r, while multi-chart ablation establishes global-scale degeneracy, diffeomorphism dependence of (pang, w1, w2), and a measured 0.140 shift-induced lapse bias in Gullstrand–Painlevé coordinates.",
 "arxiv": "",
 "journal_version": false,
 "created": "2026-12-09",
@@ -10883,77 +10954,6 @@
 ],
 "score": 0.4,
 "nrefs": 36
-},
-{
-"id": "W7250277342",
-"doi": "10.48550/arxiv.2612.15662",
-"title": "2D Yang-Mills, topological string theory and the AdS/CFT correspondence",
-"date": "2026-12-09",
-"type": "preprint",
-"venue": "arXiv",
-"url": "https://arxiv.org/abs/2612.15662",
-"authors": [
-"Matthias R. Gaberdiel",
-"Bob Knighton",
-"Kiarash Naderi"
-],
-"author_ids": [
-"A5056302975",
-"A5031596493",
-"A5045697168"
-],
-"topics": [
-[
-"T10025",
-"Black Holes and Theoretical Physics",
-0.9994999766349792
-],
-[
-"T10287",
-"Algebraic structures and combinatorial models",
-0.00019999999494757503
-],
-[
-"T10224",
-"Quantum Chromodynamics and Particle Interactions",
-0
-]
-],
-"abstract": "The large-$N$ limit of two-dimensional Yang-Mills (YM) theory with gauge group $\\text{SU}(N)$ has long been known to be closely related to perturbative string theory. 2D YM theory admits a $1/N$ expansion whose coefficients can be organised into topological data of branched covering maps. We construct a topological string theory whose genus expansion recovers the $1/N$ expansion of free chiral 2D YM theory by relating the latter to a deformation of a symmetric product orbifold. We further show how this topological string theory can be understood in terms of a worldsheet sigma model on $\\text{AdS}_3$ in the limit of zero string tension, providing a holographic realisation of the worldsheet dual of 2D YM theory.",
-"arxiv": "2612.15662",
-"journal_version": false,
-"created": "2026-12-11",
-"fit": 0.044,
-"gate": 0.44,
-"citR": [],
-"citE": [],
-"topR": [],
-"topE": [
-[
-0.02218809109038154,
-"W1994413830"
-],
-[
-0.014045047329339033,
-"W2990410656"
-],
-[
-0.011476751889647712,
-"W7165538949"
-]
-],
-"isme": false,
-"coauthors": [],
-"your_topics": [],
-"parts": [
-0.0,
-0.0,
-0.06,
-0.0,
-0.0
-],
-"score": 0.4,
-"nrefs": 74
 },
 {
 "id": "W7166581307",
@@ -11234,6 +11234,116 @@
 ],
 "score": 0.3,
 "nrefs": 0
+},
+{
+"id": "W7250276892",
+"doi": "10.48550/arxiv.2612.15713",
+"title": "Observation of string breaking in a minimal $2+1$D non-Abelian lattice gauge theory with dynamical matter on a fluxonium quantum computer",
+"date": "2026-12-09",
+"type": "preprint",
+"venue": "arXiv",
+"url": "https://arxiv.org/abs/2612.15713",
+"authors": [
+"K. Liegener",
+"F. Kofler",
+"G. Cataldi",
+"F. Ellerbrock",
+"K. Xu",
+"L. Ebner",
+"M. Knudsen",
+"N. Ata",
+"J. Schirk",
+"N. Bruckmoser",
+"A. Scoles",
+"F. Wallner",
+"J. Gruetzmacher",
+"L. Huang",
+"M. Zetzl",
+"B. Lienhard",
+"F. A. Roy",
+"C. M. F. Schneider",
+"J. C. Halimeh",
+"S. Filipp"
+],
+"author_ids": [
+"A5168025048",
+"A5168074349",
+"A5168096562",
+"A5168078234",
+"A5168029573",
+"A5168119820",
+"A5168185017",
+"A5168185982",
+"A5168019460",
+"A5168062096",
+"A5168047505",
+"A5168113613",
+"A5168078024",
+"A5168114385",
+"A5168065853",
+"A5168051787",
+"A5168126006",
+"A5168079232",
+"A5168072372",
+"A5168146345"
+],
+"topics": [
+[
+"T10224",
+"Quantum Chromodynamics and Particle Interactions",
+0.7368000149726868
+],
+[
+"T10682",
+"Quantum Computing Algorithms and Architecture",
+0.05889999866485596
+],
+[
+"T11804",
+"Quantum many-body systems",
+0.02889999933540821
+]
+],
+"abstract": "Quarks are confined by gauge-flux strings that break when creating particle--antiparticle pairs becomes energetically favorable. Quantum simulators have realized string breaking in Abelian gauge theories, but for non-Abelian theories, relevant to the strong force, not yet with dynamical fermions and magnetic interactions together. Moreover, at common truncations a non-Abelian theory can resemble an Abelian one, and it is unclear whether a noisy device captures the difference. Here we prepare the ground state of an SU(2) lattice gauge theory with dynamical fermions, static charges, and a magnetic term on a single plaquette to map string breaking across the gauge and mass couplings, using six superconducting fluxonium qubits. This allows us to observe string breaking in two regimes: a level crossing protected by link-reflection symmetry enabled by the magnetic term, and a smooth crossover where electric energy dominates. To distinguish the physics of SU(2) from its Abelian $\\mathbb{Z}_2$ counterpart, we identify a noise-robust observable: the magnitude of the magnetic energy grows during pair creation only for SU(2). Although noise diminishes the signal, we experimentally demonstrate the correct behavior, which is inconsistent with the Abelian $\\mathbb{Z}_2$ theory for any couplings. Utilizing the scaling potential of fluxonium-based quantum processors paves the way for probing string dynamics in large-scale, higher-dimensional non-Abelian lattice gauge theories on near-term quantum devices.",
+"arxiv": "2612.15713",
+"journal_version": false,
+"created": "2026-12-11",
+"fit": 0.018,
+"gate": 0.18,
+"citR": [],
+"citE": [],
+"topR": [
+[
+0.011084048156526112,
+"W4285056429"
+]
+],
+"topE": [
+[
+0.01737306553047215,
+"W2045120204"
+],
+[
+0.008847591727226718,
+"W7206169807"
+],
+[
+0.007736368634544505,
+"W7165538949"
+]
+],
+"isme": false,
+"coauthors": [],
+"your_topics": [],
+"parts": [
+0.0,
+0.03,
+0.05,
+0.0,
+0.0
+],
+"score": 0.3,
+"nrefs": 119
 },
 {
 "id": "W7240209685",
@@ -11819,116 +11929,6 @@
 ],
 "score": 0.3,
 "nrefs": 51
-},
-{
-"id": "W7250276892",
-"doi": "10.48550/arxiv.2612.15713",
-"title": "Observation of string breaking in a minimal $2+1$D non-Abelian lattice gauge theory with dynamical matter on a fluxonium quantum computer",
-"date": "2026-12-09",
-"type": "preprint",
-"venue": "arXiv",
-"url": "https://arxiv.org/abs/2612.15713",
-"authors": [
-"K. Liegener",
-"F. Kofler",
-"G. Cataldi",
-"F. Ellerbrock",
-"K. Xu",
-"L. Ebner",
-"M. Knudsen",
-"N. Ata",
-"J. Schirk",
-"N. Bruckmoser",
-"A. Scoles",
-"F. Wallner",
-"J. Gruetzmacher",
-"L. Huang",
-"M. Zetzl",
-"B. Lienhard",
-"F. A. Roy",
-"C. M. F. Schneider",
-"J. C. Halimeh",
-"S. Filipp"
-],
-"author_ids": [
-"A5168025048",
-"A5168074349",
-"A5168096562",
-"A5168078234",
-"A5168029573",
-"A5168119820",
-"A5168185017",
-"A5168185982",
-"A5168019460",
-"A5168062096",
-"A5168047505",
-"A5168113613",
-"A5168078024",
-"A5168114385",
-"A5168065853",
-"A5168051787",
-"A5168126006",
-"A5168079232",
-"A5168072372",
-"A5168146345"
-],
-"topics": [
-[
-"T10224",
-"Quantum Chromodynamics and Particle Interactions",
-0.7368000149726868
-],
-[
-"T10682",
-"Quantum Computing Algorithms and Architecture",
-0.05889999866485596
-],
-[
-"T11804",
-"Quantum many-body systems",
-0.02889999933540821
-]
-],
-"abstract": "Quarks are confined by gauge-flux strings that break when creating particle--antiparticle pairs becomes energetically favorable. Quantum simulators have realized string breaking in Abelian gauge theories, but for non-Abelian theories, relevant to the strong force, not yet with dynamical fermions and magnetic interactions together. Moreover, at common truncations a non-Abelian theory can resemble an Abelian one, and it is unclear whether a noisy device captures the difference. Here we prepare the ground state of an SU(2) lattice gauge theory with dynamical fermions, static charges, and a magnetic term on a single plaquette to map string breaking across the gauge and mass couplings, using six superconducting fluxonium qubits. This allows us to observe string breaking in two regimes: a level crossing protected by link-reflection symmetry enabled by the magnetic term, and a smooth crossover where electric energy dominates. To distinguish the physics of SU(2) from its Abelian $\\mathbb{Z}_2$ counterpart, we identify a noise-robust observable: the magnitude of the magnetic energy grows during pair creation only for SU(2). Although noise diminishes the signal, we experimentally demonstrate the correct behavior, which is inconsistent with the Abelian $\\mathbb{Z}_2$ theory for any couplings. Utilizing the scaling potential of fluxonium-based quantum processors paves the way for probing string dynamics in large-scale, higher-dimensional non-Abelian lattice gauge theories on near-term quantum devices.",
-"arxiv": "2612.15713",
-"journal_version": false,
-"created": "2026-12-11",
-"fit": 0.018,
-"gate": 0.18,
-"citR": [],
-"citE": [],
-"topR": [
-[
-0.011084048156526112,
-"W4285056429"
-]
-],
-"topE": [
-[
-0.01737306553047215,
-"W2045120204"
-],
-[
-0.008847591727226718,
-"W7206169807"
-],
-[
-0.007736368634544505,
-"W7165538949"
-]
-],
-"isme": false,
-"coauthors": [],
-"your_topics": [],
-"parts": [
-0.0,
-0.03,
-0.05,
-0.0,
-0.0
-],
-"score": 0.3,
-"nrefs": 119
 },
 {
 "id": "W7250276983",
@@ -13510,20 +13510,20 @@
 [
 "T10224",
 "Quantum Chromodynamics and Particle Interactions",
-0.98580002784729
+0.986299991607666
 ],
 [
 "T10048",
 "Particle physics theoretical and experimental studies",
-0.009800000116229057
+0.009200000204145908
 ],
 [
 "T10093",
 "Nuclear physics research studies",
-0.0007999999797903001
+0.0006000000284984708
 ]
 ],
-"abstract": "In previous work, a phenomenological hadronic mass equation was established using 154 independently calibrated coupling coefficients, achieving a mean absolute percentage error of 0.07346% across 346 mesons and baryons. While this formulation demonstrated exceptional numerical agreement with the observed hadronic spectrum, it left two fundamental questions unresolved: Do these independently calibrated coupling coefficients follow an underlying mathematical structure, and can their individual realizations be determined through mathematical relationships among their associated physical configurations? This work investigates both questions. By isolating and examining the coupling sector, three principal mathematical regions are identified, characterized by growth, successive softening, convergence, saturation, and enhancement. These regions are reconstructed through three generating equations, seven continuous constants, two integer-valued coupling matrices, and three structural thresholds. The resulting formulation reduces the number of numerical generating quantities from 154 to 15 — a reduction of 90.26% — while preserving the original hadronic mass equation, reference energies, flavor-transition operator, and quantum-property representation. The investigation extends beyond the numerical distribution of the coupling coefficients to the mathematical organization of their associated physical configurations. A discrete Coupling Configuration Space is established from the existing hadronic quantum properties and their associated feature combinations. Its internal organization is reconstructed through a Hierarchical Coupling Operator, incorporating regional and subregional governing equations, nested structural selection, integer normalization, and cumulative boundary realization. The resulting hierarchy connects the physical descriptors directly to their corresponding coupling strengths without introducing additional physical descriptors or requiring an explicit empirical coefficient-rank lookup table. Across the original reference population of 203 mesons and 143 baryons, the complete reconstructed formulation achieves: 0.65639% mean absolute percentage error. 2.80278% maximum absolute percentage error. 346 of 346 hadrons reproduced within 3% of their observed masses. 167 of 167 coupling matrix entries exactly reconstructed across all 154 distinct reference coupling indices. All five configuration-domain boundaries and 19 hadronic subdomain boundaries reproduced through cumulative mathematical realization. Zero additional mass error introduced by the hierarchical coupling reconstruction relative to the coupling generating formulation. Statistical assessments provide evidence that the regional organization extends beyond the smoothness of the ordered numerical distribution. Although the explicit empirical coefficient assignments are replaced by hierarchical mathematical relationships, the complete information cost of the reconstructed operator remains unevaluated. The significance of this work lies not simply in reducing the number of numerical generating quantities, but in establishing a connected mathematical formulation in which the hierarchical organization of the coupling configuration space governs the realization of the coupling strengths and, consequently, the hadronic mass. This reconstruction represents a further step toward a more fundamental mathematical realization of hadronic coupling structure, opening new directions for investigating the physical origin of the hierarchical relationships, generating constants, and their connection to the underlying field dynamics. The paper includes a self-contained Python implementation of the complete coupling reconstruction, reference dataset, hierarchical selection rules, governing equations, cumulative boundary operator, and hadronic mass evaluation.",
+"abstract": "Previous investigations established a phenomenological hadronic mass equation capable of reproducing the observed hadronic spectrum with high numerical accuracy. However, numerical agreement alone does not establish whether the underlying quantum configuration information is sufficient, whether the resulting coupling strengths possess a global mathematical structure, or whether individual coupling realizations can be reached through direct mathematical transformations. This work investigates three fundamental questions: Is the established quantum configuration space sufficient to reconstruct the reference hadronic spectrum? Does the resulting coupling spectrum possess an underlying global mathematical structure? Can individual coupling strengths be realized directly through mathematical transformations of their associated quantum configurations? Three complementary mathematical representations are developed and evaluated across a common reference population of 346 composite hadrons, comprising 203 mesons and 143 baryons, while preserving the foundational hadronic mass equation, reference energies, flavor-transition architecture, and established quantum configuration information. Representation I — Quantum Configuration-Space Closure The first representation establishes empirical closure of the reference configuration space through 262 explicit coupling assignments, comprising 119 mesonic and 143 baryonic assignments. The resulting formulation achieves essentially exact numerical reconstruction of the entire reference spectrum, with a maximum absolute mass deviation of approximately 0.43 eV, attributable to the retained numerical precision of the proton reference anchor. This establishes the collective empirical sufficiency of the existing quantum features, constituent elements, and activation rules within the investigated domain. No additional independent quantum features are required to reproduce the adopted reference spectrum. Representation II — Quark Mass Hierarchy Realization The second representation reveals a global mathematical structure within the independently ordered mesonic and baryonic coupling spectra. Two analytical backbone equations are constructed using four calibrated energy quantities and interconnected mathematical relationships involving the masses of all six quark flavors. A particularly unexpected result is the participation of the top-quark mass in the mathematical organization of the hadronic coupling spectrum, despite the complete absence of top-quark constituents within the composite reference population. The resulting representation achieves: 0.3104% mean absolute percentage error. 1.3697% maximum absolute percentage error. 339 of 346 hadrons reproduced within 1%. 98.47% reduction in continuous numerical entries within the primary coupling-generation structure. Supplementary sensitivity and ratio-enumeration investigations examine the robustness, numerical significance, and mathematical non-uniqueness of the observed quark mass hierarchy relationships. Representation III — Direct Configuration-Space Transformation The third representation establishes empirical mathematical traversability of the quantum configuration space. Through eleven characteristic state energies and 106 integer transformation weights, individual coupling strengths are realized directly from combinations of existing quantum features, without requiring the explicit coupling spectrum or its empirical ordering during numerical evaluation. The resulting representation achieves: 0.4030% mean absolute percentage error. 0.9202% maximum absolute percentage error. 346 of 346 hadrons reproduced within 1%. 55.34% reduction in primary coupling-generation numerical entries. 95.80% reduction in continuous numerical entries. These reductions characterize the primary coupling-generation structures under the stated counting conventions rather than the complete information content of the model. Scientific Significance The significance of this work extends beyond numerical accuracy or coefficient reduction. Together, the three representations establish complementary properties of the same empirical hadronic configuration space: Closure — the collective sufficiency of its established quantum configuration information. Global mathematical structure — the existence of compact analytical relationships governing its ordered coupling spectra. Traversability — the existence of direct mathematical transformations connecting quantum configurations to their corresponding coupling realizations. The investigation distinguishes limitations in mathematical coupling realization from insufficiency in the underlying quantum configuration information. These results establish empirical reconstruction rather than independent predictive accuracy and leave two distinct research challenges: the direct mathematical generation of the hierarchy ordering and the possible first-principles origin of the observed quark mass hierarchy relationships. The paper includes a complete, self-contained Python implementation containing the reference dataset, quantum configuration architecture, explicit coupling assignments, analytical hierarchy equations, integer-weighted transformations, perturbation operators, and numerical validation procedures required to independently reproduce all three representations.",
 "arxiv": "",
 "journal_version": false,
 "created": "2026-12-10",
@@ -14473,6 +14473,118 @@
 "nrefs": 76
 },
 {
+"id": "W7250142026",
+"doi": "10.48550/arxiv.2612.14297",
+"title": "Closed-Upper-Half-Plane Mode Stability for the Linearized Einstein--Maxwell Equations on Subextremal Kerr--Newman Black Holes",
+"date": "2026-12-09",
+"type": "preprint",
+"venue": "arXiv",
+"url": "https://arxiv.org/abs/2612.14297",
+"authors": [
+"Yuanda Xu",
+"Hejian Sang",
+"Baiyang Dai"
+],
+"author_ids": [
+"A5167837392",
+"A5027724386",
+"A5109766957"
+],
+"topics": [
+[
+"T10025",
+"Black Holes and Theoretical Physics",
+0.9692000150680542
+],
+[
+"T11960",
+"Relativity and Gravitational Theory",
+0.004800000227987766
+],
+[
+"T11022",
+"Spectral Theory in Mathematical Physics",
+0.0034000000450760126
+]
+],
+"abstract": "We study linear mode stability of the Einstein--Maxwell equations on a subextremal charged Kerr--Newman black hole exterior ($M>0$, $Q\\neq 0$, $a^2+Q^20$ by keeping the non-self-adjoint angular operator un-diagonalized and combining a radial Laplace transform, a positive operator-pencil identity, and a static spectral gap. Second, for every $ω\\neq 0$, we prove a Wald-type reconstruction theorem showing that vanishing spin systems imply a pure-gauge perturbation via a first-order Killing spinor built from the aligned Maxwell field. Third, at $ω=0$ under $O(r^{-1})$ asymptotically flat decay, we classify stationary modes modulo gauge via the principal conformal Killing--Yano two-form: they are precisely linearized Kerr--Newman mass, electric charge, and spin variations (a three-dimensional spin vector at $a=0$), plus magnetic charge in the field-strength formulation. Combined with Hintz's real-axis theorem, this establishes closed-upper-half-plane mode stability ($\\Imω\\ge 0$).",
+"arxiv": "2612.14297",
+"journal_version": false,
+"created": "2026-12-10",
+"fit": 0.0,
+"gate": 1.0,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [],
+"isme": false,
+"coauthors": [],
+"your_topics": [],
+"parts": [
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+],
+"score": 0.0,
+"nrefs": 21
+},
+{
+"id": "W7250201042",
+"doi": "10.48550/arxiv.2612.15149",
+"title": "A static black hole in a five-dimensional magnetic Bertotti--Robinson background",
+"date": "2026-12-09",
+"type": "preprint",
+"venue": "arXiv",
+"url": "https://arxiv.org/abs/2612.15149",
+"authors": [
+"Adolfo Cisterna"
+],
+"author_ids": [
+"A5069367147"
+],
+"topics": [
+[
+"T10025",
+"Black Holes and Theoretical Physics",
+0.9955999851226807
+],
+[
+"T11960",
+"Relativity and Gravitational Theory",
+0.001500000013038516
+],
+[
+"T10744",
+"Astrophysical Phenomena and Observations",
+0.000699999975040555
+]
+],
+"abstract": "Here we construct an exact static black hole immersed in a magnetic Bertotti--Robinson universe in five-dimensional Einstein--Maxwell theory. The key ingredient is a singular Ricci-flat seed admitting a warped foliation by three-dimensional anti-de Sitter spacetimes. While a magnetic Harrison transformation acting on Minkowski spacetime generates the Melvin universe, its action on this seed cancels the warp factor, yielding the homogeneous $\\mathrm{AdS}_3\\times S^2$ geometry of the magnetic Bertotti--Robinson universe. A black hole is incorporated into the vacuum seed prior to magnetisation through the generalised Weyl formalism. The magnetic transformation removes the naked curvature singularity, replacing it with a regular symmetry axis. Remarkably, axis regularity precisely selects the magnetic field strength that yields the Bertotti--Robinson background. The resulting spacetime possesses a smooth, nondegenerate Killing horizon of spherical topology and is asymptotically locally $\\mathrm{AdS}_3\\times S^2$. Magnetisation deforms the intrinsic horizon geometry while preserving its area and surface gravity. The Schwarzschild--Tangherlini solution is recovered in the limit of vanishing magnetic field. A striking feature concerns the global structure of the solution. The known analytic extensions of the four-dimensional Schwarzschild--Bertotti--Robinson and Kerr--Bertotti--Robinson geometries reveal, respectively, a naked curvature singularity at the antipodal pole of the magnetic two-sphere and a naked ring singularity. Our five-dimensional construction naturally resolves the antipodal singularity through an additional rotational Killing direction, yielding a completely regular domain of outer communication with the curvature singularity hidden behind the event horizon.",
+"arxiv": "2612.15149",
+"journal_version": false,
+"created": "2026-12-11",
+"fit": 0.0,
+"gate": 1.0,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [],
+"isme": false,
+"coauthors": [],
+"your_topics": [],
+"parts": [
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+],
+"score": 0.0,
+"nrefs": 34
+},
+{
 "id": "W7163661922",
 "doi": "10.1007/jhep12(2026)088",
 "title": "Dirichlet walls and the end of time",
@@ -14729,42 +14841,38 @@
 "nrefs": 51
 },
 {
-"id": "W7250142026",
-"doi": "10.48550/arxiv.2612.14297",
-"title": "Closed-Upper-Half-Plane Mode Stability for the Linearized Einstein--Maxwell Equations on Subextremal Kerr--Newman Black Holes",
+"id": "W7249439852",
+"doi": "10.5281/zenodo.24949155",
+"title": "GTS II: an effective theory of the slab in four-dimensional causal dynamical triangulations, from exact relations to a conditional bridge and falsifiable predictions",
 "date": "2026-12-09",
 "type": "preprint",
-"venue": "arXiv",
-"url": "https://arxiv.org/abs/2612.14297",
+"venue": "Zenodo (CERN European Organization for Nuclear Research)",
+"url": "https://doi.org/10.5281/zenodo.24949155",
 "authors": [
-"Yuanda Xu",
-"Hejian Sang",
-"Baiyang Dai"
+"Piotr Furtak"
 ],
 "author_ids": [
-"A5167837392",
-"A5027724386",
-"A5109766957"
+"A5013455288"
 ],
 "topics": [
 [
-"T10025",
-"Black Holes and Theoretical Physics",
-0.9692000150680542
+"T11415",
+"Noncommutative and Quantum Gravity Theories",
+0.9779999852180481
+],
+[
+"T12516",
+"Advanced Mathematical Theories and Applications",
+0.0032999999821186066
 ],
 [
 "T11960",
 "Relativity and Gravitational Theory",
-0.004800000227987766
-],
-[
-"T11022",
-"Spectral Theory in Mathematical Physics",
-0.0034000000450760126
+0.0017000000225380063
 ]
 ],
-"abstract": "We study linear mode stability of the Einstein--Maxwell equations on a subextremal charged Kerr--Newman black hole exterior ($M>0$, $Q\\neq 0$, $a^2+Q^20$ by keeping the non-self-adjoint angular operator un-diagonalized and combining a radial Laplace transform, a positive operator-pencil identity, and a static spectral gap. Second, for every $ω\\neq 0$, we prove a Wald-type reconstruction theorem showing that vanishing spin systems imply a pure-gauge perturbation via a first-order Killing spinor built from the aligned Maxwell field. Third, at $ω=0$ under $O(r^{-1})$ asymptotically flat decay, we classify stationary modes modulo gauge via the principal conformal Killing--Yano two-form: they are precisely linearized Kerr--Newman mass, electric charge, and spin variations (a three-dimensional spin vector at $a=0$), plus magnetic charge in the field-strength formulation. Combined with Hintz's real-axis theorem, this establishes closed-upper-half-plane mode stability ($\\Imω\\ge 0$).",
-"arxiv": "2612.14297",
+"abstract": "GTS II, the second paper of the Glue Theory of Spacetime (GTS) series after GTS I, describes four-dimensional causal dynamical triangulations (CDT) through the slab between consecutive spatial slices: the slice volumes and the two glues, (3,2) and (2,3) simplices, counted separately. Its target is the kinetic coefficient Γ of the slice volumes. All statements concern model constants of 4D CDT, not constants of nature. Proved. A ring identity ties Γ, for any number of slices, to the response of the legal (8,2) sites to the slice volume; a fluctuation–response relation ties it to the curvature and noise of the glue; a cross identity gives, to first order and for the ring action, the Fano matrix of the legal sites and reduces Γ to one-slice counting statistics, Γ = 36m/(1 − 7m − Φ_tt). The algebra is verified in Lean 4 under named assumptions, the move bijections on paper. Measured. On a reservoir of 640 points, with criteria frozen before opening, the ring estimator of Γ follows the glue law Γ = 39.3 g^−1.557 within 0.10 in the logarithm inside its certified domain (a domain fixed after the open part was read). The glue leans towards the larger slice, ln(N32/N23) = q(g) ln(n_t/n_{t+1}), with q rising from 0.20 to 0.30 (the author's glue split law): blind, 96.7–97.9 % of the sealed points lie within ±0.04 of the frozen curve (86.5–88.3 % for the best constant), and separate ladders show the rise with g. On fresh couplings of a second blind reservoir at T = 6 the law held again by the letter on both opened portions; with one volume this test stays at level F4. Of the new laws, only the split law has met the paper's validation protocol by its letter, with the reservations stated there. For the covariance of adjacent slices, apart from the earlier chains of one coupling line, which lie 2.4σ below it (a deficit that did not recur on new chains), the linearised cross identity agrees within 1.3σ with every data set on which a test gave a verdict, at a precision of 5–12 %; a test at T = 12 gave no verdict, and these tests stay in quarantine (level F4). A blind test at T = 6 of the author's thesis that his two-density law predicts the local exponent without a fitted parameter returned the thesis by the letter of its frozen rule, in two codes at one volume; the verdict depends on the estimator. A review before release under the author's rules for tests (I6003), which require a certificate of every rule on data of known truth, found a fault in the tool that computed this rule's certificate: it counted as lying at the threshold only the trials that ended undecided, and the stricter count, taken with the error of the statistic itself, does not measure the fragility of this rule. A corrected certificate is open, the verdict is the letter of the frozen rule, and the result stays at level F4. The other measurements are given with their status. The second analysis of each result re-implements the first from the same definitions and gates: it can detect errors of implementation, not errors shared through those definitions, so it is not an independent reanalysis, and an external reanalysis is open. Conditional. Under the minisuperspace reading of de Sitter drops, stated with its alternative, an exact transformation gives G/a_t² = (2π/9) Γ s̃0⁴ and a time step of 0.48 ± 0.04 Planck lengths at the literature's anchor point (level F4). Open. The paper does not derive q(g), the blocking constant or the glue-law exponent, and the glue law on extended drops is undecided for lack of power. Thirteen predictions are listed with their refutation criteria. Contribution of the author. The research programme, the questions, the theses and their antitheses, the decisions and the rules of method are Piotr Furtak's; the simulations ran on computers that he prepared for this work. For each thesis the testable form, the criteria and the code were made in the analysis under his direction, as the file of selected theses states item by item. His theses used here are: the glue split law (5 December 2026, register entry I5754), which he recorded as established on 7 December 2026 at 13:38 on conditions fixed before the data (I5926); his counting of the allowed moves (I5136), to which the analysis gave the form of the cross identity and of the Fano matrix of the legal sites, tested with criteria fixed before the data (I5923); his rule that the two glues of a slab are counted separately (I5206), from his thesis of two different glues (I4961); his two-density law (I5168, from GTS I) and his thesis that it predicts the local exponent without a fit (I5978); his thesis that the exponent of the glue law arises in the unequal division of vertices between slices (I5212, I5701); his walls between cells as carriers of the glue (I5070, I5174), hit in earlier work. His rules of method are: three differently built estimators, each tested on data of known truth (I4527, 29 November 2026), and the quarantine of every new law until its four validation conditions are met; the antithesis of every missed thesis as a new thesis on new data (I5858); two lineages of chains for every test of Γ (I5511); reservoirs of unopened points of random couplings, opened portion by portion (I5743, I5966); on 8 December 2026, after two tests had ended without a verdict, his order to seek the reasons in the tools and to repair them, and his rules for tests: an error band and an \"on the threshold\" state for every threshold, a certificate of every rule on data of known truth before the data, and a power gate only for verdicts of no effect (I6003, written down on his order in the analysis). The repaired null control (I6000) and the check of the error budget of a test before its data (I6001) followed from these orders. Use of AI. AI tools were used under the author's direction for code, Lean formalisation and the checking of derivations, the design and evaluation of tests with criteria time-stamped before the data, second analyses in separately written code, literature search and drafting of the text. The author is responsible for the whole content. Files. The record contains: the paper (PDF); a supplementary archive with the Lean files of this paper and the scripts that generate the figures, with the result files they read, their logs and a manifest of SHA-256 hashes; an archive of the preregistrations: the criteria frozen before the data, with their manifests and the OpenTimestamps proofs of their timestamps; the SHA-256 manifest of this version with its OpenTimestamps proof; a selection from the register of the author's theses used in this paper (those confirmed in whole or in part, those that are exact, and those that corrected an analysis or a tool), with dates and verdicts, in Polish. The register as it stood at version 1.3 of the data record of the series is public there. Related records: analysis code, logs of the verdicts and per-point results of the new simulations: 10.5281/zenodo.24948909; GTS I: 10.5281/zenodo.24829828 (all versions); papers 1–3 (all versions): 10.5281/zenodo.24629502, 10.5281/zenodo.24629676, 10.5281/zenodo.24752941; code and Lean files of the series: 10.5281/zenodo.24629712; earlier simulation data: 10.5281/zenodo.24629745. This work builds on more than two decades of research on causal dynamical triangulations, begun by J. Ambjørn and R. Loll, carried to four dimensions together with J. Jurkiewicz and developed by many colleagues, among others in Kraków and Nijmegen. It would not have been possible without their results, and the author follows their work with admiration. All results, code, Lean proofs and data of this series are openly available, in the hope that they may be of use to others; comments and corrections are most welcome.",
+"arxiv": "",
 "journal_version": false,
 "created": "2026-12-10",
 "fit": 0.0,
@@ -14784,7 +14892,74 @@
 0.0
 ],
 "score": 0.0,
-"nrefs": 21
+"nrefs": 6
+},
+{
+"id": "W7250141789",
+"doi": "10.48550/arxiv.2612.14135",
+"title": "Integrable Systems, the Geometry of Bethe Equations, and the Superconformal Index",
+"date": "2026-12-09",
+"type": "preprint",
+"venue": "arXiv",
+"url": "https://arxiv.org/abs/2612.14135",
+"authors": [
+"Mario De Marco",
+"Michele Graffeo",
+"Andrea Zanetti"
+],
+"author_ids": [
+"A5053367128",
+"A5017566832",
+"A5057153328"
+],
+"topics": [
+[
+"T10025",
+"Black Holes and Theoretical Physics",
+0.9491999745368958
+],
+[
+"T10287",
+"Algebraic structures and combinatorial models",
+0.039500001817941666
+],
+[
+"T10248",
+"Nonlinear Waves and Solitons",
+0.0034000000450760126
+]
+],
+"abstract": "We develop a general approach to recast the Bethe equations (BAEs) as polynomial equations, which provides a novel efficient way of solving them. We first apply such framework to $\\mathrm{SU}(N)$ $\\mathcal{N} = 4$ SYM clarifying the correspondence between solutions of the BAEs and vacua of Calogero-Moser integrable systems. We also explicitly solve the BAEs of $\\mathrm{SU} (4)$ $ \\mathcal{N} = 4$, showing, under mild assumptions, the existence of three irreducible branches of solutions, and comment on the case $N$=5. As a byproduct, we geometrically interpret the BAEs as configurations of lines intersecting an elliptic curve. At last, we investigate more generally the connection between Bethe equations and integrable systems arising from the Seiberg--Witten description of $\\mathcal{N} =2$ theories. We find all the BAE solutions of the necklace $\\mathbb{C}^2/\\mathbb {Z}_2\\times\\mathbb {C}$ theory, relating a new continuous branch to the massless vacua of spin Calogero-Moser systems. Similarly, for $\\mathcal{N}=2$ $\\mathrm{SU}(2)$ SQCD with four flavors, we find six Bethe vacua and show that the Bethe equation is a finite-difference deformation of the critical point equation of the $BC_1$ Inozemtsev potential, establishing an explicit dictionary with the parameters of the equivalent description in terms of the Gaudin model.",
+"arxiv": "2612.14135",
+"journal_version": false,
+"created": "2026-12-10",
+"fit": 0.004,
+"gate": 0.04,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [
+[
+0.012185271457710803,
+"W2099822476"
+],
+[
+0.0015834983243646391,
+"W7125705324"
+]
+],
+"isme": false,
+"coauthors": [],
+"your_topics": [],
+"parts": [
+0.0,
+0.0,
+0.03,
+0.0,
+0.0
+],
+"score": 0.0,
+"nrefs": 73
 },
 {
 "id": "W7250256174",
@@ -16756,60 +16931,6 @@
 "nrefs": 42
 },
 {
-"id": "W7249439852",
-"doi": "10.5281/zenodo.24949155",
-"title": "GTS II: an effective theory of the slab in four-dimensional causal dynamical triangulations, from exact relations to a conditional bridge and falsifiable predictions",
-"date": "2026-12-09",
-"type": "preprint",
-"venue": "Zenodo (CERN European Organization for Nuclear Research)",
-"url": "https://doi.org/10.5281/zenodo.24949155",
-"authors": [
-"Piotr Furtak"
-],
-"author_ids": [
-"A5013455288"
-],
-"topics": [
-[
-"T11415",
-"Noncommutative and Quantum Gravity Theories",
-0.9779999852180481
-],
-[
-"T12516",
-"Advanced Mathematical Theories and Applications",
-0.0032999999821186066
-],
-[
-"T11960",
-"Relativity and Gravitational Theory",
-0.0017000000225380063
-]
-],
-"abstract": "GTS II, the second paper of the Glue Theory of Spacetime (GTS) series after GTS I, describes four-dimensional causal dynamical triangulations (CDT) through the slab between consecutive spatial slices: the slice volumes and the two glues, (3,2) and (2,3) simplices, counted separately. Its target is the kinetic coefficient Γ of the slice volumes. All statements concern model constants of 4D CDT, not constants of nature. Proved. A ring identity ties Γ, for any number of slices, to the response of the legal (8,2) sites to the slice volume; a fluctuation–response relation ties it to the curvature and noise of the glue; a cross identity gives, to first order and for the ring action, the Fano matrix of the legal sites and reduces Γ to one-slice counting statistics, Γ = 36m/(1 − 7m − Φ_tt). The algebra is verified in Lean 4 under named assumptions, the move bijections on paper. Measured. On a reservoir of 640 points, with criteria frozen before opening, the ring estimator of Γ follows the glue law Γ = 39.3 g^−1.557 within 0.10 in the logarithm inside its certified domain (a domain fixed after the open part was read). The glue leans towards the larger slice, ln(N32/N23) = q(g) ln(n_t/n_{t+1}), with q rising from 0.20 to 0.30 (the author's glue split law): blind, 96.7–97.9 % of the sealed points lie within ±0.04 of the frozen curve (86.5–88.3 % for the best constant), and separate ladders show the rise with g. On fresh couplings of a second blind reservoir at T = 6 the law held again by the letter on both opened portions; with one volume this test stays at level F4. Of the new laws, only the split law has met the paper's validation protocol by its letter, with the reservations stated there. For the covariance of adjacent slices, apart from the earlier chains of one coupling line, which lie 2.4σ below it (a deficit that did not recur on new chains), the linearised cross identity agrees within 1.3σ with every data set on which a test gave a verdict, at a precision of 5–12 %; a test at T = 12 gave no verdict, and these tests stay in quarantine (level F4). A blind test at T = 6 of the author's thesis that his two-density law predicts the local exponent without a fitted parameter returned the thesis by the letter of its frozen rule, in two codes at one volume; the verdict depends on the estimator. A review before release under the author's rules for tests (I6003), which require a certificate of every rule on data of known truth, found a fault in the tool that computed this rule's certificate: it counted as lying at the threshold only the trials that ended undecided, and the stricter count, taken with the error of the statistic itself, does not measure the fragility of this rule. A corrected certificate is open, the verdict is the letter of the frozen rule, and the result stays at level F4. The other measurements are given with their status. The second analysis of each result re-implements the first from the same definitions and gates: it can detect errors of implementation, not errors shared through those definitions, so it is not an independent reanalysis, and an external reanalysis is open. Conditional. Under the minisuperspace reading of de Sitter drops, stated with its alternative, an exact transformation gives G/a_t² = (2π/9) Γ s̃0⁴ and a time step of 0.48 ± 0.04 Planck lengths at the literature's anchor point (level F4). Open. The paper does not derive q(g), the blocking constant or the glue-law exponent, and the glue law on extended drops is undecided for lack of power. Thirteen predictions are listed with their refutation criteria. Contribution of the author. The research programme, the questions, the theses and their antitheses, the decisions and the rules of method are Piotr Furtak's; the simulations ran on computers that he prepared for this work. For each thesis the testable form, the criteria and the code were made in the analysis under his direction, as the file of selected theses states item by item. His theses used here are: the glue split law (5 December 2026, register entry I5754), which he recorded as established on 7 December 2026 at 13:38 on conditions fixed before the data (I5926); his counting of the allowed moves (I5136), to which the analysis gave the form of the cross identity and of the Fano matrix of the legal sites, tested with criteria fixed before the data (I5923); his rule that the two glues of a slab are counted separately (I5206), from his thesis of two different glues (I4961); his two-density law (I5168, from GTS I) and his thesis that it predicts the local exponent without a fit (I5978); his thesis that the exponent of the glue law arises in the unequal division of vertices between slices (I5212, I5701); his walls between cells as carriers of the glue (I5070, I5174), hit in earlier work. His rules of method are: three differently built estimators, each tested on data of known truth (I4527, 29 November 2026), and the quarantine of every new law until its four validation conditions are met; the antithesis of every missed thesis as a new thesis on new data (I5858); two lineages of chains for every test of Γ (I5511); reservoirs of unopened points of random couplings, opened portion by portion (I5743, I5966); on 8 December 2026, after two tests had ended without a verdict, his order to seek the reasons in the tools and to repair them, and his rules for tests: an error band and an \"on the threshold\" state for every threshold, a certificate of every rule on data of known truth before the data, and a power gate only for verdicts of no effect (I6003, written down on his order in the analysis). The repaired null control (I6000) and the check of the error budget of a test before its data (I6001) followed from these orders. Use of AI. AI tools were used under the author's direction for code, Lean formalisation and the checking of derivations, the design and evaluation of tests with criteria time-stamped before the data, second analyses in separately written code, literature search and drafting of the text. The author is responsible for the whole content. Files. The record contains: the paper (PDF); a supplementary archive with the Lean files of this paper and the scripts that generate the figures, with the result files they read, their logs and a manifest of SHA-256 hashes; an archive of the preregistrations: the criteria frozen before the data, with their manifests and the OpenTimestamps proofs of their timestamps; the SHA-256 manifest of this version with its OpenTimestamps proof; a selection from the register of the author's theses used in this paper (those confirmed in whole or in part, those that are exact, and those that corrected an analysis or a tool), with dates and verdicts, in Polish. The register as it stood at version 1.3 of the data record of the series is public there. Related records: analysis code, logs of the verdicts and per-point results of the new simulations: 10.5281/zenodo.24948909; GTS I: 10.5281/zenodo.24829828 (all versions); papers 1–3 (all versions): 10.5281/zenodo.24629502, 10.5281/zenodo.24629676, 10.5281/zenodo.24752941; code and Lean files of the series: 10.5281/zenodo.24629712; earlier simulation data: 10.5281/zenodo.24629745. This work builds on more than two decades of research on causal dynamical triangulations, begun by J. Ambjørn and R. Loll, carried to four dimensions together with J. Jurkiewicz and developed by many colleagues, among others in Kraków and Nijmegen. It would not have been possible without their results, and the author follows their work with admiration. All results, code, Lean proofs and data of this series are openly available, in the hope that they may be of use to others; comments and corrections are most welcome.",
-"arxiv": "",
-"journal_version": false,
-"created": "2026-12-10",
-"fit": 0.0,
-"gate": 1.0,
-"citR": [],
-"citE": [],
-"topR": [],
-"topE": [],
-"isme": false,
-"coauthors": [],
-"your_topics": [],
-"parts": [
-0.0,
-0.0,
-0.0,
-0.0,
-0.0
-],
-"score": 0.0,
-"nrefs": 6
-},
-{
 "id": "W7249445611",
 "doi": "10.5281/zenodo.24990633",
 "title": "Physics Constraints and Neutronic Limitations of the p-⁷Li Fusion Fuel Cycle",
@@ -18693,20 +18814,20 @@
 [
 "T10025",
 "Black Holes and Theoretical Physics",
-0.9907000064849854
+0.9916999936103821
 ],
 [
 "T10463",
 "Pulsars and Gravitational Waves Research",
-0.0034000000450760126
+0.00279999990016222
 ],
 [
 "T10744",
 "Astrophysical Phenomena and Observations",
-0.0013000000035390258
+0.0010999999940395355
 ]
 ],
-"abstract": "This repository provides animations associated with the paper \"Quasinormal modes of Reissner–Nordstr¨om and Kerr–Newman black holes: Interplay between Matsubara frequency and algebraically special frequency\". fig1_rn_q.mp4: Gravitational-led $\\ell= 2$ QNMs of Reissner–Nordström black holes as the charge increases to extremality (Fig. 1). fig2_rn_contact.mp4: The same QNMs in units of the surface gravity, touching and crossing the negative imaginary axis at Matsubara frequencies (Fig. 2). fig4_kn_traj.mp4: Gravitational-led $(\\ell, m) = (2, 2)$ QNMs of Kerr–Newman black holes at $Q/M = 0.50$ and $0.95$ as the spin varies (Fig. 4).",
+"abstract": "This repository provides animations associated with the paper \"Quasinormal modes of Reissner–Nordstr¨om and Kerr–Newman black holes: Interplay between Matsubara frequency and algebraically special frequency\". fig1_rn_q.mp4: Gravitational-led $\\ell= 2$ QNMs of Reissner–Nordström black holes as the charge increases to extremality (Fig. 1). fig2_rn_contact.mp4: The same QNMs in units of the surface gravity, touching and crossing the negative imaginary axis at Matsubara frequencies (Fig. 2). fig4_kn_traj.mp4: Gravitational-led $(\\ell, m) = (2, 2)$ QNMs of Kerr–Newman black holes at $Q/M = 0.50$ and $0.95$ as the spin varies (Fig. 4). anim_kn_q.mp4: The same Kerr–Newman QNMs as the charge increases from $Q/M = 0$ to $0.999$, each frame showing the trajectories from $a = 0$ toward both extremal spins, with the neighborhood of $M\\omega = -2i$ enlarged in the right panel (Fig. 4).",
 "arxiv": "",
 "journal_version": false,
 "created": "2026-12-10",
@@ -19326,7 +19447,7 @@
 {
 "id": "W7249882566",
 "doi": "10.5281/zenodo.25021454",
-"title": "Quantum gravity without gravitons in a balloon universe, tested on a quantum computer",
+"title": "Quantum gravity in a balloon universe, tested on a quantum computer",
 "date": "2026-12-09",
 "type": "preprint",
 "venue": "Zenodo (CERN European Organization for Nuclear Research)",
@@ -19341,20 +19462,20 @@
 [
 "T11415",
 "Noncommutative and Quantum Gravity Theories",
-0.9721999764442444
+0.9907000064849854
 ],
 [
 "T11960",
 "Relativity and Gravitational Theory",
-0.020400000736117363
+0.0052999998442828655
 ],
 [
 "T10025",
 "Black Holes and Theoretical Physics",
-0.0035000001080334187
+0.0017999999690800905
 ]
 ],
-"abstract": "Quantum gravity is famously hard to test. Imagine instead a balloon universe, a two-dimensional space with light in it. There, gravity has no gravitons, yet it is real and quantum, and a quantum computer can run it exactly. Light still curves space and slows clocks. Ashtekar's exactly soluble circular Einstein-Maxwell model, recovered by a light-cone reduction motivated by Chandrasekaran's null-cone quantization, reduces this universe's full quantum dynamics to one exact rule for the light's energy, H = (1 - e^{-gE})/g. The rule never changes photon numbers, so four light modes, each empty or holding one photon, are exactly four qubits. Gravity leaves three fingerprints. First, each photon slows a probe clock by a fixed factor and the slowdowns multiply, so four calibration measurements predict the rest with nothing fitted. Second, this compounding creates three- and four-way effects, which theories built only from pairwise interactions lack. Third, light in a superposition of amounts puts the clock in a superposition of rates, entangling the two. On IBM's ibm_fez quantum processor all three fingerprints are confirmed, and every pre-registered acceptance rule passes. On two independent sets of qubits, held-out predictions agree within 0.05 rad and the three- and four-way effects come within 4% of their exact values; gravity expanded only to second order in g has no four-way effect and falls 0.64 to 0.79 rad short of it on the same qubits. The clock's entanglement with the light, which gravity alone creates, is certified: after a worst-case subtraction for measurement errors, the witness is at least 0.575, where unentangled states cannot exceed 1/2. To our knowledge, no quantum processor had run the exact quantum dynamics of a universe with light and gravity before. We cannot build another universe, but we can build a quantum system that obeys that universe's law of quantum gravity.",
+"abstract": "We study quantum gravity in 2+1 dimensions, a universe pictured as the surface of a balloon. There, gravity has no gravitons, yet it is still quantum: light curves space and slows clocks. Building on Ashtekar's exact solution with light, and motivated by Chandrasekaran's light-cone quantization, we deduce from the full quantum dynamics one exact rule for the light's energy, H = (1 − e^(−gE))/g. Gravity never changes photon numbers, so four light modes are exactly four qubits. To our knowledge, this is the first time a quantum computer has run the exact quantum dynamics of a universe with light and gravity. Experiments on IBM's ibm_fez processor test three fingerprints of this gravity under pre-registered rules. First, photons slow a probe clock by factors that multiply, so one-photon slowdowns predict two- and three-photon slowdowns. Second, this compounding creates three- and four-way effects that weak-field gravity cannot produce; on two independent sets of qubits they come within 4% of their exact values. Third, light in a superposition entangles the clock with it, an entanglement that the balloon's gravity alone creates; the certified witness is at least 0.575, where unentangled states cannot exceed 1/2. In a second experiment, given only gravity's local rules and dedicated geometry qubits, the quantum processor produces its own answer. Three of four pre-registered tests pass: the processor writes the light's energy into the geometry, as Einstein's constraint demands, keeps that geometry quantum, and follows the balloon's law of quantum gravity. In the fourth test, today's hardware, not the physics, is the limit: decay keeps the four-way effect within its error bars, yet the effect comes out with the predicted sign and nearly the predicted size, −0.88 rad against −0.96 rad.",
 "arxiv": "",
 "journal_version": false,
 "created": "2026-12-10",
@@ -19922,7 +20043,7 @@
 {
 "id": "W7249995599",
 "doi": "10.5281/zenodo.25008808",
-"title": "Cold matter sees the nearest horizon: the modular energy of massive fields in large diamonds, in flat and de Sitter space",
+"title": "Modular energy of massive scalar fields in large Minkowski and de Sitter diamonds",
 "date": "2026-12-09",
 "type": "preprint",
 "venue": "Zenodo (CERN European Organization for Nuclear Research)",
@@ -19937,20 +20058,20 @@
 [
 "T10025",
 "Black Holes and Theoretical Physics",
-0.9038000106811523
+0.8515999913215637
 ],
 [
 "T10095",
 "Cosmology and Gravitation Theories",
-0.053700000047683716
+0.028300000354647636
 ],
 [
-"T11415",
-"Noncommutative and Quantum Gravity Theories",
-0.010999999940395355
+"T11804",
+"Quantum many-body systems",
+0.020099999383091927
 ]
 ],
-"abstract": "For a conformal field in its vacuum the modular Hamiltonian of a ball is local, with the weight 2π(R² − r²)/2R on the energy density; this weight enters the derivations of Einstein's equations from the entanglement of causal diamonds. For a massive field no closed form is known. We study the case relevant to cosmology: matter at rest in a ball much larger than its Compton wavelength. (i) Monotonicity of relative entropy and the Bisognano–Wichmann theorem give, for any quantum field theory and any excitation at rest created by a unitary localised in the ball, Δ⟨K⟩ ≤ 2π ∫ (R − r) T₀₀. (ii) For a free massive scalar on a radial lattice in 3+1 dimensions the bound is saturated: the local inverse temperature seen by a cold lump at rest is 2π(R − r) times a constant that differs from one by a lattice artefact, 1 − 0.06 (ma)² with a the lattice spacing, and that extrapolates to 0.999 in the continuum. Cold matter is in equilibrium with the nearest piece of the horizon and not with the conformal Killing flow of the diamond. For a uniform density the modular energy exceeds the conformal value by the factor (D+1)/D, that is 5/4 in four dimensions. (iii) In de Sitter space of radius L the Killing energy of comoving dust, for every static patch, is an affine function on a slice of the flat slicing, and its minimum over the patches containing a diamond of radius R < L is exactly m(R − r): the flat bound holds with no correction in R/L, up to the Hubble radius. The lattice computation in the Bunch–Davies state shows the same saturation, within two per cent, for a diamond of Hubble size. (iv) In the first law of entanglement of large diamonds, cold matter therefore weighs 5/4 times its conformal value. The bounds are rigorous; the saturation is a numerical result for a free field.",
+"abstract": "How does a massive field respond to the modular Hamiltonian of a ball much larger than its Compton wavelength? The paper separates what can be proved, what is computed and what is assumed. For an excitation of the Minkowski vacuum by a unitary of the algebra of the ball, monotonicity of relative entropy and the Bisognano–Wichmann property bound the shift of the modular energy by the total energy E and its first spatial moment M: 0 ≤ Δ⟨K⟩ ≤ 2π(RE − |M|). For an excitation localised at radius r this is 2π(R − r)E, the weight of the tangent Rindler wedge. The bound does not extend to a pointwise weight for an extended coherent excitation; it does for an incoherent mixture of localised ones. In de Sitter space of radius L, the Killing charge of a comoving point mass is an affine function of its position on a flat slice, and its minimum over the static patches that contain a diamond of radius R < L is m(R − r), with no correction in R/L. For a free, minimally coupled scalar on a radial lattice in 3+1 dimensions, the phase-averaged response of spherical probes is computed in multiprecision arithmetic. In flat spacetime its ratio to 2π(R − r)E is constant across the ball and equals, to 10⁻⁴, the coefficient 1 − (ma)²/16 + … of a massive harmonic half-chain of spacing a, a lattice effect whose continuum limit is one. For a Hubble-sized ball in the Bunch–Davies state the phase average lies between 0.980 and 0.992 at the lattice spacings used, and the response at fixed phase oscillates around it by up to 6 %, an effect of relative order 1/mL. Gaussian packets localised in three dimensions, summed over angular momenta up to ℓ = 32, respond in flat spacetime with 0.93 to 0.97 times the triangular-weight integral at the widths accessible (0.90 to 0.96 for the Hubble-sized ball), the deficit decreasing with their momentum spread; the extrapolation to cold packets agrees with the half-chain coefficient within 2 × 10⁻³. The response of the whole ball to a uniform momentum density, measured without assuming locality, is 1.249 times the conformal value in flat spacetime and 1.248 in de Sitter space, at mR = 24 after extrapolation in the lattice spacing; the triangular weight 2π(R − r) gives 5/4. If the triangular weight applies additively to a uniform density of cold matter, its modular energy is (D+1)/D times the conformal value. A coherent displacement leaves the entropy unchanged, so the corresponding first law is defined on a statistical family of localised excitations. Extending the result to general states of cold matter, and to a spacetime that contains the matter, requires separate arguments. The lattice code, the stored kernels, the scripts that generate the tables and figures, and the tests are publicly available at https://github.com/hugohertault/massive-modular-energy.",
 "arxiv": "",
 "journal_version": false,
 "created": "2026-12-10",
@@ -20426,73 +20547,6 @@
 "nrefs": 0
 },
 {
-"id": "W7250141789",
-"doi": "10.48550/arxiv.2612.14135",
-"title": "Integrable Systems, the Geometry of Bethe Equations, and the Superconformal Index",
-"date": "2026-12-09",
-"type": "preprint",
-"venue": "arXiv",
-"url": "https://arxiv.org/abs/2612.14135",
-"authors": [
-"Mario De Marco",
-"Michele Graffeo",
-"Andrea Zanetti"
-],
-"author_ids": [
-"A5053367128",
-"A5017566832",
-"A5057153328"
-],
-"topics": [
-[
-"T10025",
-"Black Holes and Theoretical Physics",
-0.9628999829292297
-],
-[
-"T10287",
-"Algebraic structures and combinatorial models",
-0.02879999950528145
-],
-[
-"T10248",
-"Nonlinear Waves and Solitons",
-0.002300000051036477
-]
-],
-"abstract": "We develop a general approach to recast the Bethe equations (BAEs) as polynomial equations, which provides a novel efficient way of solving them. We first apply such framework to SU(N) $\\mathcal{N} = 4$ SYM clarifying the correspondence between solutions of the BAEs and vacua of Calogero Moser integrable systems. We also explicitly solve the BAEs of $\\mathrm{SU} (4)$ $\\mathcal{N} = 4$, showing, under mild assumptions, the existence of three irreducible branches of solutions, and comment on the case $N$=5. As a byproduct, we geometrically interpret the BAEs as configurations of lines intersecting an elliptic curve. At last, we investigate more generally the connection between Bethe equations and integrable systems arising from the Seiberg-Witten description of $\\mathcal{N} =2$ theories. Furthermore, we find \\textit{all} the BAE solutions of the necklace $\\mathbb{C}^2/\\mathbb {Z}_2\\times\\mathbb {C}$ theory, relating a new continuous branch to the massless vacua of spin Calogero Moser systems. Similarly, for $\\mathcal{N} = 2$ $\\mathrm{SU}(2)$ SQCD, we relate the Bethe equations to the six vacua of the Gaudin model, equivalent to the $BC_1$ Inozemtsev system.",
-"arxiv": "2612.14135",
-"journal_version": false,
-"created": "2026-12-10",
-"fit": 0.004,
-"gate": 0.04,
-"citR": [],
-"citE": [],
-"topR": [],
-"topE": [
-[
-0.012185271457710803,
-"W2099822476"
-],
-[
-0.0015834983243646391,
-"W7125705324"
-]
-],
-"isme": false,
-"coauthors": [],
-"your_topics": [],
-"parts": [
-0.0,
-0.0,
-0.03,
-0.0,
-0.0
-],
-"score": 0.0,
-"nrefs": 73
-},
-{
 "id": "W7250142006",
 "doi": "10.48550/arxiv.2612.14556",
 "title": "Pseudoscalar Systems below 2.6 GeV from Lattice QCD with $N_f=1$ Strange Quarks",
@@ -20928,60 +20982,6 @@
 ],
 "score": 0.0,
 "nrefs": 0
-},
-{
-"id": "W7250201042",
-"doi": "10.48550/arxiv.2612.15149",
-"title": "A static black hole in a five-dimensional magnetic Bertotti--Robinson background",
-"date": "2026-12-09",
-"type": "preprint",
-"venue": "arXiv",
-"url": "https://arxiv.org/abs/2612.15149",
-"authors": [
-"Adolfo Cisterna"
-],
-"author_ids": [
-"A5069367147"
-],
-"topics": [
-[
-"T10025",
-"Black Holes and Theoretical Physics",
-0.9955999851226807
-],
-[
-"T11960",
-"Relativity and Gravitational Theory",
-0.001500000013038516
-],
-[
-"T10744",
-"Astrophysical Phenomena and Observations",
-0.000699999975040555
-]
-],
-"abstract": "Here we construct an exact static black hole immersed in a magnetic Bertotti--Robinson universe in five-dimensional Einstein--Maxwell theory. The key ingredient is a singular Ricci-flat seed admitting a warped foliation by three-dimensional anti-de Sitter spacetimes. While a magnetic Harrison transformation acting on Minkowski spacetime generates the Melvin universe, its action on this seed cancels the warp factor, yielding the homogeneous $\\mathrm{AdS}_3\\times S^2$ geometry of the magnetic Bertotti--Robinson universe. A black hole is incorporated into the vacuum seed prior to magnetisation through the generalised Weyl formalism. The magnetic transformation removes the naked curvature singularity, replacing it with a regular symmetry axis. Remarkably, axis regularity precisely selects the magnetic field strength that yields the Bertotti--Robinson background. The resulting spacetime possesses a smooth, nondegenerate Killing horizon of spherical topology and is asymptotically locally $\\mathrm{AdS}_3\\times S^2$. Magnetisation deforms the intrinsic horizon geometry while preserving its area and surface gravity. The Schwarzschild--Tangherlini solution is recovered in the limit of vanishing magnetic field. A striking feature concerns the global structure of the solution. The known analytic extensions of the four-dimensional Schwarzschild--Bertotti--Robinson and Kerr--Bertotti--Robinson geometries reveal, respectively, a naked curvature singularity at the antipodal pole of the magnetic two-sphere and a naked ring singularity. Our five-dimensional construction naturally resolves the antipodal singularity through an additional rotational Killing direction, yielding a completely regular domain of outer communication with the curvature singularity hidden behind the event horizon.",
-"arxiv": "2612.15149",
-"journal_version": false,
-"created": "2026-12-11",
-"fit": 0.0,
-"gate": 1.0,
-"citR": [],
-"citE": [],
-"topR": [],
-"topE": [],
-"isme": false,
-"coauthors": [],
-"your_topics": [],
-"parts": [
-0.0,
-0.0,
-0.0,
-0.0,
-0.0
-],
-"score": 0.0,
-"nrefs": 34
 },
 {
 "id": "W7250202235",
@@ -22850,13 +22850,13 @@
 0.9994999766349792
 ],
 [
-"T11216",
-"Radiation Detection and Scintillator Technologies",
-9.999999747378752e-05
-],
-[
 "T12941",
 "Embedded Systems and FPGA Design",
+0.00019999999494757503
+],
+[
+"T11367",
+"Particle accelerators and beam dynamics",
 9.999999747378752e-05
 ]
 ],
@@ -22930,17 +22930,17 @@
 [
 "T10093",
 "Nuclear physics research studies",
-0.9970999956130981
+0.9984999895095825
 ],
 [
 "T13458",
 "Astronomical and nuclear sciences",
-0.000699999975040555
+0.0003000000142492354
 ],
 [
 "T13414",
 "Radioactive Decay and Measurement Techniques",
-0.0006000000284984708
+0.00019999999494757503
 ]
 ],
 "abstract": "",

@@ -1,9 +1,62 @@
 [
  {
+  "date": "2026-12-10",
+  "from": "2026-12-10",
+  "page": "day-2026-12-10.html",
+  "built": "2026-12-16",
+  "code": "389a9d572ee5",
+  "late": [
+   "W7252387876",
+   "W7252393998",
+   "W7252395111",
+   "W7252398928",
+   "W7252399323",
+   "W7252399730",
+   "W7252407909",
+   "W7252415222",
+   "W7252419126",
+   "W7252433228",
+   "W7252434087",
+   "W7252440336",
+   "W7252446674",
+   "W7252461538",
+   "W7252462903",
+   "W7252469006",
+   "W7252476255",
+   "W7252483821",
+   "W7252484217",
+   "W7252485093",
+   "W7252492525",
+   "W7252494130",
+   "W7252512306"
+  ],
+  "nlist": 346,
+  "nrel": 16,
+  "nlate": 23,
+  "nlate_rel": 0,
+  "top": [
+   {
+    "title": "Probing Blazar-Boosted Dark Matter with Paleodetectors",
+    "score": 45.4,
+    "url": "https://doi.org/10.48550/arxiv.2612.16850"
+   },
+   {
+    "title": "Dark Matter Production during Pauli-Blocked Seesaw Cosmology",
+    "score": 37.9,
+    "url": "https://doi.org/10.48550/arxiv.2612.17544"
+   },
+   {
+    "title": "Lepton Double Charge Exchange Reactions as Probes for Lepton Number Violation",
+    "score": 36.4,
+    "url": "https://doi.org/10.1103/fyv5-zmx4"
+   }
+  ]
+ },
+ {
   "date": "2026-12-09",
   "from": "2026-12-09",
   "page": "day-2026-12-09.html",
-  "built": "2026-12-15",
+  "built": "2026-12-16",
   "code": "389a9d572ee5",
   "late": [
    "W7251601247",
@@ -175,43 +228,6 @@
     "title": "Who Ordered Multiple Axions?",
     "score": 37.7,
     "url": "https://doi.org/10.48550/arxiv.2612.06703"
-   }
-  ]
- },
- {
-  "date": "2026-12-03",
-  "from": "2026-12-03",
-  "page": "day-2026-12-03.html",
-  "built": "2026-12-14",
-  "code": "389a9d572ee5",
-  "late": [
-   "W7248754338",
-   "W7248795440",
-   "W7248809660",
-   "W7248856175",
-   "W7248869540",
-   "W7248869873",
-   "W7248880568"
-  ],
-  "nlist": 323,
-  "nrel": 19,
-  "nlate": 7,
-  "nlate_rel": 0,
-  "top": [
-   {
-    "title": "Inelastic signatures of electroweak dark matter",
-    "score": 66.8,
-    "url": "https://doi.org/10.1103/yw24-xqlk"
-   },
-   {
-    "title": "Probing new physics with muon and missing energy plus b-jet at the LHC",
-    "score": 62.4,
-    "url": "https://doi.org/10.48550/arxiv.2612.04825"
-   },
-   {
-    "title": "Light and heavy Z′ from flavored chiral U(1)X gauge symmetries: purely axial and mixed vector-axial couplings",
-    "score": 56.7,
-    "url": "https://doi.org/10.1007/jhep12(2026)029"
    }
   ]
  }
