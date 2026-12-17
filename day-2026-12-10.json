@@ -51,7 +51,7 @@
 ],
 "topR": [
 [
-0.029291423347513827,
+0.02929142334751382,
 "W4409501049"
 ],
 [
@@ -69,7 +69,7 @@
 "W4306391114"
 ],
 [
-0.043851451844620866,
+0.04385145184462088,
 "W4401979589"
 ],
 [
@@ -153,7 +153,7 @@
 ],
 "topE": [
 [
-0.09582633455710667,
+0.09582633455710665,
 "W4415240867"
 ],
 [
@@ -225,8 +225,8 @@
 "gate": 1.0,
 "citR": [],
 "citE": [
-"W4311771933",
-"W4399850179"
+"W4399850179",
+"W4311771933"
 ],
 "topR": [
 [
@@ -312,7 +312,7 @@
 ],
 "topR": [
 [
-0.042929347811713155,
+0.04292934781171317,
 "W2801044354"
 ],
 [
@@ -326,15 +326,15 @@
 ],
 "topE": [
 [
-0.25160084394422894,
+0.251600843944229,
 "W4411717731"
 ],
 [
-0.20699779023118942,
+0.20699779023118944,
 "W4388481611"
 ],
 [
-0.20699779023118942,
+0.20699779023118944,
 "W4388183152"
 ]
 ],
@@ -419,7 +419,7 @@
 "W7110711730"
 ],
 [
-0.05175206040635243,
+0.051752060406352426,
 "W7110509455"
 ],
 [
@@ -497,7 +497,7 @@
 "W2629818931"
 ],
 [
-0.019458873822711397,
+0.019458873822711404,
 "W2270814667"
 ],
 [
@@ -593,17 +593,17 @@
 "W4409501049"
 ],
 [
-0.01673101513722927,
+0.016731015137229268,
 "W2974772295"
 ]
 ],
 "topE": [
 [
-0.11561986238076588,
+0.11561986238076587,
 "W4414597376"
 ],
 [
-0.0874766695465718,
+0.08747666954657178,
 "W4410367357"
 ],
 [
@@ -781,11 +781,11 @@
 ],
 "topE": [
 [
-0.12575817966892303,
+0.12575817966892305,
 "W7241946600"
 ],
 [
-0.06242835693930495,
+0.06242835693930494,
 "W7140327239"
 ],
 [
@@ -901,7 +901,7 @@
 "W2629818931"
 ],
 [
-0.021188957423027937,
+0.02118895742302794,
 "W4410303288"
 ],
 [
@@ -915,7 +915,7 @@
 "W4391450537"
 ],
 [
-0.07922127137587903,
+0.07922127137587902,
 "W2056878789"
 ],
 [
@@ -996,7 +996,7 @@
 ],
 "topE": [
 [
-0.08238312223836022,
+0.08238312223836025,
 "W3122349657"
 ],
 [
@@ -1104,7 +1104,7 @@
 "W4390704106"
 ],
 [
-0.0512076594183109,
+0.05120765941831089,
 "W3083424505"
 ]
 ],
@@ -1379,7 +1379,7 @@
 ],
 "topE": [
 [
-0.09565047525335427,
+0.09565047525335425,
 "W2805537661"
 ],
 [
@@ -1455,7 +1455,7 @@
 ],
 "topR": [
 [
-0.021419134438520757,
+0.02141913443852076,
 "W4410303288"
 ],
 [
@@ -1469,7 +1469,7 @@
 ],
 "topE": [
 [
-0.12598807437898463,
+0.12598807437898465,
 "W4416512631"
 ],
 [
@@ -1662,7 +1662,7 @@
 "W2150303785"
 ],
 [
-0.04087783390767341,
+0.04087783390767342,
 "W4399477762"
 ]
 ],
@@ -1938,7 +1938,7 @@
 ],
 "topE": [
 [
-0.10763139280229789,
+0.10763139280229787,
 "W3111539789"
 ],
 [
@@ -2310,7 +2310,7 @@
 ],
 "topE": [
 [
-0.10871152575731258,
+0.10871152575731256,
 "W3111539789"
 ],
 [
@@ -2402,11 +2402,11 @@
 "W4414627430"
 ],
 [
-0.05193427031340909,
+0.05193427031340908,
 "W4382196088"
 ],
 [
-0.04158140094956737,
+0.04158140094956735,
 "W3201280339"
 ]
 ],
@@ -2492,11 +2492,11 @@
 "W4411850085"
 ],
 [
-0.1271837401696754,
+0.12718374016967537,
 "W4412013708"
 ],
 [
-0.06436228368420191,
+0.06436228368420192,
 "W4400823509"
 ]
 ],
@@ -2563,11 +2563,11 @@
 ],
 "topE": [
 [
-0.09051855675264711,
+0.09051855675264713,
 "W4414344378"
 ],
 [
-0.07695939405508737,
+0.07695939405508738,
 "W4405979982"
 ],
 [
@@ -2649,11 +2649,11 @@
 "W7104265079"
 ],
 [
-0.032808451498707605,
+0.0328084514987076,
 "W4399404957"
 ],
 [
-0.030635652138085636,
+0.030635652138085633,
 "W7125705324"
 ]
 ],
@@ -2824,7 +2824,7 @@
 ],
 "topE": [
 [
-0.05709265572621752,
+0.05709265572621753,
 "W4283395284"
 ],
 [
@@ -2832,7 +2832,7 @@
 "W4406967366"
 ],
 [
-0.026356826572449202,
+0.026356826572449206,
 "W4388833180"
 ]
 ],
@@ -2909,7 +2909,7 @@
 ],
 "topE": [
 [
-0.03216560161656235,
+0.03216560161656236,
 "W4407989238"
 ],
 [
@@ -3003,7 +3003,7 @@
 "W7125705324"
 ],
 [
-0.0266152481027943,
+0.026615248102794302,
 "W4399404957"
 ]
 ],
@@ -3072,7 +3072,7 @@
 ],
 "topR": [
 [
-0.028417035526434205,
+0.02841703552643421,
 "W4410303288"
 ],
 [
@@ -3094,7 +3094,7 @@
 "W4223919837"
 ],
 [
-0.06412151055452882,
+0.0641215105545288,
 "W3110225292"
 ]
 ],
@@ -4950,7 +4950,7 @@
 ],
 "topE": [
 [
-0.1068977796923496,
+0.10689777969234958,
 "W3181747007"
 ],
 [
@@ -5233,7 +5233,7 @@
 "W4392222992"
 ],
 [
-0.05768633527248256,
+0.05768633527248257,
 "W2805537661"
 ],
 [
@@ -5466,7 +5466,7 @@
 "W3047979840"
 ],
 [
-0.019827750501239368,
+0.01982775050123937,
 "W3201280339"
 ]
 ],
@@ -5660,7 +5660,7 @@
 "W2113808159"
 ],
 [
-0.0484997084314547,
+0.048499708431454694,
 "W1560070765"
 ],
 [
@@ -5791,7 +5791,7 @@
 "W7225829134"
 ],
 [
-0.061689595596678484,
+0.06168959559667847,
 "W2788308032"
 ],
 [
@@ -6107,7 +6107,7 @@
 ],
 "topE": [
 [
-0.07927141216403856,
+0.07927141216403853,
 "W7225829134"
 ],
 [
@@ -7363,7 +7363,7 @@
 "W2925978588"
 ],
 [
-0.023887794917522066,
+0.023887794917522062,
 "W7206169807"
 ]
 ],
@@ -8521,6 +8521,78 @@
 "nrefs": 40
 },
 {
+"id": "W7251523392",
+"doi": "10.48550/arxiv.2612.17529",
+"title": "Neutrino Flavor Refraction From Virtual Beta Processes",
+"date": "2026-12-10",
+"type": "preprint",
+"venue": "arXiv",
+"url": "https://arxiv.org/abs/2612.17529",
+"authors": [
+"Damiano F. G. Fiorillo",
+"Georg G. Raffelt"
+],
+"author_ids": [
+"A5046213613",
+"A5019081841"
+],
+"topics": [
+[
+"T10921",
+"Neutrino Physics Research",
+0.9994999766349792
+],
+[
+"T10048",
+"Particle physics theoretical and experimental studies",
+0.00039999998989515007
+],
+[
+"T10818",
+"Astrophysics and Cosmic Phenomena",
+9.999999747378752e-05
+]
+],
+"abstract": "Slow neutrino flavor instabilities require energy-dependent flavor splittings, provided by neutrino masses through $ω_E=Δm^2/2E$ and by the nonlocal refractive shift $δ_E$ from the finite $W$-boson mass. We identify another such CP-even contribution from forward scattering through virtual beta processes $ν_\\ell n\\to\\ell^-p\\toν_\\ell n$ and $\\overlineν_\\ell p\\to\\ell^+n\\to\\overlineν_\\ell p$. This contribution, traditionally neglected due to its loop suppression relative to $δ_E$, is enhanced by the large baryon density and the high energy of the virtual states, yielding $ν_e$-$ν_τ$ splittings that can exceed both $ω_E$ and $δ_E$ near a supernova neutrinosphere. It represents the previously neglected energy-dependent part of the $WW$ box contribution, whose energy-independent part dominates the familiar CP-odd $ν_μ$-$ν_τ$ radiative splitting.",
+"arxiv": "2612.17529",
+"journal_version": false,
+"created": "2026-12-14",
+"fit": 0.045,
+"gate": 0.45,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [
+[
+0.026199942939863465,
+"W2076585283"
+],
+[
+0.02567091379491796,
+"W2062829160"
+],
+[
+0.02213010503653916,
+"W2072509617"
+]
+],
+"isme": false,
+"coauthors": [],
+"your_topics": [
+"Neutrino Physics Research",
+"Particle physics theoretical and experimental studies"
+],
+"parts": [
+0.0,
+0.0,
+0.07,
+0.0,
+0.26
+],
+"score": 1.7,
+"nrefs": 55
+},
+{
 "id": "W7250244956",
 "doi": "10.1088/1741-4326/aeccb6",
 "title": "Hard-constrained two-stage cascade regression for real-time optical plasma boundary reconstruction on the EAST tokamak",
@@ -8592,78 +8664,6 @@
 ],
 "score": 1.7,
 "nrefs": 19
-},
-{
-"id": "W7251523392",
-"doi": "10.48550/arxiv.2612.17529",
-"title": "Neutrino Flavor Refraction From Virtual Beta Processes",
-"date": "2026-12-10",
-"type": "preprint",
-"venue": "arXiv",
-"url": "https://arxiv.org/abs/2612.17529",
-"authors": [
-"Damiano F. G. Fiorillo",
-"Georg G. Raffelt"
-],
-"author_ids": [
-"A5046213613",
-"A5019081841"
-],
-"topics": [
-[
-"T10921",
-"Neutrino Physics Research",
-0.9994999766349792
-],
-[
-"T10048",
-"Particle physics theoretical and experimental studies",
-0.00039999998989515007
-],
-[
-"T10818",
-"Astrophysics and Cosmic Phenomena",
-9.999999747378752e-05
-]
-],
-"abstract": "Slow neutrino flavor instabilities require energy-dependent flavor splittings, provided by neutrino masses through $ω_E=Δm^2/2E$ and by the nonlocal refractive shift $δ_E$ from the finite $W$-boson mass. We identify another such CP-even contribution from forward scattering through virtual beta processes $ν_\\ell n\\to\\ell^-p\\toν_\\ell n$ and $\\overlineν_\\ell p\\to\\ell^+n\\to\\overlineν_\\ell p$. This contribution, traditionally neglected due to its loop suppression relative to $δ_E$, is enhanced by the large baryon density and the high energy of the virtual states, yielding $ν_e$-$ν_τ$ splittings that can exceed both $ω_E$ and $δ_E$ near a supernova neutrinosphere. It represents the previously neglected energy-dependent part of the $WW$ box contribution, whose energy-independent part dominates the familiar CP-odd $ν_μ$-$ν_τ$ radiative splitting.",
-"arxiv": "2612.17529",
-"journal_version": false,
-"created": "2026-12-14",
-"fit": 0.045,
-"gate": 0.45,
-"citR": [],
-"citE": [],
-"topR": [],
-"topE": [
-[
-0.026199942939863465,
-"W2076585283"
-],
-[
-0.02567091379491796,
-"W2062829160"
-],
-[
-0.02213010503653916,
-"W2072509617"
-]
-],
-"isme": false,
-"coauthors": [],
-"your_topics": [
-"Neutrino Physics Research",
-"Particle physics theoretical and experimental studies"
-],
-"parts": [
-0.0,
-0.0,
-0.07,
-0.0,
-0.26
-],
-"score": 1.7,
-"nrefs": 55
 },
 {
 "id": "W7250276929",
@@ -11872,7 +11872,7 @@
 ],
 "topE": [
 [
-0.029652228486821957,
+0.029652228486821964,
 "W4407385499"
 ],
 [
@@ -12080,6 +12080,69 @@
 ],
 "score": 0.2,
 "nrefs": 44
+},
+{
+"id": "W7250348167",
+"doi": "10.48550/arxiv.2612.17146",
+"title": "Universality of the Unruh state",
+"date": "2026-12-10",
+"type": "preprint",
+"venue": "arXiv",
+"url": "https://arxiv.org/abs/2612.17146",
+"authors": [
+"Samuel E. Gralla",
+"Morifumi Mizuno",
+"Sepehr Salamat"
+],
+"author_ids": [
+"A5070931212",
+"A5001717802",
+"A5023773895"
+],
+"topics": [
+[
+"T10025",
+"Black Holes and Theoretical Physics",
+0.9872999787330627
+],
+[
+"T12220",
+"Quantum Electrodynamics and Casimir Effect",
+0.003800000064074993
+],
+[
+"T11960",
+"Relativity and Gravitational Theory",
+0.0017000000225380063
+]
+],
+"abstract": "It is generally believed that the quantum field state outside of a black hole formed from collapse will settle down to the stationary Unruh state, which contains the steady flux of outgoing thermal radiation first calculated by Hawking. However, existing arguments for late-time universality focus on the Hawking radiation, without providing the full quantum state. We adapt a method due to Fredenhagen and Haag (FH) to show that the state indeed approaches the Unruh state in generic gravitational collapse, working for simplicity with a massless Klein-Gordon field in the Schwarzschild spacetime. The important point is to use the initial-value formulation for correlation functions on an initial surface confined to the exterior region (after black hole formation), so that the collapse portion of the spacetime never appears in the derivation. Like the FH derivation of Hawking radiation, our derivation of the Unruh state is remarkably general and robust: We assume only that the initial state is regular (Hadamard) on the horizon, Minkowski at infinity, and has decay of correlations at large spacelike separation (cluster decomposition). While our focus is the full Unruh state, readers interested primarily in the Hawking radiation may still find value in our new derivation, which is inspired by FH but performed and presented differently. We see no obstacle to extending these results to more complicated settings, such as linearized gravitational fields in the Kerr spacetime.",
+"arxiv": "2612.17146",
+"journal_version": false,
+"created": "2026-12-12",
+"fit": 0.0,
+"gate": 1.0,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [
+[
+0.004801219118090869,
+"W4225346164"
+]
+],
+"isme": false,
+"coauthors": [],
+"your_topics": [],
+"parts": [
+0.0,
+0.0,
+0.01,
+0.0,
+0.0
+],
+"score": 0.2,
+"nrefs": 26
 },
 {
 "id": "W7203911351",
@@ -12707,69 +12770,6 @@
 ],
 "score": 0.2,
 "nrefs": 48
-},
-{
-"id": "W7250348167",
-"doi": "10.48550/arxiv.2612.17146",
-"title": "Universality of the Unruh state",
-"date": "2026-12-10",
-"type": "preprint",
-"venue": "arXiv",
-"url": "https://arxiv.org/abs/2612.17146",
-"authors": [
-"Samuel E. Gralla",
-"Morifumi Mizuno",
-"Sepehr Salamat"
-],
-"author_ids": [
-"A5070931212",
-"A5001717802",
-"A5023773895"
-],
-"topics": [
-[
-"T10025",
-"Black Holes and Theoretical Physics",
-0.9872999787330627
-],
-[
-"T12220",
-"Quantum Electrodynamics and Casimir Effect",
-0.003800000064074993
-],
-[
-"T11960",
-"Relativity and Gravitational Theory",
-0.0017000000225380063
-]
-],
-"abstract": "It is generally believed that the quantum field state outside of a black hole formed from collapse will settle down to the stationary Unruh state, which contains the steady flux of outgoing thermal radiation first calculated by Hawking. However, existing arguments for late-time universality focus on the Hawking radiation, without providing the full quantum state. We adapt a method due to Fredenhagen and Haag (FH) to show that the state indeed approaches the Unruh state in generic gravitational collapse, working for simplicity with a massless Klein-Gordon field in the Schwarzschild spacetime. The important point is to use the initial-value formulation for correlation functions on an initial surface confined to the exterior region (after black hole formation), so that the collapse portion of the spacetime never appears in the derivation. Like the FH derivation of Hawking radiation, our derivation of the Unruh state is remarkably general and robust: We assume only that the initial state is regular (Hadamard) on the horizon, Minkowski at infinity, and has decay of correlations at large spacelike separation (cluster decomposition). While our focus is the full Unruh state, readers interested primarily in the Hawking radiation may still find value in our new derivation, which is inspired by FH but performed and presented differently. We see no obstacle to extending these results to more complicated settings, such as linearized gravitational fields in the Kerr spacetime.",
-"arxiv": "2612.17146",
-"journal_version": false,
-"created": "2026-12-12",
-"fit": 0.0,
-"gate": 1.0,
-"citR": [],
-"citE": [],
-"topR": [],
-"topE": [
-[
-0.004801219118090869,
-"W4225346164"
-]
-],
-"isme": false,
-"coauthors": [],
-"your_topics": [],
-"parts": [
-0.0,
-0.0,
-0.01,
-0.0,
-0.0
-],
-"score": 0.2,
-"nrefs": 26
 },
 {
 "id": "W7250358163",
@@ -14217,6 +14217,73 @@
 "nrefs": 16
 },
 {
+"id": "W7242607340",
+"doi": "10.33774/coe-2026-q0c0p",
+"title": "Non-reciprocal tension dynamics on weighted graphs: a dichotomy, spectral tempo bands, and a no-go for anchored phase codes",
+"date": "2026-12-10",
+"type": "preprint",
+"venue": "",
+"url": "https://doi.org/10.33774/coe-2026-q0c0p",
+"authors": [
+"Anatolii Mukha"
+],
+"author_ids": [
+"A5147190751"
+],
+"topics": [
+[
+"T11415",
+"Noncommutative and Quantum Gravity Theories",
+0.365200012922287
+],
+[
+"T11960",
+"Relativity and Gravitational Theory",
+0.28200000524520874
+],
+[
+"T12516",
+"Advanced Mathematical Theories and Applications",
+0.20630000531673431
+]
+],
+"abstract": "We present ZEBTS (the flytron model of matter): matter, space, time, gravity, and quantization are derived as readings of a single discrete substrate — a finite network of elementary nodes (flytrons) carrying an append-only record population, with a prime-weighted metric gv=(log⁡pv)−2gv=(logpv)−2. Established results include the level-N discrete spectrum; the machine-signed tempo band βλ2≤σt≤−ln⁡(1−βλmax⁡)βλ2≤σt≤−ln(1−βλmax); the rupture ratchet; the R1/R2 dichotomy (diffusion provably cannot bind matter); the closed-form sector split (≈ 46.8% non-material); the hiddenness and temporal no-gos; and the isoperimetric minimum at the largest clusters. Physical novelty is zero by record; the claimed novelty is architectural: records-first ontology, falsifiers armed before predictions, and a pre-registered quantum floor. The article is an auditable beginning.",
+"arxiv": "",
+"journal_version": false,
+"created": "2026-12-05",
+"fit": 0.002,
+"gate": 0.02,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [
+[
+0.03040215026111905,
+"W2126839516"
+],
+[
+0.01308664915473384,
+"W2162750483"
+],
+[
+0.013043297916424243,
+"W2119548462"
+]
+],
+"isme": false,
+"coauthors": [],
+"your_topics": [],
+"parts": [
+0.0,
+0.0,
+0.09,
+0.0,
+0.01
+],
+"score": 0.0,
+"nrefs": 12
+},
+{
 "id": "W7131371362",
 "doi": "10.21468/scipostphys.21.6.154",
 "title": "Thou shalt not tunnel: Complex instantons and suppression of tunneling in deformed quantum mechanics",
@@ -14465,73 +14532,6 @@
 ],
 "score": 0.0,
 "nrefs": 19
-},
-{
-"id": "W7242607340",
-"doi": "10.33774/coe-2026-q0c0p",
-"title": "Non-reciprocal tension dynamics on weighted graphs: a dichotomy, spectral tempo bands, and a no-go for anchored phase codes",
-"date": "2026-12-10",
-"type": "preprint",
-"venue": "",
-"url": "https://doi.org/10.33774/coe-2026-q0c0p",
-"authors": [
-"Anatolii Mukha"
-],
-"author_ids": [
-"A5147190751"
-],
-"topics": [
-[
-"T11415",
-"Noncommutative and Quantum Gravity Theories",
-0.365200012922287
-],
-[
-"T11960",
-"Relativity and Gravitational Theory",
-0.28200000524520874
-],
-[
-"T12516",
-"Advanced Mathematical Theories and Applications",
-0.20630000531673431
-]
-],
-"abstract": "We present ZEBTS (the flytron model of matter): matter, space, time, gravity, and quantization are derived as readings of a single discrete substrate — a finite network of elementary nodes (flytrons) carrying an append-only record population, with a prime-weighted metric gv=(log⁡pv)−2gv=(logpv)−2. Established results include the level-N discrete spectrum; the machine-signed tempo band βλ2≤σt≤−ln⁡(1−βλmax⁡)βλ2≤σt≤−ln(1−βλmax); the rupture ratchet; the R1/R2 dichotomy (diffusion provably cannot bind matter); the closed-form sector split (≈ 46.8% non-material); the hiddenness and temporal no-gos; and the isoperimetric minimum at the largest clusters. Physical novelty is zero by record; the claimed novelty is architectural: records-first ontology, falsifiers armed before predictions, and a pre-registered quantum floor. The article is an auditable beginning.",
-"arxiv": "",
-"journal_version": false,
-"created": "2026-12-05",
-"fit": 0.002,
-"gate": 0.02,
-"citR": [],
-"citE": [],
-"topR": [],
-"topE": [
-[
-0.03040215026111905,
-"W2126839516"
-],
-[
-0.01308664915473384,
-"W2162750483"
-],
-[
-0.013043297916424243,
-"W2119548462"
-]
-],
-"isme": false,
-"coauthors": [],
-"your_topics": [],
-"parts": [
-0.0,
-0.0,
-0.09,
-0.0,
-0.01
-],
-"score": 0.0,
-"nrefs": 12
 },
 {
 "id": "W7250249527",
@@ -14956,6 +14956,64 @@
 ],
 "score": 0.0,
 "nrefs": 94
+},
+{
+"id": "W7250405436",
+"doi": "10.48550/arxiv.2612.17068",
+"title": "Holography for AdS gravity with conformal boundary conditions",
+"date": "2026-12-10",
+"type": "preprint",
+"venue": "arXiv",
+"url": "https://arxiv.org/abs/2612.17068",
+"authors": [
+"Kuroush Allameh",
+"Sunil Kumar Sake",
+"Edgar Shaghoulian"
+],
+"author_ids": [
+"A5083323218",
+"A5048356515",
+"A5050827035"
+],
+"topics": [
+[
+"T10025",
+"Black Holes and Theoretical Physics",
+0.9994999766349792
+],
+[
+"T11415",
+"Noncommutative and Quantum Gravity Theories",
+9.999999747378752e-05
+],
+[
+"T11960",
+"Relativity and Gravitational Theory",
+0
+]
+],
+"abstract": "We propose a holographic dual to AdS gravity with conformal boundary conditions, where one fixes the conformal class of metric and trace of the extrinsic curvature $K$. The dual theory couples the holographic CFT to a dynamical sector for the Weyl mode. In even boundary dimensions, this dynamical sector includes the higher-dimensional Liouville theory introduced by Levy and Oz. The coupled sectors are deformed by a marginal operator given by the gravitationally dressed, higher-dimensional $T\\bar{T}$ operator. The strength of the coupling corresponds to the trace of the extrinsic curvature $K$. As checks on the duality, we match partition functions and show how the bulk radial Hamiltonian constraint is recovered through the Weyl mode's equation of motion.",
+"arxiv": "2612.17068",
+"journal_version": false,
+"created": "2026-12-12",
+"fit": 0.0,
+"gate": 1.0,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [],
+"isme": false,
+"coauthors": [],
+"your_topics": [],
+"parts": [
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+],
+"score": 0.0,
+"nrefs": 59
 },
 {
 "id": "W7215128613",
@@ -17331,6 +17389,60 @@
 ],
 "score": 0.0,
 "nrefs": 0
+},
+{
+"id": "W7250216743",
+"doi": "10.5281/zenodo.25028748",
+"title": "Vieta's Calculus: Finite Differences at the Planck Step — the Product-Rule Correction, the Janus Derivative, and the Exact Fundamental Theorem",
+"date": "2026-12-10",
+"type": "article",
+"venue": "Zenodo (CERN European Organization for Nuclear Research)",
+"url": "https://doi.org/10.5281/zenodo.25028748",
+"authors": [
+"George Czeiszperger"
+],
+"author_ids": [
+"A5152960513"
+],
+"topics": [
+[
+"T11415",
+"Noncommutative and Quantum Gravity Theories",
+0.7685999870300293
+],
+[
+"T13400",
+"Mathematical and Theoretical Analysis",
+0.16920000314712524
+],
+[
+"T12516",
+"Advanced Mathematical Theories and Applications",
+0.017799999564886093
+]
+],
+"abstract": "First reported findings: Abstract. We present the twenty-second study in the Vieta family of coordinate systems: a calculus for the Squared Plane (Book 1 of the family) and the Cubed Plane (Book 3), built at the single step h = l_P, the Planck length. Inside either system there is no smaller delta and no limit h → 0: every derivative is a finite difference at the Planck step, and every integral is a finite sum over Planck cells — Janus Squares in the Squared Plane, Root Cubes in the Cubed. What classical calculus says in the limit is classical calculus, credited at point of use to Newton, Leibniz, Cauchy, Riemann, and Clairaut, and labelled CLASSICAL wherever it is used; what the finite-h versions are, and where they differ, is this paper's claim. The headline results are these. (1) THE PRODUCT-RULE CORRECTION: the forward product rule at h = l_P is Δ(fg) = f·Δg + g·Δf + Δf·Δg, exactly; the third term, which classically vanishes in the limit, PERSISTS at the Planck step at full size and is priced in the paper — for the field a² written as a product, Δ(a²) = 2a + 1, and at a = 0 the difference is 1 — all of it correction in the p-channel (the constant-term channel of the node's equation; the addendum's EN6 qualification, printed at Result 70). The term's name is the Taint Term, ADOPTED by the author's ruling of 2026-12-09 (Open Question 3 resolved by that ruling). (2) THE JANUS DERIVATIVE (name ADOPTED — George's ruling, 2026-12-09): at the origin the derivative is irreducibly several — in the Squared Plane 16 quotients, 8 outward and finite, 8 inward and never finite; in the Cubed Plane a six-faced object of 42 members, ranked as the faces of 0/0 are ranked in the Cubed book. (3) THE EXACT FUNDAMENTAL THEOREM: at fixed h the fundamental theorem is a telescoping identity, not a limit — exact where the classical theorem is asymptotic — and across the origin it carries an origin correction C_O (name ADOPTED — George's ruling, 2026-12-09): on the study's checked crossing the step differences sum to 19, where the classical charging gives 16, and C_O = 3 is exactly the difference. (4) THE CHAIN RULE REFUSED, AND REPLACED: as a product of rates the chain rule is false at finite h (checked: the true difference is 28, the naive product 26); its exact replacement is a Jump Rule, pricing a composition by the mean of the inner field's rates across the jump actually taken. Section 2 states these first; Section 3 prints the remaining results in study order, so that all seventy-five numbered results (VC1–VC75) stand in full, the refusals among them printed as results; the study's flagged tensions are printed flagged (Section 4; Tension T-B1's origin-arithmetic question is settled by the addendum's derivation, EN22); and the open questions are printed in Section 7 — twenty printed open, Open Question 3 resolved by the author's name ruling and Open Question 7 settled by the addendum. Section 8 prints the Equation-Nodes Addendum (EN1–EN23, ENQ1–ENQ3) in full: re-running the study's key computations with each node carried as its equation leaves most numbers standing, changes the origin results for the founding fields (printed as changes at Results 22, 23, 31, 32 and 33), and answers the premise question — the equation premise is load-bearing at the origin and in the factor structure of differences, and decoration off-origin. This study carries no separate first-claims series: its priority record is its seventy-five numbered results themselves. The paper builds on Books 1 and 3 of the family and does not alter them.",
+"arxiv": "",
+"journal_version": false,
+"created": "2026-12-11",
+"fit": 0.0,
+"gate": 1.0,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [],
+"isme": false,
+"coauthors": [],
+"your_topics": [],
+"parts": [
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+],
+"score": 0.0,
+"nrefs": 1
 },
 {
 "id": "W7250218692",
@@ -22894,64 +23006,6 @@
 "nrefs": 0
 },
 {
-"id": "W7250405436",
-"doi": "10.48550/arxiv.2612.17068",
-"title": "Holography for AdS gravity with conformal boundary conditions",
-"date": "2026-12-10",
-"type": "preprint",
-"venue": "arXiv",
-"url": "https://arxiv.org/abs/2612.17068",
-"authors": [
-"Kuroush Allameh",
-"Sunil Kumar Sake",
-"Edgar Shaghoulian"
-],
-"author_ids": [
-"A5083323218",
-"A5048356515",
-"A5050827035"
-],
-"topics": [
-[
-"T10025",
-"Black Holes and Theoretical Physics",
-0.9994999766349792
-],
-[
-"T11415",
-"Noncommutative and Quantum Gravity Theories",
-9.999999747378752e-05
-],
-[
-"T11960",
-"Relativity and Gravitational Theory",
-0
-]
-],
-"abstract": "We propose a holographic dual to AdS gravity with conformal boundary conditions, where one fixes the conformal class of metric and trace of the extrinsic curvature $K$. The dual theory couples the holographic CFT to a dynamical sector for the Weyl mode. In even boundary dimensions, this dynamical sector includes the higher-dimensional Liouville theory introduced by Levy and Oz. The coupled sectors are deformed by a marginal operator given by the gravitationally dressed, higher-dimensional $T\\bar{T}$ operator. The strength of the coupling corresponds to the trace of the extrinsic curvature $K$. As checks on the duality, we match partition functions and show how the bulk radial Hamiltonian constraint is recovered through the Weyl mode's equation of motion.",
-"arxiv": "2612.17068",
-"journal_version": false,
-"created": "2026-12-12",
-"fit": 0.0,
-"gate": 1.0,
-"citR": [],
-"citE": [],
-"topR": [],
-"topE": [],
-"isme": false,
-"coauthors": [],
-"your_topics": [],
-"parts": [
-0.0,
-0.0,
-0.0,
-0.0,
-0.0
-],
-"score": 0.0,
-"nrefs": 59
-},
-{
 "id": "W7250595961",
 "doi": "",
 "title": "Production and Integration Testing of Finger Low Voltage Power Supply Boards for the ATLAS Tile Calorimeter",
@@ -23659,6 +23713,178 @@
 "nrefs": 0
 },
 {
+"id": "W7252565233",
+"doi": "10.15128/r2n296wz20j",
+"title": "Gamma Ray Spectra of 118 Millisecond Pulsars (MSPs) from 100 MeV to 100 GeV [dataset]",
+"date": "2026-12-10",
+"type": "dataset",
+"venue": "Durham Research Online (Durham University)",
+"url": "https://doi.org/10.15128/r2n296wz20j",
+"authors": [
+"Sheridan J. Lloyd",
+"P. M. Chadwick",
+"Anthony Brown"
+],
+"author_ids": [
+"A5060451445",
+"A5020772745",
+"A5169355844"
+],
+"topics": [
+[
+"T10818",
+"Astrophysics and Cosmic Phenomena",
+0.6449999809265137
+],
+[
+"T10463",
+"Pulsars and Gravitational Waves Research",
+0.3140000104904175
+],
+[
+"T11323",
+"Gamma-ray bursts and supernovae",
+0.014499999582767487
+]
+],
+"abstract": "We analyse 13 yr of Fermi Large Area Telescope Pass 8 events from 127 gamma-ray emitting millisecond pulsars (MSPs) in the energy range 0.1–100 GeV and significantly detect 118 MSPs. We fit the stacked emission with a log parabola (LP) spectral model that we show is preferred to two previously published models. We consider the influence of pulsar properties and observed geometric effects on spectral features by defining energy flux colours for both the individual MSPs, and our stacked model as a baseline. There is no correlation of colours with pulsar luminosity, , surface magnetic field, or magnetic impact angle. We also find that pulsar geometry has little effect on the observed gamma-ray spectrum, which is in tension with previous modelling of gamma-ray emission with respect to pulsar geometry. Our LP MSP model is applicable to problems where an ensemble of gamma-ray MSPs is considered, such as that of the Galactic Centre excess or in the case of emission from globular clusters.",
+"arxiv": "",
+"journal_version": false,
+"created": "2026-12-17",
+"fit": 0.0,
+"gate": 1.0,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [],
+"isme": false,
+"coauthors": [],
+"your_topics": [],
+"parts": [
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+],
+"score": 0.0,
+"nrefs": 0
+},
+{
+"id": "W7252581369",
+"doi": "10.25824/redu/axmpnf",
+"title": "Data from RFQ vane modulation designs obtained using different objective functions",
+"date": "2026-12-10",
+"type": "dataset",
+"venue": "University of Campinas",
+"url": "https://doi.org/10.25824/redu/axmpnf",
+"authors": [
+"Tarik Ventorini de Oliveira",
+"Fanny Béron",
+"Tiago Fiorini da Silva"
+],
+"author_ids": [
+"A5169352469",
+"A5081910960",
+"A5034426487"
+],
+"topics": [
+[
+"T11367",
+"Particle accelerators and beam dynamics",
+0.7832000255584717
+],
+[
+"T11175",
+"Gyrotron and Vacuum Electronics Research",
+0.03700000047683716
+],
+[
+"T13769",
+"Fusion and Plasma Physics Studies",
+0.019999999552965164
+]
+],
+"abstract": "This dataset comprises the data collected during the master's research, including all RFQ vane modulation designs and the Python scripts developed to perform the simulations. It contains all parameters obtained from the PARMTEQM simulations, stored in CSV files. The data cannot be made publicly available due to intellectual property protection. For further information, please contact the author.",
+"arxiv": "",
+"journal_version": false,
+"created": "2026-12-17",
+"fit": 0.0,
+"gate": 1.0,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [],
+"isme": false,
+"coauthors": [],
+"your_topics": [],
+"parts": [
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+],
+"score": 0.0,
+"nrefs": 0
+},
+{
+"id": "W7252607706",
+"doi": "10.2172/17433275",
+"title": "The Preston-Tonks-Wallace (PTW) Model Parameterization of Gold",
+"date": "2026-12-10",
+"type": "report",
+"venue": "OSTI OAI (U.S. Department of Energy Office of Scientific and Technical Information)",
+"url": "https://doi.org/10.2172/17433275",
+"authors": [
+"JeeYeon Plohr",
+"Lauren J. Beesley"
+],
+"author_ids": [
+"A5008370575",
+"A5004806713"
+],
+"topics": [
+[
+"T10093",
+"Nuclear physics research studies",
+0.13330000638961792
+],
+[
+"T13645",
+"Thermodynamic and Structural Properties of Metals and Alloys",
+0.1266999989748001
+],
+[
+"T10597",
+"Nuclear reactor physics and engineering",
+0.08609999716281891
+]
+],
+"abstract": "",
+"arxiv": "",
+"journal_version": false,
+"created": "2026-12-17",
+"fit": 0.0,
+"gate": 1.0,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [],
+"isme": false,
+"coauthors": [],
+"your_topics": [],
+"parts": [
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+],
+"score": 0.0,
+"nrefs": 0
+},
+{
 "id": "W7252399323",
 "doi": "10.70675/c8be2225z3a71z4b8ez9655z9ac1ebe1e19c",
 "title": "Precision Higgs boson measurements with the CMS experiment and trigger algorithm developments for the high-granularity calorimeter",
@@ -24180,7 +24406,7 @@
 "id": "W7252407909",
 "doi": "10.1016/j.nme.2026.102291",
 "title": "Assessment of the fluid transport model for neutral atoms in Hermes-3 in detached Wendelstein 7-X conditions",
-"date": "2026-12-01",
+"date": "2026-12-15",
 "type": "article",
 "venue": "Nuclear Materials and Energy",
 "url": "https://doi.org/10.1016/j.nme.2026.102291",
@@ -24302,22 +24528,22 @@
 "author_ids": [],
 "topics": [
 [
+"T11216",
+"Radiation Detection and Scintillator Technologies",
+0.6098999977111816
+],
+[
 "T11044",
 "Particle Detector Development and Performance",
-0.8695999979972839
+0.35569998621940613
 ],
 [
 "T11637",
 "Advanced Semiconductor Detectors and Materials",
-0.05939999967813492
-],
-[
-"T11216",
-"Radiation Detection and Scintillator Technologies",
-0.03370000049471855
+0.01899999938905239
 ]
 ],
-"abstract": "",
+"abstract": "Background Silicon photo-multipliers (SiPMs) suffer from several important limitations, including long recovery time, dead-space losses caused by surface quenching resistors, limited photon detection efficiency (PDE), and saturation effects under high particle flux conditions. These drawbacks significantly restrict detector performance in high-rate timing applications, radiation monitoring systems, and modern scintillation detectors. Methods Novel MAPD structures employing artificial potential micro-wells and intrinsic micro-channel recovery mechanisms were developed using silicon epitaxial technology. Electrical and optical properties of the devices were experimentally investigated through capacitance-voltage measurements, PDE analysis, and recovery-time characterization. Optimized thin-film bilayers of silicon nitride (Si 3N 4) and silicon dioxide (SiO 2) were further implemented as anti-reflection coatings to maximize quantum efficiency (QE). Results The proposed MAPD structure demonstrated substantial improvements compared to conventional structures. The developed devices achieved nearly 100% photosensitive surface coverage, pixel densities up to 2.8 × 10 4 pixels/mm 2, and PDE approaching 40%. Experimental investigations showed that the recovery time was reduced from approximately 300 μs to 40 ns, corresponding to an improvement factor of approximately 7.5 × 10 3. Conclusions The obtained results demonstrate that optimized electric-field engineering combined with intrinsic micro-channel recovery mechanisms significantly improves both PDE and detector recovery dynamics. The proposed structures represent promising candidates for next-generation high-rate silicon photo-detectors intended for fast timing systems, TOF-PET, scintillation detectors, and high-energy physics experiments.",
 "arxiv": "",
 "journal_version": false,
 "created": "2026-12-16",
@@ -24339,7 +24565,7 @@
 ],
 "score": 0.0,
 "late": true,
-"nrefs": 0
+"nrefs": 27
 },
 {
 "id": "W7252433228",
@@ -24931,7 +25157,7 @@
 "id": "W7252485093",
 "doi": "10.1016/j.hedp.2026.101357",
 "title": "Robust discrimination of dense-plasma screening models through finite-core X-ray absorption spectroscopy",
-"date": "2026-12-01",
+"date": "2026-12-15",
 "type": "article",
 "venue": "High Energy Density Physics",
 "url": "https://doi.org/10.1016/j.hedp.2026.101357",
@@ -25035,7 +25261,7 @@
 ],
 "score": 0.0,
 "late": true,
-"nrefs": 0
+"nrefs": 4
 },
 {
 "id": "W7252512306",
@@ -25068,7 +25294,7 @@
 0.0005000000237487257
 ]
 ],
-"abstract": "Superconducting radio-frequency (SRF) cavities are essential components of particle accelerators, and improving their efficiency is important for reducing the cryogenic power consumption of future colliders such as the Future Circular Collider (FCC). CERN pursues studies on SRF cavity development, especially niobium-on-copper cavities (Nb-Cu). This thesis investigates the radio-frequency (RF) performance of five 1.3 GHz bulk- machined Nb-Cu cavities developed at CERN. Their performance was characterised using a calibrated, power-based measurement method, where forward, reflected, and transmitted RF powers, together with cavity field-decay measurements, were used to determine the intrinsic quality factor as a function of the accelerating gradient. Measurements were performed at temperatures of 4.2 K and 1.85 K. Additional temperature-dependent measurements were used to analyse the surface resistance and estimate the residual resistance, the critical temperature, and the penetration depth. At 4.2 K, BM6.1 demonstrated the highest initial quality factor of approximately 7.2108, and reached an accelerating gradient of 9.5 MV/m. None of the cavities reached the FCC-ee target performance of (0 = 4108) at 12 MV/m at the temperature of 4.2 K. The extracted residual resistances ranged from approximately 20 to 66 nanoohms, with BM7.1 and BM5.2 exhibiting the lowest values. Four cavities had similar critical temperatures between 9.39 K and 9.45 K, whereas BM6.2 had a significantly lower critical temperature of 8.26 K and a substantially larger penetration depth. The results showed substantial variation in RF performance across the sample cavities, meaning further studies are needed to determine how the individual manufacturing process contributed to the measured RF performance.",
+"abstract": "Superconducting radio-frequency (SRF) cavities are essential components of particle accelerators, and improving their efficiency is important for reducing the cryogenic power consumption of future colliders such as the Future Circular Collider (FCC). CERN pursues studies on SRF cavity development, especially niobium-on-copper cavities (Nb-Cu). This thesis investigates the radio-frequency (RF) performance of five 1.3 GHz bulk machined Nb-Cu cavities developed at CERN. Their performance was characterised using a calibrated, power-based measurement method, where forward, reflected, and transmitted RF powers, together with cavity field-decay measurements, were used to determine the intrinsic quality factor as a function of the accelerating gradient. Measurements were performed at temperatures of 4.2 K and 1.85 K. Additional temperature-dependent measurements were used to analyse the surface resistance and estimate the residual resistance, the critical temperature, and the penetration depth. At 4.2 K, BM6.1 demonstrated the highest initial quality factor of approximately 7.2108, and reached an accelerating gradient of 9.5 MV/m. None of the cavities reached the FCC-ee target performance of (0 = 4108) at 12 MV/m at the temperature of 4.2 K. The extracted residual resistances ranged from approximately 20 to 66 nanoohms, with BM7.1 and BM5.2 exhibiting the lowest values. Four cavities had similar critical temperatures between 9.39 K and 9.45 K, whereas BM6.2 had a significantly lower critical temperature of 8.26 K and a substantially larger penetration depth. The results showed substantial variation in RF performance across the sample cavities, meaning further studies are needed to determine how the individual manufacturing process contributed to the measured RF performance.",
 "arxiv": "",
 "journal_version": false,
 "created": "2026-12-16",

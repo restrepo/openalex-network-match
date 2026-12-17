@@ -1,9 +1,67 @@
 [
  {
+  "date": "2026-12-11",
+  "from": "2026-12-11",
+  "page": "day-2026-12-11.html",
+  "built": "2026-12-17",
+  "code": "389a9d572ee5",
+  "late": [
+   "W7252535279",
+   "W7252540829",
+   "W7252541532",
+   "W7252545104",
+   "W7252546753",
+   "W7252548613",
+   "W7252550247",
+   "W7252552455",
+   "W7252584046",
+   "W7252584977",
+   "W7252586718",
+   "W7252587009",
+   "W7252587161",
+   "W7252591167",
+   "W7252602178",
+   "W7252606136",
+   "W7252606179",
+   "W7252607292",
+   "W7252608315",
+   "W7252611799",
+   "W7252615810",
+   "W7252619007",
+   "W7252623590",
+   "W7252629464",
+   "W7252630778",
+   "W7252639746",
+   "W7252645568",
+   "W7252648703"
+  ],
+  "nlist": 314,
+  "nrel": 22,
+  "nlate": 28,
+  "nlate_rel": 0,
+  "top": [
+   {
+    "title": "LZ nuclear recoil event from inelastic singlet-doublet scalar dark matter",
+    "score": 66.6,
+    "url": "https://doi.org/10.1103/63br-dltl"
+   },
+   {
+    "title": "How heavy can thermal self-interacting dark matter be?",
+    "score": 51.4,
+    "url": "https://doi.org/10.48550/arxiv.2612.19291"
+   },
+   {
+    "title": "Constraining the Inner Galactic Dark Matter Density Profile with the Cherenkov Telescope Array Observatory",
+    "score": 49.8,
+    "url": "https://doi.org/10.48550/arxiv.2612.18570"
+   }
+  ]
+ },
+ {
   "date": "2026-12-10",
   "from": "2026-12-10",
   "page": "day-2026-12-10.html",
-  "built": "2026-12-16",
+  "built": "2026-12-17",
   "code": "389a9d572ee5",
   "late": [
    "W7252387876",
@@ -30,7 +88,7 @@
    "W7252494130",
    "W7252512306"
   ],
-  "nlist": 346,
+  "nlist": 350,
   "nrel": 16,
   "nlate": 23,
   "nlate_rel": 0,
@@ -114,12 +172,13 @@
   "date": "2026-12-08",
   "from": "2026-12-08",
   "page": "day-2026-12-08.html",
-  "built": "2026-12-15",
+  "built": "2026-12-17",
   "code": "389a9d572ee5",
   "late": [
    "W7250330655",
    "W7250331275",
    "W7250337812",
+   "W7250339186",
    "W7250340672",
    "W7250342087",
    "W7250342555",
@@ -146,9 +205,9 @@
    "W7250744018",
    "W7251255298"
   ],
-  "nlist": 369,
+  "nlist": 367,
   "nrel": 17,
-  "nlate": 28,
+  "nlate": 29,
   "nlate_rel": 1,
   "top": [
    {
@@ -197,37 +256,6 @@
     "title": "Pseudo-Nambu–Goldstone-boson dark matter through gravity portals",
     "score": 50.1,
     "url": "https://doi.org/10.1140/epjc/s10052-026-16590-3"
-   }
-  ]
- },
- {
-  "date": "2026-12-04",
-  "from": "2026-12-04",
-  "page": "day-2026-12-04.html",
-  "built": "2026-12-14",
-  "code": "389a9d572ee5",
-  "late": [
-   "W7250166254"
-  ],
-  "nlist": 422,
-  "nrel": 13,
-  "nlate": 1,
-  "nlate_rel": 0,
-  "top": [
-   {
-    "title": "Distinguishing $U(1)$ from $Z_2$ symmetry in the two-Higgs-doublet model",
-    "score": 40.8,
-    "url": "https://doi.org/10.48550/arxiv.2612.07755"
-   },
-   {
-    "title": "Neutrino Magnetic Moments from the Next Supernova in Future Xenon Detectors",
-    "score": 37.8,
-    "url": "https://doi.org/10.48550/arxiv.2612.07679"
-   },
-   {
-    "title": "Who Ordered Multiple Axions?",
-    "score": 37.7,
-    "url": "https://doi.org/10.48550/arxiv.2612.06703"
    }
   ]
  }
