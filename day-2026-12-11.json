@@ -59,7 +59,7 @@
 ],
 "topR": [
 [
-0.07098741127888757,
+0.07098741127888755,
 "W2345517140"
 ],
 [
@@ -67,7 +67,7 @@
 "W4409501049"
 ],
 [
-0.052328396004827984,
+0.052328396004828,
 "W2131009540"
 ]
 ],
@@ -77,7 +77,7 @@
 "W7212004725"
 ],
 [
-0.14319470926442615,
+0.14319470926442618,
 "W3213871138"
 ],
 [
@@ -162,15 +162,15 @@
 ],
 "topE": [
 [
-0.3260035287193789,
+0.326003528719379,
 "W4200631028"
 ],
 [
-0.16784416875536537,
+0.16784416875536534,
 "W4302303870"
 ],
 [
-0.05954763441309199,
+0.05954763441309201,
 "W7241946600"
 ]
 ],
@@ -200,7 +200,7 @@
 "url": "https://arxiv.org/abs/2612.18570",
 "authors": [
 "Jaume Zuriaga-Puig",
-"V. Gammaldi",
+"Viviana Gammaldi",
 "Judit Pérez-Romero",
 "Christopher Eckner",
 "Gabrijela Zaharijaš"
@@ -246,11 +246,11 @@
 ],
 "topR": [
 [
-0.06736049046081682,
+0.06736049046081681,
 "W4409501049"
 ],
 [
-0.03287076586357408,
+0.032870765863574083,
 "W2284270222"
 ],
 [
@@ -260,7 +260,7 @@
 ],
 "topE": [
 [
-0.1746201421908031,
+0.17462014219080307,
 "W3127784318"
 ],
 [
@@ -340,11 +340,11 @@
 ],
 "topR": [
 [
-0.02939418989771325,
+0.02939418989771324,
 "W2131009540"
 ],
 [
-0.028172010848018115,
+0.02817201084801811,
 "W2345517140"
 ],
 [
@@ -354,11 +354,11 @@
 ],
 "topE": [
 [
-0.22554638039495348,
+0.2255463803949535,
 "W4385660964"
 ],
 [
-0.18556703294547297,
+0.18556703294547294,
 "W4392984407"
 ],
 [
@@ -444,7 +444,7 @@
 ],
 "topE": [
 [
-0.12756899877149094,
+0.12756899877149097,
 "W7212004725"
 ],
 [
@@ -452,7 +452,7 @@
 "W3196246492"
 ],
 [
-0.04230905745186309,
+0.0423090574518631,
 "W4225795256"
 ]
 ],
@@ -525,11 +525,11 @@
 ],
 "topR": [
 [
-0.028894904133514306,
+0.028894904133514317,
 "W4410303288"
 ],
 [
-0.026487998736300644,
+0.026487998736300648,
 "W4409501049"
 ],
 [
@@ -543,11 +543,11 @@
 "W3047979840"
 ],
 [
-0.05098771610958322,
+0.05098771610958323,
 "W4408505126"
 ],
 [
-0.04614576375755417,
+0.046145763757554185,
 "W7225196636"
 ]
 ],
@@ -639,7 +639,7 @@
 "W4412415937"
 ],
 [
-0.048561273298371635,
+0.04856127329837165,
 "W4399404957"
 ]
 ],
@@ -669,7 +669,7 @@
 "url": "https://doi.org/10.1103/m62n-4h54",
 "authors": [
 "Hooman Davoudiasl",
-"Ian Lewis",
+"Ian M. Lewis",
 "Miguel A. Soto Alcaraz"
 ],
 "author_ids": [
@@ -809,7 +809,7 @@
 ],
 "topR": [
 [
-0.02203289995861833,
+0.022032899958618325,
 "W2100199192"
 ],
 [
@@ -823,11 +823,11 @@
 ],
 "topE": [
 [
-0.03875469730743919,
+0.03875469730743918,
 "W3210687855"
 ],
 [
-0.036779437061795255,
+0.03677943706179525,
 "W4404288111"
 ],
 [
@@ -1001,7 +1001,7 @@
 ],
 "topE": [
 [
-0.18712560337913417,
+0.18712560337913414,
 "W1993731285"
 ],
 [
@@ -1102,7 +1102,7 @@
 "W4402700256"
 ],
 [
-0.05489294112624014,
+0.05489294112624012,
 "W4225346164"
 ],
 [
@@ -1139,21 +1139,21 @@
 "Aram Hayrapetyan",
 "В. Макаренко",
 "A. Tumasyan",
-"W. Adam",
-"L. Benato",
-"T. Bergauer",
-"M. Dragicevic",
+"Wolfgang Adam",
+"Lisa Benato",
+"Thomas Bergauer",
+"Marko Dragicevic",
 "Priya Sajid Hussain",
-"M. Jeitler",
+"Manfred Jeitler",
 "Natascha Krammer",
-"A. Li",
+"Ang Li",
 "Dietrich Liko",
 "Mark Matthewman",
-"J. Schieck",
-"R. Schöfbeck",
+"Jochen Schieck",
+"Robert Schöfbeck",
 "Maryam Shooshtari",
 "M. Sonawane",
-"W. Waltenberger",
+"Wolfgang Waltenberger",
 "C.-E. Wulz",
 "T. Janssen",
 "H. Kwon",
@@ -1162,28 +1162,28 @@
 "Pierre Van Mechelen",
 "Jas Bierkens",
 "Nordin Breugelmans",
-"J. D’Hondt",
+"Jorgen D'Hondt",
 "Soumya Dansana",
 "A. De Moor",
-"M. Delcourt",
+"Martin Delcourt",
 "Felix Heyen",
 "Y. Hong",
 "Pavlo Kashko",
-"S. Lowette",
+"Steven Lowette",
 "Inna Makarenko",
 "D. R. Muller",
-"S. Tavernier",
-"M. Tytgat",
+"Stefaan Tavernier",
+"Michael Tytgat",
 "G. P. Van Onsem",
 "S. Van Putte",
 "David Vannerom",
-"B. Bilin",
+"Bugra Bilin",
 "B. Clerbaux",
 "Aloke Kumar Das",
-"I. De Bruyn",
-"G. De Lentdecker",
+"Isabelle De Bruyn",
+"Gilles De Lentdecker",
 "Hugues Evard",
-"L. Favart",
+"Laurent Favart",
 "P. Gianneios",
 "Ali Khalilzadeh",
 "Fakhri Alam Khan",
@@ -1196,22 +1196,22 @@
 "Pascal Vanlaer",
 "F. Zhang",
 "M. De Coen",
-"D. Dobur",
+"Didar Dobur",
 "Cristina Giordano",
 "G. Gökbulut",
 "Karam Kaspar",
 "David Kavtaradze",
 "David Marckx",
-"K. Skovpen",
+"Kirill Skovpen",
 "Adina Maria Tomaru",
 "N. Van Den Bossche",
 "Jan van der Linden",
 "J. Vandenbroeck",
 "H. Aarup Petersen",
-"S. Bein",
-"A. Benecke",
+"Samuel Bein",
+"Anna Benecke",
 "Agni Bethani",
-"G. Bruno",
+"Giacomo Bruno",
 "Alessandra Cappati",
 "J. De Favereau De Jeneret",
 "Christophe Delaere",
@@ -1387,11 +1387,11 @@
 "W4411717731"
 ],
 [
-0.1828210402508973,
+0.18282104025089727,
 "W3194505134"
 ],
 [
-0.13127394472025142,
+0.13127394472025145,
 "W4388481611"
 ]
 ],
@@ -1463,7 +1463,7 @@
 ],
 "topR": [
 [
-0.04140143757141432,
+0.04140143757141431,
 "W2345517140"
 ],
 [
@@ -1481,7 +1481,7 @@
 "W3205977211"
 ],
 [
-0.06313305398406106,
+0.06313305398406105,
 "W4411717731"
 ],
 [
@@ -1562,7 +1562,7 @@
 ],
 "topE": [
 [
-0.09766050463609649,
+0.09766050463609646,
 "W2148306653"
 ],
 [
@@ -1659,7 +1659,7 @@
 ],
 "topE": [
 [
-0.03955894185882272,
+0.039558941858822715,
 "W3185064424"
 ],
 [
@@ -1667,7 +1667,7 @@
 "W7125705324"
 ],
 [
-0.02418774463534743,
+0.024187744635347428,
 "W4399404957"
 ]
 ],
@@ -1753,7 +1753,7 @@
 "W2007308430"
 ],
 [
-0.10478685437999498,
+0.10478685437999496,
 "W2056878789"
 ],
 [
@@ -2024,11 +2024,11 @@
 "W7155399845"
 ],
 [
-0.07920429216883065,
+0.07920429216883067,
 "W4311944623"
 ],
 [
-0.07404109198997814,
+0.07404109198997813,
 "W4409455290"
 ]
 ],
@@ -2058,7 +2058,7 @@
 "url": "https://arxiv.org/abs/2612.18245",
 "authors": [
 "David Alonso-González",
-"D. G. Cerdeño",
+"David G. Cerdeño",
 "Alejandro Ibarra",
 "Alessia Musumeci"
 ],
@@ -2300,7 +2300,7 @@
 "W4391450537"
 ],
 [
-0.0831703831530898,
+0.08317038315308979,
 "W2056878789"
 ],
 [
@@ -2420,7 +2420,7 @@
 "W4391450537"
 ],
 [
-0.05517163901750426,
+0.055171639017504256,
 "W3210319479"
 ]
 ],
@@ -2510,7 +2510,7 @@
 "W2061044423"
 ],
 [
-0.06216290892900658,
+0.06216290892900659,
 "W2990410656"
 ]
 ],
@@ -2601,7 +2601,7 @@
 "W3215089395"
 ],
 [
-0.054284389162430384,
+0.05428438916243039,
 "W4292545695"
 ]
 ],
@@ -2684,7 +2684,7 @@
 ],
 "topE": [
 [
-0.07844545661736167,
+0.07844545661736169,
 "W4389333415"
 ],
 [
@@ -2773,15 +2773,15 @@
 ],
 "topE": [
 [
-0.047389564404778366,
+0.04738956440477837,
 "W4404408102"
 ],
 [
-0.031766144593952196,
+0.03176614459395219,
 "W3194505134"
 ],
 [
-0.029609531003704528,
+0.029609531003704524,
 "W4411717731"
 ]
 ],
@@ -2859,7 +2859,7 @@
 "W4401211033"
 ],
 [
-0.0732032120549175,
+0.07320321205491749,
 "W7134967927"
 ],
 [
@@ -2983,7 +2983,7 @@
 "Owen Huang",
 "Qibin Liu",
 "Yulei Zhang",
-"Y. Chou",
+"Yuan-Tang Chou",
 "Shih-Chieh Hsu",
 "Yue Xu"
 ],
@@ -3048,7 +3048,7 @@
 "W3216470316"
 ],
 [
-0.029640973041499246,
+0.029640973041499253,
 "W3194505134"
 ]
 ],
@@ -3117,7 +3117,7 @@
 ],
 "topR": [
 [
-0.08222779214013867,
+0.08222779214013866,
 "W2629818931"
 ],
 [
@@ -3131,15 +3131,15 @@
 ],
 "topE": [
 [
-0.08991036073308065,
+0.08991036073308063,
 "W2056878789"
 ],
 [
-0.07484477464939887,
+0.07484477464939886,
 "W4391450537"
 ],
 [
-0.058772951972971825,
+0.05877295197297182,
 "W4402984395"
 ]
 ],
@@ -3219,7 +3219,7 @@
 ],
 "topE": [
 [
-0.03941793471913278,
+0.039417934719132776,
 "W4223919837"
 ],
 [
@@ -3299,7 +3299,7 @@
 "W3122349657"
 ],
 [
-0.03709745518733319,
+0.0370974551873332,
 "W7239394136"
 ],
 [
@@ -3962,6 +3962,62 @@
 "arxiv": "",
 "journal_version": false,
 "created": "2026-12-15",
+"fit": 0.0,
+"gate": 1.0,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [],
+"isme": false,
+"coauthors": [],
+"your_topics": [
+"Particle physics theoretical and experimental studies"
+],
+"parts": [
+0.0,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"score": 10.0,
+"nrefs": 0
+},
+{
+"id": "W7252751975",
+"doi": "",
+"title": "Studio della produzione di un bosone vettore W in associazione a coppie di b-jet in collisioni protone-protone",
+"date": "2026-12-11",
+"type": "dissertation",
+"venue": "AMS Laurea Institutional Research Repository (University of Bologna)",
+"url": "https://amslaurea.unibo.it/id/eprint/41131/",
+"authors": [
+"Marco Della Ventura"
+],
+"author_ids": [
+"A5006988760"
+],
+"topics": [
+[
+"T10048",
+"Particle physics theoretical and experimental studies",
+0.9994999766349792
+],
+[
+"T10224",
+"Quantum Chromodynamics and Particle Interactions",
+9.999999747378752e-05
+],
+[
+"T11044",
+"Particle Detector Development and Performance",
+9.999999747378752e-05
+]
+],
+"abstract": "In questa tesi è presentato lo studio della produzione di un bosone vettore W in associazione a coppie di b-jet in collisioni protone-protone. Sono riportati i primi risultati dell'analisi dati ancora in corso, effettuata sui campioni raccolti dal rivelatore ATLAS al LHC nel periodo di presa dati di Run 3, dal 2022 al 2024. Le collisioni protone-protone sono avvenute all'energia del centro di massa \\sqrt{s}=13.6 TeV e il campione analizzato corrisponde a una luminosità di 159 fb^-1. Il decadimento del bosone W è osservato nei due canali di decadimento leptonico, elettronico e muonico. Nel Capitolo 1 sono introdotti il Modello Standard, le grandezze caratteristiche di un esperimento di collisione ad alte energie, lo stato dell'arte relativo alla produzione di un bosone vettore W o Z in associazione a uno o più b-jet. Nel Capitolo 2 vengono descritti l'acceleratore LHC, il rivelatore ATLAS con tutti i suoi sottorivelatori e la ricostruzione degli oggetti. Nel Capitolo 3 viene presentata la strategia di misura condotta dalla Collaborazione ATLAS, descritto il metodo di unfolding, introdotta la definizione degli oggetti e i contributi di background, infine presentate le distribuzioni delle variabili cinematiche di interesse, sia per i dati che per le simulazioni Monte Carlo. I risultati sono confrontati nelle regioni di selezione inclusiva ed esclusiva, e si riferiscono al campione combinato dei canali elettronico e muonico.",
+"arxiv": "",
+"journal_version": false,
+"created": "2026-12-18",
 "fit": 0.0,
 "gate": 1.0,
 "citR": [],
@@ -5038,38 +5094,38 @@
 "Kshitij Agarwal",
 "G. Aglieri Rinella",
 "Luca Aglietta",
-"N. Agrawal",
-"Z. Ahammed",
-"S. Ahmad",
-"I. Ahuja",
+"Neelima Agrawal",
+"Zubayer Ahammed",
+"Shakeel Ahmad",
+"Ishaan Ahuja",
 "Zaenal Akbar",
 "Valentina Akishina",
-"M. Al-Turany",
-"B. Alessandro",
+"Mohammad Al-Turany",
+"Bruno Alessandro",
 "Abdul Rahman Alfarasyi",
 "Ruben Jose Alfaro",
 "Bushra Ali",
-"A. Alici",
-"J. Alme",
-"G. Alocco",
-"T. Alt",
-"I. Altsybeev",
+"Andrea Alici",
+"Johan Alme",
+"Giacomo Alocco",
+"Torsten Alt",
+"Igor Altsybeev",
 "C. Andrei",
 "N. Andreou",
-"A. Andronic",
+"Anton Andronic",
 "Massimo Angeletti",
-"V. Anguelov",
+"Venelin Anguelov",
 "Federico Antinori",
-"P. Antonioli",
-"N. Apadula",
-"H. Appelshäuser",
+"Pietro Antonioli",
+"Nicole Apadula",
+"Harald Appelshäuser",
 "Silvia Arcelli",
 "Roberta Arnaldi",
-"I. C. Arsene",
-"M. Arslandok",
-"A. Augustinus",
-"R. Averbeck",
-"M. D. Azmi",
+"Ionut Cristian Arsene",
+"Mesut Arslandok",
+"Andre Augustinus",
+"Ralf Peter Averbeck",
+"Mohd Danish Azmi",
 "Hitoshi Baba",
 "A. R. J. Babu",
 "A. Badalà",
@@ -5077,61 +5133,61 @@
 "Yunseul Bae",
 "Yongwook Baek",
 "X. Bai",
-"R. Bailhache",
-"Y. Bailung",
+"Raphaelle Marie Bailhache",
+"Yoshini Bailung",
 "Renu Bala",
 "Alberto Baldisseri",
 "Bartosz Baliś",
 "Shubham Bangalia",
 "Veronika Barbasová",
-"F. Barile",
-"L. Barioglio",
-"M. Barlou",
+"Francesco Barile",
+"Luca Barioglio",
+"Maria Barlou",
 "Banajit Barman",
-"G. G. Barnaföldi",
-"L. S. Barnby",
+"Gergely Gábor Barnaföldi",
+"Lee Stuart Barnby",
 "E. Barreau",
 "Valerie Ramillien Barret",
 "Leonardo Barreto De Oliveira Campos",
-"K. Barth",
-"E. Bartsch",
+"Klaus Barth",
+"Esther Bartsch",
 "Nicole Bastid",
 "Guillaume Batigne",
 "D. Battistini",
-"B. Batyunya",
+"Boris Batyunya",
 "Luisa Baudino",
 "D. Bauri",
 "J. L. Bazo Alba",
-"I. G. Bearden",
-"P. Becht",
-"D. Behera",
+"Ian Gardner Bearden",
+"Pascal Becht",
+"Debadatta Behera",
 "Sibaram Behera",
 "Maria Alejandra Calmon Behling",
-"I. Belikov",
+"Iouri Belikov",
 "Valerio Di Bella",
 "F. Bellini",
 "Rene Bellwied",
 "L. G. E. Beltran",
 "Y. A. V. Beltran",
-"G. Bencédi",
+"Gyula Bencédi",
 "O. Benchikhi",
-"A. Bensaoula",
+"Abdelhak Bensaoula",
 "Stefania Maria Beole",
-"A. Berdnikova",
-"L. Bergmann",
+"Anastasia Berdnikova",
+"Luisa Bergmann",
 "Lorenzo Bernardinis",
 "L. Betev",
 "Partha Pratim Bhaduri",
 "T. N. Bhalla",
-"A. Bhasin",
-"B. Bhattacharjee",
+"Anju Bhasin",
+"Buddhadeb Bhattacharjee",
 "L Bianchi",
 "J. Bielčík",
-"J. Bielčíková",
+"Jana Bielcikova",
 "Ante Bilandzic",
 "Anna Binoy",
-"G. Bíró",
-"S. Biswas"
+"Gábor Bíró",
+"Saikat Biswas"
 ],
 "author_ids": [
 "A5160541568",
@@ -5568,11 +5624,11 @@
 "W4200631028"
 ],
 [
-0.04758784389812278,
+0.04758784389812279,
 "W2112163704"
 ],
 [
-0.04659515774676719,
+0.046595157746767174,
 "W1532082951"
 ]
 ],
@@ -6396,7 +6452,7 @@
 "topR": [],
 "topE": [
 [
-0.05574213866511453,
+0.05574213866511454,
 "W7225426203"
 ],
 [
@@ -6627,7 +6683,7 @@
 "url": "https://doi.org/10.1007/jhep12(2026)110",
 "authors": [
 "Z. Hulcher",
-"Arjun Kudinoor",
+"Arjun Srinivasan Kudinoor",
 "Daniel Pablos",
 "Krishna Rajagopal"
 ],
@@ -6685,11 +6741,11 @@
 "W3205977211"
 ],
 [
-0.039427000439933794,
+0.03942700043993379,
 "W3194505134"
 ],
 [
-0.033463584235651246,
+0.03346358423565125,
 "W2168008406"
 ]
 ],
@@ -6765,7 +6821,7 @@
 "W2045565115"
 ],
 [
-0.04320773532968513,
+0.04320773532968512,
 "W4226251765"
 ],
 [
@@ -6815,7 +6871,7 @@
 "S. W. Barwick",
 "Vedant Basu",
 "Ryan Bay",
-"J. J. Beatty",
+"James J. Beatty",
 "J. Becker Tjus",
 "Jakob Beise",
 "Chiara Bellenghi",
@@ -6824,7 +6880,7 @@
 "David Berley",
 "E. Bernardini",
 "D. Z. Besson",
-"E. Blaufuss",
+"Erik Blaufuss",
 "L. Bloom",
 "S. Blot",
 "Federico Bontempo",
@@ -6843,7 +6899,7 @@
 "N. Chau",
 "Y. C. Chen",
 "Z. Chen",
-"D. Chirkin",
+"Dmitry Chirkin",
 "S. Choi",
 "A. Chubarov",
 "B. A. Clark",
@@ -6856,9 +6912,9 @@
 "D. Delgado",
 "Thomas Delmeulle",
 "S. Deng",
-"P. Desiati",
+"Paolo Desiati",
 "Krijn D. de Vries",
-"G. de Wasseige",
+"Gwenhaël de Wasseige",
 "T. DeYoung",
 "J. C. Díaz-V{é}lez",
 "S. Dikerby",
@@ -6874,7 +6930,7 @@
 "Leonhard Eidenschink",
 "Anna Eimer",
 "C. Eldridge",
-"P. Eller",
+"Philipp Eller",
 "E. Ellinger",
 "D. Els{ä}sser",
 "R. Engel",
@@ -7216,6 +7272,84 @@
 ],
 "score": 4.1,
 "nrefs": 32
+},
+{
+"id": "W7252764426",
+"doi": "",
+"title": "Caratterizzazione della perdita di trasmittanza delle fibre ottiche in quarzo in seguito a irraggiamento per il rivelatore LUCID dell'esperimento ATLAS",
+"date": "2026-12-11",
+"type": "dissertation",
+"venue": "AMS Laurea Institutional Research Repository (University of Bologna)",
+"url": "https://amslaurea.unibo.it/id/eprint/41138/",
+"authors": [
+"Massimo Prattichizzo"
+],
+"author_ids": [
+"A5169475726"
+],
+"topics": [
+[
+"T11044",
+"Particle Detector Development and Performance",
+0.9678000211715698
+],
+[
+"T11216",
+"Radiation Detection and Scintillator Technologies",
+0.020899999886751175
+],
+[
+"T10205",
+"Advanced Fiber Optic Sensors",
+0.00139999995008111
+]
+],
+"abstract": "Il rivelatore LUCID dell'esperimento ATLAS è destinato ad un aggiornamento in vista dell'High Luminosity LHC (HL-LHC), nel quale l'impiego di fibre ottiche in quarzo risulta una soluzione particolarmente interessante, soprattutto per la loro risposta lineare rispetto al parametro di pile-up. Il loro impiego presenta tuttavia alcune criticità legate alla perdita id trasmittanza indotta dalle radiazioni, che dipende dalla lunghezza d'onda della luce incidente. Questo lavoro di tesi si propone di caratterizzare la perdita di trasmittanza di fibre ottiche precedentemente sottoposte a irraggiamento con fotoni gamma presso l'impianto Calliope dell'ENEA. A tale scopo è stato realizzato un apparato sperimentale basato su uno spettrometro compatto. L'analisi oltre a confermare una significativa attenuazione della luce nella regione ultravioletta ha permesso di individuare componenti spettrali secondarie nell'emissione dei LED utilizzati. In particolare, per le fibre maggiormente danneggiate, il contributo di tali componenti aumenta sensibilmente, arrivando talvolta a rappresentare l'unica parte dello spettro ancora trasmessa. I risultati evidenziano l'importanza della caratterizzazione spettrale per la caratterizzazione della trasmittanza delle fibre ottiche in funzione della lunghezza d'onda incidente, fondamentale per valutare l'affidabilità delle fibre ottiche stesse nel futuro sistema di misura della luminosità di ATLAS.",
+"arxiv": "",
+"journal_version": false,
+"created": "2026-12-18",
+"fit": 0.043,
+"gate": 0.43,
+"citR": [],
+"citE": [
+"W4211046286"
+],
+"topR": [
+[
+0.04276012059957576,
+"W2742667923"
+],
+[
+0.03827777796413374,
+"W2011047112"
+]
+],
+"topE": [
+[
+0.08992315460552494,
+"W2925978588"
+],
+[
+0.07987757471651116,
+"W7221980379"
+],
+[
+0.03310004421207282,
+"W2168008406"
+]
+],
+"isme": false,
+"coauthors": [],
+"your_topics": [],
+"parts": [
+0.06,
+0.12,
+0.26,
+0.0,
+0.0
+],
+"score": 4.1,
+"nrefs": 6
 },
 {
 "id": "W7250410995",
@@ -8193,7 +8327,7 @@
 "venue": "Symmetry",
 "url": "https://doi.org/10.3390/sym18122092",
 "authors": [
-"Farrukh Chishtie"
+"Farrukh Ahmed Chishtie"
 ],
 "author_ids": [
 "A5004072359"
@@ -8402,7 +8536,7 @@
 "W4242130214"
 ],
 [
-0.028996991044108918,
+0.028996991044108914,
 "W2037228718"
 ]
 ],
@@ -8630,7 +8764,7 @@
 "D. Allard",
 "P. Alldredge",
 "L. Anchordoqui",
-"A. Anzalone",
+"Antonello Anzalone",
 "M. Bagheri",
 "M. Battisti",
 "R. Bellotti",
@@ -8688,14 +8822,14 @@
 "J. M. Nachtman",
 "A. V. Olinto",
 "Y. Onel",
-"G. Osteria",
-"B. Panico",
+"Giuseppe Osteria",
+"Beatrice Panico",
 "E. Parizot",
 "T. Paul",
 "M. Pech",
 "F. Perfetto",
 "L. W. Piotrowski",
-"Z. Plebaniak",
+"Zbigniew Dariusz Plebaniak",
 "J. Posligua",
 "G. Prevot",
 "M. Przybylak",
@@ -8705,16 +8839,16 @@
 "O. F. Romero Matamala",
 "Fred Sarazin",
 "Petr Schovánek",
-"V. Scotti",
+"Valentina Scotti",
 "K. Shinozaki",
 "J. F. Soriano",
 "B. K. Stillwell",
-"J. Szabelski",
+"Jacek Szabelski",
 "Y. Takizawa",
 "C. Trimarelli",
 "D. Trofimov",
 "F. Unel",
-"V. Vagelli",
+"Valerio Vagelli",
 "Laura Valore",
 "T. M. Venters",
 "J. W. Watts",
@@ -9153,7 +9287,7 @@
 "authors": [
 "K. Azizi",
 "Yasemin Saraç",
-"H. Sundu"
+"Hayriye Sundu"
 ],
 "author_ids": [
 "A5028947701",
@@ -9266,7 +9400,7 @@
 "M. Da Rocha Rolo",
 "S. Dalla Torre",
 "A. De Caro",
-"D. De Gruttola",
+"Daniele De Gruttola",
 "G. Dellacasa",
 "Davide Falchieri",
 "F. Farokhi",
@@ -9950,13 +10084,13 @@
 "venue": "",
 "url": "https://doi.org/10.22323/1.515.0314",
 "authors": [
-"S. Gramigna",
+"Stefano Gramigna",
 "Chiara Ammendola",
 "Roberto Ammendola",
-"M. Bondí",
+"Mariangela Bondì",
 "Annalisa D’Angelo",
 "Rachele Di Salvo",
-"A. Fantini",
+"Alessia Fantini",
 "Lucilla Lanza",
 "Seungjoon Lee",
 "Gianni Nobili",
@@ -10927,7 +11061,7 @@
 "authors": [
 "Julien Bettane",
 "L. Causse",
-"G. Charles",
+"Gabriel Charles",
 "Thomas O'Connor",
 "Whitney Armstrong",
 "Raphaël Dupré",
@@ -10935,19 +11069,19 @@
 "Martine de. Bony",
 "Amal Contamine",
 "Gail Dodge",
-"M. Ehrhart",
+"Mathieu Ehrhart",
 "Christian Fayard",
 "Carlos Domingues Goncalves",
 "Kawtar Hafidi",
 "M. Hattawy",
 "T Hourat",
-"M. Imre",
+"Miktat Imre",
 "Frédéric Jouve",
 "Henry Klest",
 "S. Lee",
 "Corentin Levard",
 "Irakli Mandjavidze",
-"B. Mathon",
+"Bernard Mathon",
 "Marc McMullen",
 "Marie-Lise Mercier",
 "Zein-Eddine Meziani",
@@ -10955,7 +11089,7 @@
 "Katia Mocellin",
 "Sebastien Olmo",
 "M. Ouillon",
-"M. Paolone",
+"Michael Paolone",
 "Noémie Pilleux",
 "Viktoriya Sergeyeva",
 "Stepan Stepanyan",
@@ -11117,6 +11251,62 @@
 ],
 "score": 0.4,
 "nrefs": 51
+},
+{
+"id": "W7252711001",
+"doi": "10.26083/tuda-8673",
+"title": "An Effective Lagrangian Model for Elementary Pion and Photon Induced Reactions",
+"date": "2026-12-11",
+"type": "dissertation",
+"venue": "Technischen Universität Darmstadt",
+"url": "https://doi.org/10.26083/tuda-8673",
+"authors": [
+"Deniz Nitt"
+],
+"author_ids": [
+"A5003631902"
+],
+"topics": [
+[
+"T10224",
+"Quantum Chromodynamics and Particle Interactions",
+0.9326000213623047
+],
+[
+"T10048",
+"Particle physics theoretical and experimental studies",
+0.03869999945163727
+],
+[
+"T10093",
+"Nuclear physics research studies",
+0.02250000089406967
+]
+],
+"abstract": "The goal of this thesis is to study elementary particle reactions induced by pions and photons on nucleons, to gain a better understanding of the intrinsic reaction processes. We use an effective Lagrangian model to calculate the relevant cross sections and anisotropy coefficients. There are various versions and conventions of this approach in the literature and a focus of this work is to consolidate them to create a unified model. Overall, we include all 32 nucleon and delta resonances listed in the particle data booklet (PDG), with spins up to 11/2. Therefore, we comprehensively discuss the construction of the Lagrangian densities and the mathematical background of higher spin fields. We calculate decay widths for Nπ, Nγ and conjecture a generalized formula for any spin, based on calculations up to spin 11/2. Similarly, we provide an expression for the scattering amplitude for elastic scattering of pions on nucleons, also with a conjectured generalization for arbitrary spin. To create a self-consistent model, we refrain from using form factors. Instead, we successfully include an energy-dependent decay width that removes the UV divergence of the s-channel. With this, we achieve a rather good description of the experimental data for elastic scattering. For the photo production of pions, we achieve a good description of the ∆(1232) peak, while we find deviations in the angular distribution for higher energies. Based on this, we finally provide predictions for the cross sections of dilepton production in pion-induced reactions and their anisotropy coefficients.",
+"arxiv": "",
+"journal_version": false,
+"created": "2026-12-18",
+"fit": 0.0,
+"gate": 1.0,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [],
+"isme": false,
+"coauthors": [],
+"your_topics": [
+"Particle physics theoretical and experimental studies"
+],
+"parts": [
+0.0,
+0.0,
+0.0,
+0.0,
+0.04
+],
+"score": 0.4,
+"nrefs": 0
 },
 {
 "id": "W7171405495",
@@ -11405,7 +11595,7 @@
 "venue": "Astronomy and Astrophysics",
 "url": "https://doi.org/10.1051/0004-6361/202664050",
 "authors": [
-"F. Bufano",
+"Filomena Bufano",
 "Cristóbal Bordiú",
 "F. Cavallaro",
 "A. M. Hopkins",
@@ -11743,13 +11933,13 @@
 "venue": "",
 "url": "https://doi.org/10.22323/1.515.0275",
 "authors": [
-"R. Kumar",
-"J. Agarwala",
+"Ramandeep Kumar",
+"Jinky Agarwala",
 "Tiziano Boasso",
 "Andrea Bressan",
 "Chandradoy Chatterjee",
 "M. Contalbrigo",
-"S. Dalla Torre",
+"Silvia Dalla Torre",
 "Annalisa De Caro",
 "Fateme Farokhi",
 "Nebin George",
@@ -11762,14 +11952,14 @@
 "Cynthia Nunez",
 "Luisa Rosa Maria Occhiuto",
 "Mikhail Vladimirovich Osipenko",
-"C. Pecar",
+"Connor Pecar",
 "L. Polizzi",
 "Adithyan Rajan",
 "Deepak Samuel",
 "Anjali Sharma",
 "Rohit Singh Bhadauria",
 "Tanya Tanvi",
-"F. Tessarotto",
+"Fulvio Tessarotto",
 "Meenu Thakur",
 "Simone Vallarino"
 ],
@@ -11950,7 +12140,7 @@
 "Arnau Aguasta-Cabot",
 "Alessandro Carosi",
 "Guillem Martí-Devesa",
-"M. De Becker"
+"Michaël De Becker"
 ],
 "author_ids": [
 "A5135374198",
@@ -12994,7 +13184,7 @@
 "Hao Li",
 "Hang Zhou",
 "Hongkun Mo",
-"X. Ai",
+"Xiaocong Ai",
 "Xingtao Huang",
 "Lailin Xu",
 "Jin Zhang"
@@ -13609,7 +13799,7 @@
 0.06830000132322311
 ]
 ],
-"abstract": "We analyze Krylov complexity for bosonic and fermionic fields in non-inertial quantum systems by deriving generalized Bogoliubov coefficients from $SU(1,1)$ and $SU(2)$ Hamiltonians and establishing their matching condition with quantum field theory. Within the physical pair sector, the Krylov complexity reduces directly to the mean occupation number. From the modular gaps, we obtain the associated spectral temperatures; under acceleration calibration, the standard Unruh temperature is recovered at zero detuning, whereas population inversion in fermionic modes can yield negative spectral temperatures. For the state space, the Fubini Study metric yields hyperbolic and spherical geometries for bosonic and fermionic states, respectively. Despite this contrast, the corresponding volume satisfies $V_{\\rm FS}=πC_K$ in both cases, and states with identical occupation can still be resolved through their relative phases. In the Bose-Boltzmann approximation and the collective Poisson limit, the $SU(1,1)$ algebra contracts to the Heisenberg Weyl algebra and the information geometry flattens. As a result, the collective Krylov complexity remains finite while the entanglement entropy grows logarithmically with the number of channels, linking particle statistics directly to Krylov complexity, modular spectra, and information geometry.",
+"abstract": "We analyze Krylov complexity for bosonic and fermionic fields in non-inertial quantum systems by deriving generalized Bogoliubov coefficients from $SU(1,1)$ and $SU(2)$ Hamiltonians and establishing their matching condition with quantum field theory. Within the physical pair sector, the Krylov complexity reduces directly to the mean occupation number. From the modular gaps, we obtain the associated spectral temperatures; under acceleration calibration, the standard Unruh temperature is recovered at zero detuning, whereas population inversion in fermionic modes can yield negative spectral temperatures. For the state space, the Fubini Study metric yields hyperbolic and spherical geometries for bosonic and fermionic states, respectively. Despite this contrast, the corresponding volume satisfies $V_{\\rm FS}=πC_K$ in both cases, and states with identical occupation can still be resolved through their relative phases. In the Bose Boltzmann approximation and the collective Poisson limit, the $SU(1,1)$ algebra contracts to the Heisenberg Weyl algebra and the information geometry flattens. As a result, the collective Krylov complexity remains finite while the entanglement entropy grows logarithmically with the number of channels, linking particle statistics directly to Krylov complexity, modular spectra, and information geometry.",
 "arxiv": "2612.17855",
 "journal_version": false,
 "created": "2026-12-14",
@@ -14036,6 +14226,60 @@
 "nrefs": 63
 },
 {
+"id": "W7250201674",
+"doi": "10.5281/zenodo.25072028",
+"title": "THE DIFFICULT ROAD OF DISCRETENESS: FROM ANCIENT ATOMISM TO INFORMATIONAL PLATONIA",
+"date": "2026-12-11",
+"type": "preprint",
+"venue": "Zenodo (CERN European Organization for Nuclear Research)",
+"url": "https://doi.org/10.5281/zenodo.25072028",
+"authors": [
+"Vyacheslav Meshcheryakov"
+],
+"author_ids": [
+"A5166606151"
+],
+"topics": [
+[
+"T11415",
+"Noncommutative and Quantum Gravity Theories",
+0.9945999979972839
+],
+[
+"T11960",
+"Relativity and Gravitational Theory",
+0.003800000064074993
+],
+[
+"T12516",
+"Advanced Mathematical Theories and Applications",
+0.0003000000142492354
+]
+],
+"abstract": "The idea of discrete time and discrete space has a long and interrupted history: it arose in Buddhist kṣaṇikavāda, in Diodorus Cronus and Epicurus, in the atomistic physics of kalām, in Leibniz and Bolzano, and, in the 20th century, in A. N. Vyaltsev and in the formal programs of quantum gravity (causal sets, causal dynamical triangulations, lattice gravity). Each time the line broke off for one and the same reason: the absence of a mechanism linking the postulated discreteness to the observable. The present article shows that the Platonia hypothesis restores the continuity of this line: discreteness is not postulated but produced — time is a sequence of acts of materialization with the mean frequency ν̄ = 1.3·10²³ s⁻¹, and space is the accumulated sediment of these acts with a mean cell of ⟨ΔV⟩ ≈ 1.1·10⁻³⁷ m³. Historical precedents are divided into conceptual ones (kṣaṇikavāda, kalām, Diodorus Cronus) and numerical ones: the chronon of Caldirola θ₀ ≈ 6.3·10⁻²⁴ s differs from the duration of a unit oscillation adopted in the model, τ₀ ≈ 7.7·10⁻²⁴ s, by 23% — the first concrete numerical precedent in history for a \"quantum of time\" of the same scale, both quantities being tied to the electron. The fundamental difference between Platonia and all lattice programs is shown: in them the discrete grid is the stage on which physics is played out; in the Platonia hypothesis it is the product of the process of materialization. The empirical anchor is inherited from the preceding work of the series: a direct electron count n_e·ν_e·V_e reproduces the observed expansion rate 3H₀ to better than 0.1%. The place of Vyaltsev in the genealogy is traced: the problem of discreteness he posed acquires a mechanism.",
+"arxiv": "",
+"journal_version": false,
+"created": "2026-12-11",
+"fit": 0.0,
+"gate": 1.0,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [],
+"isme": false,
+"coauthors": [],
+"your_topics": [],
+"parts": [
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+],
+"score": 0.0,
+"nrefs": 0
+},
+{
 "id": "W7170085321",
 "doi": "10.1007/jhep12(2026)105",
 "title": "3d SUSY enhancement with non-trivial Coulomb branch via 4d 𝒩 = 2 SCFT",
@@ -14096,60 +14340,6 @@
 ],
 "score": 0.0,
 "nrefs": 52
-},
-{
-"id": "W7250201674",
-"doi": "10.5281/zenodo.25072028",
-"title": "THE DIFFICULT ROAD OF DISCRETENESS: FROM ANCIENT ATOMISM TO INFORMATIONAL PLATONIA",
-"date": "2026-12-11",
-"type": "preprint",
-"venue": "Zenodo (CERN European Organization for Nuclear Research)",
-"url": "https://doi.org/10.5281/zenodo.25072028",
-"authors": [
-"Vyacheslav Meshcheryakov"
-],
-"author_ids": [
-"A5166606151"
-],
-"topics": [
-[
-"T11415",
-"Noncommutative and Quantum Gravity Theories",
-0.9945999979972839
-],
-[
-"T11960",
-"Relativity and Gravitational Theory",
-0.003800000064074993
-],
-[
-"T12516",
-"Advanced Mathematical Theories and Applications",
-0.0003000000142492354
-]
-],
-"abstract": "The idea of discrete time and discrete space has a long and interrupted history: it arose in Buddhist kṣaṇikavāda, in Diodorus Cronus and Epicurus, in the atomistic physics of kalām, in Leibniz and Bolzano, and, in the 20th century, in A. N. Vyaltsev and in the formal programs of quantum gravity (causal sets, causal dynamical triangulations, lattice gravity). Each time the line broke off for one and the same reason: the absence of a mechanism linking the postulated discreteness to the observable. The present article shows that the Platonia hypothesis restores the continuity of this line: discreteness is not postulated but produced — time is a sequence of acts of materialization with the mean frequency ν̄ = 1.3·10²³ s⁻¹, and space is the accumulated sediment of these acts with a mean cell of ⟨ΔV⟩ ≈ 1.1·10⁻³⁷ m³. Historical precedents are divided into conceptual ones (kṣaṇikavāda, kalām, Diodorus Cronus) and numerical ones: the chronon of Caldirola θ₀ ≈ 6.3·10⁻²⁴ s differs from the duration of a unit oscillation adopted in the model, τ₀ ≈ 7.7·10⁻²⁴ s, by 23% — the first concrete numerical precedent in history for a \"quantum of time\" of the same scale, both quantities being tied to the electron. The fundamental difference between Platonia and all lattice programs is shown: in them the discrete grid is the stage on which physics is played out; in the Platonia hypothesis it is the product of the process of materialization. The empirical anchor is inherited from the preceding work of the series: a direct electron count n_e·ν_e·V_e reproduces the observed expansion rate 3H₀ to better than 0.1%. The place of Vyaltsev in the genealogy is traced: the problem of discreteness he posed acquires a mechanism.",
-"arxiv": "",
-"journal_version": false,
-"created": "2026-12-11",
-"fit": 0.0,
-"gate": 1.0,
-"citR": [],
-"citE": [],
-"topR": [],
-"topE": [],
-"isme": false,
-"coauthors": [],
-"your_topics": [],
-"parts": [
-0.0,
-0.0,
-0.0,
-0.0,
-0.0
-],
-"score": 0.0,
-"nrefs": 0
 },
 {
 "id": "W7155368488",
@@ -16118,14 +16308,14 @@
 "authors": [
 "Nicholas Mendez",
 "Keegan J. Kelly",
-"P. Guèye",
-"J. Surbrook",
+"Paul Gueye",
+"Jason Surbrook",
 "Patrick A. Copp",
 "Matthew Devlin",
 "J. M. O’Donnell",
 "H. Sasaki",
 "Mark W. Paris",
-"J. Svoboda"
+"Josef Svoboda"
 ],
 "author_ids": [
 "A5116882362",
@@ -16298,7 +16488,7 @@
 {
 "id": "W7250337441",
 "doi": "10.1088/1674-1137/aecd72",
-"title": "Thermonuclear Rate of 16 N(p, γ 17)O Constrained by the Asymptotic Normalization Coefficient from the 17 O(d, 3 He) 16 N Reaction",
+"title": "Thermonuclear Rate of 16 N(p, γ) 17 O Constrained by the Asymptotic Normalization Coefficient from the 17 O(d, 3 He) 16 N Reaction",
 "date": "2026-12-11",
 "type": "article",
 "venue": "Chinese Physics C",
@@ -17141,8 +17331,8 @@
 "Lili Édes",
 "Mengdi Kong",
 "J. P. Graves",
-"J. Puchmayr",
-"M. Hoelzl"
+"Jonas Puchmayr",
+"Matthias Hoelzl"
 ],
 "author_ids": [
 "A5074910711",
@@ -17254,7 +17444,7 @@
 "venue": "International Journal of Modern Physics E",
 "url": "https://doi.org/10.1142/s0218301327410047",
 "authors": [
-"A. Aparin",
+"Alexey Aparin",
 "Maria Patsyuk",
 "Atovullaev Timur",
 "Cherepanov Stepan"
@@ -17730,7 +17920,7 @@
 "venue": "Zenodo (CERN European Organization for Nuclear Research)",
 "url": "https://doi.org/10.5281/zenodo.25087815",
 "authors": [
-"Ari Ariel Marom"
+"Ariel Marom"
 ],
 "author_ids": [
 "A5151392271"
@@ -18548,13 +18738,13 @@
 {
 "id": "W7250378678",
 "doi": "10.5281/zenodo.25087822",
-"title": "Quantum Geometry and Quantum Gravity: The Ground of Space",
+"title": "Quantum Geometry and Quantum Gravity",
 "date": "2026-12-11",
 "type": "book",
 "venue": "Zenodo (CERN European Organization for Nuclear Research)",
 "url": "https://doi.org/10.5281/zenodo.25087822",
 "authors": [
-"Ari Ariel Marom"
+"Ariel Marom"
 ],
 "author_ids": [
 "A5151392271"
@@ -18563,17 +18753,17 @@
 [
 "T11415",
 "Noncommutative and Quantum Gravity Theories",
-0.9916999936103821
+0.9897000193595886
 ],
 [
 "T11960",
 "Relativity and Gravitational Theory",
-0.007300000172108412
+0.008899999782443047
 ],
 [
 "T10025",
 "Black Holes and Theoretical Physics",
-0.00039999998989515007
+0.000699999975040555
 ]
 ],
 "abstract": "\"Gravity cannot be quantised\" is false as stated, and this work begins by establishing it. Perturbative general relativity is non-renormalisable, the obstruction appearing at two loops in the pure theory, and that result is bounded: as an effective field theory below the Planck scale, gravity has a predictive quantum treatment whose long-distance corrections are calculable and separable from unknown short-distance physics. Low-energy quantum gravity is known physics, and the open problem is specifically the ultraviolet. From which an architectural consequence this corpus needs: a background used in an approximation need not be ontologically ultimate. Eleven programmes are then asked eight uniform questions — whether the metric is fixed, whether coordinates are privileged, whether dimension and topology are supplied, whether spacetime is primitive at all, and then what the primitive variables are, what structure is retained as given, what the observables are, and what the semiclassical limit is. Four results follow. The programmes agree on less than their presentation suggests, differing on whether a continuum is a limit or a phase, on whether dimension is an input or an output, and on what an observable is. Eight of eleven retain a dimension and eight a manifold or topology: each removes the background its own methods require and keeps the rest, the two exceptions paying for it in exactly the structure they declined to assume. Two serious constructions of 2026 disagree on whether matter is optional, which is the state of the question rather than a convergence. And no programme surveyed answers whether spatiality can be recovered from structure that is not spatial — established here over eleven programmes rather than four, and a location of the obligation rather than an argument for any ontology. The obligation so located is then found to be double. Recovering distances is not recovering gravitation. A metric can locate without responding to what is in it, so an architecture that constitutes spatial relation owes a dynamical bridge beside the constitutive one, with Einstein's equations as a stated recovery target and not as an equation derived from counting. The dison and the graviton are accordingly placed in a two-level relation and not an identity: a graviton presupposes a background, an asymptotic region and a preferred vacuum, so the identification would make the dison presuppose what `Ax-05` denies is presupposed, while the phonon supplies the precedent for dependence running upward with nothing identified. The number–volume correspondence is stated with its variance, and the discipline that a count is not a measure is applied to the architecture's own construct: an increase in elements is not yet an increase in calibrated volume, and a fastest update rate is not the speed of light. Three problems every programme inherits are then taken on their own. Time, where the constraint annihilates the physical state and three responses — an internal clock, partial observables, a flow derived from a state — each show what kind of answer is possible without being one. Observables, where two distinct obstructions must be kept apart: regional algebras admitting no normal pure state or trace, and the dressing theorem by which any operator carrying Poincaré charges must depend on the metric at arbitrarily long distances, so that physical observables do not form local commuting subalgebras and a clear definition of a quantum subsystem of the Universe is lacking. And black-hole entropy, the field's one common examination, where several programmes reproduce the area law and none predicts it without a parameter fixed by it or a restriction to special cases, and where the island prescription brings geometry and information accounting into one calculation — with the refusals its own source states: the island is not a place the information went, an encoding is not a second copy, and an entropy result gives no formula for individual matrix elements. Gravity's consequence for the architecture's own account of records is then drawn, and it is the sharpest instrument this corpus has turned on itself. A reservoir written into a formalism plays one of three roles, and a derivation in the first cannot establish the third. If the complete manifest sector is pure and the reservoir is an independent external subsystem, the joint state is a product and the mutual information vanishes — for classical correlation as much as quantum, so calling the record classical does not evade it. The independent-sink reading is excluded. What replaces it is exhibited in a two-qubit witness: a classical record legible in two places, neither marginal holding the full state, the whole remaining pure, and nothing cloned — because the record-bearing parts are inside the complete account. This edition adds the layer in which the field now argues, and turns it on the architecture. A complexity-resolved mutual information states what an agent of finite means can read where the dressing theorem has denied it a local algebra; the second law of quantum complexity is set out with its three standings kept apart, a theorem for random circuits, a conjecture for generic Hamiltonians and a counting fact for saturation; the black hole appears as the maximal consumer of the resource that saturation exhausts; and the horizon supplies a finite endowment on the total record a history can commit, of order $5\\times10^{122}$ bits for the observed cosmological constant. From which the work's second instrument against its own convenience: under the finite-dimensional reading the register carries as a working assumption, the architecture's commitment that the cosmos does not terminate in saturation cannot be satisfied with uncomplexity as its measure. A supply is required; a supply by modification of the complete state is excluded by boundary unitarity from one side and by the purity diagnostic from the other; what survives is enlargement by isometry or exchange within a larger unitary whole, the first of which is closed for a static patch of fixed horizon entropy. A record order is given that needs no global foliation, with its orientation declared as inherited; and the recurrence time sets a limit on the sentence that the committed past is permanently closed. The eight questions are finally turned on the architecture, which answers the fourth as no programme does and the observables and semiclassical-limit questions worse than every programme surveyed. It takes two coherence results and no physical one, refuses five identifications, and owes six obligations of which two are new to this work. Register action is none; six entries are touched and one declined; and three sentences are declined, the hardest being the one about a cross-programme convergence that the surveying review itself calls compelling when taken as a body.",
@@ -18724,7 +18914,7 @@
 "venue": "Istituto Nazionale di Astrofisica",
 "url": "https://doi.org/10.20371/inaf/2724-2641/1788612",
 "authors": [
-"A. Carbognani"
+"Albino Carbognani"
 ],
 "author_ids": [
 "A5061132021"
@@ -19505,7 +19695,7 @@
 {
 "id": "W7250404267",
 "doi": "10.5281/zenodo.25076806",
-"title": "Hyperoctahedral W(B4) × Spin(10) Cross-Species Lightcone Alignment, Non-Teleological Horizon Causality, and Isometric Cell-Insertion Fixed Points in the Continuum-Particle Framework",
+"title": "[Withdrawn] Hyperoctahedral W(B4) × Spin(10) Cross-Species Lightcone Alignment, Non-Teleological Horizon Causality, and Isometric Cell-Insertion Fixed Points in the Continuum-Particle Framework",
 "date": "2026-12-11",
 "type": "dissertation",
 "venue": "Zenodo (CERN European Organization for Nuclear Research)",
@@ -19520,17 +19710,17 @@
 [
 "T11415",
 "Noncommutative and Quantum Gravity Theories",
-0.7387999892234802
+0.8187999725341797
 ],
 [
 "T11960",
 "Relativity and Gravitational Theory",
-0.13099999725818634
+0.08919999748468399
 ],
 [
 "T10025",
 "Black Holes and Theoretical Physics",
-0.03700000047683716
+0.024700000882148743
 ]
 ],
 "abstract": "Two foundational challenges govern the peer-review survivability of any discrete quantum-gravity and emergent gauge-field substrate: first, the Collins–Perez–Sudarsky (CPS) two-loop radiative birefringence problem, whereby Brillouin-zone boundary polarization splits the limiting speeds of quarks, leptons, gauge bosons, and gravitons well above astrophysical bounds $|\\Delta c_{ab}/c| \\lesssim 10^{-15}\\text{–}10^{-22}$; second, the cosmological horizon causality problem, whereby future-event-horizon dark energy $R_{\\mathrm{eh}}(t) = a(t)\\int_t^\\infty c\\,dt'/a(t')$ introduces teleological dependence on the infinite future and predicts a positive equation-of-state slope $w_a = +0.3120 > 0$ in tension with baryon-acoustic-oscillation observations. Leaving the published eight-paper Continuum-Particle Framework (CPF v6.7, frozen 24-block $O_h, S^2$ master ratio $(a_0/\\ell_P)_{O_h, S^2} = 9.0785$ and lattice cutoff $E_{\\mathrm{lat}}^{O_h, S^2} = 1.345 \\times 10^{18}\\text{ GeV}$, unrounded $1.344815 \\times 10^{18}\\text{ GeV}$) completely unmodified, this eighth companion monograph establishes four mathematical-physics closure theorems (T5-28–T5-31), three structural lemmas (L8-2.1, L8-3.1, L8-4.1), and one multi-messenger discriminator proposition (P8-5.2). First, we prove via exact finite-group character theory that whereas spatial $O_h \\times \\mathbb{Z}_2^{(T)}$ (96 elements) admits two quadratic field-strength invariants, the 384-element four-dimensional hyperoctahedral group $W(B_4) = S_4 \\ltimes \\mathbb{Z}_2^4$ acts irreducibly on both $V_4 = \\mathbb{R}^4$ and $\\Lambda^2(\\mathbb{R}^4)$ (L8-2.1, [S1]), compressing one-loop boson–fermion velocity offsets under zero bare gauge stiffness ($1/g_{\\mathrm{bare}}^2 = 0$) into $\\Delta\\chi_{EB,i}^{\\mathrm{UV}}/g_i^{-2}(\\mu)$. Deriving the exact non-perturbative Coulomb-gauge one-loop rainbow slope $\\Gamma_{bf}(\\eta) = [1 - 4/(\\sqrt{1 + \\eta}(1 + \\sqrt{1 + \\eta})^2)]/(6\\pi^2)$ proves that infrared logarithmic running attenuates an initial mismatch only by 0.1562 (0.1338 under full piecewise threshold running), whereas Euclidean $W(B_4)$ self-duality and global sign-definiteness $\\operatorname{sgn} \\Delta J_{EB}(\\xi_0) = \\operatorname{sgn}(\\xi_0 - 1)$ of unimodular Floquet–Peierls temporal-link calibration lock $\\Delta\\chi_{EB}^{\\mathrm{UV}}(\\xi_0^* = 1) \\equiv 0$ without enlarging $\\dim \\mathcal{H}_{\\mathrm{loc}} = 2^{96}$ (T5-28, [S1]/[S2]). Second, proving spacetime-index blindness of internal $\\langle\\Phi_{45}\\rangle$ double-trace hypercharge splittings and exact $Z_F^{1/2}$ cancellation of dimension-4 chiral birefringence (L8-3.1, [S1]) suppresses intermediate-scale ($V_S = 3.6 \\times 10^7\\text{ GeV}$) cross-species velocity offsets to $|\\Delta c_{q-e}/c| \\le 3.34 \\times 10^{-24} \\ll 10^{-22}$, $|\\Delta c_{\\gamma-e}/c| \\le 6.32 \\times 10^{-25}$, and weak-doublet/spin-anisotropy splittings $|c_{\\nu_L} - c_{e_L}|/c \\le 9.01 \\times 10^{-35} \\ll 10^{-28}$ (T5-29, [S2]). Third, past-cone algebraic localization under single-step Markov unitarity (L8-4.1, [S1]) eliminates exact future-horizon teleology via a counterfactual future jump $\\Delta \\hat{R}_{\\mathrm{eh}}(1; 2, 4) = -0.297756$ (fractional jump $\\Delta \\hat{R}_{\\mathrm{eh}}/\\hat{R}_{\\mathrm{eh}}(1) = -0.259408$, i.e., $-25.94\\%$) at $a = 1 < a_* = 2$, uniquely selecting unimodular Branch I ($w(z) \\equiv -1$, $z_{\\mathrm{trans}}^{\\mathrm{I,rad}} = 0.639622$) while establishing the exact $(3\\Omega_{m,0}/8\\Omega_{\\mathrm{CPF}})a^{-3}$ asymptotic de Sitter convergence of Branch II (T5-30, [S1]/[S2]). Fourth, particle–hole block-Toeplitz complementarity $\\Gamma_{\\mathrm{inv}} C_\\Omega \\Gamma_{\\mathrm{inv}} = \\Pi_\\Omega - C_\\Omega$ and isometric Stinespring cell-insertion channels exponentially relax every active horizon mode in Schatten-1 nuclear trace norm to $n_k^{\\pm} = 1/2$ and calibrate $\\Lambda_{\\mathrm{int}}$ on the past apparent-horizon causal half-diamond without triggering Hsu’s deceleration obstruction (T5-31, P8-5.2).",
@@ -19783,10 +19973,10 @@
 "venue": "Nuclear Instruments and Methods in Physics Research Section B Beam Interactions with Materials and Atoms",
 "url": "https://doi.org/10.1016/j.nimb.2026.166416",
 "authors": [
-"T. Ohnishi",
+"Tetsuya Ohnishi",
 "Y. Abe",
 "R. Danjo",
-"A. Enokizono",
+"Akitomo Enokizono",
 "M. Hara",
 "Y. Honda",
 "T. Hori",
@@ -19803,7 +19993,7 @@
 "T. Tamae",
 "H. Tonguu",
 "K. Tsukada",
-"H. Ueno",
+"Hideki Ueno",
 "M. Wakasugi",
 "M. Watanabe",
 "T. Yamaguchi"
@@ -20287,7 +20477,7 @@
 {
 "id": "W7250804321",
 "doi": "",
-"title": "Development and Characterization of Sensors and Electronics for the ATLAS High-Granularity Timing Detector",
+"title": "Performance results for the ATLAS HGTD electronics and sensor system",
 "date": "2026-12-11",
 "type": "article",
 "venue": "CERN Document Server (European Organization for Nuclear Research)",
@@ -20836,9 +21026,9 @@
 "M. Barbero",
 "P. Barrillon",
 "Roua Boudagga",
-"P. Breugnon",
+"Patrick Breugnon",
 "Denis Fougeron",
-"P. Pangaud",
+"Patrick Pangaud",
 "J. Serrano",
 "V. Vobbilisetti",
 "D. Xu",
@@ -20868,14 +21058,14 @@
 "T. Kishishita",
 "H. Krüger",
 "R. Partzsch",
-"L. Schall",
+"Lars Schall",
 "A. Ulm",
 "M. Vogt",
 "A. Walsemann",
 "M. Karagounis",
 "Y. Buch",
 "A. Frey",
-"B. Schwenker",
+"Benjamin Schwenker",
 "M. Schwickard",
 "K. Hara",
 "D. Jeans",
@@ -21176,7 +21366,7 @@
 "venue": "arXiv",
 "url": "https://arxiv.org/abs/2612.18484",
 "authors": [
-"M. Cvitan",
+"Maro Cvitan",
 "Nihat Sadik Deger",
 "Jamal Hammoud",
 "Jan Rosseel"
@@ -21315,7 +21505,7 @@
 "O. Cosson",
 "X. Donzel",
 "P. Cailliau",
-"L. Maunoury"
+"Laurent Maunoury"
 ],
 "author_ids": [
 "A5169055920",
@@ -21379,11 +21569,11 @@
 "venue": "arXiv",
 "url": "https://arxiv.org/abs/2612.18997",
 "authors": [
-"C. Bakalis",
+"Christos Bakalis",
 "J. Brau",
-"S. Bugiel",
-"M. Breidenbach",
-"X. Defaÿ",
+"Szymon Bugiel",
+"Martin Breidenbach",
+"Xavier Defay",
 "A. Dragone",
 "Corentin Lemoine",
 "Lorenzo Rota",
@@ -22172,6 +22362,60 @@
 "nrefs": 0
 },
 {
+"id": "W7252776268",
+"doi": "",
+"title": "Studio del jitter elettronico di una scheda di test per sensori CMOS-LGAD del TOF di ALICE 3",
+"date": "2026-12-11",
+"type": "dissertation",
+"venue": "AMS Laurea Institutional Research Repository (University of Bologna)",
+"url": "https://amslaurea.unibo.it/id/eprint/41135/",
+"authors": [
+"Giovanni Maria Tino"
+],
+"author_ids": [
+"A5169500682"
+],
+"topics": [
+[
+"T11044",
+"Particle Detector Development and Performance",
+0.9994999766349792
+],
+[
+"T11216",
+"Radiation Detection and Scintillator Technologies",
+9.999999747378752e-05
+],
+[
+"T11417",
+"Advancements in PLL and VCO Technologies",
+9.999999747378752e-05
+]
+],
+"abstract": "Lo studio presentato in questo lavoro di tesi riguarda la caratterizzazione dei primi prototipi di Low Gain Avalanche Diodes (LGADs) in tecnologia CMOS sviluppati per lo strato a tempo di volo (Time-Of-Flight, TOF) del futuro esperimento ad LHC ALICE 3. La caratterizzazione del sensore è avvenuta mediante l’analisi del jitter intrinseco relativo a differenti configurazioni dei parametri elettronici, in risposta ad un fascio laser impulsato utilizzato per simulare l’energia di una minimum-ionizing-particle. In particolare sono stati analizzati due pixel del sensore. Ad ottimizzare il jitter è stata una configurazione ad alto consumo di potenza, che ne ha riportato un valore pari a (24,9 ± 1,2 ps) ps. Inoltre è stata individuata una nuova configurazione, compatibile con la preceden- te, in grado di garantire un jitter di (24,8 ± 1,2 ps) ps a basso consumo. Le verifiche elettriche sono invece state effettuate sulle testboard realizza- te per l’alimentazione del sensore e sono avvenute mediante il controllo, tramite multimetro, di valori di tensione su test point predeterminati. I valori di jitter elettronico misurati dimostrano che l’elettronica di lettura di sensori CMOS-LGAD è in grado di sostenere contributi all’incertezza totale nell’ordine dei 24 ps.",
+"arxiv": "",
+"journal_version": false,
+"created": "2026-12-18",
+"fit": 0.0,
+"gate": 1.0,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [],
+"isme": false,
+"coauthors": [],
+"your_topics": [],
+"parts": [
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+],
+"score": 0.0,
+"nrefs": 0
+},
+{
 "id": "W7252645568",
 "doi": "",
 "title": "D∗∗+ s resonances at LHCb: spectroscopy and a test of electron reconstruction performance",
@@ -22239,45 +22483,45 @@
 "authors": [
 "Nikolay Atanov",
 "V. A. Baranov",
-"S. Bini",
-"C. Bloise",
-"L. Borrel",
-"S. Ceravolo",
-"F. Cervelli",
+"Simone Bini",
+"Caterina Bloise",
+"Léo Borrel",
+"Sergio Ceravolo",
+"Franco Cervelli",
 "Vittoria Ludovica Ciccarella",
-"F. Colao",
+"Francesco Colao",
 "G. Cordelli",
 "G. Corradi",
 "L. Crescimbeni",
 "Yu. I. Davydov",
-"S. Di Falco",
+"Stefano Di Falco",
 "Eleonora Diociaiuti",
-"S. Donati",
+"Simone Donati",
 "A. Driutti",
 "B. Echenard",
 "C. Ferrari",
-"A. Gioiosa",
-"S. Giovannella",
-"P. Girotti",
+"Antonio Gioiosa",
+"Simona Giovannella",
+"Paolo Girotti",
 "Valerio Giusti",
 "V. V. Glagolev",
-"D. Hampai",
+"Dariush Hampai",
 "Fabio HAPPACHER",
 "David G. Hitlin",
 "H. Jafree",
-"M. Martini",
+"Matteo Martini",
 "S. Middleton",
-"S. Miscetti",
-"L. Morescalchi",
-"D. Pasciuto",
+"Stefano Miscetti",
+"Luca Morescalchi",
+"Daniele Pasciuto",
 "E. Pedreschi",
 "F. C. Porter",
-"F. Raffaelli",
+"Fabrizio Raffaelli",
 "Sabrina Salamino",
 "A. Saputi",
 "Ivano Sarra",
 "Franco Spinella",
-"A. Taffara",
+"Alessandra Taffara",
 "R.Y. Zhu"
 ],
 "author_ids": [
@@ -22328,17 +22572,17 @@
 [
 "T11044",
 "Particle Detector Development and Performance",
-0.9980000257492065
-],
-[
-"T10048",
-"Particle physics theoretical and experimental studies",
-0.0006000000284984708
+0.9984999895095825
 ],
 [
 "T10921",
 "Neutrino Physics Research",
-0.00039999998989515007
+0.0005000000237487257
+],
+[
+"T11216",
+"Radiation Detection and Scintillator Technologies",
+0.0005000000237487257
 ]
 ],
 "abstract": "",
@@ -22365,7 +22609,7 @@
 "W7140327239"
 ],
 [
-0.028013187977673805,
+0.02801318797767381,
 "W7151232557"
 ],
 [
@@ -22376,7 +22620,6 @@
 "isme": false,
 "coauthors": [],
 "your_topics": [
-"Particle physics theoretical and experimental studies",
 "Neutrino Physics Research"
 ],
 "parts": [
@@ -22459,7 +22702,7 @@
 "venue": "Measurement",
 "url": "https://doi.org/10.1016/j.measurement.2026.124304",
 "authors": [
-"S. Gburek",
+"Szymon Gburek",
 "Piotr Podgórski",
 "Daniel Ścisłowski",
 "Mirosław Kowaliński",
@@ -22494,17 +22737,17 @@
 [
 "T11044",
 "Particle Detector Development and Performance",
-0.9639000296592712
+0.9990000128746033
+],
+[
+"T11637",
+"Advanced Semiconductor Detectors and Materials",
+0.0003000000142492354
 ],
 [
 "T11216",
 "Radiation Detection and Scintillator Technologies",
-0.019200000911951065
-],
-[
-"T13436",
-"Space Technology and Applications",
-0.0034000000450760126
+0.00019999999494757503
 ]
 ],
 "abstract": "",
@@ -22819,7 +23062,7 @@
 ],
 "score": 0.0,
 "late": true,
-"nrefs": 0
+"nrefs": 15
 },
 {
 "id": "W7252546753",
@@ -23542,7 +23785,7 @@
 "id": "W7252608315",
 "doi": "10.1016/j.nima.2026.172306",
 "title": "Analysis and compensation of a nonsymplectic integrator for dynamic aperture evaluation",
-"date": "2026-12-01",
+"date": "2026-12-16",
 "type": "article",
 "venue": "Nuclear Instruments and Methods in Physics Research Section A Accelerators Spectrometers Detectors and Associated Equipment",
 "url": "https://doi.org/10.1016/j.nima.2026.172306",
@@ -23711,7 +23954,7 @@
 "id": "W7252623590",
 "doi": "10.1016/j.nima.2026.172314",
 "title": "Development of fast plastic scintillation detectors for high-resolution time-of-flight measurements over short flight paths",
-"date": "2026-12-01",
+"date": "2026-12-16",
 "type": "article",
 "venue": "Nuclear Instruments and Methods in Physics Research Section A Accelerators Spectrometers Detectors and Associated Equipment",
 "url": "https://doi.org/10.1016/j.nima.2026.172314",
@@ -23722,16 +23965,16 @@
 "Gen Takayama",
 "D. Nishimura",
 "Masaomi Tanaka",
-"M. Takechi",
+"Maya Takechi",
 "Ryo Taguchi",
-"S. Fukuda",
+"Shigekazu Fukuda",
 "Akira Homma",
-"T. Izumikawa",
+"Takuji Izumikawa",
 "Ronja Kehl",
 "Atsushi KITAGAWA",
 "M. Mihara",
 "S. Momota",
-"T. Moriguchi",
+"Tetsuaki Moriguchi",
 "Norihide Noguchi",
 "Takashi Ohtsubo",
 "Akira Ozawa",
@@ -23815,13 +24058,13 @@
 "venue": "Astroparticle Physics",
 "url": "https://doi.org/10.1016/j.astropartphys.2026.103327",
 "authors": [
-"S. Strähnz",
-"T. Huege",
+"Simon Strähnz",
+"Tim Huege",
 "Vincent Eberle",
 "Torsten A. Enßlin",
 "Philipp G. Frank",
 "A. Nelles",
-"K. Terveer"
+"Karen Terveer"
 ],
 "author_ids": [
 "A5092552702",
