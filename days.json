@@ -1,9 +1,65 @@
 [
  {
+  "date": "2026-12-15",
+  "from": "2026-12-15",
+  "page": "day-2026-12-15.html",
+  "built": "2026-12-19",
+  "code": "389a9d572ee5",
+  "late": [
+   "W7252821984",
+   "W7252825539",
+   "W7252832492",
+   "W7252840147",
+   "W7252849717",
+   "W7252864270",
+   "W7252871934",
+   "W7252875277",
+   "W7252876030",
+   "W7252877864",
+   "W7252884403",
+   "W7252887857",
+   "W7252891456",
+   "W7252892651",
+   "W7252900590",
+   "W7252928934",
+   "W7252937372",
+   "W7252939981",
+   "W7252942275",
+   "W7252946088",
+   "W7252946204",
+   "W7252946733",
+   "W7252948835",
+   "W7252952079",
+   "W7252953734",
+   "W7252957307"
+  ],
+  "nlist": 435,
+  "nrel": 26,
+  "nlate": 26,
+  "nlate_rel": 0,
+  "top": [
+   {
+    "title": "Dark Matter and Leptogenesis in a Dynamical Scotogenic Linear and Inverse Seesaw Model",
+    "score": 70.8,
+    "url": "https://doi.org/10.48550/arxiv.2612.25300"
+   },
+   {
+    "title": "Search for resonant new phenomena in high-mass dilepton final states at $\\sqrt{s}$ = 13.6 TeV and combination with 13 TeV results",
+    "score": 54.9,
+    "url": "https://doi.org/10.48550/arxiv.2612.24851"
+   },
+   {
+    "title": "Displaced $eμ$ Vertices and Precision Timing as a Probe of the Dark Linear Seesaw at the HL-LHC",
+    "score": 53.7,
+    "url": "https://doi.org/10.48550/arxiv.2612.23810"
+   }
+  ]
+ },
+ {
   "date": "2026-12-14",
   "from": "2026-12-12",
   "page": "day-2026-12-14.html",
-  "built": "2026-12-18",
+  "built": "2026-12-19",
   "code": "389a9d572ee5",
   "late": [
    "W7252674817",
@@ -28,8 +84,8 @@
    "W7252750399",
    "W7252756404"
   ],
-  "nlist": 764,
-  "nrel": 36,
+  "nlist": 769,
+  "nrel": 44,
   "nlate": 21,
   "nlate_rel": 0,
   "top": [
@@ -216,65 +272,6 @@
     "title": "Phase-space relic density for a secluded dark sector with no large mass hierarchy",
     "score": 46.1,
     "url": "https://doi.org/10.48550/arxiv.2612.15642"
-   }
-  ]
- },
- {
-  "date": "2026-12-08",
-  "from": "2026-12-08",
-  "page": "day-2026-12-08.html",
-  "built": "2026-12-17",
-  "code": "389a9d572ee5",
-  "late": [
-   "W7250330655",
-   "W7250331275",
-   "W7250337812",
-   "W7250339186",
-   "W7250340672",
-   "W7250342087",
-   "W7250342555",
-   "W7250349655",
-   "W7250349724",
-   "W7250352518",
-   "W7250382551",
-   "W7250386808",
-   "W7250386827",
-   "W7250395333",
-   "W7250398949",
-   "W7250403579",
-   "W7250406773",
-   "W7250714795",
-   "W7250716133",
-   "W7250716730",
-   "W7250724112",
-   "W7250726362",
-   "W7250727062",
-   "W7250729215",
-   "W7250732910",
-   "W7250736727",
-   "W7250737289",
-   "W7250744018",
-   "W7251255298"
-  ],
-  "nlist": 367,
-  "nrel": 17,
-  "nlate": 29,
-  "nlate_rel": 1,
-  "top": [
-   {
-    "title": "Inverse Seesaw Extension of the NMSSM from Gauge and Deflected Anomaly Mediation",
-    "score": 56.9,
-    "url": "https://doi.org/10.3390/universe12120386"
-   },
-   {
-    "title": "Neutral fermion dark matter in the extension of LRSM with three fermion triplets",
-    "score": 55.4,
-    "url": "https://doi.org/10.48550/arxiv.2612.12540"
-   },
-   {
-    "title": "Multitask, Every Region, All at Once: Region-Conditioned Simulation-Based Inference with Signal Detection and Region Evaluation at Colliders",
-    "score": 49.3,
-    "url": "https://doi.org/10.48550/arxiv.2612.13657"
    }
   ]
  }
