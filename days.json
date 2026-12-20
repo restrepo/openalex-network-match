@@ -3,7 +3,7 @@
   "date": "2026-12-15",
   "from": "2026-12-15",
   "page": "day-2026-12-15.html",
-  "built": "2026-12-19",
+  "built": "2026-12-20",
   "code": "389a9d572ee5",
   "late": [
    "W7252821984",
@@ -31,12 +31,16 @@
    "W7252948835",
    "W7252952079",
    "W7252953734",
-   "W7252957307"
+   "W7252957307",
+   "W7253022016",
+   "W7253062667",
+   "W7253063801",
+   "W7253070908"
   ],
-  "nlist": 435,
+  "nlist": 433,
   "nrel": 26,
-  "nlate": 26,
-  "nlate_rel": 0,
+  "nlate": 30,
+  "nlate_rel": 1,
   "top": [
    {
     "title": "Dark Matter and Leptogenesis in a Dynamical Scotogenic Linear and Inverse Seesaw Model",
@@ -59,7 +63,7 @@
   "date": "2026-12-14",
   "from": "2026-12-12",
   "page": "day-2026-12-14.html",
-  "built": "2026-12-19",
+  "built": "2026-12-20",
   "code": "389a9d572ee5",
   "late": [
    "W7252674817",

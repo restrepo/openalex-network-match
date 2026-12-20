@@ -61,11 +61,11 @@
 ],
 "topR": [
 [
-0.0781719661693532,
+0.07817196616935321,
 "W4410303288"
 ],
 [
-0.05293161923094296,
+0.05293161923094295,
 "W3151647418"
 ],
 [
@@ -75,7 +75,7 @@
 ],
 "topE": [
 [
-0.42931266227928633,
+0.42931266227928644,
 "W4414627430"
 ],
 [
@@ -83,7 +83,7 @@
 "W7167840846"
 ],
 [
-0.17066295570666737,
+0.1706629557066674,
 "W4382196088"
 ]
 ],
@@ -175,7 +175,7 @@
 ],
 "topE": [
 [
-0.16370522769167412,
+0.1637052276916741,
 "W7117656070"
 ],
 [
@@ -277,17 +277,17 @@
 "W2100199192"
 ],
 [
-0.029302754999140965,
+0.029302754999140968,
 "W2131009540"
 ]
 ],
 "topE": [
 [
-0.2617735159779989,
+0.26177351597799897,
 "W7203489902"
 ],
 [
-0.23322113698375133,
+0.23322113698375135,
 "W7212064077"
 ],
 [
@@ -454,10 +454,10 @@
 "W1648265477",
 "W1757886914",
 "W2140424169",
-"W2045878225",
 "W4242130214",
-"W2173403199",
+"W2045878225",
 "W2099822476",
+"W2173403199",
 "W4292545695",
 "W2137594604",
 "W2042060057",
@@ -469,16 +469,16 @@
 "W2063219799",
 "W2045120204",
 "W4255860707",
-"W1969412340",
 "W2899140785",
+"W1969412340",
 "W2159705690",
 "W2125102738",
 "W2174087929",
 "W1987435915",
 "W2144624554",
 "W2124075924",
-"W4285044823",
 "W4401211033",
+"W4285044823",
 "W2180262730",
 "W2124410456",
 "W2101073879",
@@ -499,7 +499,7 @@
 "W2036321523"
 ],
 [
-0.03253101299610264,
+0.03253101299610265,
 "W2345517140"
 ],
 [
@@ -509,15 +509,15 @@
 ],
 "topE": [
 [
-0.15736135454786104,
+0.1573613545478611,
 "W2167727518"
 ],
 [
-0.1384376032895495,
+0.1384376032895494,
 "W4292545695"
 ],
 [
-0.11537423524770839,
+0.11537423524770837,
 "W1858542512"
 ]
 ],
@@ -597,17 +597,17 @@
 "W2345517140"
 ],
 [
-0.05330988524297439,
+0.0533098852429744,
 "W4409501049"
 ],
 [
-0.043638576943768215,
+0.04363857694376821,
 "W2131009540"
 ]
 ],
 "topE": [
 [
-0.12018630003031085,
+0.1201863000303108,
 "W3121669504"
 ],
 [
@@ -693,7 +693,7 @@
 "W4409501049"
 ],
 [
-0.05199341398964175,
+0.05199341398964174,
 "W2155117982"
 ],
 [
@@ -703,7 +703,7 @@
 ],
 "topE": [
 [
-0.11301539124168278,
+0.11301539124168275,
 "W2013812747"
 ],
 [
@@ -711,7 +711,7 @@
 "W4415067475"
 ],
 [
-0.09227246014583755,
+0.09227246014583754,
 "W7162766809"
 ]
 ],
@@ -868,8 +868,8 @@
 "gate": 1.0,
 "citR": [],
 "citE": [
-"W7212004725",
 "W7125705324",
+"W7212004725",
 "W1817063668",
 "W4385341493",
 "W2159705690",
@@ -882,7 +882,7 @@
 ],
 "topR": [
 [
-0.03717593455176312,
+0.03717593455176313,
 "W4410303288"
 ],
 [
@@ -896,11 +896,11 @@
 ],
 "topE": [
 [
-0.1712706212359543,
+0.17127062123595427,
 "W7212004725"
 ],
 [
-0.06883641128693976,
+0.06883641128693975,
 "W4280603498"
 ],
 [
@@ -980,7 +980,7 @@
 "W2629818931"
 ],
 [
-0.02633020903971284,
+0.026330209039712834,
 "W3151647418"
 ],
 [
@@ -1067,7 +1067,7 @@
 ],
 "topR": [
 [
-0.07854189865011084,
+0.07854189865011083,
 "W2068567247"
 ],
 [
@@ -1081,7 +1081,7 @@
 "W2013550960"
 ],
 [
-0.06936500862494864,
+0.06936500862494863,
 "W3210163467"
 ],
 [
@@ -1171,7 +1171,7 @@
 ],
 "topE": [
 [
-0.1440553088764596,
+0.14405530887645956,
 "W4281262608"
 ],
 [
@@ -1257,11 +1257,11 @@
 ],
 "topR": [
 [
-0.03033848774965609,
+0.0303384877496561,
 "W2036321523"
 ],
 [
-0.026878848288496467,
+0.026878848288496474,
 "W4289526938"
 ],
 [
@@ -1279,7 +1279,7 @@
 "W4414597376"
 ],
 [
-0.06863035877662932,
+0.06863035877662929,
 "W4405494428"
 ]
 ],
@@ -1436,7 +1436,7 @@
 ],
 "topE": [
 [
-0.18493037377053181,
+0.18493037377053184,
 "W4281728662"
 ],
 [
@@ -1444,7 +1444,7 @@
 "W4408054159"
 ],
 [
-0.1366397958424381,
+0.13663979584243813,
 "W4411850085"
 ]
 ],
@@ -1533,15 +1533,15 @@
 ],
 "topE": [
 [
-0.10794640172614305,
+0.10794640172614303,
 "W4391417168"
 ],
 [
-0.09202381345371494,
+0.09202381345371495,
 "W4391574638"
 ],
 [
-0.06186012670572246,
+0.061860126705722475,
 "W4399850179"
 ]
 ],
@@ -1627,7 +1627,7 @@
 ],
 "topE": [
 [
-0.08977747565371577,
+0.08977747565371579,
 "W2925978588"
 ],
 [
@@ -1635,7 +1635,7 @@
 "W7172519841"
 ],
 [
-0.050104569189284145,
+0.050104569189284166,
 "W7221980379"
 ]
 ],
@@ -1722,7 +1722,7 @@
 "W2742667923"
 ],
 [
-0.01749845956573851,
+0.017498459565738506,
 "W2801044354"
 ],
 [
@@ -1732,7 +1732,7 @@
 ],
 "topE": [
 [
-0.1447323691529728,
+0.14473236915297283,
 "W4220770340"
 ],
 [
@@ -1919,7 +1919,7 @@
 ],
 "topE": [
 [
-0.08016905243749742,
+0.08016905243749743,
 "W4220770340"
 ],
 [
@@ -2005,7 +2005,7 @@
 ],
 "topE": [
 [
-0.2492835649488825,
+0.24928356494888246,
 "W4411717731"
 ],
 [
@@ -2090,11 +2090,11 @@
 ],
 "topE": [
 [
-0.04654051527411607,
+0.04654051527411606,
 "W7125705324"
 ],
 [
-0.040974763186951466,
+0.04097476318695146,
 "W4399404957"
 ],
 [
@@ -2177,7 +2177,7 @@
 ],
 "topE": [
 [
-0.09692475814377659,
+0.0969247581437766,
 "W2624878189"
 ],
 [
@@ -2274,11 +2274,11 @@
 "W3122349657"
 ],
 [
-0.08183198482243474,
+0.08183198482243476,
 "W7221825041"
 ],
 [
-0.05629194246984532,
+0.05629194246984531,
 "W4391450537"
 ]
 ],
@@ -2356,7 +2356,7 @@
 ],
 "topE": [
 [
-0.04606811966386585,
+0.04606811966386584,
 "W4407385499"
 ],
 [
@@ -2526,15 +2526,15 @@
 ],
 "topR": [
 [
-0.0442844800352226,
+0.04428448003522259,
 "W4404120433"
 ],
 [
-0.039712126136559216,
+0.0397121261365592,
 "W3151647418"
 ],
 [
-0.039582112813049464,
+0.03958211281304946,
 "W1782135045"
 ]
 ],
@@ -2548,7 +2548,7 @@
 "W7212064077"
 ],
 [
-0.09410673953760489,
+0.09410673953760487,
 "W4404288111"
 ]
 ],
@@ -3015,11 +3015,11 @@
 "W4281262608"
 ],
 [
-0.07817403112733858,
+0.07817403112733859,
 "W4409539487"
 ],
 [
-0.07266022416950267,
+0.07266022416950269,
 "W7133312413"
 ]
 ],
@@ -3185,7 +3185,7 @@
 ],
 "topR": [
 [
-0.055676176309894604,
+0.05567617630989461,
 "W2943814470"
 ],
 [
@@ -3203,7 +3203,7 @@
 "W4365446772"
 ],
 [
-0.05684726311064268,
+0.05684726311064267,
 "W3081308764"
 ],
 [
@@ -3285,7 +3285,7 @@
 ],
 "topE": [
 [
-0.17834842481977023,
+0.17834842481977028,
 "W2037540720"
 ],
 [
@@ -3293,7 +3293,7 @@
 "W4391450537"
 ],
 [
-0.07193338862509358,
+0.07193338862509355,
 "W4417010022"
 ]
 ],
@@ -3373,11 +3373,11 @@
 "W2766349115"
 ],
 [
-0.06410465636452245,
+0.06410465636452246,
 "W2786447466"
 ],
 [
-0.05313122207634541,
+0.053131222076345394,
 "W2203805679"
 ]
 ],
@@ -3730,7 +3730,7 @@
 "W4417010022"
 ],
 [
-0.06376056595112947,
+0.06376056595112949,
 "W2056878789"
 ],
 [
@@ -3815,7 +3815,7 @@
 "W4414344378"
 ],
 [
-0.09064593361881591,
+0.0906459336188159,
 "W4402054486"
 ],
 [
@@ -3911,7 +3911,7 @@
 "W4414597376"
 ],
 [
-0.1543063858392452,
+0.15430638583924522,
 "W7203452702"
 ]
 ],
@@ -4061,7 +4061,7 @@
 ],
 "topR": [
 [
-0.024820024833172177,
+0.02482002483317217,
 "W2742667923"
 ],
 [
@@ -4075,7 +4075,7 @@
 ],
 "topE": [
 [
-0.23273474440549635,
+0.23273474440549627,
 "W4411717731"
 ],
 [
@@ -4247,11 +4247,11 @@
 ],
 "topE": [
 [
-0.05961154101388895,
+0.05961154101388896,
 "W7125705324"
 ],
 [
-0.05431062022073839,
+0.0543106202207384,
 "W4399404957"
 ],
 [
@@ -4431,7 +4431,7 @@
 "W2629818931"
 ],
 [
-0.026900599320538485,
+0.02690059932053849,
 "W4410303288"
 ],
 [
@@ -4445,7 +4445,7 @@
 "W4391450537"
 ],
 [
-0.08363332219694328,
+0.0836333221969433,
 "W2056878789"
 ],
 [
@@ -4533,7 +4533,7 @@
 "W7221537607"
 ],
 [
-0.0560901142315748,
+0.056090114231574804,
 "W3201280339"
 ],
 [
@@ -4617,11 +4617,11 @@
 "W2060452630"
 ],
 [
-0.06061056381984362,
+0.06061056381984361,
 "W2963819554"
 ],
 [
-0.05990928685843288,
+0.059909286858432866,
 "W4416589100"
 ]
 ],
@@ -5041,7 +5041,7 @@
 "W2021613497"
 ],
 [
-0.04684543559518382,
+0.046845435595183824,
 "W2161783279"
 ]
 ],
@@ -5295,15 +5295,15 @@
 ],
 "topE": [
 [
-0.08524302652917069,
+0.0852430265291707,
 "W2056878789"
 ],
 [
-0.04087126711221853,
+0.04087126711221852,
 "W4402984395"
 ],
 [
-0.0385523143371282,
+0.03855231433712819,
 "W4391450537"
 ]
 ],
@@ -5456,7 +5456,7 @@
 "W4414627430"
 ],
 [
-0.052796639575308,
+0.05279663957530801,
 "W4402760783"
 ]
 ],
@@ -5713,7 +5713,7 @@
 "W7154305962"
 ],
 [
-0.05716406258636315,
+0.05716406258636316,
 "W4413072188"
 ]
 ],
@@ -6321,7 +6321,7 @@
 ],
 "topE": [
 [
-0.04552123152805855,
+0.04552123152805856,
 "W3210232953"
 ],
 [
@@ -6395,7 +6395,7 @@
 ],
 "topE": [
 [
-0.048651608883642464,
+0.04865160888364246,
 "W7241946600"
 ],
 [
@@ -6712,11 +6712,11 @@
 ],
 "topE": [
 [
-0.0353271018459093,
+0.035327101845909314,
 "W4375859734"
 ],
 [
-0.031758100180982546,
+0.03175810018098255,
 "W4386982657"
 ],
 [
@@ -6793,7 +6793,7 @@
 "W4296901512"
 ],
 [
-0.019117130915200006,
+0.0191171309152,
 "W7110665118"
 ],
 [
@@ -6867,7 +6867,7 @@
 ],
 "topR": [
 [
-0.013223740143759453,
+0.013223740143759452,
 "W2951068726"
 ],
 [
@@ -6969,7 +6969,7 @@
 ],
 "topE": [
 [
-0.05660654564609013,
+0.05660654564609011,
 "W2899140785"
 ],
 [
@@ -7202,11 +7202,11 @@
 ],
 "topE": [
 [
-0.11990610364426978,
+0.1199061036442698,
 "W4223919837"
 ],
 [
-0.053969605529004594,
+0.05396960552900458,
 "W4414264414"
 ],
 [
@@ -8291,7 +8291,7 @@
 "W4391450537"
 ],
 [
-0.03383466490170801,
+0.033834664901708014,
 "W4417010022"
 ],
 [
@@ -8378,7 +8378,7 @@
 "W4412900192"
 ],
 [
-0.036279170038834505,
+0.03627917003883451,
 "W7217893892"
 ],
 [
@@ -9510,11 +9510,11 @@
 ],
 "topE": [
 [
-0.0813714616867596,
+0.08137146168675961,
 "W2148306653"
 ],
 [
-0.06452005619401223,
+0.06452005619401222,
 "W2148747844"
 ],
 [
@@ -9601,7 +9601,7 @@
 "W4400823509"
 ],
 [
-0.024893832324861375,
+0.02489383232486137,
 "W4393038713"
 ],
 [
@@ -11382,7 +11382,7 @@
 "W2156379501"
 ],
 [
-0.043058190262682546,
+0.04305819026268255,
 "W2110999179"
 ],
 [
@@ -11874,7 +11874,7 @@
 "W7153013582"
 ],
 [
-0.02883322980079854,
+0.028833229800798544,
 "W3128971565"
 ]
 ],
@@ -11948,7 +11948,7 @@
 ],
 "topE": [
 [
-0.08845244465925593,
+0.08845244465925592,
 "W4223919837"
 ],
 [
@@ -11956,7 +11956,7 @@
 "W4413072188"
 ],
 [
-0.04973989867697002,
+0.04973989867697001,
 "W4415849730"
 ]
 ],
@@ -12324,12 +12324,12 @@
 "url": "https://doi.org/10.1103/pf91-rbdd",
 "authors": [
 "Cong Wang",
-"Chao-Jie Fan",
+"C. Fan",
 "Jun-Kang He"
 ],
 "author_ids": [
 "A5159859873",
-"A5159930888",
+"A5003421069",
 "A5159932004"
 ],
 "topics": [
@@ -12371,7 +12371,7 @@
 ],
 "topE": [
 [
-0.16009562448278986,
+0.16009562448278988,
 "W7225829134"
 ],
 [
@@ -12664,11 +12664,11 @@
 "topR": [],
 "topE": [
 [
-0.05402947208136157,
+0.054029472081361565,
 "W4288079944"
 ],
 [
-0.0503427762885612,
+0.05034277628856121,
 "W4389333415"
 ],
 [
@@ -13216,7 +13216,7 @@
 "W7221835739"
 ],
 [
-0.03120634273555019,
+0.031206342735550188,
 "W7104265079"
 ]
 ],
@@ -13291,11 +13291,11 @@
 ],
 "topE": [
 [
-0.10484472618497227,
+0.10484472618497229,
 "W4396865020"
 ],
 [
-0.10385666187189041,
+0.10385666187189044,
 "W4295135458"
 ],
 [
@@ -13619,7 +13619,7 @@
 "W4409414315"
 ],
 [
-0.0548456037498495,
+0.054845603749849495,
 "W4405494428"
 ],
 [
@@ -15402,7 +15402,7 @@
 "W2032397003"
 ],
 [
-0.031237144084920572,
+0.031237144084920575,
 "W7104265079"
 ]
 ],
@@ -15717,7 +15717,7 @@
 0.03200000151991844
 ]
 ],
-"abstract": "& Overview: Building upon the near-horizon geometric quantization and deterministic zero-spin vacuum bouncing cosmology framework, this paper presents a unified phenomenological synthesis connecting near-horizon quantum black hole geometry, Einstein–Cartan spacetime torsion, and the infrared mass spectrum of the Standard Model (SM). Torsion Gravity Crystal & Electroweak Mixing Angle: Starting from the AdS2 × S2 Robinson–Bertotti throat with shifted spin J = ℏ(s + 1/2) and fractional quark charge steps Q = n(e/3), singlet Cooper pairing of the neutral spin-1/2 ground state M* = mP/√2 forms a superdense bosonic gravity crystal (w ≈ −1). Riemann zeta regularization of the neutral spin tower fixes Etorsion = M*ζ(−1/2) and Mcrit = M*(1 + ζ(−1/2)) ≈ 0.5601 mP, predicting cos θW = MW/MZ ≈ 0.88214 within 99.91% of experimental PDG values. GUT Superpartners & First-Generation SM Masses: Charge-neutralization transitions emit GUT-scale superpartners (˜d, ˜q, ˜e, ˜g) that form composite supernucleons (P̂, N̂). Through GUT-scale beta decay N̂ → P̂ + e− + ν̃e, Type-I seesaw suppression, and SUSY-QCD gluino loops, the framework reproduces the first-generation fermion masses (me, mu, md, mν2, mν3) while linking a non-singular cosmic bounce to leptogenesis. First-Principles Appendices: Includes complete proofs from Einstein–Cartan variational principles, sl(2, R) ⊕ su(2) Casimir matching, Riemann zeta functional continuation, and renormalization group scaling. Series Context (Zero-Spin Vacuum & EQBH Cosmology Program): Part 0: Geometric & Two-Time Topological Origin (DOI: 10.5281/zenodo.25157283) Part I: Main Cosmological Bounce Framework (DOI: 10.5281/zenodo.25156607) Part II: Turning-Point Crystalline Dynamics & Symmetry Breaking (DOI: 10.5281/zenodo.25157008) Part III: Quantum Mechanics of Gravitational Super-Atoms (DOI: 10.5281/zenodo.25157201) Part IV: Primordial Genesis & Inverse Spin-Seesaw (DOI: 10.5281/zenodo.25157233) Part V (This Work): Einstein–Cartan Torsion Crystals & First-Generation Standard Model Mass Hierarchy (DOI: 10.5281/zenodo.25167571)",
+"abstract": "& Overview: Building upon the near-horizon geometric quantization and deterministic zero-spin vacuum bouncing cosmology framework, this paper presents a unified phenomenological synthesis connecting near-horizon quantum black hole geometry, Einstein–Cartan spacetime torsion, and the infrared mass spectrum of the Standard Model (SM). Torsion Gravity Crystal & Electroweak Mixing Angle: Starting from the AdS2 × S2 Robinson–Bertotti throat with shifted spin J = ℏ(s + 1/2) and fractional quark charge steps Q = n(e/3), singlet Cooper pairing of the neutral spin-1/2 ground state M* = mP/√2 forms a superdense bosonic gravity crystal (w ≈ −1). Riemann zeta regularization of the neutral spin tower fixes Etorsion = M*ζ(−1/2) and Mcrit = M*(1 + ζ(−1/2)) ≈ 0.5601 mP, predicting cos θW = MW/MZ ≈ 0.88214 within 99.91% of experimental PDG values. GUT Superpartners & First-Generation SM Masses: Charge-neutralization transitions emit GUT-scale superpartners (˜d, ˜q, ˜e, ˜g) that form composite supernucleons (P̂, N̂). Through GUT-scale beta decay N̂ → P̂ + e− + ν̃e, Type-I seesaw suppression, and SUSY-QCD gluino loops, the framework reproduces the first-generation fermion masses (me, mu, md, mν2, mν3) while linking a non-singular cosmic bounce to leptogenesis. First-Principles Appendices: Includes complete proofs from Einstein–Cartan variational principles, sl(2, R) ⊕ su(2) Casimir matching, Riemann zeta functional continuation, and renormalization group scaling. Series Context (Zero-Spin Vacuum & EQBH Cosmology Program): Part 0: Geometric & Two-Time Topological Origin (DOI: 10.5281/zenodo.25166567) Part I: Main Cosmological Bounce Framework (DOI: 10.5281/zenodo.25156607) Part II: Turning-Point Crystalline Dynamics & Symmetry Breaking (DOI: 10.5281/zenodo.25157008) Part III: Quantum Mechanics of Gravitational Super-Atoms (DOI: 10.5281/zenodo.25157201) Part IV: Primordial Genesis & Inverse Spin-Seesaw (DOI: 10.5281/zenodo.25157233) Part V (This Work): Einstein–Cartan Torsion Crystals & First-Generation Standard Model Mass Hierarchy (DOI: 10.5281/zenodo.25167571)",
 "arxiv": "",
 "journal_version": false,
 "created": "2026-12-14",
@@ -16046,7 +16046,7 @@
 "W4297252790"
 ],
 [
-0.024017124227310765,
+0.024017124227310758,
 "W7112488221"
 ],
 [
@@ -16681,7 +16681,7 @@
 "W7221980379"
 ],
 [
-0.010258368014665302,
+0.0102583680146653,
 "W2110999179"
 ]
 ],
@@ -18416,7 +18416,7 @@
 "W2125102738"
 ],
 [
-0.014216512685622506,
+0.014216512685622502,
 "W4311771933"
 ]
 ],
@@ -18520,6 +18520,67 @@
 "nrefs": 72
 },
 {
+"id": "W7252426214",
+"doi": "10.48550/arxiv.2612.21738",
+"title": "Large-scale configuration interaction for nuclear structure: A heat-bath selection algorithm",
+"date": "2026-12-14",
+"type": "preprint",
+"venue": "arXiv",
+"url": "https://arxiv.org/abs/2612.21738",
+"authors": [
+"Alexander Tichai"
+],
+"author_ids": [
+"A5071177399"
+],
+"topics": [
+[
+"T10093",
+"Nuclear physics research studies",
+0.9994999766349792
+],
+[
+"T10921",
+"Neutrino Physics Research",
+9.999999747378752e-05
+],
+[
+"T10224",
+"Quantum Chromodynamics and Particle Interactions",
+0
+]
+],
+"abstract": "Configuration interaction (CI) is a well-established many-body approach for exploring the rich phenomenology of atomic nuclei. However, its applicability is severely limited by the exponential growth of the configuration space. In this work, a novel iterative heat-bath selection algorithm is introduced that identifies the most relevant determinants in the many-body configuration space. By retaining only the most important configurations, our approach drastically reduces the dimensionality of the many-body Hilbert space while keeping the resulting errors in nuclear observables small and systematically controllable. We benchmark the method in small systems for which exact solutions are computationally feasible and perform large-scale calculations of ground and excited states of $^{16}$O using chiral two- and three-nucleon interactions. The presented framework opens up new possibilities for extending large-scale CI calculations to heavier nuclei in no-core applications.",
+"arxiv": "2612.21738",
+"journal_version": false,
+"created": "2026-12-16",
+"fit": 0.0,
+"gate": 1.0,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [
+[
+0.050869554753097346,
+"W4407385499"
+]
+],
+"isme": false,
+"coauthors": [],
+"your_topics": [
+"Neutrino Physics Research"
+],
+"parts": [
+0.0,
+0.0,
+0.15,
+0.0,
+0.0
+],
+"score": 2.2,
+"nrefs": 65
+},
+{
 "id": "W7251576122",
 "doi": "10.22323/1.540.0010",
 "title": "Cosmic birefringence from a stiff axion-like field",
@@ -18604,67 +18665,6 @@
 "nrefs": 16
 },
 {
-"id": "W7252426214",
-"doi": "10.48550/arxiv.2612.21738",
-"title": "Large-scale configuration interaction for nuclear structure: A heat-bath selection algorithm",
-"date": "2026-12-14",
-"type": "preprint",
-"venue": "arXiv",
-"url": "https://arxiv.org/abs/2612.21738",
-"authors": [
-"Alexander Tichai"
-],
-"author_ids": [
-"A5071177399"
-],
-"topics": [
-[
-"T10093",
-"Nuclear physics research studies",
-0.9994999766349792
-],
-[
-"T10921",
-"Neutrino Physics Research",
-9.999999747378752e-05
-],
-[
-"T10224",
-"Quantum Chromodynamics and Particle Interactions",
-0
-]
-],
-"abstract": "Configuration interaction (CI) is a well-established many-body approach for exploring the rich phenomenology of atomic nuclei. However, its applicability is severely limited by the exponential growth of the configuration space. In this work, a novel iterative heat-bath selection algorithm is introduced that identifies the most relevant determinants in the many-body configuration space. By retaining only the most important configurations, our approach drastically reduces the dimensionality of the many-body Hilbert space while keeping the resulting errors in nuclear observables small and systematically controllable. We benchmark the method in small systems for which exact solutions are computationally feasible and perform large-scale calculations of ground and excited states of $^{16}$O using chiral two- and three-nucleon interactions. The presented framework opens up new possibilities for extending large-scale CI calculations to heavier nuclei in no-core applications.",
-"arxiv": "2612.21738",
-"journal_version": false,
-"created": "2026-12-16",
-"fit": 0.0,
-"gate": 1.0,
-"citR": [],
-"citE": [],
-"topR": [],
-"topE": [
-[
-0.050869554753097346,
-"W4407385499"
-]
-],
-"isme": false,
-"coauthors": [],
-"your_topics": [
-"Neutrino Physics Research"
-],
-"parts": [
-0.0,
-0.0,
-0.15,
-0.0,
-0.0
-],
-"score": 2.2,
-"nrefs": 65
-},
-{
 "id": "W7252462522",
 "doi": "10.48550/arxiv.2612.22575",
 "title": "Three-loop hard matching coefficient for quasi-TMDs",
@@ -18721,7 +18721,7 @@
 "W3047979840"
 ],
 [
-0.017409002877957967,
+0.017409002877957963,
 "W4292545695"
 ]
 ],
@@ -19189,7 +19189,7 @@
 "W7155110698"
 ],
 [
-0.02040851166885938,
+0.020408511668859375,
 "W2161783279"
 ]
 ],
@@ -22973,7 +22973,7 @@
 "topR": [],
 "topE": [
 [
-0.030051555368087454,
+0.030051555368087457,
 "W2258584306"
 ],
 [
@@ -25415,7 +25415,7 @@
 "topR": [],
 "topE": [
 [
-0.017419044832034103,
+0.0174190448320341,
 "W2258584306"
 ],
 [
@@ -26201,6 +26201,88 @@
 "nrefs": 0
 },
 {
+"id": "W7252423230",
+"doi": "10.48550/arxiv.2612.20720",
+"title": "The Chiral Ring and the Mass Gap in Four-Dimensional Super Yang-Mills Theory",
+"date": "2026-12-13",
+"type": "preprint",
+"venue": "arXiv",
+"url": "https://arxiv.org/abs/2612.20720",
+"authors": [
+"Kai Xu"
+],
+"author_ids": [
+"A5143994752"
+],
+"topics": [
+[
+"T10025",
+"Black Holes and Theoretical Physics",
+0.9672999978065491
+],
+[
+"T10287",
+"Algebraic structures and combinatorial models",
+0.012600000016391277
+],
+[
+"T10224",
+"Quantum Chromodynamics and Particle Interactions",
+0.010999999940395355
+]
+],
+"abstract": "In four-dimensional $\\mathcal N=1$ super Yang-Mills theory, the chiral ring determines the possible values of the gluino condensate. Can this information about the vacuum exclude excitations of arbitrarily low energy? We show how it can, assuming a continuum theory with specified local operator identities and short-distance bounds. Separating the factors in the chiral ring relation gives a term linear in the supercurrent. Its coefficient at zero momentum transfer is the derivative of the relation at the vacuum, and is nonzero. Locality and supersymmetry then bound a derivative of the stress tensor. We recover the translation generators from this derivative and use their Ward identity to prove a spectral gap in the entire vacuum sector. The construction of the theory is the subject of a companion paper in preparation. The text of this draft was written entirely by GPT. I plan to rewrite the paper myself, giving a fuller account of the physics and presenting more general results.",
+"arxiv": "2612.20720",
+"journal_version": false,
+"created": "2026-12-16",
+"fit": 0.014,
+"gate": 0.14,
+"citR": [],
+"citE": [
+"W2144624554"
+],
+"topR": [
+[
+0.014783936347483866,
+"W1973186550"
+],
+[
+0.011532651313454143,
+"W2019823945"
+],
+[
+0.010182118440365331,
+"W2068567247"
+]
+],
+"topE": [
+[
+0.03176195735327735,
+"W2162750483"
+],
+[
+0.025432183474892494,
+"W2043935734"
+],
+[
+0.019290008624521182,
+"W2081072710"
+]
+],
+"isme": false,
+"coauthors": [],
+"your_topics": [],
+"parts": [
+0.06,
+0.05,
+0.09,
+0.0,
+0.0
+],
+"score": 0.6,
+"nrefs": 15
+},
+{
 "id": "W7224867806",
 "doi": "10.1103/w3xh-v4rf",
 "title": "Deposition of α clusters on the surface of 28 Si",
@@ -26266,6 +26348,88 @@
 ],
 "score": 0.6,
 "nrefs": 47
+},
+{
+"id": "W7251637351",
+"doi": "10.5281/zenodo.25191308",
+"title": "The Planck Theorem: A Closed Scale from the Planck Vacuum to the meV Condensate",
+"date": "2026-12-14",
+"type": "preprint",
+"venue": "HAL",
+"url": "https://shs.hal.science/halshs-05908298",
+"authors": [
+"Sébastien Bouillet"
+],
+"author_ids": [
+"A5160714279"
+],
+"topics": [
+[
+"T11415",
+"Noncommutative and Quantum Gravity Theories",
+0.5278000235557556
+],
+[
+"T10095",
+"Cosmology and Gravitation Theories",
+0.28690001368522644
+],
+[
+"T12516",
+"Advanced Mathematical Theories and Applications",
+0.06859999895095825
+]
+],
+"abstract": "The Planck Theorem: A Closed Scale from the Planck Vacuum to the meV Condensate (main article) This text gathers into a single, self-contained article the demonstration developed across a companion series of papers (Note I; Articles II–V), together with a prediction registered in advance (Article VI), the instrument-by-instrument decision rules and measurement paper — which includes the QB40 experiment — and the working note on the tenant of the address. Definition of the Planck theorem. The Planck scale is proven in form, in position, in role and in coherence, at machine precision — but its value is not provable, and this impossibility is itself proven. The form boils down to the quartic lock: Λ = 8πG(mc²)⁴ / ħ³c⁷ where Λ is the cosmological constant, the single measured input of the system, and m the mass of the vacuum grain, a boson of about 2.2479 meV. Read through the area, the same quantity measures the horizon's entropy area: the form is closed, the value remains open — it belongs to measurement alone. The two-step result — the form. A tautological identity relates the de Sitter horizon to the Planck scale exactly: R_dS / l_P = (m_P / m)² · √(3/8π) — exactly where m is the unique mass constructible from the vacuum: m = (ρ_Λ · ħ³ / c⁵)^(1/4) = 2.247869 meV/c² The quartic lock then relates Λ to the mass of a condensate, and the scale kernel reads three times as a square — wall side, seed side, throat side: x = Λ · l_P² = 8π(m / m_P)⁴ = 2.888137×10⁻¹²² reducing the entire edifice to a rank-1 monomial with no free parameter. The chain closes at machine zero on CODATA and Planck 2018 inputs: 18 exact identities and 12 mirror inversions, independently re-verified from published values alone. The two-step result — the limit, and it is a theorem. No equation of the chain elects the value of the abscissa: the battery holds at any abscissa, and 2.8 million monomials scanned produce no closed writing of the scale. The form is demonstrated, the value is measured — and this closure structure is not a confession but a theorem, explained by the law of the single mesh. The canonical chain (chain B, Planck 2018). Λ = 1.1056×10⁻⁵² m⁻² → x = 2.888137×10⁻¹²² → S = ln(R_dS/l_P) = 140.476691 → m = 2.247869 meV → ν = mc²/h = 543.5324 GHz The chain imposes a black-hole–condensate pair (M* = 4.7034×10²¹ kg, T_H(M*) = mc²/k_B = 26.0854 K) and a closure mass M_total = 1.1091×10⁵³ kg whose horizon is exactly the de Sitter horizon. The triple window: T_H(M*) = 26.0854 K ⇔ ν = 543.5324 GHz ⇔ Λ = 1.1056×10⁻⁵² m⁻² — one measurement imposes the three, and any discordance beyond the window overturns the entire corpus. The registered prediction and the ten fronts. A boson at 2.2479 ± 0.0046 meV, falsifiable at the address ν = mc²/h = 543.5324 GHz through three nested objects, each with its own verdict: the relation band (543.53 ± 2.0 GHz at 1σ, propagated from the Planck 2018 CMB+BAO error bars; 539.4–547.7 GHz at 2σ — the only prediction window in the statistical sense), the canonical window (541.38–544.62 GHz, the bet on the canonical reading of Λ), and the golden bet(ν_φ = 542.428 GHz ± 5 MHz). The fronts: the meV haloscope (the address falls in the 500–602 GHz gap: no ongoing experiment covers it), the sub-millimetre line at ν/2 = 271.766195 GHz (ALMA band 6, executable today — a narrow line with an axionic signature elects canon B among the four preregistered predictions and reconstructs the whole address through the exact doubling ν_H(M*) = 2ν), the wide-band search 0.1–10 meV, the gravitational glitch (measured at δ_g = −0.80 % ± 0.25 % from CMB and BAO, arXiv:2609.40176 — a post-hoc reading registered as such, not a preregistered prediction; the registered bet is that δ_g equals the inter-canon gap, −0.78 % chain A / −0.885 % PR3, decision window [−1.05 %; −0.55 %]; the future judge is Euclid DR1 Complete, 16 June 2027), the equation of state w = −1 with |w_a| ≤ 7×10⁻⁷ (DESI DR3), ΔN_eff ≈ 0 (Simons Observatory, CMB-S4), neutron-star cooling, and the coupling-free routes (vacuum birefringence, helioscopes, magnetospheres, photon regeneration). A null signal does not rule the bet out; a non-null signal settles it. The registered Bayesian protocol. One measurement refutes (glitch confirmed at ≥ 5σ, Λ outside its window, dynamic w at ≥ 5σ); two judges validate at the base prior (the line plus the erasure of the glitch: 98.6 %); three validate even at a hostile prior (plus Λ within its ± 0.18 % window: 86.6 %). Today, with the decades of data already counted, nothing confirms, nothing refutes: the silence is dated. What the article contains. §1 the problem of the scale; §2 the Planck seed (the tautological identity, the locking of the degree of freedom, the gravitational glitch and the canon deviation B→A); §3 the quartic lock and the closure law; §4 the derived chain (condensate, channel, entangled pair, mass closure, dark-matter sector); §5 internal structure (structural identities and the cosmological bounce); §6 what is not demonstrated (closed inventory of unknowns, the tenant and its two worlds, gold); §7 the ten measurable fronts; §8 the routes of validation; §9 conclusion. The readings of the working note are integrated where they belong: the channel is the place where the tenant lives; the tenant may be a pair whose leaves would be black-dimension axions — a signal would name the leaves, not refute the structure; the bounce is admitted as two temporal leaves of the same kernel; and the deviation of canon B towards A is read as the two-gravities dislocation, with the bet on δ_g registered before any future measurement. Files. The article, French and English; the_planck_theorem_demo_fr.py and the_planck_theorem_demo_en.py, self-contained executables demonstrating the theorem (61 checks, 61/61 passed); two demonstration documents reproducing the verified output; the balance sheet of the equations. Companion deposits. Corpus and companion papers: doi:10.5281/zenodo.23949407; prediction registered in advance: doi:10.5281/zenodo.23949408; decision rules and measurement paper, including the QB40 experiment: doi:10.5281/zenodo.24057270; working note on the tenant of the address: doi:10.5281/zenodo.24607128. Methods note. This work was carried out with the assistance of a generative AI system. The conjectures, the choice of tests and all scientific decisions were made under the author's intellectual direction; the algebraic exploration, the systematic scans and the numerical verification were performed with the assistance of this system, under the author's control. All identities presented were re-verified by an independent computation, rebuilt from published values (CODATA, Planck 2018), without reusing any result of the corpus. The author bears full responsibility for the content, the claims and the pre-registered predictions. Version note (V3, 18 December 2026). This version separates and names three nested objects around the address: the relation band (ν=543.53 GHz ±2.0 GHz at 1σ, propagated from the Planck 2018 CMB+BAO error bars; 539.4–547.7 GHz at 2σ — the only prediction window in the statistical sense), the canonical window (541.38–544.62 GHz, a bet on the canonical reading of Λ) and the golden bet (νφ=542.428 GHz ±5 MHz, a bet on Λ at the 3.69×10−5 level, about four hundred times Planck precision). Two labels are withdrawn: the δg reading is not a preregistered prediction (the value had been public since 1 October 2026, arXiv:2609.40176); the δg value is measured from CMB and BAO, not by Euclid DR1, which remains the future judge (DR1 Complete, 16 June 2027). Chain A is labelled a mixed couple (H0 and ΩΛ from two different Planck columns), the declared basis of the golden bet. No canonical number changes: canon B reproduces the Planck 2018 CMB+BAO column to six digits (Λ=1.10560×10−52 m$^{-2}$, ν=543.532 GHz, m=2.2479 meV). Earlier versions remain accessible and are authoritative for priority. Keywords: cosmological constant, Planck scale, de Sitter vacuum, dark energy, quartic lock, meV haloscope, preregistered prediction, falsifiable, swampland/dark dimension. Suggested classification: gr-qc (cross-lists: astro-ph.CO, hep-ph).",
+"arxiv": "",
+"journal_version": false,
+"created": "2026-12-15",
+"fit": 0.016,
+"gate": 0.16,
+"citR": [],
+"citE": [
+"W4288079944"
+],
+"topR": [
+[
+0.0059021768049345846,
+"W2886932741"
+],
+[
+0.005634206317557117,
+"W4409501049"
+],
+[
+0.005571709783866477,
+"W2951068726"
+]
+],
+"topE": [
+[
+0.020479571089778867,
+"W7217893892"
+],
+[
+0.01912959720744297,
+"W7152441357"
+],
+[
+0.018911749759135767,
+"W4400823509"
+]
+],
+"isme": false,
+"coauthors": [],
+"your_topics": [],
+"parts": [
+0.06,
+0.02,
+0.06,
+0.0,
+0.0
+],
+"score": 0.6,
+"nrefs": 15
 },
 {
 "id": "W7251907606",
@@ -26524,88 +26688,6 @@
 ],
 "score": 0.6,
 "nrefs": 51
-},
-{
-"id": "W7252423230",
-"doi": "10.48550/arxiv.2612.20720",
-"title": "The Chiral Ring and the Mass Gap in Four-Dimensional Super Yang-Mills Theory",
-"date": "2026-12-13",
-"type": "preprint",
-"venue": "arXiv",
-"url": "https://arxiv.org/abs/2612.20720",
-"authors": [
-"Kai Xu"
-],
-"author_ids": [
-"A5143994752"
-],
-"topics": [
-[
-"T10025",
-"Black Holes and Theoretical Physics",
-0.9672999978065491
-],
-[
-"T10287",
-"Algebraic structures and combinatorial models",
-0.012600000016391277
-],
-[
-"T10224",
-"Quantum Chromodynamics and Particle Interactions",
-0.010999999940395355
-]
-],
-"abstract": "In four-dimensional $\\mathcal N=1$ super Yang-Mills theory, the chiral ring determines the possible values of the gluino condensate. Can this information about the vacuum exclude excitations of arbitrarily low energy? We show how it can, assuming a continuum theory with specified local operator identities and short-distance bounds. Separating the factors in the chiral ring relation gives a term linear in the supercurrent. Its coefficient at zero momentum transfer is the derivative of the relation at the vacuum, and is nonzero. Locality and supersymmetry then bound a derivative of the stress tensor. We recover the translation generators from this derivative and use their Ward identity to prove a spectral gap in the entire vacuum sector. The construction of the theory is the subject of a companion paper in preparation. The text of this draft was written entirely by GPT. I plan to rewrite the paper myself, giving a fuller account of the physics and presenting more general results.",
-"arxiv": "2612.20720",
-"journal_version": false,
-"created": "2026-12-16",
-"fit": 0.014,
-"gate": 0.14,
-"citR": [],
-"citE": [
-"W2144624554"
-],
-"topR": [
-[
-0.014783936347483866,
-"W1973186550"
-],
-[
-0.011532651313454143,
-"W2019823945"
-],
-[
-0.010182118440365331,
-"W2068567247"
-]
-],
-"topE": [
-[
-0.03176195735327735,
-"W2162750483"
-],
-[
-0.025432183474892494,
-"W2043935734"
-],
-[
-0.019290008624521182,
-"W2081072710"
-]
-],
-"isme": false,
-"coauthors": [],
-"your_topics": [],
-"parts": [
-0.06,
-0.05,
-0.09,
-0.0,
-0.0
-],
-"score": 0.6,
-"nrefs": 15
 },
 {
 "id": "W7252459217",
@@ -27035,11 +27117,11 @@
 "topR": [],
 "topE": [
 [
-0.01999379502513079,
+0.019993795025130795,
 "W7125705324"
 ],
 [
-0.017080450534929896,
+0.0170804505349299,
 "W4399404957"
 ],
 [
@@ -27484,7 +27566,7 @@
 "W2018992262"
 ],
 [
-0.058522184013507485,
+0.05852218401350749,
 "W4360948430"
 ],
 [
@@ -27971,8 +28053,8 @@
 "Jian Zhou"
 ],
 "author_ids": [
-"A5153564528",
-"A5159770064"
+"A5044835035",
+"A5149846552"
 ],
 "topics": [
 [
@@ -29034,7 +29116,7 @@
 "W1972290187"
 ],
 [
-0.01962702622726808,
+0.019627026227268078,
 "W4399404957"
 ],
 [
@@ -33237,73 +33319,6 @@
 "nrefs": 22
 },
 {
-"id": "W7251637351",
-"doi": "10.5281/zenodo.25191308",
-"title": "The Planck Theorem: A Closed Scale from the Planck Vacuum to the meV Condensate",
-"date": "2026-12-14",
-"type": "preprint",
-"venue": "HAL",
-"url": "https://shs.hal.science/halshs-05908298",
-"authors": [
-"Sébastien Bouillet"
-],
-"author_ids": [
-"A5160714279"
-],
-"topics": [
-[
-"T11415",
-"Noncommutative and Quantum Gravity Theories",
-0.5278000235557556
-],
-[
-"T10095",
-"Cosmology and Gravitation Theories",
-0.28690001368522644
-],
-[
-"T12516",
-"Advanced Mathematical Theories and Applications",
-0.06859999895095825
-]
-],
-"abstract": "The Planck Theorem: A Closed Scale from the Planck Vacuum to the meV Condensate (main article) This text gathers into a single, self-contained article the demonstration developed across a companion series of papers (Note I; Articles II–V), together with a prediction registered in advance (Article VI), the instrument-by-instrument decision rules and measurement paper — which includes the QB40 experiment — and the working note on the tenant of the address. Definition of the Planck theorem. The Planck scale is proven in form, in position, in role and in coherence, at machine precision — but its value is not provable, and this impossibility is itself proven. The form boils down to the quartic lock: Λ = 8πG(mc²)⁴ / ħ³c⁷ where Λ is the cosmological constant, the single measured input of the system, and m the mass of the vacuum grain, a boson of about 2.2479 meV. Read through the area, the same quantity measures the horizon's entropy area: the form is closed, the value remains open — it belongs to measurement alone. The two-step result — the form. A tautological identity relates the de Sitter horizon to the Planck scale exactly: R_dS / l_P = (m_P / m)² · √(3/8π) — exactly where m is the unique mass constructible from the vacuum: m = (ρ_Λ · ħ³ / c⁵)^(1/4) = 2.247869 meV/c² The quartic lock then relates Λ to the mass of a condensate, and the scale kernel reads three times as a square — wall side, seed side, throat side: x = Λ · l_P² = 8π(m / m_P)⁴ = 2.888137×10⁻¹²² reducing the entire edifice to a rank-1 monomial with no free parameter. The chain closes at machine zero on CODATA and Planck 2018 inputs: 18 exact identities and 12 mirror inversions, independently re-verified from published values alone. The two-step result — the limit, and it is a theorem. No equation of the chain elects the value of the abscissa: the battery holds at any abscissa, and 2.8 million monomials scanned produce no closed writing of the scale. The form is demonstrated, the value is measured — and this closure structure is not a confession but a theorem, explained by the law of the single mesh. The canonical chain (chain B, Planck 2018). Λ = 1.1056×10⁻⁵² m⁻² → x = 2.888137×10⁻¹²² → S = ln(R_dS/l_P) = 140.476691 → m = 2.247869 meV → ν = mc²/h = 543.5324 GHz The chain imposes a black-hole–condensate pair (M* = 4.7034×10²¹ kg, T_H(M*) = mc²/k_B = 26.0854 K) and a closure mass M_total = 1.1091×10⁵³ kg whose horizon is exactly the de Sitter horizon. The triple window: T_H(M*) = 26.0854 K ⇔ ν = 543.5324 GHz ⇔ Λ = 1.1056×10⁻⁵² m⁻² — one measurement imposes the three, and any discordance beyond the window overturns the entire corpus. The registered prediction and the ten fronts. A boson at 2.2479 ± 0.0046 meV, falsifiable at the address ν = mc²/h = 543.5324 GHz through three nested objects, each with its own verdict: the relation band (543.53 ± 2.0 GHz at 1σ, propagated from the Planck 2018 CMB+BAO error bars; 539.4–547.7 GHz at 2σ — the only prediction window in the statistical sense), the canonical window (541.38–544.62 GHz, the bet on the canonical reading of Λ), and the golden bet(ν_φ = 542.428 GHz ± 5 MHz). The fronts: the meV haloscope (the address falls in the 500–602 GHz gap: no ongoing experiment covers it), the sub-millimetre line at ν/2 = 271.766195 GHz (ALMA band 6, executable today — a narrow line with an axionic signature elects canon B among the four preregistered predictions and reconstructs the whole address through the exact doubling ν_H(M*) = 2ν), the wide-band search 0.1–10 meV, the gravitational glitch (measured at δ_g = −0.80 % ± 0.25 % from CMB and BAO, arXiv:2609.40176 — a post-hoc reading registered as such, not a preregistered prediction; the registered bet is that δ_g equals the inter-canon gap, −0.78 % chain A / −0.885 % PR3, decision window [−1.05 %; −0.55 %]; the future judge is Euclid DR1 Complete, 16 June 2027), the equation of state w = −1 with |w_a| ≤ 7×10⁻⁷ (DESI DR3), ΔN_eff ≈ 0 (Simons Observatory, CMB-S4), neutron-star cooling, and the coupling-free routes (vacuum birefringence, helioscopes, magnetospheres, photon regeneration). A null signal does not rule the bet out; a non-null signal settles it. The registered Bayesian protocol. One measurement refutes (glitch confirmed at ≥ 5σ, Λ outside its window, dynamic w at ≥ 5σ); two judges validate at the base prior (the line plus the erasure of the glitch: 98.6 %); three validate even at a hostile prior (plus Λ within its ± 0.18 % window: 86.6 %). Today, with the decades of data already counted, nothing confirms, nothing refutes: the silence is dated. What the article contains. §1 the problem of the scale; §2 the Planck seed (the tautological identity, the locking of the degree of freedom, the gravitational glitch and the canon deviation B→A); §3 the quartic lock and the closure law; §4 the derived chain (condensate, channel, entangled pair, mass closure, dark-matter sector); §5 internal structure (structural identities and the cosmological bounce); §6 what is not demonstrated (closed inventory of unknowns, the tenant and its two worlds, gold); §7 the ten measurable fronts; §8 the routes of validation; §9 conclusion. The readings of the working note are integrated where they belong: the channel is the place where the tenant lives; the tenant may be a pair whose leaves would be black-dimension axions — a signal would name the leaves, not refute the structure; the bounce is admitted as two temporal leaves of the same kernel; and the deviation of canon B towards A is read as the two-gravities dislocation, with the bet on δ_g registered before any future measurement. Files. The article, French and English; the_planck_theorem_demo_fr.py and the_planck_theorem_demo_en.py, self-contained executables demonstrating the theorem (61 checks, 61/61 passed); two demonstration documents reproducing the verified output; the balance sheet of the equations. Companion deposits. Corpus and companion papers: doi:10.5281/zenodo.23949407; prediction registered in advance: doi:10.5281/zenodo.23949408; decision rules and measurement paper, including the QB40 experiment: doi:10.5281/zenodo.24057270; working note on the tenant of the address: doi:10.5281/zenodo.24607128. Methods note. This work was carried out with the assistance of a generative AI system. The conjectures, the choice of tests and all scientific decisions were made under the author's intellectual direction; the algebraic exploration, the systematic scans and the numerical verification were performed with the assistance of this system, under the author's control. All identities presented were re-verified by an independent computation, rebuilt from published values (CODATA, Planck 2018), without reusing any result of the corpus. The author bears full responsibility for the content, the claims and the pre-registered predictions. Version note (V3, 18 December 2026). This version separates and names three nested objects around the address: the relation band (ν=543.53 GHz ±2.0 GHz at 1σ, propagated from the Planck 2018 CMB+BAO error bars; 539.4–547.7 GHz at 2σ — the only prediction window in the statistical sense), the canonical window (541.38–544.62 GHz, a bet on the canonical reading of Λ) and the golden bet (νφ=542.428 GHz ±5 MHz, a bet on Λ at the 3.69×10−5 level, about four hundred times Planck precision). Two labels are withdrawn: the δg reading is not a preregistered prediction (the value had been public since 1 October 2026, arXiv:2609.40176); the δg value is measured from CMB and BAO, not by Euclid DR1, which remains the future judge (DR1 Complete, 16 June 2027). Chain A is labelled a mixed couple (H0 and ΩΛ from two different Planck columns), the declared basis of the golden bet. No canonical number changes: canon B reproduces the Planck 2018 CMB+BAO column to six digits (Λ=1.10560×10−52 m$^{-2}$, ν=543.532 GHz, m=2.2479 meV). Earlier versions remain accessible and are authoritative for priority. Keywords: cosmological constant, Planck scale, de Sitter vacuum, dark energy, quartic lock, meV haloscope, preregistered prediction, falsifiable, swampland/dark dimension. Suggested classification: gr-qc (cross-lists: astro-ph.CO, hep-ph).",
-"arxiv": "",
-"journal_version": false,
-"created": "2026-12-15",
-"fit": 0.009,
-"gate": 0.09,
-"citR": [],
-"citE": [],
-"topR": [],
-"topE": [
-[
-0.018982218175273586,
-"W4400823509"
-],
-[
-0.01721955190591801,
-"W7217893892"
-],
-[
-0.016084472209345734,
-"W7152441357"
-]
-],
-"isme": false,
-"coauthors": [],
-"your_topics": [],
-"parts": [
-0.0,
-0.0,
-0.05,
-0.0,
-0.0
-],
-"score": 0.1,
-"nrefs": 14
-},
-{
 "id": "W7251678795",
 "doi": "10.5281/zenodo.25196773",
 "title": "Geometric-Fractal Model of Spacetime / Modello Geometrico-Frattale dello Spaziotempo",
@@ -33535,7 +33550,7 @@
 0.02070000022649765
 ]
 ],
-"abstract": "Topological Stability and Parameter Reduction (EGGT Phenomenological frameworks of emergent gravity often face the critical objection of relying on multiple free parameters calibrated empirically to match astrophysical and quantum observations. Across Papers I–VII of the Emergent Granular Gravity Theory (EGGT) series, spacetime has been modeled as an active, three-dimensional elastic lattice of fundamental graviton nodes bounded by the Planck length (lₚ ≈ 1.616 × 10⁻³⁵ m) and causal update interval (tₚ = lₚ/c), already linking the reduced Planck constant (ℏ = μᵥV₄/c) and the galactic critical acceleration (a₀ ≡ (c²/2π)√(2Λ₀/3)) to elementary cellular scales. In this paper, we achieve first-principles closure by deriving the remaining dimensionless coupling parameters directly from three-dimensional network topology and Planck-scale thermodynamic stability. First, we prove from the intrinsic shear modulus (μᵥ = c⁴/(Glₚ²)) and saturation mass density (ρₚ = c⁵/(ℏG²)) that transverse lattice disturbances propagate strictly at v_wave = √(μᵥ/ρₚ) = c, explaining why gravitational and electromagnetic waves travel at the speed of light regardless of the subluminal orbital velocity of their astrophysical sources. Second, applying Maxwell–Calladine rigidity theory to an isotropic stochastic graviton network of coordination number z, we derive the dimensionless shear coupling κ_el = (z − 6)/15, the cosmological anchoring percolation threshold ρ₀ ≡ 3c²Λ₀/(8πG), and the mesoscopic collapse core factor ξ_core ≡ (mₚ/m_nuc)^(2/3) ≈ 3.12 × 10¹³ without manual fine-tuning. Falsifiable signatures linking gravitational-wave polarization dispersion, galactic rotation tightness, and mesoscopic interferometry are presented. --- Emergent Granular Gravity Theory (EGGT) Series — Interlinked Records: - Paper I (Foundational Framework, V3.4):The Elastic Architecture of the Vacuum: Phenomenological Unification of Quantum Mechanics and General Relativity via Emergent Granular Gravity — DOI: 10.5281/zenodo.24749141 (Concept DOI: 10.5281/zenodo.24440090) - Paper II (Planck Star Genesis, V3.0):The Birth of the Planck Star: Vacuum Elastic Snap-Back and the Dynamic Genesis of Non-Singular Black Holes in Emergent Granular Gravity — DOI: 10.5281/zenodo.24757162 - Paper III (Variational Action, V1.0):The Variational Foundations of Spacetime: Discrete Action of the Graviton Network and the Emergent Continuum Limit in Granular Gravity (EGGT) — DOI: 10.5281/zenodo.24801152 (Concept DOI: 10.5281/zenodo.24801151) - Paper IV (Cosmological Dark Sector, V1.0):The Cosmological Dark Sector in Emergent Granular Gravity: Elastic Shear Memory, Cluster Lensing, and Differential Void Expansion — DOI: 10.5281/zenodo.24884635 - Paper V (Emergent Quantum Mechanics, V1.0):Emergent Quantum Mechanics and Gravitational Decoherence: Stochastic Vacuum Diffusion, Quantum Paradoxes, and the Mesoscopic Collapse Threshold in Emergent Granular Gravity (EGGT) — DOI: 10.5281/zenodo.24899387 - Paper VI (Origin of Inertia, V1.0):Inertia: From the Primordial Universe to Quantum Physics in EGGT — DOI: 10.5281/zenodo.25037230 - Paper VII (Granular Nature of Time, V1.0):The Granular Nature of Time: Relativistic Dilation, Gravitational Tension, and Interaction Memory in Emergent Granular Gravity (EGGT) — DOI: 10.5281/zenodo.25102489 - Paper VIII (Parameter Reduction and Topological Stability, V1.0):Parameter Reduction and Topological Stability in Emergent Granular Gravity: Deriving Dimensionless Couplings and Causal Wave Speed from Planck-Scale Network Mechanics — DOI: 10.5281/zenodo.25198502",
+"abstract": "Topological Stability and Parameter Reduction (EGGT Phenomenological frameworks of emergent gravity often face the critical objection of relying on multiple free parameters calibrated empirically to match astrophysical and quantum observations. Across Papers I–VII of the Emergent Granular Gravity Theory (EGGT) series, spacetime has been modeled as an active, three-dimensional elastic lattice of fundamental graviton nodes bounded by the Planck length (lₚ ≈ 1.616 × 10⁻³⁵ m) and causal update interval (tₚ = lₚ/c), already linking the reduced Planck constant (ℏ = μᵥV₄/c) and the galactic critical acceleration (a₀ ≡ (c²/2π)√(2Λ₀/3)) to elementary cellular scales. In this paper, we achieve first-principles closure by deriving the remaining dimensionless coupling parameters directly from three-dimensional network topology and Planck-scale thermodynamic stability. First, we prove from the intrinsic shear modulus (μᵥ = c⁴/(Glₚ²)) and saturation mass density (ρₚ = c⁵/(ℏG²)) that transverse lattice disturbances propagate strictly at v_wave = √(μᵥ/ρₚ) = c, explaining why gravitational and electromagnetic waves travel at the speed of light regardless of the subluminal orbital velocity of their astrophysical sources. Second, applying Maxwell–Calladine rigidity theory to an isotropic stochastic graviton network of coordination number z, we derive the dimensionless shear coupling κ_el = (z − 6)/15, the cosmological anchoring percolation threshold ρ₀ ≡ 3c²Λ₀/(8πG), and the mesoscopic collapse core factor ξ_core ≡ (mₚ/m_nuc)^(2/3) ≈ 3.12 × 10¹³ without manual fine-tuning. Falsifiable signatures linking gravitational-wave polarization dispersion, galactic rotation tightness, and mesoscopic interferometry are presented. Updates in Version 2 (v2): Introduced the explicit covariant viscoelastic formulation of the Granular Tension Tensor ℰ_μν(l_P) in Section 1 (Eq. 2), establishing full mathematical self-consistency by explicitly defining the intrinsic vacuum shear modulus (μ_v), the trace-free geometric shear strain tensor (σ̃_μν), and the local baryonic anchoring vibrational stress factor χ(ρ_loc) prior to the first-principles derivations of c, κ_el, ρ_0, and ξ_core. --- Emergent Granular Gravity Theory (EGGT) Series — Interlinked Records: - Paper I (Foundational Framework, V3.4):The Elastic Architecture of the Vacuum: Phenomenological Unification of Quantum Mechanics and General Relativity via Emergent Granular Gravity — DOI: 10.5281/zenodo.24749141 (Concept DOI: 10.5281/zenodo.24440090) - Paper II (Planck Star Genesis, V3.0):The Birth of the Planck Star: Vacuum Elastic Snap-Back and the Dynamic Genesis of Non-Singular Black Holes in Emergent Granular Gravity — DOI: 10.5281/zenodo.24757162 - Paper III (Variational Action, V1.0):The Variational Foundations of Spacetime: Discrete Action of the Graviton Network and the Emergent Continuum Limit in Granular Gravity (EGGT) — DOI: 10.5281/zenodo.24801152 (Concept DOI: 10.5281/zenodo.24801151) - Paper IV (Cosmological Dark Sector, V1.0):The Cosmological Dark Sector in Emergent Granular Gravity: Elastic Shear Memory, Cluster Lensing, and Differential Void Expansion — DOI: 10.5281/zenodo.24884635 - Paper V (Emergent Quantum Mechanics, V1.0):Emergent Quantum Mechanics and Gravitational Decoherence: Stochastic Vacuum Diffusion, Quantum Paradoxes, and the Mesoscopic Collapse Threshold in Emergent Granular Gravity (EGGT) — DOI: 10.5281/zenodo.24899387 - Paper VI (Origin of Inertia, V1.0):Inertia: From the Primordial Universe to Quantum Physics in EGGT — DOI: 10.5281/zenodo.25037230 - Paper VII (Granular Nature of Time, V1.0):The Granular Nature of Time: Relativistic Dilation, Gravitational Tension, and Interaction Memory in Emergent Granular Gravity (EGGT) — DOI: 10.5281/zenodo.25102489 - Paper VIII (Parameter Reduction and Topological Stability, V2.0): Parameter Reduction and Topological Stability in Emergent Granular Gravity: Deriving Dimensionless Couplings and Causal Wave Speed from Planck-Scale Network Mechanics (V2.0 DOI: 10.5281/zenodo.25402356; V1.0 DOI: 10.5281/zenodo.25198502) Version 2.0 Release Note: Added the explicit covariant viscoelastic formulation of the Granular Tension Tensor E_μν(l_P) in Section 1 (Eq. 2) for full mathematical self-consistency.",
 "arxiv": "",
 "journal_version": false,
 "created": "2026-12-15",
@@ -35039,7 +35054,7 @@
 "date": "2026-12-14",
 "type": "preprint",
 "venue": "arXiv",
-"url": "https://doi.org/10.48550/arxiv.2612.26695",
+"url": "https://arxiv.org/abs/2612.26695",
 "authors": [
 "Ya. D. Krivenko-Emetov"
 ],
@@ -35086,7 +35101,7 @@
 0.01
 ],
 "score": 0.1,
-"nrefs": 0
+"nrefs": 44
 },
 {
 "id": "W7167805035",
@@ -36578,6 +36593,60 @@
 "nrefs": 8
 },
 {
+"id": "W7251168304",
+"doi": "10.5281/zenodo.25162276",
+"title": "Zero-Trust Exact Rational Certification in Matrix Quantum Gravity: Emergent 3D Fuzzy-Sphere Geometry, Hilbert-17th Duality, and Degree-8 Planar Bootstraps",
+"date": "2026-12-14",
+"type": "preprint",
+"venue": "Zenodo (CERN European Organization for Nuclear Research)",
+"url": "https://doi.org/10.5281/zenodo.25162276",
+"authors": [
+"Kias Henry"
+],
+"author_ids": [
+"A5146382536"
+],
+"topics": [
+[
+"T11415",
+"Noncommutative and Quantum Gravity Theories",
+0.9340999722480774
+],
+[
+"T10025",
+"Black Holes and Theoretical Physics",
+0.0142000000923872
+],
+[
+"T10963",
+"Advanced Optimization Algorithms Research",
+0.0052999998442828655
+]
+],
+"abstract": "We apply the exact rational conic optimization and proof-certification engine FacetEx v4.1 to upgrade five core problems of emergent 3D fuzzy-sphere geometry in Yang–Mills–Myers, BMN, IKKT, and O'Connor–Ydri matrix models from floating-point bootstrap heuristics to zero-trust, SHA-256-hashed mathematical proofs over Q: Universal λc = 1 Degree-4 SOS / Hilbert-17th Phase-Transition Duality (Theorem 2.1): For every matrix size N ≥ 2, the Yang–Mills–Myers potential admits a degree-4 commutative or non-commutative cyclic trace-SOS decomposition if and only if λ ≥ 1. Below λc = 1 (the emergent fuzzy-sphere phase), naive degree-4 SOS bounds diverge to −∞, and global non-negativity strictly requires rational Hilbert-17th Casimir denominators, realized explicitly on su(2)3 by a closed-form Universal 5-Square Casimir Identity valid for all λ ∈ [0, 1). General-N Multi-Sphere Gravitational Coalescence & Exact 24D su(3)3 Stability, Barrier-Free Path, and Stabilization (Theorems 2.2–2.3): Exact rational SOS proofs of multi-sphere coalescence (ΔV = (|v*(λ)|/8)(N3 − ΣNa3) > 0) plus exact zero-square-root LDLT certification over Q[i] of the 24×24 Hessian at the spin-1 fuzzy sphere (V = −81/16, exact rank 16/24, nullity 8, canonical ωmin2 = 9/2, 07c). At μ = γ = 0, the reducible spin-1/2 ⊕ 0 configuration (V = −81/64, exact locally PSD rank 14/24, nullity 10, 07d) admits an explicit closed-form two-leg barrier-free coalescence path through a tachyonic absorption shell (V(t) = −81/16 + (243/64)(1 − t)2) directly into the spin-1 sphere; adding bare mass (λ = 5/8, 07e) or O'Connor–Ydri radial confinement (γ = 1/2, μ = 0, 07f) lifts all 3 flat translation modes to exact rank 17/24 and nullity 7, restoring a strict Morse–Bott local minimum with an energy barrier. Rational-Denominator Collective Quantum Bootstrap & 97.18% Certification of Lüscher–Münster's 9D Massless SU(2) Yang–Mills Mass Gap (Theorems 3.1–3.2): Weighted-measure rescaling dν̃ = |ψ0|2(d + I2)−2k d9M linearizes rational collective vector fields into a single convex SDP, shattering the Yang–Mills flat-direction barrier. A compact 29-square exact rational SOS proof certifies E0 ≥ 504063/100000 = 5.040630 (ε0+ ≥ 4.00075), capturing 97.18% of Lüscher–Münster's benchmark constant (5.18674) and bracketing 3-panel 423 degree-14 9D Fock-space Rayleigh–Ritz (E0 = 5.186979, E1 = 8.064320) within 2.82%. Twelve certified quantum bounds across 0 ≤ κ ≤ 10 prove quantum evaporation of emergent fuzzy spheres deep into classically stable regimes. Degree-8 Large-N Planar Bootstrap & Strict Non-Perturbative 3D Chiral Condensation (Theorem 4.1): Chiral-octahedral orbit compression builds the exact 34-variable continuous-SO(3) degree-8 planar loop-equation hierarchy (41 degree-8 orbits, 18 independent loop equations, irrep blocks 12×12, 18×18, 12×12, 4×4, plus q22 = t22 factorization). Breaking the degree-6 bootstrap deadlock for the confined O'Connor–Ydri model (γ = 1/2), exact rational SDP dual proofs establish unconditionally for every SO(3)-invariant planar solution that w3 = i t(X1[X2,X3]) < 0 strictly at α = 1, 2, 3 (outward-rounded w3 ≤ −0.210209, −0.592941, −0.250394), with disjoint emergent radius islands, exact SDP Farkas boundary exclusions at t2 ∈ {12/25, 23/25, 7/10, 3}, and independent N = 18 Langevin Monte Carlo cross-checks landing inside every island. Multi-Scale 10120 UV–IR Conic Certification & Zero-Trust Verification (Theorem 5.1): Exact zero-gap certification of 10120-scale (S+3)4 and (L3)4 hierarchies (where float64 Clarabel silently reports the wrong sign −1.23×10239 or raises SolverError) and a Pataki dsing = 2 degenerate bootstrap face. Version 3 Updates (Post-Adversarial Audit): Corrects Theorem 2.3(2) with an explicit closed-form barrier-free coalescence path at μ = γ = 0 plus three new exact 24×24 Hessian certificates (07d–07f) proving stabilization under bare mass (μ > 0) and confinement (γ > 0); fixes explicit vs. spontaneous chiral-condensation terminology; applies strict outward rounding across all certified tables and corrects Table 3's α = 3 degree-6 row; upgrades 9D Rayleigh–Ritz to a 3-panel 423 degree 10–14 grid; and corrects bibliography entries (Berenstein–Hulsey 2022, Madore 1992, adding Lüscher–Münster 1984). Zero-Trust Verification Archive: The companion ZIP packages all 78/78 SHA-256 rational proof certificates (27 SOS, 50 SDP, 1 SOCP), source scripts, and the zero-dependency pure-Python 3 standard-library verifier (python verify_all_standalone.py), verifying 78/78 proofs in exact fractions. Fraction arithmetic with zero external libraries and zero floating-point trust.",
+"arxiv": "",
+"journal_version": false,
+"created": "2026-12-14",
+"fit": 0.0,
+"gate": 1.0,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [],
+"isme": false,
+"coauthors": [],
+"your_topics": [],
+"parts": [
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+],
+"score": 0.0,
+"nrefs": 6
+},
+{
 "id": "W7251575283",
 "doi": "10.5281/zenodo.25181323",
 "title": "Flavor-Holonomy Detection and Quantum Rigidity of Integral Charge Transport in A1 Class S",
@@ -37624,37 +37693,37 @@
 "nrefs": 5
 },
 {
-"id": "W7251168304",
-"doi": "10.5281/zenodo.25162276",
-"title": "Zero-Trust Exact Rational Certification in Matrix Quantum Gravity: Emergent 3D Fuzzy-Sphere Geometry, Hilbert-17th Duality, and Degree-8 Planar Bootstraps",
-"date": "2026-12-14",
+"id": "W7251137094",
+"doi": "10.5281/zenodo.25158821",
+"title": "Entanglement spatial cost and the volume response of an end-of-the-world brane",
+"date": "2026-12-13",
 "type": "preprint",
 "venue": "Zenodo (CERN European Organization for Nuclear Research)",
-"url": "https://doi.org/10.5281/zenodo.25162276",
+"url": "https://doi.org/10.5281/zenodo.25158821",
 "authors": [
-"Kias Henry"
+"Feiyu Deng"
 ],
 "author_ids": [
-"A5146382536"
+"A5061460624"
 ],
 "topics": [
 [
-"T11415",
-"Noncommutative and Quantum Gravity Theories",
-0.9340999722480774
-],
-[
 "T10025",
 "Black Holes and Theoretical Physics",
-0.0142000000923872
+0.9980000257492065
 ],
 [
-"T10963",
-"Advanced Optimization Algorithms Research",
-0.0052999998442828655
+"T10020",
+"Quantum Information and Cryptography",
+9.999999747378752e-05
+],
+[
+"T12220",
+"Quantum Electrodynamics and Casimir Effect",
+9.999999747378752e-05
 ]
 ],
-"abstract": "We apply the exact rational conic optimization and proof-certification engine FacetEx v4.1 to upgrade five core problems of emergent 3D fuzzy-sphere geometry in Yang–Mills–Myers, BMN, IKKT, and O'Connor–Ydri matrix models from floating-point bootstrap heuristics to zero-trust, SHA-256-hashed mathematical proofs over Q: Universal λc = 1 Degree-4 SOS / Hilbert-17th Phase-Transition Duality (Theorem 2.1): For every matrix size N ≥ 2, the Yang–Mills–Myers potential admits a degree-4 commutative or non-commutative cyclic trace-SOS decomposition if and only if λ ≥ 1. Below λc = 1 (the emergent fuzzy-sphere phase), naive degree-4 SOS bounds diverge to −∞, and global non-negativity strictly requires rational Hilbert-17th Casimir denominators, realized explicitly on su(2)3 by a closed-form Universal 5-Square Casimir Identity valid for all λ ∈ [0, 1). General-N Multi-Sphere Gravitational Coalescence & Exact 24D su(3)3 Stability, Barrier-Free Path, and Stabilization (Theorems 2.2–2.3): Exact rational SOS proofs of multi-sphere coalescence (ΔV = (|v*(λ)|/8)(N3 − ΣNa3) > 0) plus exact zero-square-root LDLT certification over Q[i] of the 24×24 Hessian at the spin-1 fuzzy sphere (V = −81/16, exact rank 16/24, nullity 8, canonical ωmin2 = 9/2, 07c). At μ = γ = 0, the reducible spin-1/2 ⊕ 0 configuration (V = −81/64, exact locally PSD rank 14/24, nullity 10, 07d) admits an explicit closed-form two-leg barrier-free coalescence path through a tachyonic absorption shell (V(t) = −81/16 + (243/64)(1 − t)2) directly into the spin-1 sphere; adding bare mass (λ = 5/8, 07e) or O'Connor–Ydri radial confinement (γ = 1/2, μ = 0, 07f) lifts all 3 flat translation modes to exact rank 17/24 and nullity 7, restoring a strict Morse–Bott local minimum with an energy barrier. Rational-Denominator Collective Quantum Bootstrap & 97.18% Certification of Lüscher–Münster's 9D Massless SU(2) Yang–Mills Mass Gap (Theorems 3.1–3.2): Weighted-measure rescaling dν̃ = |ψ0|2(d + I2)−2k d9M linearizes rational collective vector fields into a single convex SDP, shattering the Yang–Mills flat-direction barrier. A compact 29-square exact rational SOS proof certifies E0 ≥ 504063/100000 = 5.040630 (ε0+ ≥ 4.00075), capturing 97.18% of Lüscher–Münster's benchmark constant (5.18674) and bracketing 3-panel 423 degree-14 9D Fock-space Rayleigh–Ritz (E0 = 5.186979, E1 = 8.064320) within 2.82%. Twelve certified quantum bounds across 0 ≤ κ ≤ 10 prove quantum evaporation of emergent fuzzy spheres deep into classically stable regimes. Degree-8 Large-N Planar Bootstrap & Strict Non-Perturbative 3D Chiral Condensation (Theorem 4.1): Chiral-octahedral orbit compression builds the exact 34-variable continuous-SO(3) degree-8 planar loop-equation hierarchy (41 degree-8 orbits, 18 independent loop equations, irrep blocks 12×12, 18×18, 12×12, 4×4, plus q22 = t22 factorization). Breaking the degree-6 bootstrap deadlock for the confined O'Connor–Ydri model (γ = 1/2), exact rational SDP dual proofs establish unconditionally for every SO(3)-invariant planar solution that w3 = i t(X1[X2,X3]) < 0 strictly at α = 1, 2, 3 (outward-rounded w3 ≤ −0.210209, −0.592941, −0.250394), with disjoint emergent radius islands, exact SDP Farkas boundary exclusions at t2 ∈ {12/25, 23/25, 7/10, 3}, and independent N = 18 Langevin Monte Carlo cross-checks landing inside every island. Multi-Scale 10120 UV–IR Conic Certification & Zero-Trust Verification (Theorem 5.1): Exact zero-gap certification of 10120-scale (S+3)4 and (L3)4 hierarchies (where float64 Clarabel silently reports the wrong sign −1.23×10239 or raises SolverError) and a Pataki dsing = 2 degenerate bootstrap face. Version 3 Updates (Post-Adversarial Audit): Corrects Theorem 2.3(2) with an explicit closed-form barrier-free coalescence path at μ = γ = 0 plus three new exact 24×24 Hessian certificates (07d–07f) proving stabilization under bare mass (μ > 0) and confinement (γ > 0); fixes explicit vs. spontaneous chiral-condensation terminology; applies strict outward rounding across all certified tables and corrects Table 3's α = 3 degree-6 row; upgrades 9D Rayleigh–Ritz to a 3-panel 423 degree 10–14 grid; and corrects bibliography entries (Berenstein–Hulsey 2022, Madore 1992, adding Lüscher–Münster 1984). Zero-Trust Verification Archive: The companion ZIP packages all 78/78 SHA-256 rational proof certificates (27 SOS, 50 SDP, 1 SOCP), source scripts, and the zero-dependency pure-Python 3 standard-library verifier (python verify_all_standalone.py), verifying 78/78 proofs in exact fractions. Fraction arithmetic with zero external libraries and zero floating-point trust.",
+"abstract": "How much entanglement does a receiver spend when old quantum data can no longer be used as side information? We study sequential state merging of the full-line CFT vacuum with a separate, single-copy address service. For a heavy Dirichlet probe near a negative-tension brane in AdS$_3$, the error in distinguishing a contact request from a fixed older one vanishes as $\\Delta^{-1/6}$, whereas two older requests remain confusable. The resulting loss of radial path length calibrates a displacement. With a rule freezing cells outside the selectable window, the response of the optimal filled-window cost to this displacement measures the volume of the excised strip between common normals. Two finitely separated selectors suffice. A second experiment calibrates translations by the conditional mutual information lost on freezing. With the initial overlap supplied intact, its optimal net entanglement consumption gives the same volume in units of $4G_NR$. Matching this loss also singles out translation as minimizing the mean cost of the two sweep directions. Directly addressing the data from a fixed origin admits a cheaper schedule. The volume reading thus depends on how separations are encoded.",
 "arxiv": "",
 "journal_version": false,
 "created": "2026-12-14",
@@ -37675,7 +37744,7 @@
 0.0
 ],
 "score": 0.0,
-"nrefs": 6
+"nrefs": 33
 },
 {
 "id": "W7251201292",
@@ -38434,6 +38503,144 @@
 ],
 "score": 0.0,
 "nrefs": 8
+},
+{
+"id": "W7252412722",
+"doi": "10.48550/arxiv.2612.20246",
+"title": "Stringy corrections to the bouncing singularity and its resolution in a hyperbolic black hole near the Rindler temperature",
+"date": "2026-12-12",
+"type": "preprint",
+"venue": "arXiv",
+"url": "https://arxiv.org/abs/2612.20246",
+"authors": [
+"Sašo Grozdanov"
+],
+"author_ids": [
+"A5020563072"
+],
+"topics": [
+[
+"T10025",
+"Black Holes and Theoretical Physics",
+0.9994999766349792
+],
+[
+"T11415",
+"Noncommutative and Quantum Gravity Theories",
+0
+],
+[
+"T10048",
+"Particle physics theoretical and experimental studies",
+0
+]
+],
+"abstract": "I investigate how the singularity of a black hole is seen in a dual thermal two-point function and how its imprint is resolved. I study a scalar operator in four-dimensional $\\mathcal N = 4$ supersymmetric Yang-Mills theory with $N$ colours and 't Hooft coupling $λ$ on hyperbolic space $H^3$. At the Rindler temperature, $β= 1/T = 2π$, the bulk geometry has no curvature singularity and the analytically continued retarded correlator is regular at $τ= π$ for all $N$ and $λ$. In the classical dual, heating the state gives a black hole with a spacelike curvature singularity. The two bouncing geodesics predict singularities in the correlator at times that approach $τ= π$ as $β\\to 2π$. I then ask whether the leading change in the correlator, which is quadratic in $β- 2π$, is singular at this separation. In the planar limit ($N \\to \\infty$) and at small $λ$, the first singularity appears as a logarithm at two loops. At $λ= \\infty$, Einstein gravity gives a fifth-order pole, while the $α'^3$ correction to supergravity gives an eleventh-order pole. Most importantly, however, after resumming the leading tree-level string contributions to all orders in $α' = λ^{-1/2}$, I find that the leading change in the correlator is finite and smooth at $τ= π$. The bouncing singularity is thus resolved, and expanding in $α'$ reproduces both poles, including their coefficients. Finally, assuming convergence of the thermal OPE on $H^3$, I find that at finite $N$ and any fixed temperature above the Rindler temperature, the continued retarded correlator is regular at both bouncing times. The leading semiclassical instanton contribution to the coefficient of $(β- 2π)^2$ nevertheless has a pole at $τ= π$, although the expansion about the instanton breaks down before this time is reached.",
+"arxiv": "2612.20246",
+"journal_version": false,
+"created": "2026-12-16",
+"fit": 0.004,
+"gate": 0.04,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [
+[
+0.012890385021492529,
+"W2099822476"
+],
+[
+0.001793935781596942,
+"W4399404957"
+],
+[
+0.0016751291223005027,
+"W7125705324"
+]
+],
+"isme": false,
+"coauthors": [],
+"your_topics": [
+"Particle physics theoretical and experimental studies"
+],
+"parts": [
+0.0,
+0.0,
+0.04,
+0.0,
+0.0
+],
+"score": 0.0,
+"nrefs": 55
+},
+{
+"id": "W7252496272",
+"doi": "10.48550/arxiv.2612.23205",
+"title": "Dissipative effective field theories in Ohmic environments",
+"date": "2026-12-14",
+"type": "preprint",
+"venue": "arXiv",
+"url": "https://arxiv.org/abs/2612.23205",
+"authors": [
+"Perseas Christodoulidis",
+"Vaios Ziogas"
+],
+"author_ids": [
+"A5012660968",
+"A5021266481"
+],
+"topics": [
+[
+"T10025",
+"Black Holes and Theoretical Physics",
+0.33329999446868896
+],
+[
+"T11683",
+"Quantum and Classical Electrodynamics",
+0.2354000061750412
+],
+[
+"T10527",
+"High-Energy Particle Collisions Research",
+0.18799999356269836
+]
+],
+"abstract": "We study Schwinger--Keldysh effective field theories in thermal Ohmic environments. Using the Brownian particle as a toy model we show how to restore the broken advanced shift symmetry with a dynamical compensator. We also consider Brownian-type local actions for photons and gravitons, which can only exist as gauge-fixed ones, and show that restoring manifest gauge symmetry requires the inclusion of dynamical degrees of freedom of the medium. We then investigate Schwinger--Keldysh constructions of abelian gauge theories in a thermal medium, in the normal and superconducting phases. We demonstrate that integrating out the photon yields the hydrodynamic theories of relaxed diffusion and pinned superfluid, respectively. For dynamical gravity, we show that dissipation of energy is always accompanied by dissipation of momentum, and construct the effective theory of a scalar field coupled to gravity in a dissipative medium.",
+"arxiv": "2612.23205",
+"journal_version": false,
+"created": "2026-12-16",
+"fit": 0.009,
+"gate": 0.09,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [
+[
+0.010411163375046644,
+"W7166563198"
+],
+[
+0.008912048065040049,
+"W4409414315"
+],
+[
+0.006097941053486124,
+"W4288079944"
+]
+],
+"isme": false,
+"coauthors": [],
+"your_topics": [],
+"parts": [
+0.0,
+0.0,
+0.03,
+0.0,
+0.0
+],
+"score": 0.0,
+"nrefs": 44
 },
 {
 "id": "W4415926509",
@@ -42571,60 +42778,6 @@
 "nrefs": 0
 },
 {
-"id": "W7251137094",
-"doi": "10.5281/zenodo.25158821",
-"title": "Entanglement spatial cost and the volume response of an end-of-the-world brane",
-"date": "2026-12-13",
-"type": "preprint",
-"venue": "Zenodo (CERN European Organization for Nuclear Research)",
-"url": "https://doi.org/10.5281/zenodo.25158821",
-"authors": [
-"Feiyu Deng"
-],
-"author_ids": [
-"A5061460624"
-],
-"topics": [
-[
-"T10025",
-"Black Holes and Theoretical Physics",
-0.9980000257492065
-],
-[
-"T10020",
-"Quantum Information and Cryptography",
-9.999999747378752e-05
-],
-[
-"T12220",
-"Quantum Electrodynamics and Casimir Effect",
-9.999999747378752e-05
-]
-],
-"abstract": "How much entanglement does a receiver spend when old quantum data can no longer be used as side information? We study sequential state merging of the full-line CFT vacuum with a separate, single-copy address service. For a heavy Dirichlet probe near a negative-tension brane in AdS$_3$, the error in distinguishing a contact request from a fixed older one vanishes as $\\Delta^{-1/6}$, whereas two older requests remain confusable. The resulting loss of radial path length calibrates a displacement. With a rule freezing cells outside the selectable window, the response of the optimal filled-window cost to this displacement measures the volume of the excised strip between common normals. Two finitely separated selectors suffice. A second experiment calibrates translations by the conditional mutual information lost on freezing. With the initial overlap supplied intact, its optimal net entanglement consumption gives the same volume in units of $4G_NR$. Matching this loss also singles out translation as minimizing the mean cost of the two sweep directions. Directly addressing the data from a fixed origin admits a cheaper schedule. The volume reading thus depends on how separations are encoded.",
-"arxiv": "",
-"journal_version": false,
-"created": "2026-12-14",
-"fit": 0.0,
-"gate": 1.0,
-"citR": [],
-"citE": [],
-"topR": [],
-"topE": [],
-"isme": false,
-"coauthors": [],
-"your_topics": [],
-"parts": [
-0.0,
-0.0,
-0.0,
-0.0,
-0.0
-],
-"score": 0.0,
-"nrefs": 33
-},
-{
 "id": "W7251139870",
 "doi": "10.5281/zenodo.25148918",
 "title": "Negative diagonal refined Rényi curvature in a local continuum CFT",
@@ -46206,7 +46359,7 @@
 0.0
 ],
 "score": 0.0,
-"nrefs": 0
+"nrefs": 2
 },
 {
 "id": "W7251955385",
@@ -49273,75 +49426,6 @@
 "nrefs": 0
 },
 {
-"id": "W7252412722",
-"doi": "10.48550/arxiv.2612.20246",
-"title": "Stringy corrections to the bouncing singularity and its resolution in a hyperbolic black hole near the Rindler temperature",
-"date": "2026-12-12",
-"type": "preprint",
-"venue": "arXiv",
-"url": "https://arxiv.org/abs/2612.20246",
-"authors": [
-"Sašo Grozdanov"
-],
-"author_ids": [
-"A5020563072"
-],
-"topics": [
-[
-"T10025",
-"Black Holes and Theoretical Physics",
-0.9994999766349792
-],
-[
-"T11415",
-"Noncommutative and Quantum Gravity Theories",
-0
-],
-[
-"T10048",
-"Particle physics theoretical and experimental studies",
-0
-]
-],
-"abstract": "I investigate how the singularity of a black hole is seen in a dual thermal two-point function and how its imprint is resolved. I study a scalar operator in four-dimensional $\\mathcal N = 4$ supersymmetric Yang-Mills theory with $N$ colours and 't Hooft coupling $λ$ on hyperbolic space $H^3$. At the Rindler temperature, $β= 1/T = 2π$, the bulk geometry has no curvature singularity and the analytically continued retarded correlator is regular at $τ= π$ for all $N$ and $λ$. In the classical dual, heating the state gives a black hole with a spacelike curvature singularity. The two bouncing geodesics predict singularities in the correlator at times that approach $τ= π$ as $β\\to 2π$. I then ask whether the leading change in the correlator, which is quadratic in $β- 2π$, is singular at this separation. In the planar limit ($N \\to \\infty$) and at small $λ$, the first singularity appears as a logarithm at two loops. At $λ= \\infty$, Einstein gravity gives a fifth-order pole, while the $α'^3$ correction to supergravity gives an eleventh-order pole. Most importantly, however, after resumming the leading tree-level string contributions to all orders in $α' = λ^{-1/2}$, I find that the leading change in the correlator is finite and smooth at $τ= π$. The bouncing singularity is thus resolved, and expanding in $α'$ reproduces both poles, including their coefficients. Finally, assuming convergence of the thermal OPE on $H^3$, I find that at finite $N$ and any fixed temperature above the Rindler temperature, the continued retarded correlator is regular at both bouncing times. The leading semiclassical instanton contribution to the coefficient of $(β- 2π)^2$ nevertheless has a pole at $τ= π$, although the expansion about the instanton breaks down before this time is reached.",
-"arxiv": "2612.20246",
-"journal_version": false,
-"created": "2026-12-16",
-"fit": 0.004,
-"gate": 0.04,
-"citR": [],
-"citE": [],
-"topR": [],
-"topE": [
-[
-0.012890385021492529,
-"W2099822476"
-],
-[
-0.001793935781596942,
-"W4399404957"
-],
-[
-0.0016751291223005027,
-"W7125705324"
-]
-],
-"isme": false,
-"coauthors": [],
-"your_topics": [
-"Particle physics theoretical and experimental studies"
-],
-"parts": [
-0.0,
-0.0,
-0.04,
-0.0,
-0.0
-],
-"score": 0.0,
-"nrefs": 55
-},
-{
 "id": "W7252412782",
 "doi": "10.48550/arxiv.2612.22906",
 "title": "Can One Hear an Emergent Singularity in Cold Holographic Matter?",
@@ -51625,75 +51709,6 @@
 "nrefs": 36
 },
 {
-"id": "W7252496272",
-"doi": "10.48550/arxiv.2612.23205",
-"title": "Dissipative effective field theories in Ohmic environments",
-"date": "2026-12-14",
-"type": "preprint",
-"venue": "arXiv",
-"url": "https://arxiv.org/abs/2612.23205",
-"authors": [
-"Perseas Christodoulidis",
-"Vaios Ziogas"
-],
-"author_ids": [
-"A5012660968",
-"A5021266481"
-],
-"topics": [
-[
-"T10025",
-"Black Holes and Theoretical Physics",
-0.33329999446868896
-],
-[
-"T11683",
-"Quantum and Classical Electrodynamics",
-0.2354000061750412
-],
-[
-"T10527",
-"High-Energy Particle Collisions Research",
-0.18799999356269836
-]
-],
-"abstract": "We study Schwinger--Keldysh effective field theories in thermal Ohmic environments. Using the Brownian particle as a toy model we show how to restore the broken advanced shift symmetry with a dynamical compensator. We also consider Brownian-type local actions for photons and gravitons, which can only exist as gauge-fixed ones, and show that restoring manifest gauge symmetry requires the inclusion of dynamical degrees of freedom of the medium. We then investigate Schwinger--Keldysh constructions of abelian gauge theories in a thermal medium, in the normal and superconducting phases. We demonstrate that integrating out the photon yields the hydrodynamic theories of relaxed diffusion and pinned superfluid, respectively. For dynamical gravity, we show that dissipation of energy is always accompanied by dissipation of momentum, and construct the effective theory of a scalar field coupled to gravity in a dissipative medium.",
-"arxiv": "2612.23205",
-"journal_version": false,
-"created": "2026-12-16",
-"fit": 0.009,
-"gate": 0.09,
-"citR": [],
-"citE": [],
-"topR": [],
-"topE": [
-[
-0.010411163375046644,
-"W7166563198"
-],
-[
-0.008912048065040049,
-"W4409414315"
-],
-[
-0.006097941053486124,
-"W4288079944"
-]
-],
-"isme": false,
-"coauthors": [],
-"your_topics": [],
-"parts": [
-0.0,
-0.0,
-0.03,
-0.0,
-0.0
-],
-"score": 0.0,
-"nrefs": 44
-},
-{
 "id": "W7252496391",
 "doi": "10.48550/arxiv.2612.23284",
 "title": "One-loop matching of Coulomb-gauge quasi-generalized parton distributions",
@@ -51949,7 +51964,7 @@
 "date": "2026-12-14",
 "type": "preprint",
 "venue": "arXiv",
-"url": "https://doi.org/10.48550/arxiv.2612.26696",
+"url": "https://arxiv.org/abs/2612.26696",
 "authors": [
 "Anil Khachi",
 "Shikha Awasthi",
@@ -51998,7 +52013,7 @@
 0.0
 ],
 "score": 0.0,
-"nrefs": 0
+"nrefs": 38
 },
 {
 "id": "W7252725756",
@@ -52118,7 +52133,7 @@
 "id": "W7252749375",
 "doi": "10.1016/j.nuclphysb.2026.117760",
 "title": "Relaxation, escape and covariance on the black hole free energy landscape",
-"date": "2026-12-01",
+"date": "2026-12-17",
 "type": "article",
 "venue": "Nuclear Physics B",
 "url": "https://doi.org/10.1016/j.nuclphysb.2026.117760",
@@ -52160,15 +52175,15 @@
 "topR": [],
 "topE": [
 [
-0.05271316932451541,
+0.05234317448767443,
 "W4412900192"
 ],
 [
-0.024046738618638624,
+0.023877954057858607,
 "W2137478082"
 ],
 [
-0.01731587116530374,
+0.017194330703808734,
 "W7108468795"
 ]
 ],
@@ -52184,7 +52199,7 @@
 ],
 "score": 0.8,
 "late": true,
-"nrefs": 73
+"nrefs": 74
 },
 {
 "id": "W7252694347",
