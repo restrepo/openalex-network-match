@@ -47,8 +47,8 @@
 "citR": [],
 "citE": [
 "W7171688574",
-"W7128203200",
 "W4417447591",
+"W7128203200",
 "W4403539683",
 "W3203272239",
 "W3196528913",
@@ -157,11 +157,11 @@
 ],
 "topR": [
 [
-0.05736917631647352,
+0.0573691763164735,
 "W2742667923"
 ],
 [
-0.029955847720492805,
+0.029955847720492812,
 "W2974772295"
 ],
 [
@@ -171,15 +171,15 @@
 ],
 "topE": [
 [
-0.441794855260367,
+0.44179485526036694,
 "W2791667475"
 ],
 [
-0.2713560445086721,
+0.27135604450867207,
 "W4411717731"
 ],
 [
-0.18552127263714546,
+0.18552127263714552,
 "W3194505134"
 ]
 ],
@@ -241,8 +241,8 @@
 "W7130508955",
 "W3104983138",
 "W3124317300",
-"W1982836279",
 "W1987435915",
+"W1982836279",
 "W2731276465",
 "W2159449603",
 "W2110999179",
@@ -250,11 +250,11 @@
 ],
 "topR": [
 [
-0.05784569774188746,
+0.05784569774188745,
 "W2345517140"
 ],
 [
-0.04576437372283889,
+0.0457643737228389,
 "W3151647418"
 ],
 [
@@ -264,15 +264,15 @@
 ],
 "topE": [
 [
-0.11198095330362205,
+0.11198095330362204,
 "W7214213815"
 ],
 [
-0.1040650678043137,
+0.10406506780431368,
 "W7203489902"
 ],
 [
-0.09832203957002401,
+0.098322039570024,
 "W7172493409"
 ]
 ],
@@ -346,7 +346,7 @@
 ],
 "topR": [
 [
-0.06699802541149581,
+0.06699802541149583,
 "W2943814470"
 ],
 [
@@ -360,7 +360,7 @@
 ],
 "topE": [
 [
-0.06591464117690002,
+0.06591464117690003,
 "W7241946600"
 ],
 [
@@ -452,7 +452,7 @@
 ],
 "topE": [
 [
-0.07650874513687696,
+0.07650874513687697,
 "W4417010022"
 ],
 [
@@ -642,11 +642,11 @@
 ],
 "topE": [
 [
-0.07413225371840589,
+0.07413225371840587,
 "W3083424505"
 ],
 [
-0.07036291293307335,
+0.07036291293307334,
 "W4412415937"
 ],
 [
@@ -733,11 +733,11 @@
 ],
 "topE": [
 [
-0.18990820053000027,
+0.18990820053000032,
 "W4403622532"
 ],
 [
-0.08553219556316104,
+0.08553219556316102,
 "W4417255489"
 ],
 [
@@ -932,7 +932,7 @@
 "W4399404957"
 ],
 [
-0.034012812914104476,
+0.03401281291410448,
 "W7125705324"
 ]
 ],
@@ -1208,7 +1208,7 @@
 "W2345517140"
 ],
 [
-0.023693048641846716,
+0.023693048641846712,
 "W2758844066"
 ]
 ],
@@ -1303,11 +1303,11 @@
 ],
 "topE": [
 [
-0.12243979391346033,
+0.12243979391346034,
 "W4281728662"
 ],
 [
-0.10365774606008367,
+0.1036577460600837,
 "W4415277367"
 ],
 [
@@ -1331,6 +1331,103 @@
 ],
 "score": 34.5,
 "nrefs": 74
+},
+{
+"id": "W7163425959",
+"doi": "10.1007/jhep12(2026)143",
+"title": "Anatomy and phenomenology of minimal flavor deconstruction in the lepton sector",
+"date": "2026-12-15",
+"type": "article",
+"venue": "Journal of High Energy Physics",
+"url": "https://doi.org/10.1007/jhep12(2026)143",
+"authors": [
+"Antonio Masiero",
+"Paride Paradisi",
+"Daniel Quieroz",
+"Andrea Sainaghi",
+"Nicola Valori",
+"Oscar M. Vives"
+],
+"author_ids": [
+"A5022657021",
+"A5019357887",
+"A5137762457",
+"A5083662649",
+"A5106276168",
+"A5053765073"
+],
+"topics": [
+[
+"T10048",
+"Particle physics theoretical and experimental studies",
+0.9994999766349792
+],
+[
+"T10224",
+"Quantum Chromodynamics and Particle Interactions",
+9.999999747378752e-05
+],
+[
+"T10921",
+"Neutrino Physics Research",
+0
+]
+],
+"abstract": "We investigate the low-energy phenomenology of a minimal flavor-deconstructed framework in the lepton sector within an effective field theory approach, focusing on the interplay between flavor and CP violation. Starting from the ultraviolet completion of the model, we derive the effective Yukawa structure through a systematic spurion expansion beyond leading order and identify the dominant sources of flavor and CP violation. We show that, while leading-order effects to dipole operators are approximately aligned with the Yukawa matrices, next-to-leading order contributions generically induce physical CP-violating phases and flavor misalignment, leading to potentially observable low-energy signals. After constructing the corresponding low-energy effective theory, we analyze the phenomenological implications for charged lepton flavor violating observables, lepton flavor universality tests, and electric dipole moments (EDMs). We find that future searches for μ − e conversion and the electron EDM can probe scales in the multi-10 TeV range under natural assumptions on the flavor structure and CP phases. Our results highlight the complementarity between flavor-violating and CP-violating observables and demonstrate that precision measurements in the lepton sector provide a powerful probe of flavor-deconstructed scenarios beyond the direct reach of collider experiments.",
+"arxiv": "2606.02709",
+"journal_version": true,
+"created": "2026-06-04",
+"fit": 0.259,
+"gate": 1.0,
+"citR": [],
+"citE": [
+"W1598066046",
+"W2131642595",
+"W4401211033"
+],
+"topR": [
+[
+0.030570320008928654,
+"W3151647418"
+],
+[
+0.02467004820671887,
+"W4404120433"
+],
+[
+0.01632481523662572,
+"W2036321523"
+]
+],
+"topE": [
+[
+0.08186297309944496,
+"W3081308764"
+],
+[
+0.06873323418519213,
+"W7167840846"
+],
+[
+0.06420906572316193,
+"W4224269720"
+]
+],
+"isme": false,
+"coauthors": [],
+"your_topics": [
+"Particle physics theoretical and experimental studies",
+"Neutrino Physics Research"
+],
+"parts": [
+0.51,
+0.09,
+0.23,
+0.0,
+1.0
+],
+"score": 34.3,
+"nrefs": 112
 },
 {
 "id": "W7252554096",
@@ -1380,7 +1477,7 @@
 ],
 "topR": [
 [
-0.04039038758264566,
+0.040390387582645654,
 "W2801044354"
 ],
 [
@@ -1388,21 +1485,21 @@
 "W2742667923"
 ],
 [
-0.02253855657822213,
+0.022538556578222128,
 "W2758844066"
 ]
 ],
 "topE": [
 [
-0.23615671223725118,
+0.23615671223725113,
 "W4411717731"
 ],
 [
-0.20913566176476503,
+0.209135661764765,
 "W4388481611"
 ],
 [
-0.20913566176476503,
+0.209135661764765,
 "W4388183152"
 ]
 ],
@@ -1474,21 +1571,21 @@
 "W2345517140"
 ],
 [
-0.025861202932624408,
+0.0258612029326244,
 "W2758844066"
 ]
 ],
 "topE": [
 [
-0.33773478147087554,
+0.3377347814708755,
 "W4411717731"
 ],
 [
-0.27852940620398664,
+0.2785294062039866,
 "W4388481611"
 ],
 [
-0.27852940620398664,
+0.2785294062039866,
 "W4388183152"
 ]
 ],
@@ -1754,7 +1851,7 @@
 "W2742667923"
 ],
 [
-0.01696178273915726,
+0.016961782739157265,
 "W2345517140"
 ],
 [
@@ -1772,7 +1869,7 @@
 "W3194505134"
 ],
 [
-0.15519954255141336,
+0.15519954255141338,
 "W4388481611"
 ]
 ],
@@ -1840,7 +1937,7 @@
 ],
 "topR": [
 [
-0.0908110679929937,
+0.09081106799299372,
 "W2629818931"
 ],
 [
@@ -2142,7 +2239,7 @@
 "W3111539789"
 ],
 [
-0.11874971583217832,
+0.11874971583217833,
 "W4403247932"
 ],
 [
@@ -2225,7 +2322,7 @@
 ],
 "topE": [
 [
-0.09318369761400701,
+0.09318369761400702,
 "W4391450537"
 ],
 [
@@ -2233,7 +2330,7 @@
 "W4402984395"
 ],
 [
-0.07949313407595836,
+0.07949313407595834,
 "W3210232953"
 ]
 ],
@@ -2319,11 +2416,11 @@
 "W4407989238"
 ],
 [
-0.07518115976492626,
+0.07518115976492624,
 "W7151038682"
 ],
 [
-0.06088615052052557,
+0.06088615052052558,
 "W4402760783"
 ]
 ],
@@ -2403,7 +2500,7 @@
 ],
 "topE": [
 [
-0.05631111406027688,
+0.056311114060276876,
 "W2911446281"
 ],
 [
@@ -2480,7 +2577,7 @@
 ],
 "topR": [
 [
-0.01835291082486449,
+0.018352910824864486,
 "W4409501049"
 ],
 [
@@ -2498,7 +2595,7 @@
 "W4394996760"
 ],
 [
-0.0726285247354724,
+0.07262852473547242,
 "W3186509996"
 ],
 [
@@ -2864,11 +2961,11 @@
 ],
 "topE": [
 [
-0.14586563473489048,
+0.14586563473489045,
 "W3111539789"
 ],
 [
-0.11271178775013584,
+0.11271178775013585,
 "W4403247932"
 ],
 [
@@ -2938,7 +3035,7 @@
 ],
 "topE": [
 [
-0.1808879596131751,
+0.18088795961317508,
 "W4406967366"
 ],
 [
@@ -2998,7 +3095,7 @@
 "V. Babu",
 "N. K. Baghel",
 "S. Bahinipati",
-"Philip Bambade",
+"Philip Sebastien Bambade",
 "Sw. Banerjee",
 "M. Barrett",
 "M. Bartl",
@@ -3404,7 +3501,7 @@
 "W4406880622"
 ],
 [
-0.06697588314534088,
+0.06697588314534086,
 "W4394709467"
 ],
 [
@@ -3474,7 +3571,7 @@
 "topR": [],
 "topE": [
 [
-0.14515144456151535,
+0.14515144456151538,
 "W4406861820"
 ],
 [
@@ -3565,11 +3662,11 @@
 "W4381325687"
 ],
 [
-0.057671182539439474,
+0.05767118253943946,
 "W4399404957"
 ],
 [
-0.057451660579444765,
+0.05745166057944475,
 "W7125705324"
 ]
 ],
@@ -3648,11 +3745,11 @@
 ],
 "topE": [
 [
-0.05146316908621603,
+0.05146316908621604,
 "W7125705324"
 ],
 [
-0.04601596187165631,
+0.04601596187165632,
 "W4399404957"
 ],
 [
@@ -3738,7 +3835,7 @@
 "W7151288228"
 ],
 [
-0.0425120412181287,
+0.042512041218128696,
 "W2098769389"
 ],
 [
@@ -3820,15 +3917,15 @@
 ],
 "topE": [
 [
-0.018426585916600065,
+0.018426585916600062,
 "W4391417168"
 ],
 [
-0.01769111892151664,
+0.017691118921516643,
 "W7202133840"
 ],
 [
-0.016101595809252616,
+0.016101595809252613,
 "W7153013582"
 ]
 ],
@@ -3913,11 +4010,11 @@
 "W4391450537"
 ],
 [
-0.0557160569277098,
+0.05571605692770981,
 "W3185064424"
 ],
 [
-0.047523806165768075,
+0.04752380616576808,
 "W3210319479"
 ]
 ],
@@ -3997,7 +4094,7 @@
 ],
 "topE": [
 [
-0.09515671495711392,
+0.09515671495711393,
 "W4414627430"
 ],
 [
@@ -4005,7 +4102,7 @@
 "W2045120204"
 ],
 [
-0.02945019494200863,
+0.029450194942008637,
 "W4409163176"
 ]
 ],
@@ -4158,7 +4255,7 @@
 ],
 "topE": [
 [
-0.09457344704643172,
+0.09457344704643171,
 "W7212004725"
 ],
 [
@@ -4327,7 +4424,7 @@
 ],
 "topE": [
 [
-0.09771139798099357,
+0.09771139798099356,
 "W7241946600"
 ],
 [
@@ -4421,7 +4518,7 @@
 ],
 "topE": [
 [
-0.03862242630647914,
+0.03862242630647915,
 "W7151364163"
 ],
 [
@@ -5421,7 +5518,7 @@
 "W2258584306"
 ],
 [
-0.037933250857286334,
+0.03793325085728634,
 "W2110999179"
 ]
 ],
@@ -6642,7 +6739,7 @@
 "W2252578136"
 ],
 [
-0.024358825118266467,
+0.024358825118266463,
 "W3199208556"
 ]
 ],
@@ -7172,11 +7269,11 @@
 ],
 "topE": [
 [
-0.027109462530241,
+0.027109462530241005,
 "W7125705324"
 ],
 [
-0.024351100713683533,
+0.024351100713683536,
 "W4399404957"
 ],
 [
@@ -7507,7 +7604,7 @@
 ],
 "topE": [
 [
-0.11309028991589112,
+0.1130902899158911,
 "W2034130588"
 ],
 [
@@ -7805,15 +7902,15 @@
 ],
 "topE": [
 [
-0.07138233337614823,
+0.07138233337614826,
 "W2119548462"
 ],
 [
-0.06926495605404127,
+0.06926495605404129,
 "W2144624554"
 ],
 [
-0.0532239285383815,
+0.05322392853838152,
 "W4390723017"
 ]
 ],
@@ -8079,7 +8176,7 @@
 "W7165538949"
 ],
 [
-0.06453421929588712,
+0.06453421929588714,
 "W7152441357"
 ],
 [
@@ -8614,7 +8711,7 @@
 "topR": [],
 "topE": [
 [
-0.058289203392673176,
+0.05828920339267316,
 "W2139937287"
 ],
 [
@@ -8777,11 +8874,11 @@
 "W2038850923"
 ],
 [
-0.012255452759346704,
+0.012255452759346705,
 "W2099822476"
 ],
 [
-0.011503839458242118,
+0.01150383945824212,
 "W2078046304"
 ]
 ],
@@ -9021,11 +9118,11 @@
 "W7167840846"
 ],
 [
-0.041640236324309784,
+0.04164023632430978,
 "W4414344378"
 ],
 [
-0.0401510374409767,
+0.04015103744097669,
 "W4415261736"
 ]
 ],
@@ -9250,11 +9347,11 @@
 ],
 "topE": [
 [
-0.0634555187809672,
+0.06345551878096721,
 "W7221980379"
 ],
 [
-0.0626334115888466,
+0.06263341158884658,
 "W7108468795"
 ],
 [
@@ -10163,7 +10260,7 @@
 "W4306908689"
 ],
 [
-0.037942003054585255,
+0.03794200305458526,
 "W3127784318"
 ]
 ],
@@ -14205,7 +14302,7 @@
 "W1968171973"
 ],
 [
-0.011039162560093829,
+0.011039162560093832,
 "W4399404957"
 ]
 ],
@@ -16805,11 +16902,11 @@
 "topR": [],
 "topE": [
 [
-0.05220836670024778,
+0.05220836670024779,
 "W7108468795"
 ],
 [
-0.04030956008930133,
+0.04030956008930134,
 "W7221980379"
 ],
 [
@@ -20518,7 +20615,7 @@
 {
 "id": "W7252467305",
 "doi": "10.5281/zenodo.25253309",
-"title": "A Machine-Verified 185-Module Lean 4 Reduction of the Four-Dimensional Yang--Mills Mass Gap on the Self-Dual D4 Lattice and Its Geometric Quantization Dual (V.4.0.0)",
+"title": "A Machine-Verified 228-Module Lean 4 Reduction of the Four-Dimensional Yang--Mills Mass Gap on the Self-Dual D4 Lattice and Its Geometric Quantization Dual (V.4.0.1.)",
 "date": "2026-12-15",
 "type": "article",
 "venue": "Zenodo (CERN European Organization for Nuclear Research)",
@@ -20533,20 +20630,20 @@
 [
 "T10224",
 "Quantum Chromodynamics and Particle Interactions",
-0.9502000212669373
+0.9550999999046326
 ],
 [
 "T10048",
 "Particle physics theoretical and experimental studies",
-0.016699999570846558
+0.016200000420212746
 ],
 [
 "T10287",
 "Algebraic structures and combinatorial models",
-0.0019000000320374966
+0.0017000000225380063
 ]
 ],
-"abstract": "Version 4.0.0. (185-Module Complete Geometric, Topological & Continuum Scaling Architecture — 0 sorry, 0 Custom Axioms) This release provides the complete, compiler-verified 185-module formalization in Lean 4 (MarkovUnified4DYangMillsV256.lean) alongside the updated LaTeX manuscript and PDF preprint (V.4.0), establishing a rigorous geometric and analytical reduction of the four-dimensional SU(N) Yang–Mills existence and mass gap problem on the self-dual D4 root lattice (Z = 24). Key Milestones in V.4.0.0 (Modules 01–185): • Self-Dual D4 Invariants & Banach RG Contraction (Modules 01–120): Eliminates fourth-order rotational anisotropy O(h^4) at tree level, proves Banach contraction of the crossover window [5.81, 6.82] with L_4D < 1/3 around Delta_V256 = 6.291456 and aperture clearance Le_0 = 3/125 = 0.024, and derives the scalar 0++ glueball mass ratio m_{0++}/sqrt(sigma) = 3.385728 and tensor 2++ ratio 5.078592. • Non-Abelian SU(2) Haar Measure & Osterwalder–Schrader Reconstruction (Modules 121–165): Constructs normalized Haar integration on SU(2) ≅ S^3, proves joint Tychonoff compactness across all n-point Schwinger functions, reflection positivity (OS2), and dyadic transfer-matrix contraction (H >= 0). • Dual-Plaquette Contact, Tensioned Membrane & Bianchi Self-Closure (Modules 166–170): Formalizes zero-defect scale gluing at a shared contact vertex x_0, membrane tension conservation (0 + 256 = 256) with elastic aperture gap 7.5497472 × 10^-5 > 0, non-abelian lattice Bianchi identity (d^2 = 0), and 3D contact force inversion. • Sphere-Torus, Asynchronous Yin–Yang Flow & Sphere Eversion (Modules 171–176): Proves perimeter-sealed dual-sheet closure, non-collapsing Yin–Yang tube clearance (3 * Le_0 > 0) governing asynchronous glueball mode flow (0++ <-> 2++), 2D -> 3D -> 4D quaternion fiber lifting (12 = Z_D4 / 2 components), N-cell telescoping into an edge-free sphere, and strict necessity of the mass gap (Le_0 > 0) for non-degenerate sphere eversion across (0, ∞). • Asymptotic Continuum Scaling, Thermodynamic Volume & Vacuum-Pressure Confinement (Modules 177–184): Establishes exact RG invariance of the physical mass gap along a_k -> 0, beta_k -> ∞, thermodynamic box growth L_phys(k) -> ∞ with D4 polymer suppression (24 * exp(-S_pen) < 1/5), O(16^-k) restoration of continuous SO(4) symmetry, the four-level dimensional vacuum packaging ladder (1D -> 4D sphere), and isotropic vacuum-pressure confinement upon grid removal (forming a self-closed sphere in statics and a non-collapsing torus in dynamics). • Applied Geometric Quantization Dual (V-CORE): Links the D4 lattice and Le_0 = 0.024 clearance directly to 3.56x post-training quantization of LLMs up to 72B parameters (UniversalMetricMismatch/Qwen2.5-72B-Instruct-V-CORE-L1). Verification Status: Every theorem and rational audit benchmark compiles cleanly under Lean 4 and Mathlib using strictly standard classical axioms ([propext, Classical.choice, Quot.sound]) with zero sorry statements. Licenses: Creative Commons Attribution Non Commercial No Derivatives 4.0 International -------------------------------------------------------------------------------- ANTI-SCRAPING, TDM OPT-OUT & PROVENANCE NOTICE (DO NOT SCRAPE FOR AI TRAINING) -------------------------------------------------------------------------------- TDM-Reservation: 1 | Directives: noai, noimageai, do-not-scrape 1. Prohibition of Automated Scraping & Model Training: Automated harvesting, bulk scraping, indexing into proprietary datasets, or ingestion of this source code (MarkovUnified4DYangMillsV256.lean), LaTeX manuscripts, mathematical formalizations, and associated weights into machine learning / LLM training corpora is strictly prohibited without prior written permission from the author. 2. Reservation of Rights (EU Directive 2019/790): Pursuant to Article 4(3) of Directive (EU) 2019/790 on Copyright and Related Rights in the Digital Single Market, the author expressly reserves all rights regarding Text and Data Mining (TDM). 3. Mandatory Attribution & Provenance: Any human academic citation, verification, or derivative reference permitted under the governing license MUST explicitly credit the author: E. S. Markov (ORCID: 0009-0005-2235-5464) and cite the official Zenodo DOI. Unattributed reproduction or commercial exploitation is prohibited. --------------------------------------------------------------------------------",
+"abstract": "Version 4.0.1. (228-Module Complete Geometric, Topological & Continuum Scaling Architecture — 0 sorry, 0 Custom Axioms) This release provides the complete, compiler-verified 185-module formalization in Lean 4 (MarkovUnified4DYangMillsV256.lean) alongside the updated LaTeX manuscript and PDF preprint (V.4.0), establishing a rigorous geometric and analytical reduction of the four-dimensional SU(N) Yang–Mills existence and mass gap problem on the self-dual D4 root lattice (Z = 24). Key Milestones in V.4.0.1 (Modules 01–228): • Self-Dual D4 Invariants & Banach RG Contraction (Modules 01–120): Eliminates fourth-order rotational anisotropy O(h^4) at tree level, proves Banach contraction of the crossover window [5.81, 6.82] with L_4D < 1/3 around Delta_V256 = 6.291456 and aperture clearance Le_0 = 3/125 = 0.024, and derives the scalar 0++ glueball mass ratio m_{0++}/sqrt(sigma) = 3.385728 and tensor 2++ ratio 5.078592. • Non-Abelian SU(2) Haar Measure & Osterwalder–Schrader Reconstruction (Modules 121–165): Constructs normalized Haar integration on SU(2) ≅ S^3, proves joint Tychonoff compactness across all n-point Schwinger functions, reflection positivity (OS2), and dyadic transfer-matrix contraction (H >= 0). • Dual-Plaquette Contact, Tensioned Membrane & Bianchi Self-Closure (Modules 166–170): Formalizes zero-defect scale gluing at a shared contact vertex x_0, membrane tension conservation (0 + 256 = 256) with elastic aperture gap 7.5497472 × 10^-5 > 0, non-abelian lattice Bianchi identity (d^2 = 0), and 3D contact force inversion. • Sphere-Torus, Asynchronous Yin–Yang Flow & Sphere Eversion (Modules 171–176): Proves perimeter-sealed dual-sheet closure, non-collapsing Yin–Yang tube clearance (3 * Le_0 > 0) governing asynchronous glueball mode flow (0++ <-> 2++), 2D -> 3D -> 4D quaternion fiber lifting (12 = Z_D4 / 2 components), N-cell telescoping into an edge-free sphere, and strict necessity of the mass gap (Le_0 > 0) for non-degenerate sphere eversion across (0, ∞). • Asymptotic Continuum Scaling, Thermodynamic Volume & Vacuum-Pressure Confinement (Modules 177–184): Establishes exact RG invariance of the physical mass gap along a_k -> 0, beta_k -> ∞, thermodynamic box growth L_phys(k) -> ∞ with D4 polymer suppression (24 * exp(-S_pen) < 1/5), O(16^-k) restoration of continuous SO(4) symmetry, the four-level dimensional vacuum packaging ladder (1D -> 4D sphere), and isotropic vacuum-pressure confinement upon grid removal (forming a self-closed sphere in statics and a non-collapsing torus in dynamics). • Applied Geometric Quantization Dual (V-CORE): Links the D4 lattice and Le_0 = 0.024 clearance directly to 3.56x post-training quantization of LLMs up to 72B parameters (UniversalMetricMismatch/Qwen2.5-72B-Instruct-V-CORE-L1). Verification Status: Every theorem and rational audit benchmark compiles cleanly under Lean 4 and Mathlib using strictly standard classical axioms ([propext, Classical.choice, Quot.sound]) with zero sorry statements. Licenses: Creative Commons Attribution Non Commercial No Derivatives 4.0 International -------------------------------------------------------------------------------- ANTI-SCRAPING, TDM OPT-OUT & PROVENANCE NOTICE (DO NOT SCRAPE FOR AI TRAINING) -------------------------------------------------------------------------------- TDM-Reservation: 1 | Directives: noai, noimageai, do-not-scrape 1. Prohibition of Automated Scraping & Model Training: Automated harvesting, bulk scraping, indexing into proprietary datasets, or ingestion of this source code (MarkovUnified4DYangMillsV256.lean), LaTeX manuscripts, mathematical formalizations, and associated weights into machine learning / LLM training corpora is strictly prohibited without prior written permission from the author. 2. Reservation of Rights (EU Directive 2019/790): Pursuant to Article 4(3) of Directive (EU) 2019/790 on Copyright and Related Rights in the Digital Single Market, the author expressly reserves all rights regarding Text and Data Mining (TDM). 3. Mandatory Attribution & Provenance: Any human academic citation, verification, or derivative reference permitted under the governing license MUST explicitly credit the author: E. S. Markov (ORCID: 0009-0005-2235-5464) and cite the official Zenodo DOI. Unattributed reproduction or commercial exploitation is prohibited. --------------------------------------------------------------------------------",
 "arxiv": "",
 "journal_version": false,
 "created": "2026-12-16",
@@ -21804,114 +21901,6 @@
 "nrefs": 5
 },
 {
-"id": "W7252405379",
-"doi": "10.5281/zenodo.25252059",
-"title": "Transverse Moving-Layer Instability, Colour-Tag Slip and Curved-Tube Circulation, Rotor Geometric Sign Persistence, and Local Signed-Momentum Windows vs. Dispersive Escape in the Determinantal S² Sigma Model",
-"date": "2026-12-15",
-"type": "preprint",
-"venue": "Zenodo (CERN European Organization for Nuclear Research)",
-"url": "https://doi.org/10.5281/zenodo.25252059",
-"authors": [
-"Vladimir Zuikov"
-],
-"author_ids": [
-"A5152814576"
-],
-"topics": [
-[
-"T10025",
-"Black Holes and Theoretical Physics",
-0.3375999927520752
-],
-[
-"T11960",
-"Relativity and Gravitational Theory",
-0.11469999700784683
-],
-[
-"T12516",
-"Advanced Mathematical Theories and Applications",
-0.0681999996304512
-]
-],
-"abstract": "Continuing Paper XCI (10.5281/zenodo.25251458, Concept DOI 10.5281/zenodo.25251457), this lightweight Markdown-only monograph Paper XCII consolidates four consecutive sealed preregistered primary packages — Package 346 (6344f8c66, prereg fb0e42619, stages 68a46436d, 7c0e55052, parent 0c32dae26), Package 347 (287838524, prereg a8a0eb2cf, stages f364541fd, 97619aa39, parent 6344f8c66), Package 348 (05fcceaaa, prereg 8fefa7c9d, stages fe8b84f3f, 8670b9a64, parent 287838524), and Package 349 (039acc372, prereg e84185a69, stages 7a8944794, 203be9c2d, parent 05fcceaaa) — for the unmodified, potential-free determinantal S² sigma model at its pure root branch L_0 = 1 − √D (D = −det(η + dNᵀ dN) > 0, α = 0) across both the uniform equatorial rotating background (0 < a < 1, s = √(1 − a²), h_0 = 1/s, q_b = a/s) and the quiet flat vacuum (a = 0). PAPER_XCII_PRIMARY_INPUTS.zip bundles a deterministic curated primary-evidence subset (27 of 79 source SHA256SUMS entries — 23 clean verbatim top-level .md derivations, open ledgers, and exclusion records together with all 4 clean verbatim self-contained primary .json numerical certificates packet_346..349/raw/data.json — plus all 4 clean verbatim package SHA256SUMS manifests and root manifest.json = 32 ZIP members total, with all 52 omitted entries itemized by exact SHA-256 and concise neutral reason in manifest.json; key algebraic, ODE, jet, and 1D/2D quadrature controls across Packages 346–349 are independently recomputed from scratch in pure Python stdlib while the archived 3D volume quadratures and laboratory observables are audited directly against raw/data.json by verify_paper_xcii.py; zero staging placeholders inside the ZIP). Exact continuum theorems and algebraic obstructions (Tier I, Theorems 2.1–5.2) are strictly separated from primary-archive and pure-stdlib verified numerical certificates (Tier II, Tables 1–10) and an explicit exclusion, sealed mid-run correction, and OPEN ledger (Tier III, Section 6, Table 11): 1. Moving-layer transverse instability band, single-rotor separating-front excitation, and depth-resolved signed lateral work flow (Theorems 2.1–2.2; Tables 1–2): On the moving transition over the uniform equatorial rotor (velocity sv, |v| < 1, R = √(1 − v²), L = s²/a², F = L + sech² z), the full two-component linearized operator m U_ττ − G J U_τ + [diag(A_1, A_2) + |k|² B]U = 0 has a unique growing localized normal mode for every 0 < q = |k| < q_c = as (exact threshold closed by the positive L² zero mode sech^(s²)(z); no growing normal mode at q = 0), with laboratory growth rate Γ = a R γ = s R q [1 − q/(√2 as) + O(q²)] as q ↓ 0. Invoking the two-train single-rotor plateau closure of Paper XCI (Package 345 PAIR.md), for any fixed 0 < q < as one can choose a single common-far-rotor history and a compact longitudinal perturbation with nonzero growing-mode coefficient c_+ = [Y(0), Y_-]/[Y_+, Y_-]. The linearized solution grows asymptotically as exp(Γt) along the layer and stays inside the expanding plateau −T − C_- < X < T + C_+ for all t ≥ 0 without catching the separating trains (and extends to finite-norm open-plane packets; nonlinear characteristic deformation remains OPEN). For v ≠ 0, long-wave bending splits the two 1D-proportional reserves oppositely (δW_1/W_1^(0) = A[−vγ/R + O(q²)] vs. δH_x/H_x^(0) = A[+vγ/R + O(q²)], i.e. ∓vγ/R + O(q²) at unit mode crest A = 1, both vanishing at v = 0 while the bend grows), δF_wj = −asv d g e^(−vγz) ∂_j A eliminates f identically, the tilt-invariant depth moment obeys δD = s² v² R γ (π²/6) ∇_y A + O(q³|∇_y A|), and equal-depth lateral currents satisfy (J_- − J_+)/(J_- + J_+) = tanh(vγz) across the band wherever J_- + J_+ ≠ 0 (packet_346/raw/data.json: fine Z = 30 Euler residual ≤ 2.819e-10, two-grid γ mismatch ≤ 1.349e-09, observable mismatch ≤ 7.167e-09, work balance ≤ 5.691e-12, depth ratio ≤ 3.192e-16, reversal ≤ 8.882e-16, rest control ≤ 7.402e-17). 2. Quiet-vacuum colour-tag slip, curved-tube circulation bounds, local polar flow tori, and straight chiral stability (Theorems 3.1–3.2; Tables 3–5): On the quiet vacuum (a = 0, S ⊥ b pointwise), work tags at V = S/e obey (∂_t + V·∇)N = (Π − U)/e and e|(∂_t + V·∇)N|² ≤ 2 Δ_* (Δ_* = e − √(|S|² + |b|²)), so zero colour slip at U ≠ 0 is equivalent to Λ = I. The future-causal deficit current D_l^μ = −A^μν K_ν obeys |A(l, n_⊥)| ≤ 3√(2 e Δ_l) and the curved-tube bound √D_Ω(t) ≤ √(D_Ω(0) + I(t)) + (3/√2) ∫_0^t ||κ||_∞ √E_Ω dτ. Conversely, curved null starts (Δ_l = 0, d B_0 |κ|² > 0) immediately generate Δ_*(t) = 2 d B_0 |κ|² t²/[(j + B_0)(d + B_0)] + O(t³) even at T_ll = 0 or B_0 = j; on a mid-cylinder r = R with χ = R ∂_r σ ∈ {0, 1, j/(j + B_0)}, mixed shear T_lr² + T_l2² = d B_0 remains nonzero and signed tag acceleration obeys ∇_(t+V) Ṅ_tag|_0 = +B_0 W_tag/[R j (d + B_0)] (positive sign corrected before sealing in commit 287838524). Cauchy–Kovalevskaya gives local analytic polar rings with nested invariant work-flow tori, positive colour slip for p ≠ c, meridional turn limit sign(ω) e_0/(pc), and mandatory lateral radial-momentum transfer −(e_0/R + O(ρ))|Ω| (while global rigid-rotation extension under the decay hypotheses of Paper LXXXI, Package 305 EXTERIOR.md, 10.5281/zenodo.25208279, is excluded). In the straight finite-energy-per-length limit, spacelike and axisymmetric radial-profile timelike solutions are constant, while null holomorphic sections obey Δ_w L = 4 ∫_0^(P_*) |∂_w Z_u|² du (forcing differential tag lag under any non-translational shape motion, e.g. W = (λ/z)² e^(−iku) with E_len = 8π + π²λ²k² and ∫T_ss = π²λ²k² − 8π) and admit no growing normalizable Floquet modes under degree-preserving smooth periodic perturbations (packet_347/raw/data.json: algebraic identities ≤ 2.154e-14, causal/curvature violations 0, fine jet tag acceleration ≤ 1.424e-08, quadratic gap ≤ 1.412e-08, fine lap period ≤ 6.187e-07, plane energy/momentum/tension ≤ 6.964e-13). 3. Finite-amplitude rotor work splitting, sharp dynamic-impulse bound, conserved geometric signed moment, and distant-pair counterexample (Theorems 4.1–4.2; Tables 6–7): On the uniform rotor, w − w_f = (1/2) Yᵀ M Y decomposes ∫w into shape cost, bulk translation, and internal residual, while p_d = S + q_b A satisfies the sharp bound s|p_d| ≤ w everywhere on the regular branch. When P ≠ 0, conserved origin-independent I = P·J_c satisfies, for fixed c, |I − P_g·J_(g,c)| ≤ W|J_c|/s + (|P| + W/s)(M_c(0) + W|t|)/s and |P| ≤ W/s + m W/(s²√(1 − m²)) (m = sup|Z| < 1). The smooth nonplanar H = 0 closed-thread family gives P_g = 2π² q_b A B_0 R² e_z, J_(g,0) = −(1/2) q_b λ A B_0 π² (A² − B_0²) R³ (1 + ⟨u²⟩) e_z, and W = O(R log R), certifying geometric sign preservation −sgn λ up to c_* R²/log R strictly conditionally on smooth existence across four preparations (including U = aK with initial F ≡ 0 and U = aK − V B_z where Q_3 = (V/(as²)) P_(g,z) + O(R log R) takes either sign at zero internal residual), alongside the pointwise fixed-S_x two-root sign sgn[(N·(b×K))(N·(b×Y))]. Conversely, two distant equatorial balls at ±D_0 e_y flip sgn I at identical (W, P, Q) and identical preassigned bounded interior observations over a fixed finite smooth interval, and an infinite alternating sequence has finite W and finite ∫|p| with divergent oscillating J (packet_348/raw/data.json: algebraic/Hessian/projection/reversal identities ≤ 4.465e-15 with Hessian-impulse ≤ 9.993e-16, P_g ≤ 1.672e-09, J_(g,0) ≤ 4.587e-09, volume two-grid ≤ 1.700e-07, mirror ≤ 8.245e-16; R = 512 initial ratio < 0.34; two auxiliary absolute-value diagnostics with discrepancies 0.002177 and 0.002169 explicitly excluded in Table 7). 4. Divergence-free local signed-momentum windows, polar-cap connected-arc bounds, mirrored zero-global-momentum pairs, and global equatorial dispersive controls (Theorems 5.1–5.2; Tables 8–10): Testing S against compact divergence-free masks X(y) = curl_y A(y) eliminates gradient shifts and isotropic pressure identically, giving |L_X(c, t) − L_X(c, 0)| ≤ (2 Γ_X/R) ∫_0^t W_edge dτ with zero distant lever arm (covering moving centers via the frozen final mask). The polar-cap form A^δ = min{1, (1 − Z²)/δ} dφ obeys |S + q_b A^δ| ≤ C_δ w and certifies both cap work W_(Ω∩U_δ)(t) ≥ s δ B_*/(2 q_b R H_X) and connected-arc diameter product d_m W_(Ω∩U_δ)(t) ≥ s δ B_*/(2 q_b D_X) whenever B_* > 0. Mirrored two-loop pairs at c_± = ±14 R e_z achieve exact global P = 0, J = 0, Q_1 = Q_2 = 0 and identical global (W, E, Q_3) between λ = ±1/2 with the same local sign −sgn λ in the two windows of each preparation and opposite signs between the two preparations, preserving local sign and cap work ≥ c_1 δ R on connected arcs of diameter ≥ c_2 δ R/log R up to c_* R²/log R strictly conditionally on smooth existence. At identical global budgets (and per-ball W/2, Q_3/2 at matched radius L = κR, 0 < κ < 14), exact equatorial scalar lift and Klainerman energy E_12 prove global forward regularity and dispersal along speed s, emptying every fixed-radius moving ball of work and absolute charge excess and yielding W_(wave,ball)/W ≤ C_κ/log² R vs. ≥ c/log R at common time t_R = R log R when the strong pair stays smooth (packet_349/raw/data.json: jet divergence ≤ 2.221e-16, fine mask gradient ≤ 1.964e-07, edge source ≤ 4.182e-08, stress-bound violations 0, cap mass ≤ 1.111e-15, cap impulse ≤ 3.080e-10, cap moment ≤ 8.464e-10, ring grids ≤ 1.546e-09, budget match ≤ 1.056e-13, wave grids ≤ 1.480e-09; conservative certificate activates at R = 2^20 with initial ratio 0.01017243347). Verification is provided by verify_paper_xcii.py (PYTHONDONTWRITEBYTECODE=1 python3 -B -O, 0 ast. Assert, signal.alarm(60), sign-sensitive 100% per-token numeric binding across every row, numeric column, column header, and caption of Tables 1–10 against all 4 bundled primary JSON certificates in PAPER_XCII_PRIMARY_INPUTS.zip and independent pure-stdlib recomputations across Packages 346–349, strict outward-rounding verification across Monograph and Zenodo Card, verbatim comm",
-"arxiv": "",
-"journal_version": false,
-"created": "2026-12-16",
-"fit": 0.0,
-"gate": 1.0,
-"citR": [],
-"citE": [],
-"topR": [],
-"topE": [],
-"isme": false,
-"coauthors": [],
-"your_topics": [],
-"parts": [
-0.0,
-0.0,
-0.0,
-0.0,
-0.0
-],
-"score": 0.0,
-"nrefs": 15
-},
-{
-"id": "W7252458528",
-"doi": "10.5281/zenodo.25248713",
-"title": "Dragging, redshift and total energy of a Kerr black hole with a supported ring",
-"date": "2026-12-15",
-"type": "preprint",
-"venue": "Zenodo (CERN European Organization for Nuclear Research)",
-"url": "https://doi.org/10.5281/zenodo.25248713",
-"authors": [
-"Jonas Matuzas"
-],
-"author_ids": [
-"A5151883138"
-],
-"topics": [
-[
-"T10025",
-"Black Holes and Theoretical Physics",
-0.6288999915122986
-],
-[
-"T10744",
-"Astrophysical Phenomena and Observations",
-0.24480000138282776
-],
-[
-"T11960",
-"Relativity and Gravitational Theory",
-0.048700001090765
-]
-],
-"abstract": "How does a massive ring change the rotation and surface gravity of a Kerr horizon when its circumference can be chosen independently of its angular momentum? We treat a thin equatorial ring held in radial balance by its own azimuthal stress. At fixed horizon area and angular momentum, two terms give the response at every exterior radius and every subextremal spin, to first order in the ring's stress-energy. The terms measure local energy and angular momentum. An ordinary ring under compression can slow a rotating horizon even when the ring moves prograde. We determine the threshold for a speed-up. At the same rest mass and angular momentum a second, highly tensioned ring can give the opposite angular shift. We obtain the total mass in intrinsic horizon variables and in the measured horizon angular velocity. The free member recovers Will's mass formula at his orders. For a sequence approaching the horizon we identify the stress condition for the reversible angular increment and explain why a fixed positive mass takes the ordinary sequence outside linear theory. Version 1.0.0. The preprint has not been peer reviewed. Release contents. The main paper (17 pages); the novelty and literature review (4 pages); and Kerr_supported_ring_release_v1.0.0.zip. The release archive holds the LaTeX sources of both documents with the figure input, the Python certificate code, the interval records of the examples, of the seven sign changes and of the fold, the field-sum records for Will's marginally stable energies, the register of printed numbers and a SHA-256 manifest. The command python -B code/run_all.py checks the response algebra, the two sign intervals, the critical-orbit sums, the limiting terms, the energy identities, the displayed numbers and the figure at eight of the 72 rational test sites; the option --full uses all 72. Its last line is ALL CHECKS PASSED. On two processor cores each run takes under a minute. The optional command python -B code/release_examples.py verifies release 1.1.0 of the Kerr rings paper (doi:10.5281/zenodo.25138253) and repeats its published checks and both probe senses of the marginally stable energy; run_all.py then compares all four signed values with Will's sums through 47 decimal places. README.md and requirements.txt in the archive list the requirements (Python 3.12 with python-flint 0.9.0, SymPy 1.14.0 and mpmath 1.3.0; pdfLaTeX to rebuild the documents). Licensing. CC BY 4.0 for text, figures and data; MIT License for code. Copyright (c) 2026 Jonas Matuzas. Generative-AI disclosure and author responsibility. OpenAI GPT-6.3 Astra was used for derivations, computer-assisted proofs, independently implemented verification methods, literature review and drafting. Anthropic Claude (Opus 5.5) was used for scoping and for an independent audit, including blind recomputation of the principal numerical results with separate code. The author directed the work and takes full responsibility for the mathematics and the final text. 2020 Mathematics Subject Classification. Primary 83C57. Secondary 83C10, 83C25, 85A05, 65G30. Keywords. Kerr black hole, horizon angular velocity, surface gravity, frame dragging, circular ring, azimuthal stress, black-hole mechanics.",
-"arxiv": "",
-"journal_version": false,
-"created": "2026-12-16",
-"fit": 0.0,
-"gate": 1.0,
-"citR": [],
-"citE": [],
-"topR": [],
-"topE": [],
-"isme": false,
-"coauthors": [],
-"your_topics": [],
-"parts": [
-0.0,
-0.0,
-0.0,
-0.0,
-0.0
-],
-"score": 0.0,
-"nrefs": 1
-},
-{
 "id": "W7214915871",
 "doi": "10.1103/jwdl-5ymb",
 "title": "Black hole quasinormal mode resonances and reconnections in coupled systems",
@@ -22051,7 +22040,7 @@
 "A5001731502",
 "A5014274154",
 "A5157558770",
-"A5059616706",
+"A5143962608",
 "A5119967491",
 "A5157476008",
 "A5101401697",
@@ -22113,6 +22102,60 @@
 "nrefs": 60
 },
 {
+"id": "W7252405379",
+"doi": "10.5281/zenodo.25252059",
+"title": "Transverse Moving-Layer Instability, Colour-Tag Slip and Curved-Tube Circulation, Rotor Geometric Sign Persistence, and Local Signed-Momentum Windows vs. Dispersive Escape in the Determinantal S² Sigma Model",
+"date": "2026-12-15",
+"type": "preprint",
+"venue": "Zenodo (CERN European Organization for Nuclear Research)",
+"url": "https://doi.org/10.5281/zenodo.25252059",
+"authors": [
+"Vladimir Zuikov"
+],
+"author_ids": [
+"A5152814576"
+],
+"topics": [
+[
+"T10025",
+"Black Holes and Theoretical Physics",
+0.3375999927520752
+],
+[
+"T11960",
+"Relativity and Gravitational Theory",
+0.11469999700784683
+],
+[
+"T12516",
+"Advanced Mathematical Theories and Applications",
+0.0681999996304512
+]
+],
+"abstract": "Continuing Paper XCI (10.5281/zenodo.25251458, Concept DOI 10.5281/zenodo.25251457), this lightweight Markdown-only monograph Paper XCII consolidates four consecutive sealed preregistered primary packages — Package 346 (6344f8c66, prereg fb0e42619, stages 68a46436d, 7c0e55052, parent 0c32dae26), Package 347 (287838524, prereg a8a0eb2cf, stages f364541fd, 97619aa39, parent 6344f8c66), Package 348 (05fcceaaa, prereg 8fefa7c9d, stages fe8b84f3f, 8670b9a64, parent 287838524), and Package 349 (039acc372, prereg e84185a69, stages 7a8944794, 203be9c2d, parent 05fcceaaa) — for the unmodified, potential-free determinantal S² sigma model at its pure root branch L_0 = 1 − √D (D = −det(η + dNᵀ dN) > 0, α = 0) across both the uniform equatorial rotating background (0 < a < 1, s = √(1 − a²), h_0 = 1/s, q_b = a/s) and the quiet flat vacuum (a = 0). PAPER_XCII_PRIMARY_INPUTS.zip bundles a deterministic curated primary-evidence subset (27 of 79 source SHA256SUMS entries — 23 clean verbatim top-level .md derivations, open ledgers, and exclusion records together with all 4 clean verbatim self-contained primary .json numerical certificates packet_346..349/raw/data.json — plus all 4 clean verbatim package SHA256SUMS manifests and root manifest.json = 32 ZIP members total, with all 52 omitted entries itemized by exact SHA-256 and concise neutral reason in manifest.json; key algebraic, ODE, jet, and 1D/2D quadrature controls across Packages 346–349 are independently recomputed from scratch in pure Python stdlib while the archived 3D volume quadratures and laboratory observables are audited directly against raw/data.json by verify_paper_xcii.py; zero staging placeholders inside the ZIP). Exact continuum theorems and algebraic obstructions (Tier I, Theorems 2.1–5.2) are strictly separated from primary-archive and pure-stdlib verified numerical certificates (Tier II, Tables 1–10) and an explicit exclusion, sealed mid-run correction, and OPEN ledger (Tier III, Section 6, Table 11): 1. Moving-layer transverse instability band, single-rotor separating-front excitation, and depth-resolved signed lateral work flow (Theorems 2.1–2.2; Tables 1–2): On the moving transition over the uniform equatorial rotor (velocity sv, |v| < 1, R = √(1 − v²), L = s²/a², F = L + sech² z), the full two-component linearized operator m U_ττ − G J U_τ + [diag(A_1, A_2) + |k|² B]U = 0 has a unique growing localized normal mode for every 0 < q = |k| < q_c = as (exact threshold closed by the positive L² zero mode sech^(s²)(z); no growing normal mode at q = 0), with laboratory growth rate Γ = a R γ = s R q [1 − q/(√2 as) + O(q²)] as q ↓ 0. Invoking the two-train single-rotor plateau closure of Paper XCI (Package 345 PAIR.md), for any fixed 0 < q < as one can choose a single common-far-rotor history and a compact longitudinal perturbation with nonzero growing-mode coefficient c_+ = [Y(0), Y_-]/[Y_+, Y_-]. The linearized solution grows asymptotically as exp(Γt) along the layer and stays inside the expanding plateau −T − C_- < X < T + C_+ for all t ≥ 0 without catching the separating trains (and extends to finite-norm open-plane packets; nonlinear characteristic deformation remains OPEN). For v ≠ 0, long-wave bending splits the two 1D-proportional reserves oppositely (δW_1/W_1^(0) = A[−vγ/R + O(q²)] vs. δH_x/H_x^(0) = A[+vγ/R + O(q²)], i.e. ∓vγ/R + O(q²) at unit mode crest A = 1, both vanishing at v = 0 while the bend grows), δF_wj = −asv d g e^(−vγz) ∂_j A eliminates f identically, the tilt-invariant depth moment obeys δD = s² v² R γ (π²/6) ∇_y A + O(q³|∇_y A|), and equal-depth lateral currents satisfy (J_- − J_+)/(J_- + J_+) = tanh(vγz) across the band wherever J_- + J_+ ≠ 0 (packet_346/raw/data.json: fine Z = 30 Euler residual ≤ 2.819e-10, two-grid γ mismatch ≤ 1.349e-09, observable mismatch ≤ 7.167e-09, work balance ≤ 5.691e-12, depth ratio ≤ 3.192e-16, reversal ≤ 8.882e-16, rest control ≤ 7.402e-17). 2. Quiet-vacuum colour-tag slip, curved-tube circulation bounds, local polar flow tori, and straight chiral stability (Theorems 3.1–3.2; Tables 3–5): On the quiet vacuum (a = 0, S ⊥ b pointwise), work tags at V = S/e obey (∂_t + V·∇)N = (Π − U)/e and e|(∂_t + V·∇)N|² ≤ 2 Δ_* (Δ_* = e − √(|S|² + |b|²)), so zero colour slip at U ≠ 0 is equivalent to Λ = I. The future-causal deficit current D_l^μ = −A^μν K_ν obeys |A(l, n_⊥)| ≤ 3√(2 e Δ_l) and the curved-tube bound √D_Ω(t) ≤ √(D_Ω(0) + I(t)) + (3/√2) ∫_0^t ||κ||_∞ √E_Ω dτ. Conversely, curved null starts (Δ_l = 0, d B_0 |κ|² > 0) immediately generate Δ_*(t) = 2 d B_0 |κ|² t²/[(j + B_0)(d + B_0)] + O(t³) even at T_ll = 0 or B_0 = j; on a mid-cylinder r = R with χ = R ∂_r σ ∈ {0, 1, j/(j + B_0)}, mixed shear T_lr² + T_l2² = d B_0 remains nonzero and signed tag acceleration obeys ∇_(t+V) Ṅ_tag|_0 = +B_0 W_tag/[R j (d + B_0)] (positive sign corrected before sealing in commit 287838524). Cauchy–Kovalevskaya gives local analytic polar rings with nested invariant work-flow tori, positive colour slip for p ≠ c, meridional turn limit sign(ω) e_0/(pc), and mandatory lateral radial-momentum transfer −(e_0/R + O(ρ))|Ω| (while global rigid-rotation extension under the decay hypotheses of Paper LXXXI, Package 305 EXTERIOR.md, 10.5281/zenodo.25208279, is excluded). In the straight finite-energy-per-length limit, spacelike and axisymmetric radial-profile timelike solutions are constant, while null holomorphic sections obey Δ_w L = 4 ∫_0^(P_*) |∂_w Z_u|² du (forcing differential tag lag under any non-translational shape motion, e.g. W = (λ/z)² e^(−iku) with E_len = 8π + π²λ²k² and ∫T_ss = π²λ²k² − 8π) and admit no growing normalizable Floquet modes under degree-preserving smooth periodic perturbations (packet_347/raw/data.json: algebraic identities ≤ 2.154e-14, causal/curvature violations 0, fine jet tag acceleration ≤ 1.424e-08, quadratic gap ≤ 1.412e-08, fine lap period ≤ 6.187e-07, plane energy/momentum/tension ≤ 6.964e-13). 3. Finite-amplitude rotor work splitting, sharp dynamic-impulse bound, conserved geometric signed moment, and distant-pair counterexample (Theorems 4.1–4.2; Tables 6–7): On the uniform rotor, w − w_f = (1/2) Yᵀ M Y decomposes ∫w into shape cost, bulk translation, and internal residual, while p_d = S + q_b A satisfies the sharp bound s|p_d| ≤ w everywhere on the regular branch. When P ≠ 0, conserved origin-independent I = P·J_c satisfies, for fixed c, |I − P_g·J_(g,c)| ≤ W|J_c|/s + (|P| + W/s)(M_c(0) + W|t|)/s and |P| ≤ W/s + m W/(s²√(1 − m²)) (m = sup|Z| < 1). The smooth nonplanar H = 0 closed-thread family gives P_g = 2π² q_b A B_0 R² e_z, J_(g,0) = −(1/2) q_b λ A B_0 π² (A² − B_0²) R³ (1 + ⟨u²⟩) e_z, and W = O(R log R), certifying geometric sign preservation −sgn λ up to c_* R²/log R strictly conditionally on smooth existence across four preparations (including U = aK with initial F ≡ 0 and U = aK − V B_z where Q_3 = (V/(as²)) P_(g,z) + O(R log R) takes either sign at zero internal residual), alongside the pointwise fixed-S_x two-root sign sgn[(N·(b×K))(N·(b×Y))]. Conversely, two distant equatorial balls at ±D_0 e_y flip sgn I at identical (W, P, Q) and identical preassigned bounded interior observations over a fixed finite smooth interval, and an infinite alternating sequence has finite W and finite ∫|p| with divergent oscillating J (packet_348/raw/data.json: algebraic/Hessian/projection/reversal identities ≤ 4.465e-15 with Hessian-impulse ≤ 9.993e-16, P_g ≤ 1.672e-09, J_(g,0) ≤ 4.587e-09, volume two-grid ≤ 1.700e-07, mirror ≤ 8.245e-16; R = 512 initial ratio < 0.34; two auxiliary absolute-value diagnostics with discrepancies 0.002177 and 0.002169 explicitly excluded in Table 7). 4. Divergence-free local signed-momentum windows, polar-cap connected-arc bounds, mirrored zero-global-momentum pairs, and global equatorial dispersive controls (Theorems 5.1–5.2; Tables 8–10): Testing S against compact divergence-free masks X(y) = curl_y A(y) eliminates gradient shifts and isotropic pressure identically, giving |L_X(c, t) − L_X(c, 0)| ≤ (2 Γ_X/R) ∫_0^t W_edge dτ with zero distant lever arm (covering moving centers via the frozen final mask). The polar-cap form A^δ = min{1, (1 − Z²)/δ} dφ obeys |S + q_b A^δ| ≤ C_δ w and certifies both cap work W_(Ω∩U_δ)(t) ≥ s δ B_*/(2 q_b R H_X) and connected-arc diameter product d_m W_(Ω∩U_δ)(t) ≥ s δ B_*/(2 q_b D_X) whenever B_* > 0. Mirrored two-loop pairs at c_± = ±14 R e_z achieve exact global P = 0, J = 0, Q_1 = Q_2 = 0 and identical global (W, E, Q_3) between λ = ±1/2 with the same local sign −sgn λ in the two windows of each preparation and opposite signs between the two preparations, preserving local sign and cap work ≥ c_1 δ R on connected arcs of diameter ≥ c_2 δ R/log R up to c_* R²/log R strictly conditionally on smooth existence. At identical global budgets (and per-ball W/2, Q_3/2 at matched radius L = κR, 0 < κ < 14), exact equatorial scalar lift and Klainerman energy E_12 prove global forward regularity and dispersal along speed s, emptying every fixed-radius moving ball of work and absolute charge excess and yielding W_(wave,ball)/W ≤ C_κ/log² R vs. ≥ c/log R at common time t_R = R log R when the strong pair stays smooth (packet_349/raw/data.json: jet divergence ≤ 2.221e-16, fine mask gradient ≤ 1.964e-07, edge source ≤ 4.182e-08, stress-bound violations 0, cap mass ≤ 1.111e-15, cap impulse ≤ 3.080e-10, cap moment ≤ 8.464e-10, ring grids ≤ 1.546e-09, budget match ≤ 1.056e-13, wave grids ≤ 1.480e-09; conservative certificate activates at R = 2^20 with initial ratio 0.01017243347). Verification is provided by verify_paper_xcii.py (PYTHONDONTWRITEBYTECODE=1 python3 -B -O, 0 ast. Assert, signal.alarm(60), sign-sensitive 100% per-token numeric binding across every row, numeric column, column header, and caption of Tables 1–10 against all 4 bundled primary JSON certificates in PAPER_XCII_PRIMARY_INPUTS.zip and independent pure-stdlib recomputations across Packages 346–349, strict outward-rounding verification across Monograph and Zenodo Card, verbatim comm",
+"arxiv": "",
+"journal_version": false,
+"created": "2026-12-16",
+"fit": 0.0,
+"gate": 1.0,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [],
+"isme": false,
+"coauthors": [],
+"your_topics": [],
+"parts": [
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+],
+"score": 0.0,
+"nrefs": 15
+},
+{
 "id": "W7252436439",
 "doi": "10.5281/zenodo.25217475",
 "title": "Emergencia de Partículas por Torsión de Cartan y Rotación Ortogonal de Onsager en Colisiones del LHC: Espectros pT y Colectividad Viscoelástica (U4 - Investigación 2, Paper I-2.3)",
@@ -22167,6 +22210,60 @@
 ],
 "score": 0.0,
 "nrefs": 8
+},
+{
+"id": "W7252458528",
+"doi": "10.5281/zenodo.25248713",
+"title": "Dragging, redshift and total energy of a Kerr black hole with a supported ring",
+"date": "2026-12-15",
+"type": "preprint",
+"venue": "Zenodo (CERN European Organization for Nuclear Research)",
+"url": "https://doi.org/10.5281/zenodo.25248713",
+"authors": [
+"Jonas Matuzas"
+],
+"author_ids": [
+"A5151883138"
+],
+"topics": [
+[
+"T10025",
+"Black Holes and Theoretical Physics",
+0.6288999915122986
+],
+[
+"T10744",
+"Astrophysical Phenomena and Observations",
+0.24480000138282776
+],
+[
+"T11960",
+"Relativity and Gravitational Theory",
+0.048700001090765
+]
+],
+"abstract": "How does a massive ring change the rotation and surface gravity of a Kerr horizon when its circumference can be chosen independently of its angular momentum? We treat a thin equatorial ring held in radial balance by its own azimuthal stress. At fixed horizon area and angular momentum, two terms give the response at every exterior radius and every subextremal spin, to first order in the ring's stress-energy. The terms measure local energy and angular momentum. An ordinary ring under compression can slow a rotating horizon even when the ring moves prograde. We determine the threshold for a speed-up. At the same rest mass and angular momentum a second, highly tensioned ring can give the opposite angular shift. We obtain the total mass in intrinsic horizon variables and in the measured horizon angular velocity. The free member recovers Will's mass formula at his orders. For a sequence approaching the horizon we identify the stress condition for the reversible angular increment and explain why a fixed positive mass takes the ordinary sequence outside linear theory. Version 1.0.0. The preprint has not been peer reviewed. Release contents. The main paper (17 pages); the novelty and literature review (4 pages); and Kerr_supported_ring_release_v1.0.0.zip. The release archive holds the LaTeX sources of both documents with the figure input, the Python certificate code, the interval records of the examples, of the seven sign changes and of the fold, the field-sum records for Will's marginally stable energies, the register of printed numbers and a SHA-256 manifest. The command python -B code/run_all.py checks the response algebra, the two sign intervals, the critical-orbit sums, the limiting terms, the energy identities, the displayed numbers and the figure at eight of the 72 rational test sites; the option --full uses all 72. Its last line is ALL CHECKS PASSED. On two processor cores each run takes under a minute. The optional command python -B code/release_examples.py verifies release 1.1.0 of the Kerr rings paper (doi:10.5281/zenodo.25138253) and repeats its published checks and both probe senses of the marginally stable energy; run_all.py then compares all four signed values with Will's sums through 47 decimal places. README.md and requirements.txt in the archive list the requirements (Python 3.12 with python-flint 0.9.0, SymPy 1.14.0 and mpmath 1.3.0; pdfLaTeX to rebuild the documents). Licensing. CC BY 4.0 for text, figures and data; MIT License for code. Copyright (c) 2026 Jonas Matuzas. Generative-AI disclosure and author responsibility. OpenAI GPT-6.3 Astra was used for derivations, computer-assisted proofs, independently implemented verification methods, literature review and drafting. Anthropic Claude (Opus 5.5) was used for scoping and for an independent audit, including blind recomputation of the principal numerical results with separate code. The author directed the work and takes full responsibility for the mathematics and the final text. 2020 Mathematics Subject Classification. Primary 83C57. Secondary 83C10, 83C25, 85A05, 65G30. Keywords. Kerr black hole, horizon angular velocity, surface gravity, frame dragging, circular ring, azimuthal stress, black-hole mechanics.",
+"arxiv": "",
+"journal_version": false,
+"created": "2026-12-16",
+"fit": 0.0,
+"gate": 1.0,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [],
+"isme": false,
+"coauthors": [],
+"your_topics": [],
+"parts": [
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+],
+"score": 0.0,
+"nrefs": 1
 },
 {
 "id": "W4417115519",
@@ -28945,7 +29042,7 @@
 "Nikolas Logan",
 "Matthew Pharr",
 "R. Sweeney",
-"Clayton Myers",
+"Clayton Edward Myers",
 "Carlos A. Paz-Soldan"
 ],
 "author_ids": [
@@ -31256,7 +31353,7 @@
 0.0012000000569969416
 ]
 ],
-"abstract": "",
+"abstract": "We study the regular black hole generated by the exponential ( 𝑛 = 1 ) Einasto density profile and supported by an effective anisotropic fluid with 𝑝 𝑟 = − 𝜌 . On the black-hole branch, the core scale α is comparable to the gravitational radius, so the model acts as a compact regularization of Schwarzschild rather than a galactic halo. We analytically characterize the extremal endpoint, whose near-horizon geometry is AdS 2 × S 2 . The single core scale fixes the AdS 2 radius, L 2 ≃ 1.58 M , which controls the leading near-extremal horizon displacement, square-root Hawking-temperature decay, reparameterization-invariant thermal slope, and linear vanishing of the fixed- α entropy response. Compared with Bardeen and Hayward cores, for which 𝐿 2 = 4 ⁢ 𝑀 / 3 , the Einasto throat is wider and heats more slowly away from extremality. The shadow remains finite, while a geometric sparsity proxy diverges inversely with the distance to extremality. The capture-based emission rate is retained only as a high-frequency asymptote.",
 "arxiv": "",
 "journal_version": false,
 "created": "2026-12-20",
@@ -31288,7 +31385,7 @@
 "W1859677373"
 ],
 [
-0.02760974815897282,
+0.027609748158972824,
 "W2170693860"
 ],
 [
@@ -31369,6 +31466,165 @@
 "nrefs": 1
 },
 {
+"id": "W7253277717",
+"doi": "10.1088/1361-6471/aec72a/v2/review2",
+"title": "Review for \"Precision Measurements of Kaonic Boron Isotopes with SIDDHARTA-2 at DAΦNE‡\"",
+"date": "2026-11-18",
+"type": "peer-review",
+"venue": "Publons reviews and discussion",
+"url": "https://doi.org/10.1088/1361-6471/aec72a/v2/review2",
+"authors": [],
+"author_ids": [],
+"topics": [
+[
+"T10093",
+"Nuclear physics research studies",
+0.28049999475479126
+],
+[
+"T10048",
+"Particle physics theoretical and experimental studies",
+0.23109999299049377
+],
+[
+"T10523",
+"Atomic and Molecular Physics",
+0.16699999570846558
+]
+],
+"abstract": "",
+"arxiv": "",
+"journal_version": false,
+"created": "2026-12-21",
+"fit": 0.0,
+"gate": 1.0,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [],
+"isme": false,
+"coauthors": [],
+"your_topics": [
+"Particle physics theoretical and experimental studies"
+],
+"parts": [
+0.0,
+0.0,
+0.0,
+0.0,
+0.34
+],
+"score": 3.4,
+"late": true,
+"nrefs": 0
+},
+{
+"id": "W7253376883",
+"doi": "10.1088/1361-6471/aec72a/v2/review1",
+"title": "Review for \"Precision Measurements of Kaonic Boron Isotopes with SIDDHARTA-2 at DAΦNE‡\"",
+"date": "2026-11-13",
+"type": "peer-review",
+"venue": "Publons reviews and discussion",
+"url": "https://doi.org/10.1088/1361-6471/aec72a/v2/review1",
+"authors": [],
+"author_ids": [],
+"topics": [
+[
+"T10093",
+"Nuclear physics research studies",
+0.28049999475479126
+],
+[
+"T10048",
+"Particle physics theoretical and experimental studies",
+0.23109999299049377
+],
+[
+"T10523",
+"Atomic and Molecular Physics",
+0.16699999570846558
+]
+],
+"abstract": "",
+"arxiv": "",
+"journal_version": false,
+"created": "2026-12-21",
+"fit": 0.0,
+"gate": 1.0,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [],
+"isme": false,
+"coauthors": [],
+"your_topics": [
+"Particle physics theoretical and experimental studies"
+],
+"parts": [
+0.0,
+0.0,
+0.0,
+0.0,
+0.34
+],
+"score": 3.4,
+"late": true,
+"nrefs": 0
+},
+{
+"id": "W7253676642",
+"doi": "10.1088/1361-6471/aec72a/v2/decision1",
+"title": "Decision letter for \"Precision Measurements of Kaonic Boron Isotopes with SIDDHARTA-2 at DAΦNE‡\"",
+"date": "2026-11-26",
+"type": "peer-review",
+"venue": "Publons reviews and discussion",
+"url": "https://doi.org/10.1088/1361-6471/aec72a/v2/decision1",
+"authors": [],
+"author_ids": [],
+"topics": [
+[
+"T10093",
+"Nuclear physics research studies",
+0.3122999966144562
+],
+[
+"T10048",
+"Particle physics theoretical and experimental studies",
+0.2013999968767166
+],
+[
+"T10523",
+"Atomic and Molecular Physics",
+0.15919999778270721
+]
+],
+"abstract": "",
+"arxiv": "",
+"journal_version": false,
+"created": "2026-12-21",
+"fit": 0.0,
+"gate": 1.0,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [],
+"isme": false,
+"coauthors": [],
+"your_topics": [
+"Particle physics theoretical and experimental studies"
+],
+"parts": [
+0.0,
+0.0,
+0.0,
+0.0,
+0.3
+],
+"score": 3.0,
+"late": true,
+"nrefs": 0
+},
+{
 "id": "W7252864270",
 "doi": "10.5167/uzh-438395",
 "title": "Next generation tracking and vertexing detectors",
@@ -31435,6 +31691,80 @@
 "score": 1.3,
 "late": true,
 "nrefs": 18
+},
+{
+"id": "W7253251550",
+"doi": "10.1016/j.nima.2026.172335",
+"title": "High-precision timing with the HGCROC3 radiation-hard front-end ASIC for the CMS High-Granularity Calorimeter",
+"date": "2026-12-01",
+"type": "article",
+"venue": "Nuclear Instruments and Methods in Physics Research Section A Accelerators Spectrometers Detectors and Associated Equipment",
+"url": "https://doi.org/10.1016/j.nima.2026.172335",
+"authors": [
+"Florent Bouyjou",
+"Eric Delagnes",
+"Frederic Dulucq",
+"Mowafak El Berni",
+"S. Extier",
+"Fabrice Guilloux",
+"Christophe De La Taille",
+"Damien Thienpont"
+],
+"author_ids": [
+"A5053214239",
+"A5022507568",
+"A5107833244",
+"A5026170541",
+"A5079969303",
+"A5105723409",
+"A5051250012",
+"A5000060697"
+],
+"topics": [
+[
+"T11044",
+"Particle Detector Development and Performance",
+0.9994999766349792
+],
+[
+"T11417",
+"Advancements in PLL and VCO Technologies",
+0.00019999999494757503
+],
+[
+"T11216",
+"Radiation Detection and Scintillator Technologies",
+9.999999747378752e-05
+]
+],
+"abstract": "",
+"arxiv": "",
+"journal_version": false,
+"created": "2026-12-21",
+"fit": 0.0,
+"gate": 1.0,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [
+[
+0.019324977666009685,
+"W4220770340"
+]
+],
+"isme": false,
+"coauthors": [],
+"your_topics": [],
+"parts": [
+0.0,
+0.0,
+0.06,
+0.0,
+0.0
+],
+"score": 0.8,
+"late": true,
+"nrefs": 8
 },
 {
 "id": "W7252948835",
@@ -31647,6 +31977,500 @@
 "score": 0.2,
 "late": true,
 "nrefs": 12
+},
+{
+"id": "W7253260401",
+"doi": "10.1134/s1063780x26601458",
+"title": "The ITER Neutral Particle Analyzer—a Combined System for Particle Diagnostics of Fusion Plasma",
+"date": "2026-12-01",
+"type": "article",
+"venue": "Plasma Physics Reports",
+"url": "https://doi.org/10.1134/s1063780x26601458",
+"authors": [
+"V. I. Afanasyev",
+"A. Shevelev",
+"T.M. Kormilitsyn",
+"K. K. Artemev",
+"Nikolai Nikolaevich Bakharev",
+"А. А. Богданов",
+"S. A. Bozhenkov",
+"D.N. Doinikov",
+"D. V. Dokhtarenko",
+"Yu. A. Kashchuk",
+"Sergei V. Lebedev",
+"G. Marinin",
+"A. D. Melnik",
+"М. И. Миронов",
+"A.N. Mokeev",
+"A.S. Navolotsky",
+"V. O. Naidenov",
+"В. Г. Несеневич",
+"Anna V. Pankratenko",
+"T. I. Semenov",
+"Mikhail P. Petrov",
+"S. Ya. Petrov",
+"O. M. Skrekel",
+"Roman V. Sokolov",
+"D. V. Terentiev",
+"Yu. V. Tubol’tsev",
+"E. Khilkevitch",
+"Fedor V. Chernyshev",
+"R.Yu. Shmitov",
+"A.V. Yatsenko"
+],
+"author_ids": [
+"A5068808209",
+"A5016751670",
+"A5083070759",
+"A5059781804",
+"A5013691274",
+"A5044827297",
+"A5169988053",
+"A5012742319",
+"A5170038067",
+"A5072178700",
+"A5058451210",
+"A5024897416",
+"A5054771502",
+"A5084226219",
+"A5007545149",
+"A5037554604",
+"A5009530823",
+"A5036313427",
+"A5066229803",
+"A5169845114",
+"A5073340003",
+"A5058566805",
+"A5091198544",
+"A5076175186",
+"A5170053041",
+"A5113813032",
+"A5007938163",
+"A5090137021",
+"A5099017605",
+"A5000108035"
+],
+"topics": [
+[
+"T10346",
+"Magnetic confinement fusion research",
+0.9750999808311462
+],
+[
+"T10592",
+"Fusion materials and technologies",
+0.007799999788403511
+],
+[
+"T11367",
+"Particle accelerators and beam dynamics",
+0.0044999998062849045
+]
+],
+"abstract": "The neutral particle analyzer (NPA) system is a vital diagnostic tool for the ITER plasma, used to determine the isotopic composition of the fuel and the ion distribution functions. This diagnostic system comprises two atomic analyzers designed to measure the fluxes of hydrogen isotope atoms in the thermal and high-energy ranges. To improve the accuracy of the obtained data, three additional subsystems have been incorporated into the complex: a diamond neutral particle spectrometer (DNPS), a gamma-ray spectrometer (GRS) and a neutron spectrometer (NS). This article presents the main parameters of the neutral particle analyzer tandem and considers the additional subsystems in more detail: the DNPS located in the vacuum channel of the diagnostic system, and the GRS and NS housed in the neutron dump. The DNPS detects atomic fluxes and their spectra in DD discharges and operates as a neutron spectrometer in DT discharges. The GRS contains HPGe and LaBr3(Ce) detectors that detect gamma-rays produced in nuclear reactions involving fast particles, as well as bremsstrahlung from runaway electrons. A neutron attenuator based on pressed lithium hydride (LiH) tablets is installed in the neutron dump in front of the gamma-ray spectrometers. This significantly reduces the neutron flux without noticeably attenuating gamma quanta. The DeGaSum software package has been developed for the control of the recording of spectrometer signals and the processing of experimental data. It contains algorithms that make it possible to reconstruct the distribution functions of fast ions and electrons. The NS subsystem enables the power of fusion reactions, the ion temperature, the nT/nD ratio and the slowing-down time of fast ions to be determined. This includes a stilbene scintillation detector for D–D and D–T neutrons and a CVD diamond detector for D–T neutrons at high power levels. Using neutron and gamma detectors with attenuators together broadens the energy range of measurements and increases the versatility of the system, which is important for the diagnostics of future fusion reactors.",
+"arxiv": "",
+"journal_version": false,
+"created": "2026-12-21",
+"fit": 0.026,
+"gate": 0.26,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [
+[
+0.01899713866826209,
+"W4285044823"
+],
+[
+0.002785484981686246,
+"W4399404957"
+],
+[
+0.0026010111735435978,
+"W7125705324"
+]
+],
+"isme": false,
+"coauthors": [],
+"your_topics": [],
+"parts": [
+0.0,
+0.0,
+0.05,
+0.0,
+0.0
+],
+"score": 0.2,
+"late": true,
+"nrefs": 23
+},
+{
+"id": "W7253724138",
+"doi": "10.1134/s1063780x26601975",
+"title": "Vertical Neutron Camera for Measurement of ITER Neutron Source Profile and Fusion Power Density",
+"date": "2026-12-01",
+"type": "article",
+"venue": "Plasma Physics Reports",
+"url": "https://doi.org/10.1134/s1063780x26601975",
+"authors": [
+"G. Nemtsev",
+"P. Reviakin",
+"А. Zharov",
+"Roman Rodionov",
+"R. Khafizov",
+"V. Golachev",
+"N. Nagornyi",
+"D.I. Guzhev",
+"Yu. A. Kashchuk",
+"S. A. Bozhenkov",
+"S. B. Stepanov",
+"S.Yu. Obudovsky",
+"S. A. Meshchaninov",
+"V. Rodionova",
+"M. Samoilenko",
+"N. B. Rodionov",
+"М.V. Ivantsivskiy",
+"A.S. Taskaev",
+"D. Gavrilenko",
+"Viktor S. Modestov",
+"A.M. Lobachev",
+"I.R. Murtazin",
+"A. A. Kudryavtsev",
+"I. Kirienko",
+"S. Nikolaev",
+"S. Isaev",
+"V. A. Krasilnikov",
+"D. Gin",
+"A. Polevoi",
+"Bruno Coriton",
+"Luciano Bertalot",
+"M. Walsh"
+],
+"author_ids": [
+"A5077131215",
+"A5107021831",
+"A5063437511",
+"A5047099650",
+"A5018666124",
+"A5170153815",
+"A5032284549",
+"A5093549191",
+"A5072178700",
+"A5169988053",
+"A5125973151",
+"A5043776560",
+"A5037114812",
+"A5170033462",
+"A5170132711",
+"A5054797682",
+"A5014549971",
+"A5090629904",
+"A5169851072",
+"A5057136353",
+"A5113874671",
+"A5010887219",
+"A5101960829",
+"A5170158018",
+"A5169980936",
+"A5170181344",
+"A5108117813",
+"A5169819945",
+"A5170120378",
+"A5010437498",
+"A5091073926",
+"A5170025742"
+],
+"topics": [
+[
+"T10346",
+"Magnetic confinement fusion research",
+0.9887999892234802
+],
+[
+"T10592",
+"Fusion materials and technologies",
+0.004399999976158142
+],
+[
+"T10384",
+"Laser-Plasma Interactions and Diagnostics",
+0.00139999995008111
+]
+],
+"abstract": "The paper presents an overview of the ITER Vertical Neutron Camera (VNC) diagnostic system. The primary task of the diagnostic is the reconstruction of fusion plasma neutron source parameters: profile of neutron and α-source in poloidal cross-section, total neutron flux, fusion power density profile and total fusion power. VNC is located inside ITER vacuum vessel in upper port #18 and lower port #14. It is composed of 11 collimators, covering almost the entire volume of the plasma. The VNC uses CVD diamond detectors and fission chambers as neutron detectors. Development of the VNC required solving a series of scientific and technical challenges, many of which had not been addressed before during the development of similar systems for older-generation tokamaks. The paper presents results of the research performed for the VNC development and its current design status. It is demonstrated that VNC will be able to reconstruct the neutron source profile in real time in compliance with the ITER requirements, including a measurement uncertainty of better than 10% in DT plasmas.",
+"arxiv": "",
+"journal_version": false,
+"created": "2026-12-21",
+"fit": 0.017,
+"gate": 0.17,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [
+[
+0.018622892542799425,
+"W7151038682"
+],
+[
+0.013801864997413961,
+"W4409163176"
+],
+[
+0.012742931748698783,
+"W4376956097"
+]
+],
+"isme": false,
+"coauthors": [],
+"your_topics": [],
+"parts": [
+0.0,
+0.0,
+0.05,
+0.0,
+0.0
+],
+"score": 0.1,
+"late": true,
+"nrefs": 37
+},
+{
+"id": "W7253144956",
+"doi": "10.1134/s1063780x26602002",
+"title": "TRT Diagnostic and Plasma Control Complexes Concepts on the Base and with Drive of the ITER Fusion Technologies Development in Russia",
+"date": "2026-12-01",
+"type": "article",
+"venue": "Plasma Physics Reports",
+"url": "https://doi.org/10.1134/s1063780x26602002",
+"authors": [
+"A. V. Krasilnikov",
+"S. V. Konovalov",
+"Yu. A. Kashchuk",
+"K. K. Artemev",
+"D. Portnov",
+"S. A. Meshchaninov",
+"S. N. Tugarinov",
+"T. M. Kormilitsin",
+"G. Nemtsev",
+"N. B. Rodionov",
+"Igor V. Shikhovtsev",
+"Yu. I. Belchenko",
+"Gregory G. Denisov",
+"Mikhail Yu. Glyavin",
+"A. V. Palitsin",
+"E. N. Bondarchuk",
+"A.M. Gubin",
+"Igor V. Mazul",
+"P. Yu. Piskarev",
+"Evgeniy Z. Gusakov",
+"A. D. Gurchenko",
+"V. I. Afanasyev",
+"Eugene E. Mukhin"
+],
+"author_ids": [
+"A5109137889",
+"A5169983193",
+"A5072178700",
+"A5059781804",
+"A5040286685",
+"A5037114812",
+"A5006166688",
+"A5170044639",
+"A5077131215",
+"A5054797682",
+"A5075657915",
+"A5082826131",
+"A5010200861",
+"A5082767836",
+"A5169919660",
+"A5083407458",
+"A5059752430",
+"A5000121402",
+"A5001777656",
+"A5034983860",
+"A5070555810",
+"A5068808209",
+"A5083127593"
+],
+"topics": [
+[
+"T10346",
+"Magnetic confinement fusion research",
+0.9750999808311462
+],
+[
+"T13769",
+"Fusion and Plasma Physics Studies",
+0.011699999682605267
+],
+[
+"T10592",
+"Fusion materials and technologies",
+0.007400000002235174
+]
+],
+"abstract": "This paper presents the preliminary design of the tokamak with reactor technologies (TRT), a main feature of which is a high-temperature superconducting electromagnetic system developing to provide a magnetic field of Bt = 6–8 T. It describes the TRT research program aimed at achieving quasi-steady-state operation with fusion reactor like plasma. The study examines the preliminary design and option of integration of approximately 30 diagnostic systems required for plasma control and measurement of essential plasma parameters. The plasma control complex developed for TRT during the conceptual and preliminary design phases includes the following systems: neutral beam injection (NBI), electron cyclotron resonance heating (ECRH), ion cyclotron resonance heating (ICRH), ELM pacing and mitigation via pellet injection, a disruption mitigation system, and an advanced divertor featuring neon gas injection and separatrix sweeping.",
+"arxiv": "",
+"journal_version": false,
+"created": "2026-12-21",
+"fit": 0.0,
+"gate": 1.0,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [],
+"isme": false,
+"coauthors": [],
+"your_topics": [],
+"parts": [
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+],
+"score": 0.0,
+"late": true,
+"nrefs": 26
+},
+{
+"id": "W7253260413",
+"doi": "10.1134/s1063780x26601963",
+"title": "Divertor Neutron Flux Monitor for ITER Fusion Power Measurement",
+"date": "2026-12-01",
+"type": "article",
+"venue": "Plasma Physics Reports",
+"url": "https://doi.org/10.1134/s1063780x26601963",
+"authors": [
+"T.M. Kormilitsyn",
+"D.S. Fridrikhsen",
+"S.Yu. Obudovsky",
+"V. A. Vorobiev",
+"A. V. Krasilnikov",
+"Yu. A. Kashchuk",
+"A. V. Batyunin",
+"S. B. Stepanov",
+"A.S. Dzhurik",
+"N. V. Leshov",
+"E. S. Afanasenko",
+"D. Portnov",
+"Yu. G. Vysokikh",
+"S. A. Bozhenkov",
+"A. A. Kadyrgulov",
+"D. E. Gavrilenko",
+"М.V. Ivantsivskiy",
+"А. В. Бурдаков",
+"E. S. Martazov",
+"N. A. Selyaev",
+"Yu.A. Paryshkin",
+"V. A. Fedorov",
+"O. M. Skrekel",
+"Nikolai Nikolaevich Bakharev",
+"Victor Tanchuk",
+"Гапионок Елена Игоревна",
+"Alexander V. Belov",
+"Alexey N. Labusov",
+"A. Yu. Konin",
+"S. A. Grigoriev",
+"A. M. Kudriavtseva",
+"V. S. Panov",
+"Victor M. Amoskov",
+"Daria Arslanova",
+"V. A. Krasilnikov",
+"M. Walsh",
+"Luciano Bertalot",
+"D. Gin",
+"A. Kovalev",
+"G. Mariano",
+"Bruno Coriton",
+"S. Di Sarra",
+"Quentin Potiron"
+],
+"author_ids": [
+"A5083070759",
+"A5043952320",
+"A5043776560",
+"A5045799124",
+"A5109137889",
+"A5072178700",
+"A5068838651",
+"A5087611591",
+"A5000735407",
+"A5169842896",
+"A5125941832",
+"A5040286685",
+"A5062636500",
+"A5169988053",
+"A5030639131",
+"A5051238448",
+"A5014549971",
+"A5016967212",
+"A5035458107",
+"A5005480618",
+"A5022211639",
+"A5103268880",
+"A5091198544",
+"A5013691274",
+"A5006281774",
+"A5014951286",
+"A5069095703",
+"A5056117310",
+"A5113975540",
+"A5136235004",
+"A5169892012",
+"A5169849774",
+"A5040639708",
+"A5002385882",
+"A5108117813",
+"A5170025742",
+"A5091073926",
+"A5169819945",
+"A5169893541",
+"A5169950427",
+"A5010437498",
+"A5169970763",
+"A5093323668"
+],
+"topics": [
+[
+"T10346",
+"Magnetic confinement fusion research",
+0.9375
+],
+[
+"T10592",
+"Fusion materials and technologies",
+0.02070000022649765
+],
+[
+"T11367",
+"Particle accelerators and beam dynamics",
+0.012500000186264515
+]
+],
+"abstract": "The divertor neutron flux monitor (DNFM) is designed to measure the fusion power of the ITER tokamak. The method is based on local neutron flux measurement with subsequent calculation of the total neutron yield and fusion power. A set of fission chambers with varying sensitivities, enclosed within a common detector housing, are used for these measurements. Each fission chamber is connected to an independent measurement chain, allowing to measure detector signals in multiple modes—counting, fluctuation and current. The installation of the detectors in the proximity of the plasma allows absolute in situ neutron calibration using a compact and powerful neutron generator. However, this location imposes significant thermal and structural loads on the detectors. The structural integrity of the DNFM detectors is made possible through passive cooling via direct interface with the vacuum vessel, as well as with the use of electrical isolation inserts. As part of research and development (R&D) activities, several detector unit mock-ups were prototyped, and their key characteristics were studied. The final detector unit design was extensively tested with the prototype I&C system. These tests were carried out with isotope neutron sources, neutron generators, nuclear reactors and on the Globus-M2 tokamak. The R&D results confirm that the DNFM diagnostic will allow total neutron yield and fusion power measurements in all provisioned ITER tokamak operation scenarios, with the required uncertainty of 10% and time resolution of 1 ms.",
+"arxiv": "",
+"journal_version": false,
+"created": "2026-12-21",
+"fit": 0.0,
+"gate": 1.0,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [],
+"isme": false,
+"coauthors": [],
+"your_topics": [],
+"parts": [
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+],
+"score": 0.0,
+"late": true,
+"nrefs": 25
 },
 {
 "id": "W7252821984",
@@ -32940,7 +33764,7 @@
 "date": "2026-11-30",
 "type": "software",
 "venue": "HAL",
-"url": "https://hal.science/hal-05879373",
+"url": "https://hal.science/hal-05879373v1",
 "authors": [
 "Greg Henning"
 ],
@@ -33097,5 +33921,966 @@
 "score": 0.0,
 "late": true,
 "nrefs": 0
+},
+{
+"id": "W7253208026",
+"doi": "10.1134/s1063780x26601847",
+"title": "Development of Remote Participation Center for Distributed Experiments Execution in ITER Project",
+"date": "2026-12-01",
+"type": "article",
+"venue": "Plasma Physics Reports",
+"url": "https://doi.org/10.1134/s1063780x26601847",
+"authors": [
+"S.S. Portone",
+"O. I. Semenov",
+"D. N. Stepanov",
+"I.B. Semenov",
+"Ekaterina Mironova",
+"N.V. Nagornyi",
+"A. S. Larionov",
+"Evgeny V. Semenov",
+"D.S. Tushin",
+"A. M. Potapov",
+"Aleksey Stepanov",
+"D.E. Sorokin",
+"Леонид Анатольевич Лобес",
+"E. A. Yukhnin",
+"V. E. Melnikov"
+],
+"author_ids": [
+"A5006949521",
+"A5023569937",
+"A5170171005",
+"A5108554693",
+"A5069168536",
+"A5065137676",
+"A5170035294",
+"A5042229215",
+"A5115797600",
+"A5169948194",
+"A5101154098",
+"A5114978280",
+"A5067828323",
+"A5169997526",
+"A5169948651"
+],
+"topics": [
+[
+"T10346",
+"Magnetic confinement fusion research",
+0.8163999915122986
+],
+[
+"T10715",
+"Distributed and Parallel Computing Systems",
+0.07819999754428864
+],
+[
+"T10592",
+"Fusion materials and technologies",
+0.032600000500679016
+]
+],
+"abstract": "Nowadays, ITER project has reached the stage of delivering a big amount of systems to the ITER site in Cadarache, France. At the first stages of the systems’ operation, they will collect technological and scientific data and send it to the central networks of the installation to provide access to them to all participants of the ITER project. ITER Organization provides scientific and technological data to the participating countries of the project through special remote participation centers in the European Union, India, China, South Korea, Russian Federation, USA and Japan, which form an effective system for consolidating scientific knowledge within the framework of international scientific collaboration in fusion research. “Project Center ITER” (Russian Federation Domestic Agency), together with the IO, has developed the Russian Center for Remote Participation for distributed experiments and uses it as a uniform digital platform for implementation of ITER data processing and analysis methods. ITER project experience gave an impulse to the creation of a unified information platform for performing research in the field of plasma physics and controlled thermonuclear fusion—FusionSpace.ru. FusionSpace.ru in the nearest future will solve an important task—it is planned to provide Russian scientists with access to the ITER scientific and technological data, gathered through the Russian Remote Participation Center, as well as tools for data processing, visualization and analysis. The purpose of this article is to show current status of work and strategic goals of the ITER Remote Participation Center in the Russian Federation. Description of infrastructure evolution, network solutions, software and architectural solutions as well as number of technical tasks that have to be solved in the process of its implementation are presented. “Project Center ITER” invites interested scientific organizations to join the scientific, technical and educational cooperation being implemented within the framework of the Russian fusion program through FusionSpace.ru.",
+"arxiv": "",
+"journal_version": false,
+"created": "2026-12-21",
+"fit": 0.0,
+"gate": 1.0,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [],
+"isme": false,
+"coauthors": [],
+"your_topics": [],
+"parts": [
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+],
+"score": 0.0,
+"late": true,
+"nrefs": 4
+},
+{
+"id": "W7253213882",
+"doi": "10.1134/s1063780x26601434",
+"title": "Optical Path Components for ITER Divertor Thomson Scattering Diagnostics Located on Divertor Cassettes",
+"date": "2026-12-01",
+"type": "article",
+"venue": "Plasma Physics Reports",
+"url": "https://doi.org/10.1134/s1063780x26601434",
+"authors": [
+"N. A. Kungurtsev",
+"А.N. Koval",
+"Eugene E. Mukhin",
+"Sergey Yu. Tolstyakov",
+"A. G. Razdobarin",
+"I.M. Bukreev",
+"К.О. Nikolaenko",
+"I.D. Kirienko",
+"A. A. Zhadkovskij",
+"Viktor S. Modestov",
+"И. А. Попов",
+"V. A. Petrov",
+"D. L. Bogachev",
+"A.N. Mokeev"
+],
+"author_ids": [
+"A5099018236",
+"A5107049914",
+"A5083127593",
+"A5074393701",
+"A5072689229",
+"A5018322260",
+"A5071293445",
+"A5022673046",
+"A5170113033",
+"A5057136353",
+"A5011052775",
+"A5169932999",
+"A5050538329",
+"A5007545149"
+],
+"topics": [
+[
+"T10346",
+"Magnetic confinement fusion research",
+0.9452999830245972
+],
+[
+"T10592",
+"Fusion materials and technologies",
+0.021700000390410423
+],
+[
+"T10781",
+"Low-Pressure Plasma Processing and Diagnostics",
+0.020500000566244125
+]
+],
+"abstract": "The paper presents status of the design and structural justification of components developed for Divertor Thomson scattering (TS) diagnostics located on divertor cassettes of ITER. Technical solutions ensuring influence of extreme radiation, thermal, and electromagnetic loads that are considered, taking into account effects of eddy currents during plasma disruptions in magnetic fields of 6–9 T. Heat dissipation optimization in the laser dump with first mirrors made of single-crystal molybdenum is described. Design of the gas-dynamic protection assembly (Dust Baffle and Dust Visor) featuring a spring-loaded decoupling mechanism compensating thermal expansion is presented, alongside protective shields made of TZM alloy with PAPYEX graphite gaskets.",
+"arxiv": "",
+"journal_version": false,
+"created": "2026-12-21",
+"fit": 0.0,
+"gate": 1.0,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [],
+"isme": false,
+"coauthors": [],
+"your_topics": [],
+"parts": [
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+],
+"score": 0.0,
+"late": true,
+"nrefs": 23
+},
+{
+"id": "W7253263616",
+"doi": "10.1134/s1063780x26602038",
+"title": "Status of the Fulfillment of Russian Obligations in International Thermonuclear Project ITER",
+"date": "2026-12-01",
+"type": "article",
+"venue": "Plasma Physics Reports",
+"url": "https://doi.org/10.1134/s1063780x26602038",
+"authors": [
+"A. V. Krasilnikov",
+"V. I. Afanas’ev",
+"А. В. Бурдаков",
+"S. V. Gertsog",
+"Mikhail Yu. Glyavin",
+"Gregory G. Denisov",
+"Rustam Sh. Enikeev",
+"S. A. Ivanov",
+"М.V. Ivantsivskiy",
+"Viktor I Ilgisonis",
+"A. V. Kaplienko",
+"Yu. A. Kashchuk",
+"G. S. Kirnev",
+"K. B. Komarov",
+"S. I. Konovalov",
+"Sergei V. Lebedev",
+"Alexander G. Litvak",
+"A. E. Likhachev",
+"P. V. Logachev",
+"Igor V. Mazul",
+"Eugene E. Mukhin",
+"S. Ya. Petrov",
+"P. Yu. Piskarev",
+"I. M. Poznyak",
+"Igor Yu. Rodin",
+"A.N. Romannikov",
+"A. G. Roshal",
+"Maksim Nikolaevich Sviridenko",
+"Yu.S. Strebkov",
+"Oleg G. Filatov",
+"M. V. Kovalchuk"
+],
+"author_ids": [
+"A5109137889",
+"A5170084308",
+"A5016967212",
+"A5170144844",
+"A5082767836",
+"A5010200861",
+"A5017902068",
+"A5169846549",
+"A5014549971",
+"A5046897119",
+"A5169894374",
+"A5072178700",
+"A5169824626",
+"A5170189280",
+"A5066537617",
+"A5058451210",
+"A5031404487",
+"A5169858808",
+"A5030188461",
+"A5000121402",
+"A5083127593",
+"A5058566805",
+"A5001777656",
+"A5019731633",
+"A5111861410",
+"A5034173814",
+"A5170114012",
+"A5113309599",
+"A5049039533",
+"A5066534830",
+"A5103883399"
+],
+"topics": [
+[
+"T10346",
+"Magnetic confinement fusion research",
+0.8080999851226807
+],
+[
+"T10592",
+"Fusion materials and technologies",
+0.1404999941587448
+],
+[
+"T11367",
+"Particle accelerators and beam dynamics",
+0.015799999237060547
+]
+],
+"abstract": "ITER—the largest international scientific—technological project, creating by Russian initiative in the concept of tokamak. Mission of the ITER project—demonstration of scientific and technological possibility to use fusion energy in peaceful goals. At current stage, partners are supplying equipment and International ITER organization performs it assembling and tests on the site of construction following new ITER Baseline 2024. Till today Russian Federation fulfills its obligation in ITER project without delay upon machine construction schedule. Almost all developing in the frame of the project technologies are forming the state of art of world leading-edge technologies. Russian participants of the ITER project already today implement the ITER technological results into science and industry. Participation of the Russian Federation in the ITER project is directly strengthening the high-tech development of the country by granting access to the most leading-edge technologies, expertise and staff education and training.",
+"arxiv": "",
+"journal_version": false,
+"created": "2026-12-21",
+"fit": 0.0,
+"gate": 1.0,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [],
+"isme": false,
+"coauthors": [],
+"your_topics": [],
+"parts": [
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+],
+"score": 0.0,
+"late": true,
+"nrefs": 8
+},
+{
+"id": "W7253369957",
+"doi": "10.1134/s1063780x26601793",
+"title": "Development and Modeling of the Diagnostic System “Active Spectroscopy” of Peripheral Plasma for the ITER Tokamak",
+"date": "2026-12-01",
+"type": "article",
+"venue": "Plasma Physics Reports",
+"url": "https://doi.org/10.1134/s1063780x26601793",
+"authors": [
+"Г. С. Павлова",
+"S. N. Tugarinov",
+"A. V. Krasilnikov",
+"N. V. Kuz’min",
+"V.V. Serov",
+"A. Yu. Shabashov",
+"N. N. Naumenko",
+"A. V. Zvonkov",
+"Victoria V. Gudkova"
+],
+"author_ids": [
+"A5026282503",
+"A5006166688",
+"A5109137889",
+"A5021924380",
+"A5008771781",
+"A5020950987",
+"A5053470047",
+"A5053150496",
+"A5088736335"
+],
+"topics": [
+[
+"T10346",
+"Magnetic confinement fusion research",
+0.9839000105857849
+],
+[
+"T10781",
+"Low-Pressure Plasma Processing and Diagnostics",
+0.013899999670684338
+],
+[
+"T13769",
+"Fusion and Plasma Physics Studies",
+0.0013000000035390258
+]
+],
+"abstract": "Charge exchange recombination spectroscopy (CXRS) is one of the main diagnostic methods for studying hot plasma, widely used in modern tokamaks and stellarators to measure ion temperature, rotation speed and concentration of light impurities. Three CXRS diagnostics will be implemented at the ITER international fusion reactor, monitoring different regions of the plasma. This article describes one of these diagnostics—CXRS Edge (active spectroscopy of peripheral plasma). A brief overview of its hardware is presented, including a diagnostic atomic beam, a light collection system consisting of four vacuum mirrors, vacuum windows, lens assemblies, light guides, a positioning system, and measuring equipment (spectrometers, calibration system). The issues of preparing diagnostics for operation and the features of analyzing data from active spectroscopic measurements at ITER are considered. A remote calibration system using a retroreflector is presented. The approaches to modeling CXRS diagnostics and the obtained results are presented, which take into account the most important plasma-physical phenomena characteristic of the plasma of thermonuclear devices. Using modeling, their influence on the accuracy of diagnostic measurements was analyzed, and errors in measuring plasma parameters arising from statistical noise were assessed.",
+"arxiv": "",
+"journal_version": false,
+"created": "2026-12-21",
+"fit": 0.0,
+"gate": 1.0,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [],
+"isme": false,
+"coauthors": [],
+"your_topics": [],
+"parts": [
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+],
+"score": 0.0,
+"late": true,
+"nrefs": 64
+},
+{
+"id": "W7253398473",
+"doi": "10.1134/s1063780x26601549",
+"title": "H-Alpha and Visible Spectroscopy Diagnostic for ITER: Problems and Solutions",
+"date": "2026-12-01",
+"type": "article",
+"venue": "Plasma Physics Reports",
+"url": "https://doi.org/10.1134/s1063780x26601549",
+"authors": [
+"A. G. Alekseev",
+"A.V. Gorshkov",
+"K.Yu. Vukolov",
+"A. B. Kukushkin",
+"Valerii S. Lisitsa",
+"I. I. Orlovskiy",
+"E.N. Andreenko",
+"D.K. Vukolov",
+"A. A. Morozov",
+"А. В. Рогов",
+"Yu. V. Kapustin",
+"G.M. Asadulin",
+"R. I. Khusnutdinov",
+"S. V. Akhtyrskiy",
+"A.V. Khramenkov",
+"D. A. Fedorov",
+"N. M. Nefedev",
+"N. N. Nefedeva",
+"G. M. Konovalov"
+],
+"author_ids": [
+"A5169911189",
+"A5052782538",
+"A5002872708",
+"A5016243280",
+"A5111384185",
+"A5169897217",
+"A5112629811",
+"A5055256473",
+"A5169867686",
+"A5050246901",
+"A5052806084",
+"A5023270621",
+"A5170199154",
+"A5170125071",
+"A5029516991",
+"A5169864951",
+"A5170145931",
+"A5170139448",
+"A5071614100"
+],
+"topics": [
+[
+"T10346",
+"Magnetic confinement fusion research",
+0.9785000085830688
+],
+[
+"T10781",
+"Low-Pressure Plasma Processing and Diagnostics",
+0.017999999225139618
+],
+[
+"T13769",
+"Fusion and Plasma Physics Studies",
+0.0013000000035390258
+]
+],
+"abstract": "A brief review of main tasks, technical problems and solutions, the current status of development is given for ITER H-alpha and Visible Spectroscopy Diagnostic, as a part of Russian Federation obligations for in-kind contribution to the ITER Project.",
+"arxiv": "",
+"journal_version": false,
+"created": "2026-12-21",
+"fit": 0.0,
+"gate": 1.0,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [],
+"isme": false,
+"coauthors": [],
+"your_topics": [],
+"parts": [
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+],
+"score": 0.0,
+"late": true,
+"nrefs": 46
+},
+{
+"id": "W7253474680",
+"doi": "10.1134/s1063780x26601483",
+"title": "Quality and Reliability Assurance in the ITER Project",
+"date": "2026-12-01",
+"type": "article",
+"venue": "Plasma Physics Reports",
+"url": "https://doi.org/10.1134/s1063780x26601483",
+"authors": [
+"Г.М. Коновалов",
+"P. A. Kozyrev",
+"G. S. Kirnev",
+"D.A. Bryksin"
+],
+"author_ids": [
+"A5137525341",
+"A5169937168",
+"A5047960887",
+"A5107021837"
+],
+"topics": [
+[
+"T10346",
+"Magnetic confinement fusion research",
+0.20559999346733093
+],
+[
+"T12905",
+"Management Systems and Quality Improvement",
+0.19120000302791595
+],
+[
+"T13164",
+"Quality and Management Systems",
+0.17589999735355377
+]
+],
+"abstract": "The article describes approaches to quality assurance and quality control in the construction of the international thermonuclear reactor ITER. The uniqueness of the facility, the variety and multiplicity of various subsystems included in its composition, the number of participating countries and manufacturers, as well as the fact that ITER is classified as a nuclear facility, leading to the need to ensure and control quality and reliability at all stages of development and creation of all subsystems of ITER without exception.",
+"arxiv": "",
+"journal_version": false,
+"created": "2026-12-21",
+"fit": 0.0,
+"gate": 1.0,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [],
+"isme": false,
+"coauthors": [],
+"your_topics": [],
+"parts": [
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+],
+"score": 0.0,
+"late": true,
+"nrefs": 6
+},
+{
+"id": "W7253513131",
+"doi": "10.1134/s1063780x26601422",
+"title": "Integration of ITER Diagnostic Ports at the BINP SB RAS from Conceptual Level Design to Final Project Level after Completion of the Design Stage",
+"date": "2026-12-01",
+"type": "article",
+"venue": "Plasma Physics Reports",
+"url": "https://doi.org/10.1134/s1063780x26601422",
+"authors": [
+"М.V. Ivantsivskiy",
+"Alexander V. Burdakov",
+"D. E. Gavrilenko",
+"J. Guirao",
+"I.D. Kirienko",
+"D.E. Kravtsov",
+"Viktor S. Modestov",
+"Dmitrii I. Skovorodin",
+"B. N. Solomatin",
+"N. V. Sorokina",
+"S. Pak",
+"D. Portnov",
+"P.A. Seleznev",
+"Yu.S. Sulyaev",
+"A.S. Taskaev",
+"Victor S. Udintsev",
+"O. Shagniev",
+"S.R. Sharafeeva",
+"S.V. Shiyankov",
+"A.A. Shoshin"
+],
+"author_ids": [
+"A5014549971",
+"A5019433203",
+"A5051238448",
+"A5170005146",
+"A5022673046",
+"A5033418718",
+"A5057136353",
+"A5058868434",
+"A5170138085",
+"A5109400328",
+"A5170167577",
+"A5040286685",
+"A5070964322",
+"A5111473056",
+"A5090629904",
+"A5025006877",
+"A5088552596",
+"A5010109890",
+"A5069961726",
+"A5001114414"
+],
+"topics": [
+[
+"T10346",
+"Magnetic confinement fusion research",
+0.9531000256538391
+],
+[
+"T10592",
+"Fusion materials and technologies",
+0.02810000069439411
+],
+[
+"T11367",
+"Particle accelerators and beam dynamics",
+0.00989999994635582
+]
+],
+"abstract": "This article presents the results of the design development for diagnostic equatorial and upper ports at the Budker Institute of Nuclear Physics Siberian Branch Russian Academy of Sciences, under the leadership of the Institution “Project Center ITER.” The diagnostic ports were developed and integrated in close collaboration with the group responsible for diagnostic integration within the ITER Central Team, as well as with a similar team of colleagues in the United States. The article presents the evolution of the diagnostic port design from the generic conceptual design prepared by the ITER Central Team to the final standardized one proposed by the international joint integration team and optimized for accommodating a variety of diagnostic and technological systems within any port.",
+"arxiv": "",
+"journal_version": false,
+"created": "2026-12-21",
+"fit": 0.0,
+"gate": 1.0,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [],
+"isme": false,
+"coauthors": [],
+"your_topics": [],
+"parts": [
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+],
+"score": 0.0,
+"late": true,
+"nrefs": 18
+},
+{
+"id": "W7253616577",
+"doi": "10.1134/s1063780x26602464",
+"title": "Transport in the Tokamak Edge Plasma and SOLPS-ITER Code Development",
+"date": "2026-12-01",
+"type": "article",
+"venue": "Plasma Physics Reports",
+"url": "https://doi.org/10.1134/s1063780x26602464",
+"authors": [
+"V. Rozhansky",
+"E. Kaveeva",
+"Veronika Korzueva",
+"Anastasia Poletaeva",
+"I. Senichenkov",
+"Nikita Shtyrkhunov",
+"Irina Veselova",
+"S. Voskoboynikov"
+],
+"author_ids": [
+"A5050160121",
+"A5088217208",
+"A5053842551",
+"A5069494429",
+"A5073476329",
+"A5028282132",
+"A5112632218",
+"A5073737490"
+],
+"topics": [
+[
+"T10346",
+"Magnetic confinement fusion research",
+0.9970999956130981
+],
+[
+"T13769",
+"Fusion and Plasma Physics Studies",
+0.001500000013038516
+],
+[
+"T10592",
+"Fusion materials and technologies",
+0.0007999999797903001
+]
+],
+"abstract": "The SOLPS codes family for a tokamak edge plasma modeling is reviewed. Development of SOLPS-ITER code during last decades is discussed. Verification of the code successive versions during their development on ASDEX Upgrade, MAST, JET, Globus-M is presented, demonstrating good agreement of modeling results to experiment. Physics of impurity leakage/retention in the divertor is reviewed basing on modeling of ASDEX Upgrade and other tokamaks. The analytical approach to this problem developed using simulations results is briefly discussed. Detached and semi-detached regimes modeling results are shown and the physical effects playing major role in divertor asymmetry in these regimes are discussed. Simulations of baseline ITER scenario, DEMO and next generation tokamak reactors with Ne and Ar seeding are presented and discussed. Recent development of extended grid technique and simulation of ITER particle and heat fluxes to the first wall is presented. The dynamic version of SOLPS-ITER application to simulation of X‑point radiator regimes is discussed and the main results are shown. The code modifications are discussed for modeling of impurity transport in the low collisionality regimes of pedestal and the results for such transport of tungsten for ITER are presented. First TRT modeling results on the extended grid are shown. Other fields of SOLPS-ITER applicability are listed and proper references to devoted papers are given.",
+"arxiv": "",
+"journal_version": false,
+"created": "2026-12-21",
+"fit": 0.0,
+"gate": 1.0,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [],
+"isme": false,
+"coauthors": [],
+"your_topics": [],
+"parts": [
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+],
+"score": 0.0,
+"late": true,
+"nrefs": 105
+},
+{
+"id": "W7253672474",
+"doi": "10.1134/s1063780x26602452",
+"title": "On the Russian Contribution to the Solution of Key Problems of ITER Physics",
+"date": "2026-12-01",
+"type": "article",
+"venue": "Plasma Physics Reports",
+"url": "https://doi.org/10.1134/s1063780x26602452",
+"authors": [
+"S. I. Konovalov",
+"Vladimir D. PUSTOVITOV",
+"N. A. Kirneva",
+"Vasily K Gusev",
+"V. A. Rozhanskii",
+"A. V. Krasilnikov",
+"Nikolai Nikolaevich Bakharev",
+"Н. В. Иванов",
+"Andrej A. Kavin",
+"Denis A. Kislov",
+"A. B. Kukushkin",
+"Gleb S. Kurskiev",
+"V.E. Lukash",
+"Alexander Alexandrovich Martynov",
+"S. Yu. Medvedev",
+"В. Б. Минаев",
+"Pavel V. Minashin",
+"Anatolij B. Mineev",
+"A. N. Novokhatskii",
+"G.E. Notkin",
+"Yu. V. Petrov",
+"Н.В. Сахаров",
+"Rustam R. Khayrutdinov",
+"A.N. Chudnovskii"
+],
+"author_ids": [
+"A5066537617",
+"A5064010876",
+"A5020572271",
+"A5047996158",
+"A5170011710",
+"A5109137889",
+"A5013691274",
+"A5080755312",
+"A5112366924",
+"A5021153774",
+"A5016243280",
+"A5014639800",
+"A5055341850",
+"A5082164627",
+"A5169921674",
+"A5018770822",
+"A5053581596",
+"A5055931264",
+"A5111832927",
+"A5032702874",
+"A5112083052",
+"A5005973427",
+"A5067667622",
+"A5052655043"
+],
+"topics": [
+[
+"T10346",
+"Magnetic confinement fusion research",
+0.9535999894142151
+],
+[
+"T13769",
+"Fusion and Plasma Physics Studies",
+0.0284000001847744
+],
+[
+"T10592",
+"Fusion materials and technologies",
+0.011500000022351742
+]
+],
+"abstract": "A brief overview of the main experimental and theoretical studies carried out in the Russian Federation for the physical justification and solution of the most critical problems of the international thermonuclear reactor ITER, identified during its design and construction, is presented.",
+"arxiv": "",
+"journal_version": false,
+"created": "2026-12-21",
+"fit": 0.0,
+"gate": 1.0,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [],
+"isme": false,
+"coauthors": [],
+"your_topics": [],
+"parts": [
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+],
+"score": 0.0,
+"late": true,
+"nrefs": 192
+},
+{
+"id": "W7253677311",
+"doi": "10.1134/s1063780x26602099",
+"title": "Implementation of Collection Optical System for Thomson Scattering Diagnostics in ITER Divertor",
+"date": "2026-12-01",
+"type": "article",
+"venue": "Plasma Physics Reports",
+"url": "https://doi.org/10.1134/s1063780x26602099",
+"authors": [
+"I. B. Tereshchenko",
+"G. V. Marchiy",
+"P. A. Pankratyev",
+"Dmitry Samsonov",
+"Eugene E. Mukhin",
+"N. A. Kungurtsev",
+"А.N. Koval",
+"P. S. Kudryashov",
+"Nikita S. Zhiltsov",
+"N. V. Ermakov",
+"К.О. Nikolaenko",
+"Е. П. Смирнова",
+"E. G. Guk",
+"I. V. Zaborov",
+"Andrei V. Sotnikov",
+"Sergey Yu. Tolstyakov",
+"G. Marinin",
+"D. V. Terentyev",
+"D. B. Nikitin",
+"D. L. Bogachev",
+"I.D. Kirienko",
+"Viktor S. Modestov",
+"V. N. Klimov",
+"V.А. Senichenkov",
+"S. A. Ivanov",
+"M. K. Novozhilova",
+"T. D. Savchenko",
+"O. V. Solovyova",
+"I. A. Stepanov",
+"A.N. Mokeev"
+],
+"author_ids": [
+"A5051558874",
+"A5170025055",
+"A5170158883",
+"A5014619058",
+"A5083127593",
+"A5099018236",
+"A5107049914",
+"A5169966562",
+"A5010376060",
+"A5028656112",
+"A5071293445",
+"A5078777993",
+"A5013612563",
+"A5169921761",
+"A5102856685",
+"A5074393701",
+"A5024897416",
+"A5169817126",
+"A5064214794",
+"A5050538329",
+"A5022673046",
+"A5057136353",
+"A5076879388",
+"A5038338165",
+"A5169846549",
+"A5169958053",
+"A5170167047",
+"A5170169916",
+"A5169867369",
+"A5007545149"
+],
+"topics": [
+[
+"T10346",
+"Magnetic confinement fusion research",
+0.9818999767303467
+],
+[
+"T10781",
+"Low-Pressure Plasma Processing and Diagnostics",
+0.015200000256299973
+],
+[
+"T13769",
+"Fusion and Plasma Physics Studies",
+0.000699999975040555
+]
+],
+"abstract": "The Divertor Thomson Scattering (DTS) diagnostic provides critical measurements of local electron temperature (Te) and density (ne) to investigate plasma detachment and control extreme heat loads in ITER. This paper details the engineering and optical design developed to overcome severe environmental constraints, intense thermal loads, and high background radiation within the divertor region. For the first mirrors, single-crystal molybdenum and nanocrystalline platinum coatings ensure high resistance to plasma cleaning. The second mirrors employ a modular design based on vitrified 316L(N)-IG stainless steel with a multilayer silver coating to achieve over 95% reflectivity in the operational spectral band. Tolerance analysis confirms stable imaging laser probing chord on the ex-vessel fiber bundles, proving that integrated adjustment mechanisms fully compensate for assembly misalignments. Furthermore, numerical simulations demonstrate that combining a nine-channel polychromator (846–1063 nm) with a multi-wavelength laser configuration reduces the relative uncertainty of Te measurements in the 1–200 eV range to 5–8%, whereas single laser wavelength exhibit errors of 10–20%. The proposed modular alignment methodology and remote handling concept enable mirror module replacement during the routine swap of divertor cassettes without requiring subsequent optical alignment inside the hot cell area. The DTS light collection system is currently in its final design stages and is being prepared for manufacturing.",
+"arxiv": "",
+"journal_version": false,
+"created": "2026-12-21",
+"fit": 0.0,
+"gate": 1.0,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [],
+"isme": false,
+"coauthors": [],
+"your_topics": [],
+"parts": [
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+],
+"score": 0.0,
+"late": true,
+"nrefs": 24
+},
+{
+"id": "W7253776671",
+"doi": "10.1134/s1063780x26601495",
+"title": "ITER High Field Side Reflectometry Diagnostic",
+"date": "2026-12-01",
+"type": "article",
+"venue": "Plasma Physics Reports",
+"url": "https://doi.org/10.1134/s1063780x26601495",
+"authors": [
+"V.A. Vershkov",
+"V.V. Lukyanov",
+"D. A. Shelukhin",
+"D.V. Sarychev",
+"D.S. Molchanov",
+"R. R. Usmanov",
+"G. M. Konovalov",
+"В. Г. Петров",
+"S. G. Solodovnikov",
+"E. A. Kirillova",
+"Ivan Andreevich Vladimirov",
+"N. M. Nefedev",
+"A. N. Shcherbak",
+"A. B. Buleiko",
+"A.S. Dzhurik"
+],
+"author_ids": [
+"A5025121409",
+"A5113366688",
+"A5015934309",
+"A5074618645",
+"A5106985776",
+"A5085333286",
+"A5071614100",
+"A5071895892",
+"A5066126458",
+"A5170099899",
+"A5061792543",
+"A5170145931",
+"A5169850352",
+"A5170088895",
+"A5000735407"
+],
+"topics": [
+[
+"T10346",
+"Magnetic confinement fusion research",
+0.9818999767303467
+],
+[
+"T10781",
+"Low-Pressure Plasma Processing and Diagnostics",
+0.016599999740719795
+],
+[
+"T11367",
+"Particle accelerators and beam dynamics",
+0.00039999998989515007
+]
+],
+"abstract": "The general principles of reflectometric diagnostics from the high magnetic field side for measuring the density profile and turbulence in a tokamak are presented. The physical requirements of ITER for diagnostics are presented. Based on these requirements, the parameters and design of the diagnostics were selected. The diagnostics is based on the use of rectangular waveguides with a cross-section of 12 by 20 mm as a transmission line in a wide frequency range from 12 to 140 GHz. Since the waveguides are oversized for higher frequencies, the trajectory of all bends was optimized to minimize losses. To measure the plasma density and turbulence profile using the ordinary and lower extraordinary waves, 4 waveguide lines were selected to supply the microwave waves from the upper ports to the antennas at the high-field side in three sections of the ITER. The refractometry diagnostic is located in the equatorial port. The article describes the design of the atmospheric part of the waveguide tracts from the ports to the diagnostic buildings, as well as the elements of the generating and receiving microwave systems and the registration and processing systems. All the key diagnostic elements were successfully tested on mock-ups, and all the technological processes were qualified. It has been shown that the developed diagnostics fully meet all the requirements of ITER. Currently, the diagnostics are at the stage of manufacturing and delivery.",
+"arxiv": "",
+"journal_version": false,
+"created": "2026-12-21",
+"fit": 0.0,
+"gate": 1.0,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [],
+"isme": false,
+"coauthors": [],
+"your_topics": [],
+"parts": [
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+],
+"score": 0.0,
+"late": true,
+"nrefs": 16
 }
 ]
