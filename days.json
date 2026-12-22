@@ -1,9 +1,54 @@
 [
  {
+  "date": "2026-12-16",
+  "from": "2026-12-16",
+  "page": "day-2026-12-16.html",
+  "built": "2026-12-22",
+  "code": "4d2f2fc2b0a4",
+  "late": [
+   "W7253813540",
+   "W7253815019",
+   "W7253817915",
+   "W7253820098",
+   "W7253877617",
+   "W7253877722",
+   "W7253879411",
+   "W7253882263",
+   "W7253890460",
+   "W7253895545",
+   "W7253902228",
+   "W7253906130",
+   "W7253908194",
+   "W7253912236",
+   "W7253915655"
+  ],
+  "nlist": 354,
+  "nrel": 19,
+  "nlate": 15,
+  "nlate_rel": 1,
+  "top": [
+   {
+    "title": "Spin-discriminating prospects of Higgs portal dark matter at future muon colliders: Beyond the single-component WIMP scenario",
+    "score": 47.6,
+    "url": "https://doi.org/10.48550/arxiv.2612.27135"
+   },
+   {
+    "title": "Self-interacting O(N) scalar dark matter multiplet in a Higgs-portal model with a light scalar mediator",
+    "score": 46.8,
+    "url": "https://doi.org/10.1007/jhep12(2026)178"
+   },
+   {
+    "title": "Froggatt-Nielsen mechanism with non-invertible symmetry",
+    "score": 46.3,
+    "url": "https://doi.org/10.1007/jhep12(2026)180"
+   }
+  ]
+ },
+ {
   "date": "2026-12-15",
   "from": "2026-12-15",
   "page": "day-2026-12-15.html",
-  "built": "2026-12-21",
+  "built": "2026-12-22",
   "code": "4d2f2fc2b0a4",
   "late": [
    "W7252821984",
@@ -56,8 +101,8 @@
    "W7253724138",
    "W7253776671"
   ],
-  "nlist": 434,
-  "nrel": 29,
+  "nlist": 442,
+  "nrel": 30,
   "nlate": 49,
   "nlate_rel": 1,
   "top": [
@@ -227,61 +272,6 @@
     "title": "Dark Matter Production during Pauli-Blocked Seesaw Cosmology",
     "score": 38.0,
     "url": "https://doi.org/10.48550/arxiv.2612.17544"
-   }
-  ]
- },
- {
-  "date": "2026-12-09",
-  "from": "2026-12-09",
-  "page": "day-2026-12-09.html",
-  "built": "2026-12-21",
-  "code": "4d2f2fc2b0a4",
-  "late": [
-   "W7251601247",
-   "W7251623982",
-   "W7251633931",
-   "W7251642671",
-   "W7251654143",
-   "W7251706556",
-   "W7251737722",
-   "W7251739118",
-   "W7251786329",
-   "W7251827454",
-   "W7251871037",
-   "W7251890533",
-   "W7251915784",
-   "W7251921549",
-   "W7251933769",
-   "W7251937268",
-   "W7251959001",
-   "W7252001362",
-   "W7252030460",
-   "W7252039614",
-   "W7252049411",
-   "W7252151725",
-   "W7252179450",
-   "W7252231628",
-   "W7252282105"
-  ],
-  "nlist": 328,
-  "nrel": 29,
-  "nlate": 25,
-  "nlate_rel": 0,
-  "top": [
-   {
-    "title": "Boson-fermion atomic dark matter",
-    "score": 52.0,
-    "url": "https://doi.org/10.1103/5nyk-p54d"
-   },
-   {
-    "title": "Symmetry-protected scalar-fermion portal to sub-dominant warm dark matter in U(1)N extended 3-3-1 models",
-    "score": 51.5,
-    "url": "https://doi.org/10.1088/1361-6471/aecc63"
-   },
-   {
-    "title": "Phase-space relic density for a secluded dark sector with no large mass hierarchy",
-    "score": 46.3,
-    "url": "https://doi.org/10.48550/arxiv.2612.15642"
    }
   ]
  }

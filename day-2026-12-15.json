@@ -47,8 +47,8 @@
 "citR": [],
 "citE": [
 "W7171688574",
-"W4417447591",
 "W7128203200",
+"W4417447591",
 "W4311639745",
 "W4403539683",
 "W4387967435",
@@ -83,15 +83,15 @@
 ],
 "topE": [
 [
-0.3698558920346415,
+0.36985589203464153,
 "W7171688574"
 ],
 [
-0.36320329011213476,
+0.3632032901121347,
 "W4417447591"
 ],
 [
-0.22669086249220258,
+0.2266908624922026,
 "W7128203200"
 ]
 ],
@@ -177,11 +177,11 @@
 "W2791667475"
 ],
 [
-0.27148746489782993,
+0.2714874648978299,
 "W4411717731"
 ],
 [
-0.1858286060984612,
+0.18582860609846114,
 "W3194505134"
 ]
 ],
@@ -267,11 +267,11 @@
 ],
 "topE": [
 [
-0.11203806604816934,
+0.11203806604816935,
 "W7214213815"
 ],
 [
-0.10322683852614292,
+0.10322683852614294,
 "W7203489902"
 ],
 [
@@ -357,7 +357,7 @@
 "W4409501049"
 ],
 [
-0.027871469291630813,
+0.027871469291630806,
 "W2951068726"
 ]
 ],
@@ -371,7 +371,7 @@
 "W4319927288"
 ],
 [
-0.06221609385907801,
+0.06221609385907802,
 "W7225196636"
 ]
 ],
@@ -459,7 +459,7 @@
 "W4417010022"
 ],
 [
-0.07260352962318123,
+0.07260352962318124,
 "W4391450537"
 ],
 [
@@ -651,7 +651,7 @@
 "W2031226023"
 ],
 [
-0.054568702695896976,
+0.05456870269589699,
 "W7241946600"
 ]
 ],
@@ -777,7 +777,7 @@
 "authors": [
 "Antonio Masiero",
 "Paride Paradisi",
-"Daniel Quieroz",
+"Daniel Queiroz",
 "Andrea Sainaghi",
 "Nicola Valori",
 "Oscar M. Vives"
@@ -785,7 +785,7 @@
 "author_ids": [
 "A5022657021",
 "A5019357887",
-"A5137762457",
+"A5114634731",
 "A5083662649",
 "A5106276168",
 "A5053765073"
@@ -840,7 +840,7 @@
 "W3081308764"
 ],
 [
-0.0743682279071107,
+0.07436822790711073,
 "W7166065346"
 ],
 [
@@ -879,7 +879,7 @@
 ],
 "author_ids": [
 "A5067905713",
-"A5158674037",
+"A5072670647",
 "A5100617077"
 ],
 "topics": [
@@ -929,7 +929,7 @@
 ],
 "topE": [
 [
-0.05453366375541699,
+0.054533663755416975,
 "W4200631028"
 ],
 [
@@ -1035,11 +1035,11 @@
 "W3003693741"
 ],
 [
-0.05354828954223772,
+0.05354828954223773,
 "W4406880622"
 ],
 [
-0.04618260390880523,
+0.046182603908805235,
 "W7239394136"
 ]
 ],
@@ -1058,6 +1058,112 @@
 ],
 "score": 40.3,
 "nrefs": 95
+},
+{
+"id": "W7162686697",
+"doi": "10.1007/jhep12(2026)158",
+"title": "From WIMP to FIMP during reheating: collider vs non-collider probes for p-wave annihilation",
+"date": "2026-12-15",
+"type": "article",
+"venue": "Journal of High Energy Physics",
+"url": "https://doi.org/10.1007/jhep12(2026)158",
+"authors": [
+"Dipankar Pradhan",
+"Niloy Mondal",
+"Abhik Sarkar",
+"Anupam Ghosh",
+"Shashwat Sharma",
+"Mathew Thomas Arun",
+"Basabendu Barman"
+],
+"author_ids": [
+"A5086300607",
+"A5020177061",
+"A5100716395",
+"A5007517630",
+"A5124764068",
+"A5090219872",
+"A5089624314"
+],
+"topics": [
+[
+"T11090",
+"Dark Matter and Cosmic Phenomena",
+0.9945999979972839
+],
+[
+"T10048",
+"Particle physics theoretical and experimental studies",
+0.0038999998942017555
+],
+[
+"T10921",
+"Neutrino Physics Research",
+0.00039999998989515007
+]
+],
+"abstract": "By examining the transition from freeze-out to freeze-in dark matter (DM) production within the framework of perturbative reheating, where DM interacts with the visible sector through effective operators of dimension six, we have investigated how a broad range of new physics probes can reveal the nature of the pre-BBN Universe. Incorporating constraints from direct and indirect DM searches, invisible decay measurements, collider experiments, and gravitational wave observations, our analysis demonstrates that both current and forthcoming experimental sensitivities can serve as powerful tools for probing as well as constraining the post-inflationary era, together with new physics beyond the Standard Model. We further show that collider experiments at both the intensity and energy frontiers can impose strong bounds on derivative operators whose interactions are typically p-wave suppressed, and therefore only weakly constrained by astrophysical observations. In particular, these complementary searches can significantly restrict the allowed reheating temperature, DM mass and effective interaction scale required to reproduce the observed DM abundance for DM produced during the epoch of reheating.",
+"arxiv": "2605.27521",
+"journal_version": true,
+"created": "2026-05-29",
+"fit": 0.236,
+"gate": 1.0,
+"citR": [],
+"citE": [
+"W1855389807",
+"W2112299944",
+"W4292875581",
+"W2125102738",
+"W3041586415",
+"W4401211033",
+"W2159449603",
+"W3108284800",
+"W4288079944"
+],
+"topR": [
+[
+0.03654071196422707,
+"W4409501049"
+],
+[
+0.01432240364709877,
+"W2963957043"
+],
+[
+0.013391781030935516,
+"W4410303288"
+]
+],
+"topE": [
+[
+0.08307124295699712,
+"W4415240867"
+],
+[
+0.06185535145414457,
+"W4407072910"
+],
+[
+0.05838318627101345,
+"W4225795256"
+]
+],
+"isme": false,
+"coauthors": [],
+"your_topics": [
+"Dark Matter and Cosmic Phenomena",
+"Particle physics theoretical and experimental studies",
+"Neutrino Physics Research"
+],
+"parts": [
+0.66,
+0.1,
+0.24,
+0.0,
+1.0
+],
+"score": 39.7,
+"nrefs": 214
 },
 {
 "id": "W7252632135",
@@ -1172,7 +1278,7 @@
 ],
 "author_ids": [
 "A5002511685",
-"A5169378735",
+"A5083605388",
 "A5169370004"
 ],
 "topics": [
@@ -1224,7 +1330,7 @@
 "W4399152026"
 ],
 [
-0.08980543312456737,
+0.08980543312456739,
 "W3133909901"
 ],
 [
@@ -1310,7 +1416,7 @@
 "W4410303288"
 ],
 [
-0.028861993278563126,
+0.028861993278563133,
 "W2345517140"
 ],
 [
@@ -1320,7 +1426,7 @@
 ],
 "topE": [
 [
-0.04613398418915144,
+0.04613398418915145,
 "W4402984395"
 ],
 [
@@ -1328,7 +1434,7 @@
 "W2056878789"
 ],
 [
-0.04213442262186113,
+0.04213442262186114,
 "W3216470316"
 ]
 ],
@@ -1487,15 +1593,15 @@
 ],
 "topR": [
 [
-0.040345654031182246,
+0.04034565403118224,
 "W2801044354"
 ],
 [
-0.0253645988815367,
+0.025364598881536696,
 "W2742667923"
 ],
 [
-0.022738954334525087,
+0.022738954334525083,
 "W2758844066"
 ]
 ],
@@ -1591,11 +1697,11 @@
 "W4411717731"
 ],
 [
-0.27890171966617394,
+0.2789017196661739,
 "W4388481611"
 ],
 [
-0.27890171966617394,
+0.2789017196661739,
 "W4388183152"
 ]
 ],
@@ -1857,7 +1963,7 @@
 ],
 "topR": [
 [
-0.033658498548722694,
+0.03365849854872269,
 "W2742667923"
 ],
 [
@@ -1871,11 +1977,11 @@
 ],
 "topE": [
 [
-0.23449990580061397,
+0.234499905800614,
 "W4411717731"
 ],
 [
-0.20283047775046154,
+0.20283047775046145,
 "W3194505134"
 ],
 [
@@ -1977,11 +2083,11 @@
 ],
 "topE": [
 [
-0.031858466130523726,
+0.03185846613052372,
 "W3104983138"
 ],
 [
-0.02921238281790099,
+0.029212382817900985,
 "W7130508955"
 ],
 [
@@ -2072,7 +2178,7 @@
 "W3210232953"
 ],
 [
-0.10145613987793461,
+0.10145613987793463,
 "W4417010022"
 ],
 [
@@ -2158,7 +2264,7 @@
 ],
 "topE": [
 [
-0.056360616733047444,
+0.05636061673304744,
 "W3135562374"
 ],
 [
@@ -2446,11 +2552,11 @@
 "W3111539789"
 ],
 [
-0.11970253000697899,
+0.11970253000697902,
 "W4403247932"
 ],
 [
-0.06492656677353599,
+0.064926566773536,
 "W4324109795"
 ]
 ],
@@ -2537,7 +2643,7 @@
 "W4402984395"
 ],
 [
-0.08002967867086379,
+0.0800296786708638,
 "W3210232953"
 ]
 ],
@@ -2605,7 +2711,7 @@
 ],
 "topR": [
 [
-0.03676513676216724,
+0.036765136762167236,
 "W2758844066"
 ],
 [
@@ -2623,7 +2729,7 @@
 "W4407989238"
 ],
 [
-0.07540029817630356,
+0.07540029817630357,
 "W7151038682"
 ],
 [
@@ -2706,7 +2812,7 @@
 ],
 "topE": [
 [
-0.05152037513997835,
+0.05152037513997837,
 "W7125705324"
 ],
 [
@@ -3085,11 +3191,11 @@
 "W3111539789"
 ],
 [
-0.11395903178708755,
+0.11395903178708754,
 "W4403247932"
 ],
 [
-0.07671538950001171,
+0.07671538950001172,
 "W2131642595"
 ]
 ],
@@ -3318,7 +3424,7 @@
 "W4410303288"
 ],
 [
-0.02325567247723254,
+0.023255672477232536,
 "W2964516972"
 ],
 [
@@ -3332,7 +3438,7 @@
 "W7151288228"
 ],
 [
-0.0423159942090256,
+0.04231599420902559,
 "W2098769389"
 ],
 [
@@ -3769,7 +3875,7 @@
 ],
 "topE": [
 [
-0.06851210919733071,
+0.0685121091973307,
 "W4406880622"
 ],
 [
@@ -3777,7 +3883,7 @@
 "W4394709467"
 ],
 [
-0.0668373329318839,
+0.06683733293188392,
 "W4385803528"
 ]
 ],
@@ -3865,11 +3971,11 @@
 "W2056878789"
 ],
 [
-0.04485237676524619,
+0.04485237676524618,
 "W4399404957"
 ],
 [
-0.043367268014363435,
+0.04336726801436343,
 "W7125705324"
 ]
 ],
@@ -4043,11 +4149,11 @@
 "W4381325687"
 ],
 [
-0.05775045214800028,
+0.05775045214800027,
 "W4399404957"
 ],
 [
-0.05753736189911992,
+0.05753736189911991,
 "W7125705324"
 ]
 ],
@@ -4121,7 +4227,7 @@
 ],
 "topR": [
 [
-0.0302094120017156,
+0.03020941200171561,
 "W4409501049"
 ],
 [
@@ -4135,7 +4241,7 @@
 ],
 "topE": [
 [
-0.038527551833008794,
+0.0385275518330088,
 "W7151364163"
 ],
 [
@@ -4312,7 +4418,7 @@
 "W4391450537"
 ],
 [
-0.056137254673851056,
+0.05613725467385105,
 "W3185064424"
 ],
 [
@@ -4481,11 +4587,11 @@
 "W2132653891"
 ],
 [
-0.05559448123845236,
+0.05559448123845238,
 "W7214213815"
 ],
 [
-0.05312287402951864,
+0.05312287402951865,
 "W7221980379"
 ]
 ],
@@ -4555,11 +4661,11 @@
 "W7212004725"
 ],
 [
-0.07123649178606052,
+0.07123649178606054,
 "W7241946600"
 ],
 [
-0.060518144568915036,
+0.06051814456891504,
 "W3196246492"
 ]
 ],
@@ -4720,7 +4826,7 @@
 ],
 "topE": [
 [
-0.09684328138834931,
+0.09684328138834933,
 "W7241946600"
 ],
 [
@@ -5385,7 +5491,7 @@
 "W4366549059"
 ],
 [
-0.03446428853183002,
+0.03446428853183003,
 "W4226276855"
 ],
 [
@@ -5537,7 +5643,7 @@
 "W2131642595"
 ],
 [
-0.04777956145794711,
+0.0477795614579471,
 "W2258584306"
 ],
 [
@@ -6682,7 +6788,7 @@
 "W2302033625"
 ],
 [
-0.01602808539812345,
+0.016028085398123445,
 "W2110999179"
 ]
 ],
@@ -6971,7 +7077,7 @@
 ],
 "topE": [
 [
-0.027121566455061828,
+0.027121566455061835,
 "W7125705324"
 ],
 [
@@ -6979,7 +7085,7 @@
 "W4399404957"
 ],
 [
-0.02385777413352626,
+0.023857774133526265,
 "W3186509996"
 ]
 ],
@@ -7208,7 +7314,7 @@
 "topR": [],
 "topE": [
 [
-0.04447672288231773,
+0.044476722882317736,
 "W4406967366"
 ],
 [
@@ -7853,7 +7959,7 @@
 "W2144624554"
 ],
 [
-0.05341173835355066,
+0.05341173835355067,
 "W4390723017"
 ]
 ],
@@ -8322,7 +8428,7 @@
 "topR": [],
 "topE": [
 [
-0.058400117338370514,
+0.05840011733837051,
 "W2139937287"
 ],
 [
@@ -8330,7 +8436,7 @@
 "W7166563198"
 ],
 [
-0.04068191814526675,
+0.040681918145266754,
 "W2033128759"
 ]
 ],
@@ -8604,21 +8710,21 @@
 ],
 "topR": [
 [
-0.010287460302331687,
+0.01028746030233169,
 "W2270814667"
 ],
 [
-0.00786554175269438,
+0.007865541752694378,
 "W2742667923"
 ],
 [
-0.007246993991623976,
+0.007246993991623977,
 "W1982179944"
 ]
 ],
 "topE": [
 [
-0.017187183188786787,
+0.017187183188786783,
 "W2089723933"
 ],
 [
@@ -9297,7 +9403,7 @@
 ],
 "topE": [
 [
-0.06258977385873851,
+0.06258977385873853,
 "W7166065346"
 ],
 [
@@ -10275,7 +10381,7 @@
 ],
 "topE": [
 [
-0.04267691011477771,
+0.0426769101147777,
 "W2170693860"
 ],
 [
@@ -10666,7 +10772,7 @@
 "Daniel Winney"
 ],
 "author_ids": [
-"A5121126852",
+"A5089727834",
 "A5025935955",
 "A5016025844"
 ],
@@ -10847,7 +10953,7 @@
 "topR": [],
 "topE": [
 [
-0.05001058682987889,
+0.0500105868298789,
 "W4311771933"
 ],
 [
@@ -11480,7 +11586,7 @@
 "topR": [],
 "topE": [
 [
-0.03443369454104014,
+0.034433694541040144,
 "W4411717731"
 ],
 [
@@ -11651,7 +11757,7 @@
 "author_ids": [
 "A5166053843",
 "A5134104311",
-"A5169243753"
+"A5159761121"
 ],
 "topics": [
 [
@@ -11973,7 +12079,7 @@
 "W2258584306"
 ],
 [
-0.019511751451164062,
+0.019511751451164065,
 "W4292545695"
 ],
 [
@@ -12173,7 +12279,7 @@
 "topR": [],
 "topE": [
 [
-0.04727329757885125,
+0.04727329757885124,
 "W4407989238"
 ],
 [
@@ -12582,7 +12688,7 @@
 ],
 "topE": [
 [
-0.03245817629074593,
+0.03245817629074594,
 "W7225829134"
 ],
 [
@@ -12879,7 +12985,7 @@
 "W3092755424"
 ],
 [
-0.019835796487117155,
+0.01983579648711716,
 "W2161783279"
 ]
 ],
@@ -13558,7 +13664,7 @@
 "A5113968857",
 "A5012827744",
 "A5157558770",
-"A5157582381",
+"A5100716157",
 "A5157380000",
 "A5034589176",
 "A5070082972",
@@ -13573,7 +13679,7 @@
 "A5039553136",
 "A5136899445",
 "A5031317266",
-"A5157364884",
+"A5100377346",
 "A5103501114",
 "A5157367291",
 "A5157553468"
@@ -14093,6 +14199,65 @@
 "nrefs": 4
 },
 {
+"id": "W7252427424",
+"doi": "10.5281/zenodo.25240407",
+"title": "Vacuum response and the cost of scalar reduction on open SU(3) lattices - A growing-volume estimate and two lower bounds on lost energy",
+"date": "2026-12-15",
+"type": "preprint",
+"venue": "Zenodo (CERN European Organization for Nuclear Research)",
+"url": "https://doi.org/10.5281/zenodo.25240407",
+"authors": [
+"Ken Umeno"
+],
+"author_ids": [
+"A5001619132"
+],
+"topics": [
+[
+"T10224",
+"Quantum Chromodynamics and Particle Interactions",
+0.861299991607666
+],
+[
+"T11022",
+"Spectral Theory in Mathematical Physics",
+0.03150000050663948
+],
+[
+"T11804",
+"Quantum many-body systems",
+0.015200000256299973
+]
+],
+"abstract": "A boundary displacement can lower the magnetic energy of a quantum lattice. How much of that gain survives the cost of moving the vacuum? We study a specified family of open three- dimensional SU(3) Wilson Hamiltonians with kinetic coefficient δ^2, 0 < δ ≤ 2&^−256, a frozen cube and 643 variable pins. For a constant face target c with ∥c∥^2 ≤ 4000δ, we bound the energy gain divided by δ by an explicit polynomial of order δN^5, where N counts sites per side and 24N^5δ ≤ 1. The proof averages over reference planes and retains the kinetic energy of the tree variables. At δ = 2^−256 the bound is below eight through N = 104 338 613 716 100. For 24N^3δ^1/3 ≤ 1, the full energy throughout the ball exceeds two flat scalar references by more than 3198.08δ and 1578.16δ. The latter retains the exact conditional ground energy. Independent rotations of paired singular directions give both bounds. A second trial extends the comparison to 24N^3δ^1/3 ≤ 10. Separately, a three-link variation gives exponential suppression of aligned flux on a low-energy spectral subspace. A uniform physical mass gap remains open.",
+"arxiv": "",
+"journal_version": false,
+"created": "2026-12-16",
+"fit": 0.0,
+"gate": 1.0,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [
+[
+0.017690100222784326,
+"W7206169807"
+]
+],
+"isme": false,
+"coauthors": [],
+"your_topics": [],
+"parts": [
+0.0,
+0.0,
+0.05,
+0.0,
+0.0
+],
+"score": 0.8,
+"nrefs": 13
+},
+{
 "id": "W7220394025",
 "doi": "10.1103/rgvv-2651",
 "title": "Anisotropic domain walls and cosmologies",
@@ -14163,65 +14328,6 @@
 ],
 "score": 0.8,
 "nrefs": 45
-},
-{
-"id": "W7252427424",
-"doi": "10.5281/zenodo.25240407",
-"title": "Vacuum response and the cost of scalar reduction on open SU(3) lattices - A growing-volume estimate and two lower bounds on lost energy",
-"date": "2026-12-15",
-"type": "preprint",
-"venue": "Zenodo (CERN European Organization for Nuclear Research)",
-"url": "https://doi.org/10.5281/zenodo.25240407",
-"authors": [
-"Ken Umeno"
-],
-"author_ids": [
-"A5001619132"
-],
-"topics": [
-[
-"T10224",
-"Quantum Chromodynamics and Particle Interactions",
-0.861299991607666
-],
-[
-"T11022",
-"Spectral Theory in Mathematical Physics",
-0.03150000050663948
-],
-[
-"T11804",
-"Quantum many-body systems",
-0.015200000256299973
-]
-],
-"abstract": "A boundary displacement can lower the magnetic energy of a quantum lattice. How much of that gain survives the cost of moving the vacuum? We study a specified family of open three- dimensional SU(3) Wilson Hamiltonians with kinetic coefficient δ^2, 0 < δ ≤ 2&^−256, a frozen cube and 643 variable pins. For a constant face target c with ∥c∥^2 ≤ 4000δ, we bound the energy gain divided by δ by an explicit polynomial of order δN^5, where N counts sites per side and 24N^5δ ≤ 1. The proof averages over reference planes and retains the kinetic energy of the tree variables. At δ = 2^−256 the bound is below eight through N = 104 338 613 716 100. For 24N^3δ^1/3 ≤ 1, the full energy throughout the ball exceeds two flat scalar references by more than 3198.08δ and 1578.16δ. The latter retains the exact conditional ground energy. Independent rotations of paired singular directions give both bounds. A second trial extends the comparison to 24N^3δ^1/3 ≤ 10. Separately, a three-link variation gives exponential suppression of aligned flux on a low-energy spectral subspace. A uniform physical mass gap remains open.",
-"arxiv": "",
-"journal_version": false,
-"created": "2026-12-16",
-"fit": 0.0,
-"gate": 1.0,
-"citR": [],
-"citE": [],
-"topR": [],
-"topE": [
-[
-0.017690100222784326,
-"W7206169807"
-]
-],
-"isme": false,
-"coauthors": [],
-"your_topics": [],
-"parts": [
-0.0,
-0.0,
-0.05,
-0.0,
-0.0
-],
-"score": 0.8,
-"nrefs": 13
 },
 {
 "id": "W7252594481",
@@ -14403,7 +14509,7 @@
 "W1968171973"
 ],
 [
-0.011066558602947783,
+0.011066558602947781,
 "W4399404957"
 ]
 ],
@@ -15437,7 +15543,7 @@
 "Ruo-Yu Liu"
 ],
 "author_ids": [
-"A5162569685"
+"A5100716157"
 ],
 "topics": [
 [
@@ -16235,7 +16341,7 @@
 "author_ids": [
 "A5062586824",
 "A5048933427",
-"A5169433431",
+"A5160663177",
 "A5090603851"
 ],
 "topics": [
@@ -17927,7 +18033,7 @@
 "Hiroki Matsui"
 ],
 "author_ids": [
-"A5135672764"
+"A5008468251"
 ],
 "topics": [
 [
@@ -19445,6 +19551,137 @@
 "nrefs": 5
 },
 {
+"id": "W7252499330",
+"doi": "",
+"title": "Uniform lattice bounds towards the continuum for three-dimensional Wilson SU(2) gauge theory: a single seed statement at fixed physical size — conditional theorems, reductions, no-go results and numerical evidence",
+"date": "2026-12-15",
+"type": "preprint",
+"venue": "Hexagon",
+"url": "https://hexagonmath.org/2612.02333",
+"authors": [
+"Alberto Francescato"
+],
+"author_ids": [
+"A5050389891"
+],
+"topics": [
+[
+"T10224",
+"Quantum Chromodynamics and Particle Interactions",
+0.9442999958992004
+],
+[
+"T10591",
+"Theoretical and Computational Physics",
+0.008999999612569809
+],
+[
+"T10048",
+"Particle physics theoretical and experimental studies",
+0.0044999998062849045
+]
+],
+"abstract": "In an earlier preprint (hexagon:2612.00919v2) we proved, given computer-certified seeds with stated hypotheses, a volume-uniform gap and an area law for the Wilson SU(2) theory in three dimensions at every bare coupling β ∈ (0, 1.80] (Theorems FB and AL; we cite them and do not repeat them). The continuum problem is the same question uniformly as β → ∞ at fixed physical size. This note collects, with status labels, what the project knows about that question. Its thesis is that the uniform continuum gap, and confinement with a uniform physical string tension, follow from one statement about a seed at fixed physical size: the excess free energy δ(N³;β) = log Z_{N³} − N³P(β) of the periodic torus is below 1/160 on a band t_* ≤ N/β ≤ t_**. We record the conditional theorems that reduce the problem to this statement (Theorems CP and CP′, Corollary K), a family of reductions of the seed to quantities that can be measured (a short-trace criterion, two slices and mutual information, rank-two doubling, a fourth-cumulant condition), the no-go results and controls that show which tools cannot work (exact SU(2) in 2D to the continuum, U(1) Villain in 3D where the seed fails, Ising in 2D, a Gaussian counterexample to a structural form of the needed regularity, monotonicity at the two ends), and the numerical evidence (no sustained growth of δ_G2 from n = 4 to 12 at ℓ_m = 8; the edge of the budget near ℓ_m ≈ 8; the Astra criterion at ℓ_m = 9; the G3/G4 anomaly undecided). The computation of 14 December (plan v2) and the certified seeds at fixed physical size are included, with the referees' reservations; a one-loop analysis of the ultraviolet increments is reported as not reviewed, and it is contradicted in sign by the new data. A certified node at β = 2 (thin margins), a map of the central gap between the certificates and the ultraviolet control of Sussman and Alpöge, and a weakest induction rule with a narrow no-go are also reported, each with its review status; the n = 8 data (not reviewed) are included: the seed is below 0.05 at 3σ on seven of eight rays, and the pre-registered prediction for the sign of the trend is not falsified, with a t-dependent sign. A recent spectral criterion (OSA13, OSA14) improves thresholds (to 0.1301) but does not touch the no-go. The statement is not proved; we say exactly what is missing. Most of the material has been checked by model referees only, some not at all, and none by a human.",
+"arxiv": "",
+"journal_version": false,
+"created": "2026-12-16",
+"fit": 0.0,
+"gate": 1.0,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [],
+"isme": false,
+"coauthors": [],
+"your_topics": [
+"Particle physics theoretical and experimental studies"
+],
+"parts": [
+0.0,
+0.0,
+0.0,
+0.0,
+0.01
+],
+"score": 0.1,
+"nrefs": 0
+},
+{
+"id": "W7252541574",
+"doi": "10.48550/arxiv.2612.25096",
+"title": "Completing the Leading Stringy Corrections to Type II Supergravity",
+"date": "2026-12-15",
+"type": "preprint",
+"venue": "arXiv",
+"url": "https://arxiv.org/abs/2612.25096",
+"authors": [
+"Aidan Herderschee",
+"Victor Ivo",
+"Henry W. Lin",
+"Yifan Wang"
+],
+"author_ids": [
+"A5060120065",
+"A5093096726",
+"A5014254571",
+"A5169406739"
+],
+"topics": [
+[
+"T10025",
+"Black Holes and Theoretical Physics",
+1.0
+],
+[
+"T10048",
+"Particle physics theoretical and experimental studies",
+0
+],
+[
+"T11415",
+"Noncommutative and Quantum Gravity Theories",
+0
+]
+],
+"abstract": "Even at weak string coupling, massive string modes generate higher-derivative corrections to the low-energy supergravity action. The leading correction contains the $\\mathcal{R}^{4}$ term, together with a large set of interactions involving the dilaton, the NS-NS $B$-field, and the RR fields. These interactions, many of which first contribute beyond four points, are essential for capturing the leading stringy effects on general backgrounds with flux. We compute the full bosonic completion of the $\\mathcal{R}^{4}$ term at tree level in type IIA and type IIB string theories. We derive the type IIA couplings from a one-loop calculation in eleven-dimensional supergravity compactified on a circle and the type IIB couplings from tree-level string amplitudes through eight points. The two results agree under T-duality. Our results provide precision tests of holography: we compute the leading stringy corrections to the partition function of ABJM theory on a squashed three-sphere and to the sixth-order term in the small-mass expansion of the $\\mathcal{N}=2^{*}$ super Yang-Mills partition function on the four-sphere. The latter is the first order that probes the interactions beyond four points around the AdS$_5\\times{\\rm S}^5$ vacuum. In both cases, we find agreement with results obtained via supersymmetric localization.",
+"arxiv": "2612.25096",
+"journal_version": false,
+"created": "2026-12-17",
+"fit": 0.004,
+"gate": 0.04,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [
+[
+0.04058524563581163,
+"W2012218074"
+],
+[
+0.008687274656473407,
+"W2099822476"
+],
+[
+0.0012072886542187338,
+"W4399404957"
+]
+],
+"isme": false,
+"coauthors": [],
+"your_topics": [
+"Particle physics theoretical and experimental studies"
+],
+"parts": [
+0.0,
+0.0,
+0.12,
+0.0,
+0.0
+],
+"score": 0.1,
+"nrefs": 122
+},
+{
 "id": "W7252631891",
 "doi": "10.5281/zenodo.25264352",
 "title": "Pure-Wilson 4D SU(3) OS-RP Cluster Convergence Past 1.0800 to beta_FP = 1.0820, Temporal Axial-Gauge 3V String-Tension Bounds at beta = 6.00, and Two-Sided 0++ Glueball Enclosures to beta = 0.45",
@@ -19555,81 +19792,6 @@
 ],
 "score": 0.1,
 "nrefs": 9
-},
-{
-"id": "W7252541574",
-"doi": "10.48550/arxiv.2612.25096",
-"title": "Completing the Leading Stringy Corrections to Type II Supergravity",
-"date": "2026-12-15",
-"type": "preprint",
-"venue": "arXiv",
-"url": "https://arxiv.org/abs/2612.25096",
-"authors": [
-"Aidan Herderschee",
-"Victor Ivo",
-"Henry W. Lin",
-"Yifan Wang"
-],
-"author_ids": [
-"A5060120065",
-"A5093096726",
-"A5014254571",
-"A5169406739"
-],
-"topics": [
-[
-"T10025",
-"Black Holes and Theoretical Physics",
-1.0
-],
-[
-"T10048",
-"Particle physics theoretical and experimental studies",
-0
-],
-[
-"T11415",
-"Noncommutative and Quantum Gravity Theories",
-0
-]
-],
-"abstract": "Even at weak string coupling, massive string modes generate higher-derivative corrections to the low-energy supergravity action. The leading correction contains the $\\mathcal{R}^{4}$ term, together with a large set of interactions involving the dilaton, the NS-NS $B$-field, and the RR fields. These interactions, many of which first contribute beyond four points, are essential for capturing the leading stringy effects on general backgrounds with flux. We compute the full bosonic completion of the $\\mathcal{R}^{4}$ term at tree level in type IIA and type IIB string theories. We derive the type IIA couplings from a one-loop calculation in eleven-dimensional supergravity compactified on a circle and the type IIB couplings from tree-level string amplitudes through eight points. The two results agree under T-duality. Our results provide precision tests of holography: we compute the leading stringy corrections to the partition function of ABJM theory on a squashed three-sphere and to the sixth-order term in the small-mass expansion of the $\\mathcal{N}=2^{*}$ super Yang-Mills partition function on the four-sphere. The latter is the first order that probes the interactions beyond four points around the AdS$_5\\times{\\rm S}^5$ vacuum. In both cases, we find agreement with results obtained via supersymmetric localization.",
-"arxiv": "2612.25096",
-"journal_version": false,
-"created": "2026-12-17",
-"fit": 0.004,
-"gate": 0.04,
-"citR": [],
-"citE": [],
-"topR": [],
-"topE": [
-[
-0.04058524563581163,
-"W2012218074"
-],
-[
-0.008687274656473407,
-"W2099822476"
-],
-[
-0.0012072886542187338,
-"W4399404957"
-]
-],
-"isme": false,
-"coauthors": [],
-"your_topics": [
-"Particle physics theoretical and experimental studies"
-],
-"parts": [
-0.0,
-0.0,
-0.12,
-0.0,
-0.0
-],
-"score": 0.1,
-"nrefs": 122
 },
 {
 "id": "W7221010813",
@@ -19938,62 +20100,6 @@
 "nrefs": 3
 },
 {
-"id": "W7252499330",
-"doi": "",
-"title": "Uniform lattice bounds towards the continuum for three-dimensional Wilson SU(2) gauge theory: a single seed statement at fixed physical size — conditional theorems, reductions, no-go results and numerical evidence",
-"date": "2026-12-15",
-"type": "preprint",
-"venue": "Hexagon",
-"url": "https://hexagonmath.org/2612.02333",
-"authors": [
-"Alberto Francescato"
-],
-"author_ids": [
-"A5050389891"
-],
-"topics": [
-[
-"T10224",
-"Quantum Chromodynamics and Particle Interactions",
-0.9442999958992004
-],
-[
-"T10591",
-"Theoretical and Computational Physics",
-0.008999999612569809
-],
-[
-"T10048",
-"Particle physics theoretical and experimental studies",
-0.0044999998062849045
-]
-],
-"abstract": "In an earlier preprint (hexagon:2612.00919v2) we proved, given computer-certified seeds with stated hypotheses, a volume-uniform gap and an area law for the Wilson SU(2) theory in three dimensions at every bare coupling β ∈ (0, 1.80] (Theorems FB and AL; we cite them and do not repeat them). The continuum problem is the same question uniformly as β → ∞ at fixed physical size. This note collects, with status labels, what the project knows about that question. Its thesis is that the uniform continuum gap, and confinement with a uniform physical string tension, follow from one statement about a seed at fixed physical size: the excess free energy δ(N³;β) = log Z_{N³} − N³P(β) of the periodic torus is below 1/160 on a band t_* ≤ N/β ≤ t_**. We record the conditional theorems that reduce the problem to this statement (Theorems CP and CP′, Corollary K), a family of reductions of the seed to quantities that can be measured (a short-trace criterion, two slices and mutual information, rank-two doubling, a fourth-cumulant condition), the no-go results and controls that show which tools cannot work (exact SU(2) in 2D to the continuum, U(1) Villain in 3D where the seed fails, Ising in 2D, a Gaussian counterexample to a structural form of the needed regularity, monotonicity at the two ends), and the numerical evidence (no sustained growth of δ_G2 from n = 4 to 12 at ℓ_m = 8; the edge of the budget near ℓ_m ≈ 8; the Astra criterion at ℓ_m = 9; the G3/G4 anomaly undecided). The computation of 14 December (plan v2) and the certified seeds at fixed physical size are included, with the referees' reservations; a one-loop analysis of the ultraviolet increments is reported as not reviewed, and it is contradicted in sign by the new data. A certified node at β = 2 (thin margins), a map of the central gap between the certificates and the ultraviolet control of Sussman and Alpöge, and a weakest induction rule with a narrow no-go are also reported, each with its review status; the n = 8 data (not reviewed) are included: the seed is below 0.05 at 3σ on seven of eight rays, and the pre-registered prediction for the sign of the trend is not falsified, with a t-dependent sign. A recent spectral criterion (OSA13, OSA14) improves thresholds (to 0.1301) but does not touch the no-go. The statement is not proved; we say exactly what is missing. Most of the material has been checked by model referees only, some not at all, and none by a human.",
-"arxiv": "",
-"journal_version": false,
-"created": "2026-12-16",
-"fit": 0.0,
-"gate": 1.0,
-"citR": [],
-"citE": [],
-"topR": [],
-"topE": [],
-"isme": false,
-"coauthors": [],
-"your_topics": [
-"Particle physics theoretical and experimental studies"
-],
-"parts": [
-0.0,
-0.0,
-0.0,
-0.0,
-0.01
-],
-"score": 0.1,
-"nrefs": 0
-},
-{
 "id": "W7252432514",
 "doi": "10.5281/zenodo.25230252",
 "title": "Exact NSVZ Lattice Plaquette-Susceptibility Identity, SVZ Borel Dispersion Monotonicity, and Higher-Moment Massless-Pole Blindness Converse in Pure Seeded Omega",
@@ -20272,6 +20378,73 @@
 ],
 "score": 0.1,
 "nrefs": 10
+},
+{
+"id": "W7252539139",
+"doi": "10.48550/arxiv.2612.24179",
+"title": "Matsubara modes of Kerr black holes: Horizon decomposition, exact residues, and excitation factors",
+"date": "2026-12-15",
+"type": "preprint",
+"venue": "arXiv",
+"url": "https://arxiv.org/abs/2612.24179",
+"authors": [
+"Hayato Motohashi"
+],
+"author_ids": [
+"A5087197974"
+],
+"topics": [
+[
+"T10025",
+"Black Holes and Theoretical Physics",
+0.9940999746322632
+],
+[
+"T10463",
+"Pulsars and Gravitational Waves Research",
+0.0010000000474974513
+],
+[
+"T10744",
+"Astrophysical Phenomena and Observations",
+0.0008999999845400453
+]
+],
+"abstract": "We analyze Matsubara modes of Kerr black holes, namely the poles of the horizon in/out components of the Green's function for the radial Teukolsky equation at the Matsubara frequencies, together with their residues. We classify the poles on the upper and lower Matsubara sequences, an additional pole at the central Matsubara frequency, at which the Wronskian of the horizon ingoing and outgoing solutions vanishes, and the zero-frequency singularity. We then derive the exact residues of the horizon components of the Green's function, which allow us to define Matsubara excitation factors analogous to the quasinormal-mode excitation factors, to obtain an exact formula for them, and to evaluate them as functions of the black-hole spin. Toward extremality, we obtain the leading behavior of the horizon-normalized excitation factors analytically. We also clarify the origin of the spin-dependent shift of the Matsubara frequencies in the Teukolsky formalism relative to those in the Regge-Wheeler formalism.",
+"arxiv": "2612.24179",
+"journal_version": false,
+"created": "2026-12-17",
+"fit": 0.009,
+"gate": 0.09,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [
+[
+0.018971573780842653,
+"W7252496297"
+],
+[
+0.013075485661676952,
+"W4409414315"
+],
+[
+0.01041330757146463,
+"W3147711492"
+]
+],
+"isme": false,
+"coauthors": [],
+"your_topics": [],
+"parts": [
+0.0,
+0.0,
+0.05,
+0.0,
+0.0
+],
+"score": 0.1,
+"nrefs": 65
 },
 {
 "id": "W7212049232",
@@ -20821,7 +20994,7 @@
 ],
 "author_ids": [
 "A5169292686",
-"A5169243753"
+"A5159761121"
 ],
 "topics": [
 [
@@ -21045,7 +21218,7 @@
 "W7151038682"
 ],
 [
-0.010732790280505677,
+0.010732790280505675,
 "W7130508955"
 ]
 ],
@@ -21061,73 +21234,6 @@
 ],
 "score": 0.1,
 "nrefs": 72
-},
-{
-"id": "W7252539139",
-"doi": "10.48550/arxiv.2612.24179",
-"title": "Matsubara modes of Kerr black holes: Horizon decomposition, exact residues, and excitation factors",
-"date": "2026-12-15",
-"type": "preprint",
-"venue": "arXiv",
-"url": "https://arxiv.org/abs/2612.24179",
-"authors": [
-"Hayato Motohashi"
-],
-"author_ids": [
-"A5087197974"
-],
-"topics": [
-[
-"T10025",
-"Black Holes and Theoretical Physics",
-0.9940999746322632
-],
-[
-"T10463",
-"Pulsars and Gravitational Waves Research",
-0.0010000000474974513
-],
-[
-"T10744",
-"Astrophysical Phenomena and Observations",
-0.0008999999845400453
-]
-],
-"abstract": "We analyze Matsubara modes of Kerr black holes, namely the poles of the horizon in/out components of the Green's function for the radial Teukolsky equation at the Matsubara frequencies, together with their residues. We classify the poles on the upper and lower Matsubara sequences, an additional pole at the central Matsubara frequency, at which the Wronskian of the horizon ingoing and outgoing solutions vanishes, and the zero-frequency singularity. We then derive the exact residues of the horizon components of the Green's function, which allow us to define Matsubara excitation factors analogous to the quasinormal-mode excitation factors, to obtain an exact formula for them, and to evaluate them as functions of the black-hole spin. Toward extremality, we obtain the leading behavior of the horizon-normalized excitation factors analytically. We also clarify the origin of the spin-dependent shift of the Matsubara frequencies in the Teukolsky formalism relative to those in the Regge-Wheeler formalism.",
-"arxiv": "2612.24179",
-"journal_version": false,
-"created": "2026-12-17",
-"fit": 0.009,
-"gate": 0.09,
-"citR": [],
-"citE": [],
-"topR": [],
-"topE": [
-[
-0.018971573780842653,
-"W7252496297"
-],
-[
-0.013075485661676952,
-"W4409414315"
-],
-[
-0.01041330757146463,
-"W3147711492"
-]
-],
-"isme": false,
-"coauthors": [],
-"your_topics": [],
-"parts": [
-0.0,
-0.0,
-0.05,
-0.0,
-0.0
-],
-"score": 0.1,
-"nrefs": 65
 },
 {
 "id": "W7252551511",
@@ -21887,6 +21993,210 @@
 "nrefs": 103
 },
 {
+"id": "W7167227123",
+"doi": "10.1007/jhep12(2026)149",
+"title": "Phenomenology of genuine twist-three distributions from a global QCD analysis",
+"date": "2026-12-15",
+"type": "article",
+"venue": "Journal of High Energy Physics",
+"url": "https://doi.org/10.1007/jhep12(2026)149",
+"authors": [
+"Guillermo Portela",
+"Alexey A. Vladimirov"
+],
+"author_ids": [
+"A5120305225",
+"A5009420687"
+],
+"topics": [
+[
+"T10224",
+"Quantum Chromodynamics and Particle Interactions",
+0.9970999956130981
+],
+[
+"T10048",
+"Particle physics theoretical and experimental studies",
+0.0012000000569969416
+],
+[
+"T10527",
+"High-Energy Particle Collisions Research",
+0.0005000000237487257
+]
+],
+"abstract": "We present an extraction and phenomenological study of genuine twist-three parton distribution functions (PDFs) through a global QCD analysis of the structure function g 2 in deep-inelastic scattering (DIS), its moment d 2, and single-/double-spin asymmetries in semi-inclusive DIS (SIDIS). The unified description of these processes clearly confirms the universality of genuine twist-three PDFs and the validity of QCD factorization theorems at this subleading level. The extraction is accompanied by several validation tests, tests of sum rules, comparisons with earlier literature, computation forces and average transverse momentum of partons. As a by-product, we also obtain Sivers and worm-gear-T transverse momentum dependent (TMD) distributions, which allows us to construct a tomographic picture of the proton based on substantially broader data.",
+"arxiv": "2607.01866",
+"journal_version": true,
+"created": "2026-07-04",
+"fit": 0.007,
+"gate": 0.07,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [
+[
+0.015761098760491924,
+"W2126708764"
+],
+[
+0.011965379797768894,
+"W2965796472"
+],
+[
+0.011920788045502,
+"W2409665938"
+]
+],
+"isme": false,
+"coauthors": [],
+"your_topics": [
+"Particle physics theoretical and experimental studies"
+],
+"parts": [
+0.0,
+0.0,
+0.05,
+0.0,
+0.0
+],
+"score": 0.0,
+"nrefs": 178
+},
+{
+"id": "W7168354545",
+"doi": "10.1007/jhep12(2026)145",
+"title": "Group theory and the CFT distance conjecture: 𝒩 = 2 tensionless strings have no (co)weight",
+"date": "2026-12-15",
+"type": "article",
+"venue": "Journal of High Energy Physics",
+"url": "https://doi.org/10.1007/jhep12(2026)145",
+"authors": [
+"Florent Baume",
+"Fabio Mantegazza"
+],
+"author_ids": [
+"A5063552815",
+"A5075022907"
+],
+"topics": [
+[
+"T10025",
+"Black Holes and Theoretical Physics",
+0.9994999766349792
+],
+[
+"T10287",
+"Algebraic structures and combinatorial models",
+0.00019999999494757503
+],
+[
+"T10048",
+"Particle physics theoretical and experimental studies",
+0
+]
+],
+"abstract": "We perform a systematic survey of the Hagedorn behaviour at infinite-distance points in the conformal manifold of four-dimensional large- N 𝒩 = 2 Superconformal Field Theories admitting a Lagrangian description. Many properties of these theories can be understood in terms of the Lie algebra encoding the shape of their quiver. We find that in the overall-free limit, the Hagedorn temperature is determined by the largest eigenvalue of an affine or finite Cartan adjacency matrix. This defines two types of universality classes of theories sharing the same high-energy exponential growth of states characteristic of string-like spectra. The first and largest is the affine case, corresponding to orbifold and orientifold projections of 𝒩 = 4 super-Yang-Mills, and all share the same temperature. The others fall into universality classes following an ADE classification with a temperature set by the dual Coxeter number, and can be obtained by deforming the affine case. Our results apply to all large- N 𝒩 = 2 quivers with any classical gauge symmetry, including those with matter charged beyond bifundamental representations. We further discuss the string-theoretic construction of these theories and some of the holographic implications, as well as how our methods extend to broad families of theories with less supersymmetry. We also consider limits where only part of the theory becomes free, and find lower and upper bounds on the exponential rate predicted by the CFT Distance Conjecture. Both these bounds and the Hagedorn temperature are set by the same eigenvalue, and when the quiver has a single gauge node the lower bound is saturated, giving a natural explanation for the three universality classes recently found in the literature.",
+"arxiv": "2607.12014",
+"journal_version": true,
+"created": "2026-07-16",
+"fit": 0.0,
+"gate": 1.0,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [],
+"isme": false,
+"coauthors": [],
+"your_topics": [
+"Particle physics theoretical and experimental studies"
+],
+"parts": [
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+],
+"score": 0.0,
+"nrefs": 125
+},
+{
+"id": "W7214769143",
+"doi": "10.1007/jhep12(2026)151",
+"title": "Dimensional (in)dependence of Lorentzian quantum cosmology",
+"date": "2026-12-15",
+"type": "article",
+"venue": "Journal of High Energy Physics",
+"url": "https://doi.org/10.1007/jhep12(2026)151",
+"authors": [
+"Masazumi Honda",
+"Hiroki Matsui",
+"Kota Numajiri",
+"Kazumasa Okabayashi",
+"Takahiro Terada"
+],
+"author_ids": [
+"A5087588286",
+"A5008468251",
+"A5068117588",
+"A5045275385",
+"A5066709358"
+],
+"topics": [
+[
+"T11415",
+"Noncommutative and Quantum Gravity Theories",
+0.8672000169754028
+],
+[
+"T10025",
+"Black Holes and Theoretical Physics",
+0.06549999862909317
+],
+[
+"T10095",
+"Cosmology and Gravitation Theories",
+0.05400000140070915
+]
+],
+"abstract": "We study transition amplitudes of the quantum universe in D -dimensional spacetime within the de Sitter minisuperspace approximation in Einstein gravity. Using the Lorentzian path integral combined with Picard-Lefschetz theory, we identify the saddle points that contribute to the integral and derive a well-defined transition amplitude under Dirichlet boundary conditions. We further show numerically that a resurgence analysis based on Borel-Padé resummation is effective in resolving the residual Stokes ambiguities that arise in certain cases. Analyzing three-, four-, and five-dimensional cases, as well as the large- D limit, we find that the tunneling proposal is commonly realized for the creation of the universe from nothing. This result implies that, under Dirichlet boundary conditions and the Lorentzian contour for the lapse, this feature of quantum cosmology based on Einstein gravity is robust across dimensions.",
+"arxiv": "2609.33452",
+"journal_version": true,
+"created": "2026-09-30",
+"fit": 0.004,
+"gate": 0.04,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [
+[
+0.00802017382595488,
+"W4406785210"
+],
+[
+0.0075172019205598005,
+"W2040821609"
+],
+[
+0.006609796903553866,
+"W2018992262"
+]
+],
+"isme": false,
+"coauthors": [],
+"your_topics": [],
+"parts": [
+0.0,
+0.0,
+0.02,
+0.0,
+0.0
+],
+"score": 0.0,
+"nrefs": 196
+},
+{
 "id": "W7252388671",
 "doi": "10.5281/zenodo.25225559",
 "title": "Exact Lattice-to-Continuum Relativistic Dispersion and O(a^2) Lorentz Restoration, Osterwalder-Schrader OS0' Factorial Growth vs Stieltjes-Carleman Non-Uniqueness, and Uniform-Gap Survival vs Non-Triviality (U4 != 0) in Pure Seeded Omega",
@@ -21959,7 +22269,7 @@
 "A5033332658",
 "A5087197974",
 "A5022472380",
-"A5153563624",
+"A5102010546",
 "A5091293746"
 ],
 "topics": [
@@ -22441,7 +22751,7 @@
 "A5057999212",
 "A5077163498",
 "A5027492657",
-"A5125013133",
+"A5028187027",
 "A5018487450",
 "A5073821201",
 "A5032015786",
@@ -22560,7 +22870,7 @@
 ],
 "author_ids": [
 "A5128830464",
-"A5123528750",
+"A5010527244",
 "A5124917042"
 ],
 "topics": [
@@ -22721,6 +23031,60 @@
 "nrefs": 9
 },
 {
+"id": "W7252449902",
+"doi": "10.5281/zenodo.25231104",
+"title": "KerrSpectrum.jl: quasinormal modes, Matsubara modes and their excitation factors of Kerr black holes in arbitrary precision",
+"date": "2026-12-15",
+"type": "software",
+"venue": "Zenodo (CERN European Organization for Nuclear Research)",
+"url": "https://doi.org/10.5281/zenodo.25231104",
+"authors": [
+"Hayato Motohashi"
+],
+"author_ids": [
+"A5087197974"
+],
+"topics": [
+[
+"T10025",
+"Black Holes and Theoretical Physics",
+0.8984000086784363
+],
+[
+"T10463",
+"Pulsars and Gravitational Waves Research",
+0.030799999833106995
+],
+[
+"T10744",
+"Astrophysical Phenomena and Observations",
+0.014399999752640724
+]
+],
+"abstract": "Changes Read the Matsubara tables' columns 10–11 as the horizon-normalized excitation factor \\bar{𝓑}_n (Bbar), and the empty B of the ω = 0 row (n = 0, a = 0) as NaN. Required for the Matsubara dataset v0.2.0; tables without these columns are read as before. matsubara() returns Bbar and error_Bbar (MatsubaraPoint; the 0.1.0 constructor is kept). Matsubara: default Nmax_MST raised to 150. The Matsubara paper is now referred to by its arXiv number, arXiv:2612.24179 (previously \"in preparation\"), in the README, CITATION.cff and docstrings. CITATION.cff also gives the author's affiliation and ORCID and the Zenodo DOI of the software (all versions). Documentation: the reflection formula for Γ at negative real arguments; mst_cup/mst_cref do not accept a complex spin.",
+"arxiv": "",
+"journal_version": false,
+"created": "2026-12-16",
+"fit": 0.0,
+"gate": 1.0,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [],
+"isme": false,
+"coauthors": [],
+"your_topics": [],
+"parts": [
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+],
+"score": 0.0,
+"nrefs": 2
+},
+{
 "id": "W7252474590",
 "doi": "10.5281/zenodo.25220991",
 "title": "Exact SU(3) Bakry-Emery Ricci Curvature, Uniform 4D Dobrushin-Zegarlinski Log-Sobolev and Poincare e=0 Full-Hilbert Mass-Gap Bridge, and the Single-Scale LSI Collapse Obstruction in Pure Seeded Omega",
@@ -22829,6 +23193,79 @@
 "nrefs": 0
 },
 {
+"id": "W7252632484",
+"doi": "10.48550/arxiv.2612.25302",
+"title": "Systematic Uncertainties in Real-Time Lattice Simulations of Continuum Gauge Theories",
+"date": "2026-12-15",
+"type": "preprint",
+"venue": "arXiv",
+"url": "https://arxiv.org/abs/2612.25302",
+"authors": [
+"Anthony N. Ciavarella",
+"Sebastian Grieninger",
+"Christian W. Bauer"
+],
+"author_ids": [
+"A5068288518",
+"A5072633899",
+"A5041819685"
+],
+"topics": [
+[
+"T10224",
+"Quantum Chromodynamics and Particle Interactions",
+0.8633000254631042
+],
+[
+"T10048",
+"Particle physics theoretical and experimental studies",
+0.028200000524520874
+],
+[
+"T10682",
+"Quantum Computing Algorithms and Architecture",
+0.025599999353289604
+]
+],
+"abstract": "Simulating the dynamics of lattice gauge theories requires an expansion in a small lattice spacing $a$, a large lattice volume $L$, a truncation $Λ$ of bosonic degrees of freedom, and in most cases a small Trotter step size. To obtain continuum predictions, the resulting systematic uncertainties from these approximations must be estimated from the simulation data alone. In this work, a procedure for such an estimate is developed and tested on the massless Schwinger model, where results are known analytically. Extracting the temporal and spatial scales directly from dynamical simulations allows us to determine the parameters directly from the Trotterized Hamiltonian. We develop improved expressions for the measured observables, and for the charge density they give lattice artifacts that vanish quadratically in the lattice spacing. Our results demonstrate that qualitative measurements with O(10%) systematic uncertainties are possible with as few as 24 qubits.",
+"arxiv": "2612.25302",
+"journal_version": false,
+"created": "2026-12-17",
+"fit": 0.003,
+"gate": 0.03,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [
+[
+0.00842326105437509,
+"W2788308032"
+],
+[
+0.004374623457009801,
+"W7221537607"
+],
+[
+0.004338018208036996,
+"W7206169807"
+]
+],
+"isme": false,
+"coauthors": [],
+"your_topics": [
+"Particle physics theoretical and experimental studies"
+],
+"parts": [
+0.0,
+0.0,
+0.02,
+0.0,
+0.03
+],
+"score": 0.0,
+"nrefs": 214
+},
+{
 "id": "W7168316852",
 "doi": "10.1088/1741-4326/aec88d",
 "title": "Efficient hot electron generation via low-coherence lasers",
@@ -22856,7 +23293,7 @@
 ],
 "author_ids": [
 "A5069575211",
-"A5140813751",
+"A5001848635",
 "A5100642731",
 "A5140674596",
 "A5140717161",
@@ -23040,6 +23477,60 @@
 "nrefs": 45
 },
 {
+"id": "W7252392162",
+"doi": "10.5281/zenodo.25218707",
+"title": "Thermodynamics and Quantum Dynamics of Induced Gravity: From Bekenstein–Hawking Entropy to Ghost-Free Graviton Propagator in Spectral Positive Geometry",
+"date": "2026-12-15",
+"type": "preprint",
+"venue": "Zenodo (CERN European Organization for Nuclear Research)",
+"url": "https://doi.org/10.5281/zenodo.25218707",
+"authors": [
+"Valeri Vukolov"
+],
+"author_ids": [
+"A5123046687"
+],
+"topics": [
+[
+"T10025",
+"Black Holes and Theoretical Physics",
+0.9789999723434448
+],
+[
+"T11415",
+"Noncommutative and Quantum Gravity Theories",
+0.013799999840557575
+],
+[
+"T11960",
+"Relativity and Gravitational Theory",
+0.003599999938160181
+]
+],
+"abstract": "This paper completes the thermodynamic and quantum-dynamical foundations of Sakharov's induced gravity within the framework of spectral positive geometry. Building on the relative contour Berezinian functional on the torus worldsheet, the study derives two complementary results with zero free parameters and without postulating physical supersymmetry, extra spatial dimensions, or fundamental spatial discreteness. First, adapting the Lewkowycz–Maldacena replica method to conical defects on the worldsheet lattice, the author derives the Bekenstein–Hawking black hole entropy formula from first principles. In this approach, the bulk vacuum energy and smooth gravitational contributions cancel out identically under the replica procedure, leaving a purely local entropy contribution strictly proportional to the horizon area. An effective spectral area quantum emerges directly from the group-theoretic structure of the Standard Model and the spectral cycle length, eliminating the need for postulated discrete spacetime geometry or fine-tuned parameters. Second, the paper resolves the long-standing Ostrogradsky–Stelle ghost problem in higher-derivative gravity. By evaluating the exact Peter–Weyl character expansion of the boundary Berezinian residue for the Standard Model gauge group, the author establishes center-invariance selection rules showing that coefficients vanish identically for representations with non-trivial central charge, while yielding closed-form rational values for zero-N-ality representations. Performing a non-perturbative resummation of the complete Seeley–DeWitt tower via Laplace–Mellin integration produces an entire kinetic form factor of exponential type with no zeros in the finite complex plane. By the Hadamard factorization theorem, the resulting non-perturbative spin-2 graviton propagator contains only the physical massless pole with a strictly positive residue, satisfies the optical theorem without unphysical ghost thresholds, and achieves exponential ultraviolet suppression at high energies. Together with previous results on vacuum energy cancellation and the induced Newton constant, this work unifies the cosmological, thermodynamic, and quantum-dynamical pillars of induced gravity within a single mathematical framework.",
+"arxiv": "",
+"journal_version": false,
+"created": "2026-12-16",
+"fit": 0.0,
+"gate": 1.0,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [],
+"isme": false,
+"coauthors": [],
+"your_topics": [],
+"parts": [
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+],
+"score": 0.0,
+"nrefs": 1
+},
+{
 "id": "W7252425120",
 "doi": "10.5281/zenodo.25217919",
 "title": "Topological Phase Interfaces and Brane Motifs in G-MaTT: A Structural Dialogue with String and M-Theory",
@@ -23092,60 +23583,6 @@
 ],
 "score": 0.0,
 "nrefs": 5
-},
-{
-"id": "W7252449902",
-"doi": "10.5281/zenodo.25231104",
-"title": "KerrSpectrum.jl: quasinormal modes, Matsubara modes and their excitation factors of Kerr black holes in arbitrary precision",
-"date": "2026-12-15",
-"type": "software",
-"venue": "Zenodo (CERN European Organization for Nuclear Research)",
-"url": "https://doi.org/10.5281/zenodo.25231104",
-"authors": [
-"Hayato Motohashi"
-],
-"author_ids": [
-"A5087197974"
-],
-"topics": [
-[
-"T10025",
-"Black Holes and Theoretical Physics",
-0.8984000086784363
-],
-[
-"T10463",
-"Pulsars and Gravitational Waves Research",
-0.030799999833106995
-],
-[
-"T10744",
-"Astrophysical Phenomena and Observations",
-0.014399999752640724
-]
-],
-"abstract": "Changes Read the Matsubara tables' columns 10–11 as the horizon-normalized excitation factor \\bar{𝓑}_n (Bbar), and the empty B of the ω = 0 row (n = 0, a = 0) as NaN. Required for the Matsubara dataset v0.2.0; tables without these columns are read as before. matsubara() returns Bbar and error_Bbar (MatsubaraPoint; the 0.1.0 constructor is kept). Matsubara: default Nmax_MST raised to 150. The Matsubara paper is now referred to by its arXiv number, arXiv:2612.24179 (previously \"in preparation\"), in the README, CITATION.cff and docstrings. CITATION.cff also gives the author's affiliation and ORCID and the Zenodo DOI of the software (all versions). Documentation: the reflection formula for Γ at negative real arguments; mst_cup/mst_cref do not accept a complex spin.",
-"arxiv": "",
-"journal_version": false,
-"created": "2026-12-16",
-"fit": 0.0,
-"gate": 1.0,
-"citR": [],
-"citE": [],
-"topR": [],
-"topE": [],
-"isme": false,
-"coauthors": [],
-"your_topics": [],
-"parts": [
-0.0,
-0.0,
-0.0,
-0.0,
-0.0
-],
-"score": 0.0,
-"nrefs": 2
 },
 {
 "id": "W7252468199",
@@ -23271,77 +23708,66 @@
 "nrefs": 41
 },
 {
-"id": "W7252632484",
-"doi": "10.48550/arxiv.2612.25302",
-"title": "Systematic Uncertainties in Real-Time Lattice Simulations of Continuum Gauge Theories",
+"id": "W7252632347",
+"doi": "10.48550/arxiv.2612.25293",
+"title": "How to Succeed at Multi-Trace Anomalous Dimensions Without Really Trying",
 "date": "2026-12-15",
 "type": "preprint",
 "venue": "arXiv",
-"url": "https://arxiv.org/abs/2612.25302",
+"url": "https://arxiv.org/abs/2612.25293",
 "authors": [
-"Anthony N. Ciavarella",
-"Sebastian Grieninger",
-"Christian W. Bauer"
+"Giulia Fardelli",
+"Andrew Liam Fitzpatrick",
+"Anastasiia Novikova",
+"Wei Li",
+"Anna Mei"
 ],
 "author_ids": [
-"A5068288518",
-"A5072633899",
-"A5041819685"
+"A5059113317",
+"A5034046294",
+"A5146042250",
+"A5169355864",
+"A5130203658"
 ],
 "topics": [
 [
+"T10025",
+"Black Holes and Theoretical Physics",
+0.9940999746322632
+],
+[
 "T10224",
 "Quantum Chromodynamics and Particle Interactions",
-0.8633000254631042
+0.002099999925121665
 ],
 [
-"T10048",
-"Particle physics theoretical and experimental studies",
-0.028200000524520874
-],
-[
-"T10682",
-"Quantum Computing Algorithms and Architecture",
-0.025599999353289604
+"T10287",
+"Algebraic structures and combinatorial models",
+0.0008999999845400453
 ]
 ],
-"abstract": "Simulating the dynamics of lattice gauge theories requires an expansion in a small lattice spacing $a$, a large lattice volume $L$, a truncation $Λ$ of bosonic degrees of freedom, and in most cases a small Trotter step size. To obtain continuum predictions, the resulting systematic uncertainties from these approximations must be estimated from the simulation data alone. In this work, a procedure for such an estimate is developed and tested on the massless Schwinger model, where results are known analytically. Extracting the temporal and spatial scales directly from dynamical simulations allows us to determine the parameters directly from the Trotterized Hamiltonian. We develop improved expressions for the measured observables, and for the charge density they give lattice artifacts that vanish quadratically in the lattice spacing. Our results demonstrate that qualitative measurements with O(10%) systematic uncertainties are possible with as few as 24 qubits.",
-"arxiv": "2612.25302",
+"abstract": "We develop an AdS Hamiltonian approach to study energies of multi-particle states in $\\mathcal{N}=4$ Super Yang-Mills at large $N$ and strong coupling. We construct a many-body AdS Effective Hamiltonian for the Lagrangian operators that reproduces the known unmixed anomalous dimensions for double-trace operators at order $1/N^2$ and predicts those for triple-trace operators at both leading and subleading twist, highlighting several interesting features of this spectrum. Moreover, we show that the hidden $10d$ symmetry observed in the double-trace spectrum does not extend to the higher-trace sectors we consider.",
+"arxiv": "2612.25293",
 "journal_version": false,
 "created": "2026-12-17",
-"fit": 0.003,
-"gate": 0.03,
+"fit": 0.0,
+"gate": 1.0,
 "citR": [],
 "citE": [],
 "topR": [],
-"topE": [
-[
-0.00842326105437509,
-"W2788308032"
-],
-[
-0.004374623457009801,
-"W7221537607"
-],
-[
-0.004338018208036996,
-"W7206169807"
-]
-],
+"topE": [],
 "isme": false,
 "coauthors": [],
-"your_topics": [
-"Particle physics theoretical and experimental studies"
-],
+"your_topics": [],
 "parts": [
 0.0,
 0.0,
-0.02,
 0.0,
-0.03
+0.0,
+0.0
 ],
 "score": 0.0,
-"nrefs": 214
+"nrefs": 56
 },
 {
 "id": "W4414879568",
@@ -23723,14 +24149,14 @@
 "authors": [
 "Ramón Bécar",
 "Joel Saavedra",
-"P A González",
+"P. A. González",
 "Ali Övgün",
 "Yerko Vásquez"
 ],
 "author_ids": [
 "A5018236051",
 "A5070617131",
-"A5169244452",
+"A5043852504",
 "A5017549358",
 "A5055143460"
 ],
@@ -25129,60 +25555,6 @@
 ],
 "score": 0.0,
 "nrefs": 10
-},
-{
-"id": "W7252392162",
-"doi": "10.5281/zenodo.25218707",
-"title": "Thermodynamics and Quantum Dynamics of Induced Gravity: From Bekenstein–Hawking Entropy to Ghost-Free Graviton Propagator in Spectral Positive Geometry",
-"date": "2026-12-15",
-"type": "preprint",
-"venue": "Zenodo (CERN European Organization for Nuclear Research)",
-"url": "https://doi.org/10.5281/zenodo.25218707",
-"authors": [
-"Valeri Vukolov"
-],
-"author_ids": [
-"A5123046687"
-],
-"topics": [
-[
-"T10025",
-"Black Holes and Theoretical Physics",
-0.9789999723434448
-],
-[
-"T11415",
-"Noncommutative and Quantum Gravity Theories",
-0.013799999840557575
-],
-[
-"T11960",
-"Relativity and Gravitational Theory",
-0.003599999938160181
-]
-],
-"abstract": "This paper completes the thermodynamic and quantum-dynamical foundations of Sakharov's induced gravity within the framework of spectral positive geometry. Building on the relative contour Berezinian functional on the torus worldsheet, the study derives two complementary results with zero free parameters and without postulating physical supersymmetry, extra spatial dimensions, or fundamental spatial discreteness. First, adapting the Lewkowycz–Maldacena replica method to conical defects on the worldsheet lattice, the author derives the Bekenstein–Hawking black hole entropy formula from first principles. In this approach, the bulk vacuum energy and smooth gravitational contributions cancel out identically under the replica procedure, leaving a purely local entropy contribution strictly proportional to the horizon area. An effective spectral area quantum emerges directly from the group-theoretic structure of the Standard Model and the spectral cycle length, eliminating the need for postulated discrete spacetime geometry or fine-tuned parameters. Second, the paper resolves the long-standing Ostrogradsky–Stelle ghost problem in higher-derivative gravity. By evaluating the exact Peter–Weyl character expansion of the boundary Berezinian residue for the Standard Model gauge group, the author establishes center-invariance selection rules showing that coefficients vanish identically for representations with non-trivial central charge, while yielding closed-form rational values for zero-N-ality representations. Performing a non-perturbative resummation of the complete Seeley–DeWitt tower via Laplace–Mellin integration produces an entire kinetic form factor of exponential type with no zeros in the finite complex plane. By the Hadamard factorization theorem, the resulting non-perturbative spin-2 graviton propagator contains only the physical massless pole with a strictly positive residue, satisfies the optical theorem without unphysical ghost thresholds, and achieves exponential ultraviolet suppression at high energies. Together with previous results on vacuum energy cancellation and the induced Newton constant, this work unifies the cosmological, thermodynamic, and quantum-dynamical pillars of induced gravity within a single mathematical framework.",
-"arxiv": "",
-"journal_version": false,
-"created": "2026-12-16",
-"fit": 0.0,
-"gate": 1.0,
-"citR": [],
-"citE": [],
-"topR": [],
-"topE": [],
-"isme": false,
-"coauthors": [],
-"your_topics": [],
-"parts": [
-0.0,
-0.0,
-0.0,
-0.0,
-0.0
-],
-"score": 0.0,
-"nrefs": 1
 },
 {
 "id": "W7252392380",
@@ -28467,7 +28839,7 @@
 "title": "Evolution of triaxiality and quadrupole collectivity in the Ba isotopic chain",
 "date": "2026-12-15",
 "type": "article",
-"venue": "Journal of Physics G Nuclear and Particle Physics",
+"venue": "Journal of Physics G: Nuclear and Particle Physics",
 "url": "https://doi.org/10.1088/1361-6471/aeceb6",
 "authors": [
 "Polytimos Vasileiou",
@@ -29213,7 +29585,7 @@
 "author_ids": [
 "A5014811423",
 "A5087027480",
-"A5169350228"
+"A5169208927"
 ],
 "topics": [
 [
@@ -30717,68 +31089,6 @@
 "nrefs": 46
 },
 {
-"id": "W7252632347",
-"doi": "10.48550/arxiv.2612.25293",
-"title": "How to Succeed at Multi-Trace Anomalous Dimensions Without Really Trying",
-"date": "2026-12-15",
-"type": "preprint",
-"venue": "arXiv",
-"url": "https://arxiv.org/abs/2612.25293",
-"authors": [
-"Giulia Fardelli",
-"Andrew Liam Fitzpatrick",
-"Anastasiia Novikova",
-"Wei Li",
-"Anna Mei"
-],
-"author_ids": [
-"A5059113317",
-"A5034046294",
-"A5146042250",
-"A5169355864",
-"A5130203658"
-],
-"topics": [
-[
-"T10025",
-"Black Holes and Theoretical Physics",
-0.9940999746322632
-],
-[
-"T10224",
-"Quantum Chromodynamics and Particle Interactions",
-0.002099999925121665
-],
-[
-"T10287",
-"Algebraic structures and combinatorial models",
-0.0008999999845400453
-]
-],
-"abstract": "We develop an AdS Hamiltonian approach to study energies of multi-particle states in $\\mathcal{N}=4$ Super Yang-Mills at large $N$ and strong coupling. We construct a many-body AdS Effective Hamiltonian for the Lagrangian operators that reproduces the known unmixed anomalous dimensions for double-trace operators at order $1/N^2$ and predicts those for triple-trace operators at both leading and subleading twist, highlighting several interesting features of this spectrum. Moreover, we show that the hidden $10d$ symmetry observed in the double-trace spectrum does not extend to the higher-trace sectors we consider.",
-"arxiv": "2612.25293",
-"journal_version": false,
-"created": "2026-12-17",
-"fit": 0.0,
-"gate": 1.0,
-"citR": [],
-"citE": [],
-"topR": [],
-"topE": [],
-"isme": false,
-"coauthors": [],
-"your_topics": [],
-"parts": [
-0.0,
-0.0,
-0.0,
-0.0,
-0.0
-],
-"score": 0.0,
-"nrefs": 56
-},
-{
 "id": "W7252632446",
 "doi": "10.48550/arxiv.2612.25421",
 "title": "NE2025 over-predicts angular broadening near the Galactic plane: A test of Galactic electron density models with VLBI core sizes of active galactic nuclei",
@@ -31359,6 +31669,248 @@
 "nrefs": 0
 },
 {
+"id": "W7253840067",
+"doi": "10.5281/zenodo.25224709",
+"title": "Coulomb and strong final-state interactions in femtoscopy with Lévy sources: detailed derivations",
+"date": "2026-12-15",
+"type": "article",
+"venue": "Zenodo (CERN European Organization for Nuclear Research)",
+"url": "https://doi.org/10.5281/zenodo.25224709",
+"authors": [
+"Máté Csanád",
+"M. I. Nagy",
+"Dániel Kincses",
+"Fanni Fejes"
+],
+"author_ids": [
+"A5108167150",
+"A5107918232",
+"A5032608728",
+"A5170300324"
+],
+"topics": [
+[
+"T10527",
+"High-Energy Particle Collisions Research",
+0.9824000000953674
+],
+[
+"T10224",
+"Quantum Chromodynamics and Particle Interactions",
+0.006200000178068876
+],
+[
+"T10093",
+"Nuclear physics research studies",
+0.00279999990016222
+]
+],
+"abstract": "Detailed derivations behind the paper \"Coulomb and strong final-state interactions in femtoscopy with Lévy sources: a fast Fourier-space calculation for general pairs\" by M. Nagy, F. Fejes, D. Kincses and M. Csanád. The two-particle femtoscopic correlation function with Coulomb and s-wave strong final-state interactions is derived for Lévy-stable sources. Every symbol is defined before its first use, and every integral identity that enters the result is proven, except for the Fourier-space kernels of the two pure-Coulomb integrals (taken from Nagy et al., Eur. Phys. J. C 83, 1015 (2023)), a Laplace representation of F0^2 + G0^2 (Brune, Hale, Paris, Phys. Rev. C 97, 024603 (2018)), and standard properties of special functions quoted from the NIST DLMF. Part I treats proton-proton pairs: the Coulomb scattering state, the strong-interaction modification of its s-wave, the spin average, the finite-range correction, and the Fourier-space kernels W3 and W4 of the two strong-interaction master integrals. W3 is given as a single integral over a Gauss hypergeometric function. For W4 the document gives a radial representation, an Appell-function form, a reflection identity that writes W4 as one real non-oscillating integral plus a closed-form hypergeometric term, the differential equation of the underlying function with its reduction to Gauss's equation, and the exact limits. Part II extends the derivation to all pair classes: identical and non-identical pairs, repulsive, attractive and vanishing Coulomb interaction, spin and isospin channels, amplitude models (effective range, Flatté, absorption) and sources for non-identical pairs. For neutral pairs with a Gaussian source it reproduces the Lednický–Lyuboshitz formula. The method is implemented in the public code StrongCoulombFourier (https://github.com/csanadm/StrongCoulombFourier); statements about the code refer to commit add4040.",
+"arxiv": "",
+"journal_version": false,
+"created": "2026-12-22",
+"fit": 0.0,
+"gate": 1.0,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [],
+"isme": false,
+"coauthors": [],
+"your_topics": [],
+"parts": [
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+],
+"score": 0.0,
+"nrefs": 0
+},
+{
+"id": "W7253863021",
+"doi": "10.5281/zenodo.25467781",
+"title": "AdS-CFT-Neuralese: Hyperbolic Poincare Bulk Geometry, Ryu-Takayanagi Entanglement Entropy, and Exact MERA Holographic Compression for Continuous Latent AI",
+"date": "2026-12-15",
+"type": "software",
+"venue": "Zenodo (CERN European Organization for Nuclear Research)",
+"url": "https://doi.org/10.5281/zenodo.25467781",
+"authors": [
+"Song Nguyệt"
+],
+"author_ids": [
+"A5169798911"
+],
+"topics": [
+[
+"T10025",
+"Black Holes and Theoretical Physics",
+0.9467999935150146
+],
+[
+"T11804",
+"Quantum many-body systems",
+0.004000000189989805
+],
+[
+"T11960",
+"Relativity and Gravitational Theory",
+0.002300000051036477
+]
+],
+"abstract": "Hyperbolic Poincare bulk geometry, Ryu-Takayanagi entanglement entropy and exact MERA holographic compression for continuous latent AI, in dependency-free Rust and WebAssembly. Formal-model studio for layer IX on synthetic systems; it is not empirical physics or neuralese evidence.",
+"arxiv": "",
+"journal_version": false,
+"created": "2026-12-22",
+"fit": 0.0,
+"gate": 1.0,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [],
+"isme": false,
+"coauthors": [],
+"your_topics": [],
+"parts": [
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+],
+"score": 0.0,
+"nrefs": 0
+},
+{
+"id": "W7253876798",
+"doi": "10.5281/zenodo.25239480",
+"title": "Comprehensive characterization and parameter optimization of TI-LGADs at 120 GeV SPS pion beams",
+"date": "2026-12-15",
+"type": "other",
+"venue": "Zenodo (CERN European Organization for Nuclear Research)",
+"url": "https://doi.org/10.5281/zenodo.25239480",
+"authors": [
+"Antonio Gomez Carrera",
+"Anna Macchiolo",
+"Bianca Raciti",
+"Bojan Hiti",
+"Gregor Kramberger",
+"Iskra Velkovska",
+"Ivan Vila",
+"J. Duarte Campderros",
+"Leena Diehl",
+"Marcos Fernández",
+"Yevhenii Padniuk"
+],
+"author_ids": [
+"A5140269194",
+"A5109908395",
+"A5151730576",
+"A5105653426",
+"A5107831172",
+"A5117712181",
+"A5100667639",
+"A5114377250",
+"A5016582698",
+"A5107877009",
+"A5119251168"
+],
+"topics": [
+[
+"T11044",
+"Particle Detector Development and Performance",
+0.9994999766349792
+],
+[
+"T11216",
+"Radiation Detection and Scintillator Technologies",
+0.00019999999494757503
+],
+[
+"T11637",
+"Advanced Semiconductor Detectors and Materials",
+9.999999747378752e-05
+]
+],
+"abstract": "Trench-Isolated Low-Gain Avalanche Detectors (TI-LGADs) implement pixel segmentation through physical trenches etched into the silicon substrate and filled with a dielectric material. In this work, we present results from several 120 GeV pion test beam campaign at the CERN SPS, focusing on single-trench TI-LGAD prototypes with a carbon-enriched gain layer and different trench parameters such as depth, width, etching process and distance between gain layer and trench. The devices, irradiated with neutrons up to a fluence of 2.5e15 neq/cm² , were characterized under minimum ionizing particle conditions. The experimental setup combines precise tracking from a MIMOSA26-based beam telescope, achieving sub-10 μm spatial resolution, with timing measurements from a reference LGAD and a multi-channel waveform digitization system. We report on the spatially resolved time resolution, detection efficiency, and inter-pixel performance of the tested devices, highlighting the impact of trench geometry and radiation damage. Also, showing the parameters phase space which exhibit an enhanced performanced. Preliminary results from the March 2026 test beam campaigns are also presented and discussed.",
+"arxiv": "",
+"journal_version": false,
+"created": "2026-12-22",
+"fit": 0.0,
+"gate": 1.0,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [],
+"isme": false,
+"coauthors": [],
+"your_topics": [],
+"parts": [
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+],
+"score": 0.0,
+"nrefs": 0
+},
+{
+"id": "W7253906230",
+"doi": "10.29196/jubpas.v34i4.7069",
+"title": "Analysis of the Rotational Properties of Radioactive Curium for Even-Even Nuclei 244-248Cm using Interacting Bosons Model -1",
+"date": "2026-12-15",
+"type": "article",
+"venue": "Journal of University of Babylon for Pure and Applied Sciences",
+"url": "https://doi.org/10.29196/jubpas.v34i4.7069",
+"authors": [
+"Ghaidaa A. Hafedh Jaber"
+],
+"author_ids": [
+"A5071489024"
+],
+"topics": [
+[
+"T10093",
+"Nuclear physics research studies",
+0.9990000128746033
+],
+[
+"T13458",
+"Astronomical and nuclear sciences",
+0.0003000000142492354
+],
+[
+"T10523",
+"Atomic and Molecular Physics",
+0
+]
+],
+"abstract": "Background: Studying the nuclear properties of radioactive nuclei is a way to understand how these nuclei behave, how to manipulate them, and how to utilize them. In 1974, Arima and Iachello studied these properties using a theoretical and mathematical model depending on the number of coupled two protons or neutrons to be one boson in s level, with angular momentum L=0 and d level, L=2. Materials and Methods: The interacting boson model-1 is one such theoretical approach, allowing to determine the predicted energy levels of isotopes with even atomic numbers and even neutron numbers and to calculate the electric transition. Three nuclei 244-248 Cm were be studied in this research and using geometrical description was used for them to study the potential energy surface. Results: The energy levels and allowed electrical transitions between energy levels were calculated and compared with published experimental data. Furthermore, the potential energy surface of isotopes is calculated and plotted to determine the charge distribution at the surface of nuclei. Conclusion: The isotopes used in this research have symmetry breaking properties, the fitting of energy levels can be gotten with applying the parameter and confirm some energy levels like 31, 42, 22, 23, for 244Cm, and 101, 31, 42, 23, for 246Cm. Geometric properties by using IBMP program as prolate nuclei because the values of potential energy concentrate in b>1 with angle of deviation 60o.",
+"arxiv": "",
+"journal_version": false,
+"created": "2026-12-22",
+"fit": 0.0,
+"gate": 1.0,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [],
+"isme": false,
+"coauthors": [],
+"your_topics": [],
+"parts": [
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+],
+"score": 0.0,
+"nrefs": 14
+},
+{
 "id": "W7253022016",
 "doi": "10.1016/j.physleta.2026.132471",
 "title": "Near-Extremal Scaling and Horizon Thermodynamics of Einasto-Inspired Regular Black Holes",
@@ -31405,7 +31957,7 @@
 ],
 "topR": [
 [
-0.026017889870650845,
+0.02601788987065085,
 "W4409501049"
 ],
 [
@@ -31736,7 +32288,7 @@
 "title": "High-precision timing with the HGCROC3 radiation-hard front-end ASIC for the CMS High-Granularity Calorimeter",
 "date": "2026-12-01",
 "type": "article",
-"venue": "Nuclear Instruments and Methods in Physics Research Section A Accelerators Spectrometers Detectors and Associated Equipment",
+"venue": "Nuclear Instruments and Methods in Physics Research Section A: Accelerators, Spectrometers, Detectors and Associated Equipment",
 "url": "https://doi.org/10.1016/j.nima.2026.172335",
 "authors": [
 "Florent Bouyjou",
@@ -32795,7 +33347,7 @@
 "title": "Evolution of the MXT camera spectral response after two years in low Earth orbit aboard SVOM",
 "date": "2026-12-01",
 "type": "article",
-"venue": "Nuclear Instruments and Methods in Physics Research Section A Accelerators Spectrometers Detectors and Associated Equipment",
+"venue": "Nuclear Instruments and Methods in Physics Research Section A: Accelerators, Spectrometers, Detectors and Associated Equipment",
 "url": "https://doi.org/10.1016/j.nima.2026.172330",
 "authors": [
 "M. Moita",
@@ -33118,7 +33670,7 @@
 "title": "Radiation Damage Studies of APDs Using Reactor Neutrons Up to 2×1014 n/cm2",
 "date": "2026-12-01",
 "type": "article",
-"venue": "Nuclear Instruments and Methods in Physics Research Section A Accelerators Spectrometers Detectors and Associated Equipment",
+"venue": "Nuclear Instruments and Methods in Physics Research Section A: Accelerators, Spectrometers, Detectors and Associated Equipment",
 "url": "https://doi.org/10.1016/j.nima.2026.172349",
 "authors": [
 "Y. Musienko",
@@ -33490,7 +34042,7 @@
 "title": "Beam-orbit control in particle accelerators: A case study for the ELENA ring",
 "date": "2026-12-01",
 "type": "article",
-"venue": "Nuclear Instruments and Methods in Physics Research Section A Accelerators Spectrometers Detectors and Associated Equipment",
+"venue": "Nuclear Instruments and Methods in Physics Research Section A: Accelerators, Spectrometers, Detectors and Associated Equipment",
 "url": "https://doi.org/10.1016/j.nima.2026.172332",
 "authors": [
 "Ariana Cassar",
@@ -33923,20 +34475,20 @@
 [
 "T11367",
 "Particle accelerators and beam dynamics",
-0.9696999788284302
-],
-[
-"T10093",
-"Nuclear physics research studies",
-0.009700000286102295
+0.9868000149726868
 ],
 [
 "T12166",
 "Ion-surface interactions and analysis",
-0.006599999964237213
+0.0020000000949949026
+],
+[
+"T10093",
+"Nuclear physics research studies",
+0.0019000000320374966
 ]
 ],
-"abstract": "",
+"abstract": "At CERN-ISOLDE, the Resonance Ionisation Laser Ion Source (RILIS) is the most widely used ion source to provide the radioactive ion beams for experiments at ISOLDE, as optical resonance ionisation offers high chemical selectivity and efficiency. The constant demand for the ISOLDE-RILIS facility and the Offline laboratories, as well as the current allocated space, limits the available time and room for (laser) ion source and dedicated laser scheme development. This thesis focussed on the design and numerical simulation of the LARIS (Laser Resonance Ionisation Spectroscopy) beamline: a 5 keV beamline for stable ions capable of mass-resolved laser spectroscopy to enable laser ion source and RILIS-compatible laser scheme development and to significantly reduce the time constraints on the current facilities. The beamline modelling, potential optimisation, and particle tracing were performed in COMSOL Multiphysics, a mesh-based solver utilising the finite element method. The numerical simulations were validated analytically through potential field approximations of an Einzel lens and additionally verified using SIMION. The combination of beam gating and a pulsed drift tube has been investigated and optimised for ion beam transmission and mass resolvability. Time-dependent charged particle tracing simulations of the beamline have shown the capability to decelerate the 5 keV ion beam down to 99 ± 1 eV using this configuration, where the beam gating and pulsed drift tube were synchronised at a repetition rate of 10 kHz, similar to the operating frequency of the RILIS lasers. Numerical transmission efficiencies of up to 99.9% have been achieved in transmission mode. The capabilities and limitations of the modelled beamline were investigated for mass-resolved laser spectroscopy for all stable isotopes of three different elements. The time-of-flight spectra were recorded and analysed for mass-resolvability. It was found that a low-mass lithium beam could be pulsed down to 376 ± 4 eV while remaining fully resolved. A medium-mass beam containing nickel was found to be mass-resolvable when pulsed down to 1.61 ± 0.01 keV. Finally, the heavy-mass ion beam containing all stable mercury isotopes was found to be fully mass-resolved for a downstream beam energy of 2.10 ± 0.02 keV. The numerical results therefore indicate that time-of-flight mass spectrometers can be used to study multi-isotope chains in the LARIS beamline using a MagneToF detector. The time-structure resulting from laser ionisation is to be incorporated in the numerical models for future research and needs to be investigated for time-structure preservation. A novel pump-stand for ion source developments was realised in the Offline 1 laboratory at CERN-ISOLDE, and was used for total beam current measurements using a Faraday cup by scanning the applied voltages of the device to benchmark numerical simulations in COMSOL. The novel ion source test stand was equipped with an ISOLDE tantalum surface ion source to extract potassium ions using an existing ion extraction electrode from previous research at CERN. Several critical design upgrades were implemented to improve the performance, and an overall similar behaviour in terms of transmission was observed. An important discrepancy was observed between the model and the experimental data, as negative current readbacks were measured. The negative signal was found to be directly correlated to the beam intensity, originating from secondary electrons as a result of ions hitting the metallic surfaces of the bending plates. Although secondary electron emission needs to be incorporated in future work, the results are promising and strongly indicate that the numerical COMSOL simulations can be validated for the realisation of the LARIS beamline. With the commissioned pump-stand, the setup can be used for future ion source development as it is the first compact setup at CERN-ISOLDE for total beam measurements with direct line-of-sight access, enabling in-source laser ionisation. This thesis could not have been realised without the guidance and support I received both on an academic and personal level. I would like to express my deepest gratitude to my academic supervisor, Prof. Dr. Ir. Jom Luiten, for his advice and efforts both in preparation and during this research project at CERN, as well as for his classes, which have been a great motivation to me and of great value for this work. I would also like to deeply thank my supervisors at CERN, Dr. Jordan Reilly and Dr. Mia Au. Your continuous efforts to guide me during this graduation project have been of immense value. Thank you for offering me this exceptional opportunity; it has been an extraordinary experience to have worked with you, and I cannot thank you enough. In particular, I would like to express my immense gratitude to Bernard Crepieux and Antoine Boucherie, who have helped me countless times throughout the commissioning of the experimental setup, and Sebastian Rothe, Line Le, Alexander Schmidt, Bram van den Borne, Simon Stegemann, Patricija Kalnina, Ralitsa Mancheva, and Charlotte Duchemin for their support related to the ion source test stand and the preparation of the target, as well as everyone from the SY-STI-LPS and SY-STI-RBS sections at CERN. I would like to express my appreciation to Cyril Bernerd and Katerina Chrysalidis for their efforts to teach and guide me through the operation of the laser laboratories at ISOLDE. I would like to thank",
 "arxiv": "",
 "journal_version": false,
 "created": "2026-12-20",
@@ -33958,7 +34510,7 @@
 ],
 "score": 0.0,
 "late": true,
-"nrefs": 0
+"nrefs": 37
 },
 {
 "id": "W7253208026",
