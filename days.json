@@ -4,7 +4,7 @@
   "from": "2026-12-15",
   "page": "day-2026-12-15.html",
   "built": "2026-12-21",
-  "code": "389a9d572ee5",
+  "code": "4d2f2fc2b0a4",
   "late": [
    "W7252821984",
    "W7252825539",
@@ -57,7 +57,7 @@
    "W7253776671"
   ],
   "nlist": 434,
-  "nrel": 27,
+  "nrel": 29,
   "nlate": 49,
   "nlate_rel": 1,
   "top": [
@@ -68,12 +68,12 @@
    },
    {
     "title": "Search for resonant new phenomena in high-mass dilepton final states at $\\sqrt{s}$ = 13.6 TeV and combination with 13 TeV results",
-    "score": 54.9,
+    "score": 55.0,
     "url": "https://doi.org/10.48550/arxiv.2612.24851"
    },
    {
     "title": "Displaced $eμ$ Vertices and Precision Timing as a Probe of the Dark Linear Seesaw at the HL-LHC",
-    "score": 53.7,
+    "score": 54.4,
     "url": "https://doi.org/10.48550/arxiv.2612.23810"
    }
   ]
@@ -83,16 +83,14 @@
   "from": "2026-12-12",
   "page": "day-2026-12-14.html",
   "built": "2026-12-21",
-  "code": "389a9d572ee5",
+  "code": "4d2f2fc2b0a4",
   "late": [
    "W7252674817",
    "W7252682743",
    "W7252694347",
    "W7252701255",
-   "W7252701974",
    "W7252703014",
    "W7252704291",
-   "W7252717171",
    "W7252719332",
    "W7252724167",
    "W7252725284",
@@ -103,29 +101,28 @@
    "W7252742642",
    "W7252744343",
    "W7252748563",
-   "W7252749375",
    "W7252750399",
    "W7252756404"
   ],
   "nlist": 769,
-  "nrel": 44,
-  "nlate": 21,
+  "nrel": 45,
+  "nlate": 18,
   "nlate_rel": 0,
   "top": [
    {
     "title": "Global analysis of a minimally extended scotogenic model",
-    "score": 66.9,
+    "score": 67.4,
     "url": "https://doi.org/10.1103/zc1g-jqc8"
    },
    {
     "title": "From Anarchy to Order: The Case of the Zee-Babu Model",
-    "score": 65.4,
+    "score": 65.5,
     "url": "https://doi.org/10.48550/arxiv.2612.23207"
    },
    {
-    "title": "Radiative Neutrino Mass in a Nonholomorphic T′ Modular Invariant Model",
-    "score": 60.3,
-    "url": "https://doi.org/10.1093/ptep/ptag209"
+    "title": "Electroweak phase transition in the presence of a two-component Dark Matter",
+    "score": 63.2,
+    "url": "https://doi.org/10.48550/arxiv.2612.23187"
    }
   ]
  },
@@ -133,12 +130,11 @@
   "date": "2026-12-11",
   "from": "2026-12-11",
   "page": "day-2026-12-11.html",
-  "built": "2026-12-18",
-  "code": "389a9d572ee5",
+  "built": "2026-12-21",
+  "code": "4d2f2fc2b0a4",
   "late": [
    "W7252535279",
    "W7252540829",
-   "W7252541532",
    "W7252545104",
    "W7252546753",
    "W7252548613",
@@ -154,25 +150,23 @@
    "W7252606136",
    "W7252606179",
    "W7252607292",
-   "W7252608315",
    "W7252611799",
    "W7252615810",
    "W7252619007",
-   "W7252623590",
    "W7252629464",
    "W7252630778",
    "W7252639746",
    "W7252645568",
    "W7252648703"
   ],
-  "nlist": 318,
-  "nrel": 22,
-  "nlate": 28,
+  "nlist": 324,
+  "nrel": 26,
+  "nlate": 25,
   "nlate_rel": 0,
   "top": [
    {
     "title": "LZ nuclear recoil event from inelastic singlet-doublet scalar dark matter",
-    "score": 66.6,
+    "score": 66.4,
     "url": "https://doi.org/10.1103/63br-dltl"
    },
    {
@@ -182,7 +176,7 @@
    },
    {
     "title": "Constraining the Inner Galactic Dark Matter Density Profile with the Cherenkov Telescope Array Observatory",
-    "score": 49.8,
+    "score": 49.7,
     "url": "https://doi.org/10.48550/arxiv.2612.18570"
    }
   ]
@@ -191,20 +185,17 @@
   "date": "2026-12-10",
   "from": "2026-12-10",
   "page": "day-2026-12-10.html",
-  "built": "2026-12-17",
-  "code": "389a9d572ee5",
+  "built": "2026-12-21",
+  "code": "4d2f2fc2b0a4",
   "late": [
    "W7252387876",
    "W7252393998",
    "W7252395111",
    "W7252398928",
-   "W7252399323",
    "W7252399730",
-   "W7252407909",
    "W7252415222",
    "W7252419126",
    "W7252433228",
-   "W7252434087",
    "W7252440336",
    "W7252446674",
    "W7252461538",
@@ -213,30 +204,29 @@
    "W7252476255",
    "W7252483821",
    "W7252484217",
-   "W7252485093",
    "W7252492525",
    "W7252494130",
    "W7252512306"
   ],
   "nlist": 350,
-  "nrel": 16,
-  "nlate": 23,
+  "nrel": 21,
+  "nlate": 19,
   "nlate_rel": 0,
   "top": [
    {
     "title": "Probing Blazar-Boosted Dark Matter with Paleodetectors",
-    "score": 45.4,
+    "score": 45.3,
     "url": "https://doi.org/10.48550/arxiv.2612.16850"
    },
    {
-    "title": "Dark Matter Production during Pauli-Blocked Seesaw Cosmology",
-    "score": 37.9,
-    "url": "https://doi.org/10.48550/arxiv.2612.17544"
+    "title": "Lepton Double Charge Exchange Reactions as Probes for Lepton Number Violation",
+    "score": 41.3,
+    "url": "https://doi.org/10.1103/fyv5-zmx4"
    },
    {
-    "title": "Lepton Double Charge Exchange Reactions as Probes for Lepton Number Violation",
-    "score": 36.4,
-    "url": "https://doi.org/10.1103/fyv5-zmx4"
+    "title": "Dark Matter Production during Pauli-Blocked Seesaw Cosmology",
+    "score": 38.0,
+    "url": "https://doi.org/10.48550/arxiv.2612.17544"
    }
   ]
  },
@@ -244,8 +234,8 @@
   "date": "2026-12-09",
   "from": "2026-12-09",
   "page": "day-2026-12-09.html",
-  "built": "2026-12-16",
-  "code": "389a9d572ee5",
+  "built": "2026-12-21",
+  "code": "4d2f2fc2b0a4",
   "late": [
    "W7251601247",
    "W7251623982",
@@ -256,7 +246,6 @@
    "W7251737722",
    "W7251739118",
    "W7251786329",
-   "W7251822671",
    "W7251827454",
    "W7251871037",
    "W7251890533",
@@ -271,29 +260,27 @@
    "W7252049411",
    "W7252151725",
    "W7252179450",
-   "W7252215011",
    "W7252231628",
-   "W7252282105",
-   "W7252306458"
+   "W7252282105"
   ],
-  "nlist": 321,
-  "nrel": 26,
-  "nlate": 28,
+  "nlist": 328,
+  "nrel": 29,
+  "nlate": 25,
   "nlate_rel": 0,
   "top": [
-   {
-    "title": "Symmetry-protected scalar-fermion portal to sub-dominant warm dark matter in U(1)N extended 3-3-1 models",
-    "score": 52.5,
-    "url": "https://doi.org/10.1088/1361-6471/aecc63"
-   },
    {
     "title": "Boson-fermion atomic dark matter",
     "score": 52.0,
     "url": "https://doi.org/10.1103/5nyk-p54d"
    },
    {
+    "title": "Symmetry-protected scalar-fermion portal to sub-dominant warm dark matter in U(1)N extended 3-3-1 models",
+    "score": 51.5,
+    "url": "https://doi.org/10.1088/1361-6471/aecc63"
+   },
+   {
     "title": "Phase-space relic density for a secluded dark sector with no large mass hierarchy",
-    "score": 46.1,
+    "score": 46.3,
     "url": "https://doi.org/10.48550/arxiv.2612.15642"
    }
   ]
