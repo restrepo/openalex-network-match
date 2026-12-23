@@ -56,7 +56,7 @@
 ],
 "topR": [
 [
-0.03119338430872137,
+0.031193384308721372,
 "W4409501049"
 ],
 [
@@ -70,15 +70,15 @@
 ],
 "topE": [
 [
-0.102931099193322,
+0.10293109919332198,
 "W1855389807"
 ],
 [
-0.09834528359215067,
+0.0983452835921507,
 "W4399806097"
 ],
 [
-0.08909149905633587,
+0.08909149905633588,
 "W3216470316"
 ]
 ],
@@ -144,8 +144,8 @@
 "citE": [
 "W1823334794",
 "W2173403199",
-"W4255860707",
 "W2783164003",
+"W4255860707",
 "W1969412340",
 "W2174087929",
 "W4401211033",
@@ -172,7 +172,7 @@
 "W4200631028"
 ],
 [
-0.07012102307183966,
+0.07012102307183968,
 "W4302303870"
 ],
 [
@@ -269,7 +269,7 @@
 "W4404288111"
 ],
 [
-0.09259442012634668,
+0.09259442012634667,
 "W2159705690"
 ]
 ],
@@ -499,15 +499,15 @@
 ],
 "topE": [
 [
-0.15028644737570088,
+0.15028644737570082,
 "W2110999179"
 ],
 [
-0.08680489961495946,
+0.08680489961495948,
 "W2159449603"
 ],
 [
-0.07496853166928746,
+0.07496853166928744,
 "W7221980379"
 ]
 ],
@@ -525,6 +525,109 @@
 ],
 "score": 41.7,
 "nrefs": 630
+},
+{
+"id": "W7123397396",
+"doi": "10.1007/jhep12(2026)171",
+"title": "Exploring invisible new physics with exotic pion decays",
+"date": "2026-12-16",
+"type": "article",
+"venue": "Journal of High Energy Physics",
+"url": "https://doi.org/10.1007/jhep12(2026)171",
+"authors": [
+"Wolfgang Altmannshofer",
+"Jeff Asaf Dror",
+"Pierce Giffin",
+"Stefania Gori",
+"Ollie Jackson",
+"Khai Luong",
+"Patrick Schwendimann",
+"Se Rang Seo"
+],
+"author_ids": [
+"A5085822339",
+"A5073698812",
+"A5000076761",
+"A5087051014",
+"A5092660749",
+"A5066500103",
+"A5047812957",
+"A5122950665"
+],
+"topics": [
+[
+"T10048",
+"Particle physics theoretical and experimental studies",
+0.8788999915122986
+],
+[
+"T11090",
+"Dark Matter and Cosmic Phenomena",
+0.10570000112056732
+],
+[
+"T10921",
+"Neutrino Physics Research",
+0.006000000052154064
+]
+],
+"abstract": "We study the sensitivity of past and future stopped-pion experiments to light, invisible dark sector particles produced in exotic pion decays. We consider two-body decays involving sterile neutrinos, π + → ℓ + N, as well as three-body decays π + → ℓ + ν ℓ X, with X an invisible scalar, axion-like particle, or dark vector. We recast existing limits from the PIENU experiment and project the reach of the planned PIONEER experiment using detailed simulations based on the current detector design. We find that PIONEER can improve bounds on exotic pion branching ratios by at least one order of magnitude below current limits. We compare the projected sensitivities with complementary constraints from lepton anomalous magnetic moments, mono-photon searches, and beam-dump experiments, identifying weak-violating axion-like particles as a particularly well-motivated benchmark. Our results establish PIONEER as a powerful and complementary probe of light, invisible dark sectors.",
+"arxiv": "2601.06254",
+"journal_version": true,
+"created": "2026-01-14",
+"fit": 0.2,
+"gate": 1.0,
+"citR": [],
+"citE": [
+"W7134967927",
+"W2064649109",
+"W4401211033",
+"W2109224082"
+],
+"topR": [
+[
+0.022615031880769992,
+"W4404120433"
+],
+[
+0.02259255065897398,
+"W2001373549"
+],
+[
+0.017730795239849325,
+"W2012333526"
+]
+],
+"topE": [
+[
+0.12854342696305696,
+"W4385803528"
+],
+[
+0.09519800414527066,
+"W4406880622"
+],
+[
+0.08639372432458084,
+"W7134967927"
+]
+],
+"isme": false,
+"coauthors": [],
+"your_topics": [
+"Particle physics theoretical and experimental studies",
+"Dark Matter and Cosmic Phenomena",
+"Neutrino Physics Research"
+],
+"parts": [
+0.54,
+0.07,
+0.37,
+0.0,
+1.0
+],
+"score": 36.6,
+"nrefs": 117
 },
 {
 "id": "W7212283849",
@@ -572,7 +675,7 @@
 "topR": [],
 "topE": [
 [
-0.22973347641538028,
+0.22973347641538025,
 "W7154305962"
 ],
 [
@@ -830,11 +933,11 @@
 ],
 "topE": [
 [
-0.08794278737375488,
+0.0879427873737549,
 "W7221759294"
 ],
 [
-0.08724589671775923,
+0.08724589671775922,
 "W4412013708"
 ],
 [
@@ -909,7 +1012,7 @@
 "W2742667923"
 ],
 [
-0.017985196010787765,
+0.01798519601078777,
 "W2345517140"
 ],
 [
@@ -919,15 +1022,15 @@
 ],
 "topE": [
 [
-0.15904937545358855,
+0.15904937545358852,
 "W2132952280"
 ],
 [
-0.15638274048565565,
+0.15638274048565562,
 "W7221980379"
 ],
 [
-0.153358258632468,
+0.15335825863246802,
 "W2925978588"
 ]
 ],
@@ -1090,7 +1193,7 @@
 "W3210232953"
 ],
 [
-0.06708072182114794,
+0.06708072182114795,
 "W4417010022"
 ]
 ],
@@ -1125,7 +1228,7 @@
 "author_ids": [
 "A5037446568",
 "A5169506221",
-"A5169515694"
+"A5016118905"
 ],
 "topics": [
 [
@@ -1178,7 +1281,7 @@
 "W4220770340"
 ],
 [
-0.0599972977195207,
+0.05999729771952069,
 "W4394568249"
 ],
 [
@@ -1211,7 +1314,7 @@
 "url": "https://doi.org/10.1103/vljk-4hkp",
 "authors": [
 "Yan Shao",
-"Z. Zhao"
+"Z. G. Zhao"
 ],
 "author_ids": [
 "A5098959472",
@@ -1249,7 +1352,7 @@
 ],
 "topR": [
 [
-0.04280507124346214,
+0.042805071243462146,
 "W2100199192"
 ],
 [
@@ -1263,11 +1366,11 @@
 ],
 "topE": [
 [
-0.10471913364750594,
+0.10471913364750592,
 "W2015852596"
 ],
 [
-0.09983825626750857,
+0.09983825626750856,
 "W2963819554"
 ],
 [
@@ -1443,7 +1546,7 @@
 "W2012333526"
 ],
 [
-0.019959339178611625,
+0.01995933917861163,
 "W2742667923"
 ]
 ],
@@ -1453,11 +1556,11 @@
 "W2073273681"
 ],
 [
-0.04663192826417272,
+0.04663192826417273,
 "W2071703908"
 ],
 [
-0.04486201088632166,
+0.04486201088632167,
 "W4281902682"
 ]
 ],
@@ -1632,7 +1735,7 @@
 "W1994413830"
 ],
 [
-0.09508812128505784,
+0.09508812128505782,
 "W1489445685"
 ],
 [
@@ -1724,7 +1827,7 @@
 "W2056878789"
 ],
 [
-0.058849171652371204,
+0.05884917165237122,
 "W1813212307"
 ]
 ],
@@ -1759,7 +1862,7 @@
 ],
 "author_ids": [
 "A5025057594",
-"A5169534260",
+"A5076033932",
 "A5135598773",
 "A5062379310"
 ],
@@ -2247,7 +2350,7 @@
 "W2798378541"
 ],
 [
-0.04692545375983989,
+0.046925453759839884,
 "W2899140785"
 ]
 ],
@@ -2407,7 +2510,7 @@
 ],
 "topE": [
 [
-0.061498729279211815,
+0.06149872927921182,
 "W4402984395"
 ],
 [
@@ -2494,11 +2597,11 @@
 ],
 "topE": [
 [
-0.06706325331203145,
+0.06706325331203146,
 "W2110999179"
 ],
 [
-0.05242254985353069,
+0.0524225498535307,
 "W2258584306"
 ],
 [
@@ -2762,15 +2865,15 @@
 ],
 "topE": [
 [
-0.07818967659061196,
+0.07818967659061195,
 "W4405494428"
 ],
 [
-0.041629731877867324,
+0.04162973187786732,
 "W4409414315"
 ],
 [
-0.038322406404627106,
+0.03832240640462711,
 "W4410367357"
 ]
 ],
@@ -2845,7 +2948,7 @@
 ],
 "topE": [
 [
-0.03913756945025518,
+0.039137569450255164,
 "W2095435995"
 ],
 [
@@ -2997,7 +3100,7 @@
 ],
 "topE": [
 [
-0.0385782164175565,
+0.038578216417556495,
 "W2971866495"
 ],
 [
@@ -3025,6 +3128,90 @@
 ],
 "score": 13.7,
 "nrefs": 87
+},
+{
+"id": "W7252564800",
+"doi": "10.5281/zenodo.25292246",
+"title": "An Information-Hydrodynamic Field Model of the Universe — Paper IV (v11.0): Sublattice Shear-Viscosity Suppression in High-Tc Superconductors (d_opt ≈ 3.68 Å) and Helicity-Driven Biological L-Homochirality",
+"date": "2026-12-16",
+"type": "preprint",
+"venue": "Zenodo (CERN European Organization for Nuclear Research)",
+"url": "https://doi.org/10.5281/zenodo.25292246",
+"authors": [
+"Yevgen Dotsenko"
+],
+"author_ids": [
+"A5168734673"
+],
+"topics": [
+[
+"T10048",
+"Particle physics theoretical and experimental studies",
+0.5015000104904175
+],
+[
+"T12516",
+"Advanced Mathematical Theories and Applications",
+0.4221000075340271
+],
+[
+"T11960",
+"Relativity and Gravitational Theory",
+0.029200000688433647
+]
+],
+"abstract": "Paper IV (v11.0) extends the discrete-continuum formalism of the Information-Hydrodynamic Field Model of the Universe (IHFM, Layer I, Master Overview v11.0) into the quantum gauge, condensed-matter, and biochemical domains. Building directly on the three-dimensional lattice geometry (D = 3) and unified variational action principle (\\(\\mathcal{S}_{\\mathrm{IHFM}}\\)), this updated release (4 vector figures) derives the electroweak weak mixing angle, seven-shell high-\\(T_{c}\\) superconducting resonance, parity violation, and deterministic biological L-homochirality from the 13-mode tensor partition of a D = 3 lattice node without free parameters. Key Analytical & Theoretical Results in Paper IV (v11.0): 13-Mode Tensor Partition & Electroweak Mixing (\\(\\sin^2\\theta_W = 3/13\\)): Decomposes each D = 3 informational node into \\(N_{\\mathrm{modes}} = 1 + D + D^2 = 13\\) fundamental degrees of freedom (\\(8_{SU(3)} + 3_{SU(2)} + 1_{U(1)} + 1_{\\mathrm{vac}} = 13\\)), fixing the geometric weak mixing angle to \\(\\sin^2\\theta_W = D / (1 + D + D^2) = 3/13 \\approx 0.23077\\) (and neutral sector \\(\\cos^2\\theta_W = 10/13 \\approx 0.76923\\)) without adjustable gauge couplings. Seven-Shell High-\\(T_{c}\\) Superconducting Resonance & Maxwell–Cattaneo Memory: Demonstrates that counter-rotating chiral vortex pairs cancel transverse shear dissipation (\\(\\Pi_{ij}^{\\mathrm{pair}} \\to 0\\)) across a closed radial shell period of \\(N_{\\mathrm{shell}} = 2D + 1 = 7\\) shells, fixing the analytical sublattice optimum \\(d_{\\mathrm{opt}} = N_{\\mathrm{shell}}\\,\\ell_0(1 - f_{\\mathrm{acc}}^*/2) \\approx 3.675\\;\\text{\\AA}\\) (matching the \\(3.50\\text{–}3.88\\;\\text{\\AA}\\) resonance window across 53 superconductors with median \\(T_c = 117.5\\text{ K}\\), p < 10⁻⁴ against 10,000 Monte Carlo permutations and 21,263 UCI SuperCon compositions), stabilized by hyperbolic Maxwell–Cattaneo causal memory (\\(\\tau_{\\mathrm{MC}} = 1/\\sqrt{f_{\\mathrm{acc}}^*} = \\sqrt{20\\pi} \\approx 7.9267\\) ticks). Screened Beltrami Helicity Locking & Parity Violation: Connects weak-interaction parity (P-symmetry) violation directly to the variational vortex-condensation threshold \\(\\mathcal{H} / [(1 - \\Omega_b)\\cos^2\\theta_W] \\ge \\sin^2\\theta_W\\sqrt{D}\\) (\\(\\mathcal{H}_{\\mathrm{crit}}(\\Omega_b) = (1 - \\Omega_b)\\,30\\sqrt{3}/169 \\approx 0.30746\\,(1 - \\Omega_b)\\)), proving that all stable condensed baryonic excitations (0e) carry an intrinsic helical polarization that breaks mirror symmetry. Chiro-Coupled Drift & Macroscopic Biological L-Homochirality: Shows that in the superfluid continuum (+1e), momentum transport obeys \\(\\vec{J}_{+1e} = \\frac{f_{\\mathrm{acc}}(\\tau)}{D}(\\vec{v}_{\\mathrm{inertial}} + \\mathcal{R}_1[\\vec{v}_{\\mathrm{inertial}}])\\) with the explicit 3 × 3 cyclic chiral shift matrix \\(\\mathcal{R}_{1}\\) weighted by \\(\\sin^2\\theta_W = 3/13\\) (chiral bias amplitude \\(\\sin^2\\theta_W \\cdot f_{\\mathrm{acc}}^* = 3/(260\\pi) \\approx 3.673 \\times 10^{-3}\\)), driving initially racemic ensembles deterministically (500/500 = 100.0%) into homochiral L-attractors. Part of the IHFM Series (Master Overview Version 11.0, Concept DOI: 10.5281/zenodo.25133140).",
+"arxiv": "",
+"journal_version": false,
+"created": "2026-12-17",
+"fit": 0.088,
+"gate": 0.88,
+"citR": [],
+"citE": [
+"W4401211033"
+],
+"topR": [
+[
+0.023919696998400925,
+"W4285056429"
+],
+[
+0.012454415002976393,
+"W4404120433"
+],
+[
+0.011774170675456266,
+"W4410303288"
+]
+],
+"topE": [
+[
+0.12433438166022281,
+"W7165538949"
+],
+[
+0.0737258925810713,
+"W2116681616"
+],
+[
+0.0730116808354181,
+"W1984840579"
+]
+],
+"isme": false,
+"coauthors": [],
+"your_topics": [
+"Particle physics theoretical and experimental studies"
+],
+"parts": [
+0.06,
+0.07,
+0.36,
+0.0,
+0.54
+],
+"score": 13.0,
+"nrefs": 11
 },
 {
 "id": "W7213501508",
@@ -3253,7 +3440,7 @@
 "W2167727518"
 ],
 [
-0.0331289319871253,
+0.033128931987125305,
 "W4292545695"
 ]
 ],
@@ -3324,7 +3511,7 @@
 "W4417447591"
 ],
 [
-0.04411727191021404,
+0.04411727191021403,
 "W7110509455"
 ],
 [
@@ -3472,7 +3659,7 @@
 "W1817918538"
 ],
 [
-0.016680231271338164,
+0.01668023127133816,
 "W4410303288"
 ]
 ],
@@ -3482,11 +3669,11 @@
 "W2056878789"
 ],
 [
-0.03619383827904764,
+0.036193838279047645,
 "W4402984395"
 ],
 [
-0.034110492869081056,
+0.03411049286908106,
 "W4391450537"
 ]
 ],
@@ -3720,15 +3907,15 @@
 ],
 "topE": [
 [
-0.09710604351879813,
+0.09710604351879815,
 "W2148306653"
 ],
 [
-0.07970334272033534,
+0.07970334272033536,
 "W1993731285"
 ],
 [
-0.07318953469454748,
+0.07318953469454749,
 "W2899140785"
 ]
 ],
@@ -4244,39 +4431,37 @@
 "nrefs": 0
 },
 {
-"id": "W7252669685",
-"doi": "10.63801/rmat.v1i1.8866",
-"title": "Teorias de Calibre: Uma Abordagem Introdutória aos Campos Vetoriais do Modelo Padrão",
+"id": "W7252733763",
+"doi": "10.17181/b9jc2-rw657",
+"title": "Extraction of the top-Yukawa coupling from tt cross-section in the dilepton final state with √ s = 13 TeV data from the ATLAS detector",
 "date": "2026-12-16",
-"type": "article",
-"venue": "Revista de Matemática da UFOP",
-"url": "https://periodicos.ufop.br/rmat/article/view/8866",
+"type": "dissertation",
+"venue": "edoc Publication server (Humboldt University of Berlin)",
+"url": "https://edoc.hu-berlin.de/18452/40957",
 "authors": [
-"Armando Brizola",
-"Victor Martins de Barros"
+"Sadia Marium"
 ],
 "author_ids": [
-"A5077994815",
-"A5169488386"
+"A5084937515"
 ],
 "topics": [
 [
 "T10048",
 "Particle physics theoretical and experimental studies",
-0.9937000274658203
-],
-[
-"T11683",
-"Quantum and Classical Electrodynamics",
-0.0027000000700354576
+0.9994999766349792
 ],
 [
 "T10224",
 "Quantum Chromodynamics and Particle Interactions",
-0.0015999999595806003
+9.999999747378752e-05
+],
+[
+"T12516",
+"Advanced Mathematical Theories and Applications",
+0
 ]
 ],
-"abstract": "Este trabalho apresenta uma abordagem introdutória para teorias de calibre, com foco nos campos vetoriais doModelo Padrão da física de partículas. Partindo da formulação geral de uma teoria de calibre baseada em umgrupo de Lie derivamos a derivada covariante, o tensor de intensidade de campo e a lagrangiana de Yang-Mills. Em seguida, aplicamos este arcabouço geral aos casos específicos de U(1) (eletromagnetismo), SU(2) (interaçãofraca) e o grupo produto SU(2)L × U(1)Y (unificação eletrofraca). Atenção especial é dada à diagonalização doscampos matemáticos 𝑊3𝜇 e 𝐵𝜇, que resulta nos campos físicos 𝑍𝜇 e 𝐴𝜇 através do ângulo de Weinberg 𝜃𝑊 . Aanálise enfatiza a estrutura matemática subjacente aos bósons de calibre do Modelo Padrão, com exceção do bósongluon de interação forte.",
+"abstract": "Diese Arbeit präsentiert eine Bestimmung des Modifikators der Top-Yukawa-Kopplung, d. h. der Kopplungsstärke relativ zu ihrem SM-Wert, Yt = g_t/g_tSM, anhand der Verteilungen der invarianten Masse der ttbar-Paare. Im Gegensatz zu Messungen auf Basis der assoziierten ttH-Produktion untersucht diese Methode die Top-Higgs-Wechselwirkung über virtuelle Korrekturen am ttbar-Produktionsquerschnitt und stützt sich nicht auf Higgs-Boson-Zerfälle. Die Analyse verwendet 140 fb−1 an Proton-Proton-Kollisionsdaten, die vom ATLAS-Detektor während Run 2 des Large Hadron Collider bei einer Schwerpunktsenergie von 13 TeV aufgezeichnet wurden. Es werden Ereignisse im ttbar-Dilepton-Endzustand ausgewählt. Die größte Sensitivität auf Yt ergibt sich nahe der ttbar-Produktionsschwelle, wo der Austausch virtueller Higgs-Bosonen den differentiellen Wirkungsquerschnitt modifiziert. Zusätzliche Sensitivität ergibt sich aus der Winkelabhängigkeit der elektroschwachen Korrekturen bei hohen Massen. Elektroschwache Korrekturen weisen eine lineare Abhängigkeit von Yt2 auf. Die Yt-abhängigen Gewichte der elektroschwachen Korrekturen werden daher auf die simulierten ttbar-Ereignisse angewendet, um Vorlagen als Funktion von Yt zu erstellen. Eine gebinnte Profile-Likelihood-Anpassung wird an die Daten anhand der mbbll-Verteilungen für verschiedene Yt-Werte durchgeführt. Dabei werden zwei Konfigurationen betrachtet: eine inklusive eindimensionale Anpassung an die mbbll-Verteilung und eine zweidimensionale Anpassung, bei der die mbbll-Verteilung in drei cosθ*bl-Bereiche unterteilt wird. Die Messung wird vorwiegend durch systematische Unsicherheiten bei der Modellierung der ttbar-Produktion und der Jet-Rekonstruktion begrenzt. Die zweidimensionale Anpassung ergibt einen beobachteten Wert von Yt2 = 2.1 ± 1.2 mit einer Obergrenze von 2.0 für Yt bei einem Konfidenzniveau von 95%. Der erwartete Wert beträgt Yt2 = 1.0 ± 1.1 mit einer Obergrenze von 1.8 für Yt bei einem Konfidenzniveau von 95%.",
 "arxiv": "",
 "journal_version": false,
 "created": "2026-12-18",
@@ -4773,7 +4958,7 @@
 ],
 "topE": [
 [
-0.08529564525392104,
+0.08529564525392105,
 "W4311771933"
 ],
 [
@@ -5692,7 +5877,7 @@
 ],
 "topE": [
 [
-0.029487696746940073,
+0.02948769674694008,
 "W4220770340"
 ],
 [
@@ -5780,7 +5965,7 @@
 "W7204769363"
 ],
 [
-0.039117815056111394,
+0.0391178150561114,
 "W4417516162"
 ],
 [
@@ -6090,7 +6275,7 @@
 ],
 "topE": [
 [
-0.047238038747735786,
+0.0472380387477358,
 "W2021613497"
 ],
 [
@@ -6159,7 +6344,7 @@
 "topR": [],
 "topE": [
 [
-0.061694133625711085,
+0.06169413362571109,
 "W7221537607"
 ],
 [
@@ -6167,7 +6352,7 @@
 "W3080647091"
 ],
 [
-0.04937517886515737,
+0.04937517886515736,
 "W3081308764"
 ]
 ],
@@ -6579,11 +6764,11 @@
 "topR": [],
 "topE": [
 [
-0.12417394994775352,
+0.12417394994775349,
 "W4300925895"
 ],
 [
-0.08786846854058536,
+0.08786846854058535,
 "W2037228718"
 ],
 [
@@ -6657,7 +6842,7 @@
 "W1560070765"
 ],
 [
-0.046711420027816225,
+0.04671142002781623,
 "W2154284119"
 ],
 [
@@ -6763,10 +6948,14 @@
 "url": "https://doi.org/10.5281/zenodo.25281175",
 "authors": [
 "Marzan Matubbar",
-"Rahman, Abul Khaer Mohammad Rezaur"
+"Rahman, Abul Khaer Mohammad Rezaur",
+"Rahim, Sams Rafsan",
+"Al Hasan, Md. Shahnewaj"
 ],
 "author_ids": [
 "A5152576508",
+"",
+"",
 ""
 ],
 "topics": [
@@ -6914,6 +7103,77 @@
 "nrefs": 79
 },
 {
+"id": "W7167573932",
+"doi": "10.1007/jhep12(2026)181",
+"title": "First look at the evaluation of two-loop Feynman integrals for radiative return processes",
+"date": "2026-12-16",
+"type": "article",
+"venue": "Journal of High Energy Physics",
+"url": "https://doi.org/10.1007/jhep12(2026)181",
+"authors": [
+"Mattia Pozzoli",
+"William J. Torres Bobadilla"
+],
+"author_ids": [
+"A5115087450",
+"A5067721501"
+],
+"topics": [
+[
+"T10048",
+"Particle physics theoretical and experimental studies",
+0.9980000257492065
+],
+[
+"T10224",
+"Quantum Chromodynamics and Particle Interactions",
+0.0007999999797903001
+],
+[
+"T11683",
+"Quantum and Classical Electrodynamics",
+0.00019999999494757503
+]
+],
+"abstract": "Precision studies of radiative return processes at low-energy electron-positron colliders require next-to-next-to-leading order QED predictions retaining full dependence on the electron mass. We present the calculation of planar two-loop four-point Feynman integrals relevant for initial-state radiation contributions to these processes. The calculation presents considerable analytical complexity, due to the presence of a nested square root and of integrals associated with elliptic geometries. We construct differential equations for the Feynman integrals which are polynomial in the dimensional regulator, and are suitable for numerical integration. We demonstrate stable numerical evaluations throughout the physical region relevant for low-energy experiments, despite the presence of large hierarchies of scales. Our results provide essential building blocks for NNLO predictions for radiative return processes.",
+"arxiv": "2607.03343",
+"journal_version": true,
+"created": "2026-07-08",
+"fit": 0.041,
+"gate": 0.41,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [
+[
+0.020320457826556493,
+"W4405979982"
+],
+[
+0.010180444955813939,
+"W7167840846"
+],
+[
+0.009621151949139392,
+"W4409163176"
+]
+],
+"isme": false,
+"coauthors": [],
+"your_topics": [
+"Particle physics theoretical and experimental studies"
+],
+"parts": [
+0.0,
+0.0,
+0.06,
+0.0,
+1.0
+],
+"score": 4.4,
+"nrefs": 104
+},
+{
 "id": "W7252867950",
 "doi": "10.48550/arxiv.2612.27384",
 "title": "The Sawtooth Renormalization Group",
@@ -7032,7 +7292,7 @@
 "W7221537607"
 ],
 [
-0.020366466170921627,
+0.020366466170921634,
 "W7153013582"
 ],
 [
@@ -7464,78 +7724,6 @@
 "nrefs": 52
 },
 {
-"id": "W7252561360",
-"doi": "10.5281/zenodo.25289017",
-"title": "An Information-Hydrodynamic Field Model of the Universe — Paper I: Discrete Planck-Area Lattice Axiomatics, Emergent Lorentz Covariance, Spin-2 Tensor Viscosity, and Governing Phase Laws",
-"date": "2026-12-16",
-"type": "preprint",
-"venue": "Zenodo (CERN European Organization for Nuclear Research)",
-"url": "https://doi.org/10.5281/zenodo.25289017",
-"authors": [
-"Yevgen Dotsenko"
-],
-"author_ids": [
-"A5168734673"
-],
-"topics": [
-[
-"T11415",
-"Noncommutative and Quantum Gravity Theories",
-0.4966000020503998
-],
-[
-"T10095",
-"Cosmology and Gravitation Theories",
-0.26170000433921814
-],
-[
-"T11960",
-"Relativity and Gravitational Theory",
-0.20170000195503235
-]
-],
-"abstract": "Paper I presents the foundational theoretical formulation of the Information-Hydrodynamic Field Model of the Universe (IHFM), a discrete-continuum framework that eliminates curved empty spacetime, non-baryonic dark matter particles, Newton's gravitational constant (G), inertial and gravitational mass (M), and external coordinate time (t) as fundamental ontological primitives. Following the two-layer methodology maintained throughout the IHFM series, this updated version (4 Vector Figures) constructs the physical ontology strictly from intrinsic discrete lattice primitives (Layer I: minimum Planck-area cell quantum, universal per-cell state-update throughput budget c, elementary phase-transition action quantum, and countable integer phase-0e vortex knot count across three continuum phases +1e, 0e, and -1e) before establishing an explicit algebraic bridge to International System (SI) and relativistic observables (Layer II). Key Analytical & Theoretical Results in Paper I: Discrete Lattice Axiomatics & Dynamic Continuum Saturation: Models physical space as a finite, volume-static three-dimensional network of Planck-area cells (2.61228 × 10^-70 m^2) bounded by a constant holographic bit capacity of 9.161 × 10^122 bits. Replaces static empirical tuning with dynamic relaxation of the active continuum fraction f_acc(τ) toward the exact topological shear attractor f_acc* = 1 / (4π × N_shear) = 1 / (20π) ≈ 0.0159155, resolving the 120-order vacuum energy discrepancy without a cosmological constant. Emergent Lorentz Covariance & Weak-Field Celestial Mechanics: Derives local Lorentz invariance jointly from the orthogonal cell tick-budget conservation law (c^2 = v^2 + v_τ^2) and d'Alembert zero-drag superfluidity below the critical gradient threshold (a_0 ≈ 1.20 × 10^-10 m/s^2), constructing the weak-field effective isotropic line element and recovering Mercury's perihelion precession (42.98 arcsec/century), solar-limb photon deflection (1.751 arcsec), and relativistic GPS satellite clock shifts (+38.4 microseconds/day) via hydrodynamic information buoyancy without dark matter particles. Non-Singular Phase-(-1e) Collapse Boundary: Shows that at extreme density compression (v_τ → 0), orthogonal axis inversion locks cell throughput into spatial holographic storage at the packing ceiling of 1 bit per cell (inner core fraction 10/13) enclosed by a one-cell active phase-0e surface skin (fraction 3/13), eliminating central singularities (r → 0) and closed timelike curves. Analytic Derivation of D = 3 from Spin-2 Shear Polarizations: Demonstrates that linear perturbations of the symmetric trace-free shear-viscosity tensor Π_ij in the transverse-traceless gauge carry exactly N_rad = 2 independent quadrupole tensor wave polarizations (+ and ×) propagating at the universal lattice tick limit c, uniquely fixing spatial dimensionality D = 3, local tensor modes (1 + D + D^2 = 13), electroweak mixing sections (sin^2 θ_W = 3/13 ≈ 0.23077, cos^2 θ_W = 10/13 ≈ 0.76923), and seven-shell vortex coherence (2D + 1 = 7). Governing Laws of Vortex Condensation & Chiral Superfluid Transport: Establishes two dimensionless conservation laws verified via 3D lattice simulations (64^3 grid): (1) the screened Beltrami helicity condensation threshold H / [(1 - Ω_b) × cos^2 θ_W] ≥ sin^2 θ_W × √D (H_crit(Ω_b) ≈ 0.3075 × (1 - Ω_b)), governing baryonic matter formation from the superfluid vacuum; and (2) the chiro-coupled superfluid drift law J_(+1e) = (f_acc(τ) / D) × (v_inertial + R_1[v_inertial]), predicting a halo dipolar chiral velocity asymmetry of δv/v = 3 / (260π) ≈ 0.367% and a CMB cosmic birefringence rotation angle of β ≈ 0.210°. Part of the IHFM Series (Master Overview DOI: 10.5281/zenodo.25133140).",
-"arxiv": "",
-"journal_version": false,
-"created": "2026-12-17",
-"fit": 0.054,
-"gate": 0.54,
-"citR": [],
-"citE": [],
-"topR": [
-[
-0.017303398721708396,
-"W4285056429"
-]
-],
-"topE": [
-[
-0.11546019550031887,
-"W4412900192"
-],
-[
-0.030100359840524317,
-"W2111396801"
-],
-[
-0.028920464452838374,
-"W1489445685"
-]
-],
-"isme": false,
-"coauthors": [],
-"your_topics": [],
-"parts": [
-0.0,
-0.04,
-0.33,
-0.0,
-0.0
-],
-"score": 3.4,
-"nrefs": 18
-},
-{
 "id": "W7252730171",
 "doi": "10.48550/arxiv.2612.27148",
 "title": "Soft-photon resummation with leading-logarithmic collinear accuracy to all orders",
@@ -7582,7 +7770,7 @@
 ],
 "topE": [
 [
-0.02267254170475563,
+0.022672541704755626,
 "W2112299944"
 ],
 [
@@ -8754,7 +8942,7 @@
 "url": "https://doi.org/10.1140/epjp/s13360-026-08638-w",
 "authors": [
 "H Jabbari Firoozjah",
-"A. S. Sefiedgar"
+"Akram Sadat Sefiedgar"
 ],
 "author_ids": [
 "A5106355493",
@@ -9241,6 +9429,77 @@
 "nrefs": 6
 },
 {
+"id": "W7252669685",
+"doi": "10.63801/rmat.v1i1.8866",
+"title": "Teorias de Calibre: Uma Abordagem Introdutória aos Campos Vetoriais do Modelo Padrão",
+"date": "2026-12-16",
+"type": "article",
+"venue": "Revista de Matemática da UFOP",
+"url": "https://doi.org/10.63801/rmat.v1i1.8866",
+"authors": [
+"Armando Brizola",
+"Victor Martins de Barros"
+],
+"author_ids": [
+"A5077994815",
+"A5169488386"
+],
+"topics": [
+[
+"T10048",
+"Particle physics theoretical and experimental studies",
+0.9932000041007996
+],
+[
+"T11683",
+"Quantum and Classical Electrodynamics",
+0.003000000026077032
+],
+[
+"T10224",
+"Quantum Chromodynamics and Particle Interactions",
+0.00139999995008111
+]
+],
+"abstract": "Este trabalho apresenta uma abordagem introdutória para teorias de calibre, com foco nos campos vetoriais do Modelo Padrão da física de partículas. Partindo da formulação geral de uma teoria de calibre baseada em um grupo de Lie derivamos a derivada covariante, o tensor de intensidade de campo e a lagrangiana de Yang-Mills. Em seguida, aplicamos este arcabouço geral aos casos específicos de U(1) (eletromagnetismo), SU(2) (interação fraca) e o grupo produto SU(2)L × U(1)Y (unificação eletrofraca). Atenção especial é dada à diagonalização dos campos matemáticos 𝑊3 𝜇 e 𝐵𝜇, que resulta nos campos físicos 𝑍𝜇 e 𝐴𝜇 através do ângulo de Weinberg 𝜃𝑊 . A análise enfatiza a estrutura matemática subjacente aos bósons de calibre do Modelo Padrão, com exceção do bóson gluon de interação forte.",
+"arxiv": "",
+"journal_version": false,
+"created": "2026-12-18",
+"fit": 0.015,
+"gate": 0.15,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [
+[
+0.025430968843440274,
+"W3201280339"
+],
+[
+0.018703535972880034,
+"W2161783279"
+],
+[
+0.015129706941981685,
+"W4417010022"
+]
+],
+"isme": false,
+"coauthors": [],
+"your_topics": [
+"Particle physics theoretical and experimental studies"
+],
+"parts": [
+0.0,
+0.0,
+0.07,
+0.0,
+1.0
+],
+"score": 1.6,
+"nrefs": 6
+},
+{
 "id": "W7252910439",
 "doi": "10.48550/arxiv.2612.27339",
 "title": "Taming Charge-Charge Correlation in the Bulk with Celestial Harmonic Analysis",
@@ -9307,7 +9566,7 @@
 "W2126708764"
 ],
 [
-0.01868865053257087,
+0.018688650532570874,
 "W2258584306"
 ],
 [
@@ -9613,7 +9872,7 @@
 ],
 "author_ids": [
 "A5043712938",
-"A5169443525"
+"A5062439510"
 ],
 "topics": [
 [
@@ -9689,7 +9948,7 @@
 ],
 "author_ids": [
 "A5108059444",
-"A5169498318"
+"A5029583789"
 ],
 "topics": [
 [
@@ -10114,6 +10373,75 @@
 ],
 "score": 1.1,
 "nrefs": 79
+},
+{
+"id": "W7252573541",
+"doi": "10.5281/zenodo.25275857",
+"title": "A 63-bit record for a fixed particle-spectrum likelihood curve",
+"date": "2026-12-16",
+"type": "preprint",
+"venue": "Zenodo (CERN European Organization for Nuclear Research)",
+"url": "https://doi.org/10.5281/zenodo.25275857",
+"authors": [
+"Adam Anthony Rogers"
+],
+"author_ids": [
+"A5164876093"
+],
+"topics": [
+[
+"T11044",
+"Particle Detector Development and Performance",
+0.12999999523162842
+],
+[
+"T10048",
+"Particle physics theoretical and experimental studies",
+0.10029999911785126
+],
+[
+"T11986",
+"Scientific Computing and Data Management",
+0.09989999979734421
+]
+],
+"abstract": "Quotiens Research Series (18 pages). Three packed additive sums reconstruct a declared 24-bin likelihood curve with a uniform mathematical error certificate. The 63-bit curve-only record has a certified error below 0.000832 nats for at most 450 events; a separate 72-bit version can include the event total. The certificate fixes the signal and background templates in advance. It cannot support arbitrary later bin-specific recalibration, and the original histogram or replayable source must be retained for that purpose. The issue page proposes an independent detector-period test, an event-count stress test and a concealed calibration challenge; these are proposals, not completed results. ChatGPT assisted with review, analysis, calculations, code and editing. Independent specialist review of this revision is pending.",
+"arxiv": "",
+"journal_version": false,
+"created": "2026-12-17",
+"fit": 0.021,
+"gate": 0.21,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [
+[
+0.050750948768096535,
+"W7155399845"
+],
+[
+0.03767756352954079,
+"W7203489902"
+],
+[
+0.03660415377637943,
+"W7212064077"
+]
+],
+"isme": false,
+"coauthors": [],
+"your_topics": [
+"Particle physics theoretical and experimental studies"
+],
+"parts": [
+0.0,
+0.0,
+0.15,
+0.0,
+0.3
+],
+"score": 1.1,
+"nrefs": 5
 },
 {
 "id": "W7252632299",
@@ -11189,79 +11517,6 @@
 "nrefs": 16
 },
 {
-"id": "W7160415982",
-"doi": "10.1142/s0217732326430133",
-"title": "Toward a Community Roadmap for High Energy Physics and Artificial Intelligence in China and Beyond",
-"date": "2026-12-16",
-"type": "article",
-"venue": "Modern Physics Letters A",
-"url": "https://doi.org/10.1142/s0217732326430133",
-"authors": [
-"Tianji Cai",
-"Ke Li",
-"Teng Li"
-],
-"author_ids": [
-"A5089114505",
-"A5135513428",
-"A5159751845"
-],
-"topics": [
-[
-"T10048",
-"Particle physics theoretical and experimental studies",
-0.7699999809265137
-],
-[
-"T13904",
-"Artificial Intelligence Applications",
-0.15320000052452087
-],
-[
-"T10527",
-"High-Energy Particle Collisions Research",
-0.012299999594688416
-]
-],
-"abstract": "Artificial Intelligence (AI) is rapidly transforming scientific research and has become central to many data-intensive disciplines. High Energy Physics (HEP), with its vast data volumes, complex theoretical structures, and precision-driven methodologies, lies at a particularly fertile intersection with modern AI. In this document, we present a community-informed overview of AI+HEP development in China and beyond, motivated in part by discussions at the 2025 Quantum Computing and Machine Learning Workshop in Qingdao, Shandong Province. We briefly review current AI activities across experimental, phenomenological, and theoretical HEP, along with key aspects of the research ecosystem. This work does not aim to represent the entire community, but rather reflects a partial and evolving snapshot informed by discussions and perspectives gathered from members of the broader AI+HEP community. We hope it serves as an initial roadmap to inform future coordinated efforts and to lay the groundwork for a more comprehensive community white paper.",
-"arxiv": "2605.03474",
-"journal_version": true,
-"created": "2026-05-07",
-"fit": 0.007,
-"gate": 0.07,
-"citR": [],
-"citE": [],
-"topR": [],
-"topE": [
-[
-0.05076522158469304,
-"W7151038682"
-],
-[
-0.03328025966784175,
-"W7124264365"
-],
-[
-0.030502045081700763,
-"W2167727518"
-]
-],
-"isme": false,
-"coauthors": [],
-"your_topics": [
-"Particle physics theoretical and experimental studies"
-],
-"parts": [
-0.0,
-0.0,
-0.15,
-0.0,
-0.82
-],
-"score": 0.7,
-"nrefs": 6
-},
-{
 "id": "W7252736551",
 "doi": "10.48550/arxiv.2612.27161",
 "title": "Complete four-loop pressure of cold and dense quark matter",
@@ -11337,6 +11592,79 @@
 ],
 "score": 0.7,
 "nrefs": 49
+},
+{
+"id": "W7160415982",
+"doi": "10.1142/s0217732326430133",
+"title": "Toward a Community Roadmap for High Energy Physics and Artificial Intelligence in China and Beyond",
+"date": "2026-12-16",
+"type": "article",
+"venue": "Modern Physics Letters A",
+"url": "https://doi.org/10.1142/s0217732326430133",
+"authors": [
+"Tianji Cai",
+"Ke Li",
+"Teng Li"
+],
+"author_ids": [
+"A5089114505",
+"A5135513428",
+"A5159751845"
+],
+"topics": [
+[
+"T10048",
+"Particle physics theoretical and experimental studies",
+0.7699999809265137
+],
+[
+"T13904",
+"Artificial Intelligence Applications",
+0.15320000052452087
+],
+[
+"T10527",
+"High-Energy Particle Collisions Research",
+0.012299999594688416
+]
+],
+"abstract": "Artificial Intelligence (AI) is rapidly transforming scientific research and has become central to many data-intensive disciplines. High Energy Physics (HEP), with its vast data volumes, complex theoretical structures, and precision-driven methodologies, lies at a particularly fertile intersection with modern AI. In this document, we present a community-informed overview of AI+HEP development in China and beyond, motivated in part by discussions at the 2025 Quantum Computing and Machine Learning Workshop in Qingdao, Shandong Province. We briefly review current AI activities across experimental, phenomenological, and theoretical HEP, along with key aspects of the research ecosystem. This work does not aim to represent the entire community, but rather reflects a partial and evolving snapshot informed by discussions and perspectives gathered from members of the broader AI+HEP community. We hope it serves as an initial roadmap to inform future coordinated efforts and to lay the groundwork for a more comprehensive community white paper.",
+"arxiv": "2605.03474",
+"journal_version": true,
+"created": "2026-05-07",
+"fit": 0.007,
+"gate": 0.07,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [
+[
+0.05076522158469304,
+"W7151038682"
+],
+[
+0.03328025966784175,
+"W7124264365"
+],
+[
+0.030502045081700763,
+"W2167727518"
+]
+],
+"isme": false,
+"coauthors": [],
+"your_topics": [
+"Particle physics theoretical and experimental studies"
+],
+"parts": [
+0.0,
+0.0,
+0.15,
+0.0,
+0.82
+],
+"score": 0.7,
+"nrefs": 6
 },
 {
 "id": "W7252697199",
@@ -13817,6 +14145,77 @@
 "nrefs": 29
 },
 {
+"id": "W7204532814",
+"doi": "10.1007/jhep12(2026)168",
+"title": "Casimir operators of 4D, $$ \\mathcal{N} $$ = 2 supersymmetry in the harmonic approach",
+"date": "2026-12-16",
+"type": "article",
+"venue": "Journal of High Energy Physics",
+"url": "https://doi.org/10.1007/jhep12(2026)168",
+"authors": [
+"Egor Eremeev",
+"Evgeny Alexeevich Ivanov"
+],
+"author_ids": [
+"A5080756906",
+"A5032969725"
+],
+"topics": [
+[
+"T10025",
+"Black Holes and Theoretical Physics",
+0.9878000020980835
+],
+[
+"T10048",
+"Particle physics theoretical and experimental studies",
+0.004699999932199717
+],
+[
+"T10287",
+"Algebraic structures and combinatorial models",
+0.003700000001117587
+]
+],
+"abstract": "We construct Casimir operators of 4 D, $$ \\mathcal{N} $$ N = 2 supersymmetry algebra in the harmonic superspace approach, and provide the explicit expressions for them in terms of covariant derivatives in the analytic basis. Specifically, the superisospin operator C I is expressed in terms of new ‘long’ harmonic derivatives ∇ ±±, ∇ 0 as $$ {C}_I=\\frac{1}{4}{\\left({\\nabla}^0\\right)}^2+\\frac{1}{2}\\left\\{{\\nabla}^{++},{\\nabla}^{--}\\right\\} $$ C I = 1 4 ∇ 0 2 + 1 2 ∇ + + ∇ − −. These derivatives involve non-local terms with the inverse Box operator □ −1 and satisfy modified SU(2) algebra relations in which the eigenvalues of ∇ 0 on analytic superfields are shifted by -2 relative to the standard U(1) harmonic charges. We also construct $$ \\mathcal{N} $$ N = 2 superhelicity and super-isohelicity operators relevant to the massless case (with vanishing □) and find their eigenvalues for few instructive examples of 4 D, $$ \\mathcal{N} $$ N = 2 superfield theories.",
+"arxiv": "2608.27412",
+"journal_version": true,
+"created": "2026-08-29",
+"fit": 0.025,
+"gate": 0.25,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [
+[
+0.014552765929161084,
+"W2144624554"
+],
+[
+0.010046484715446169,
+"W2161783279"
+],
+[
+0.008245879630699093,
+"W3041586415"
+]
+],
+"isme": false,
+"coauthors": [],
+"your_topics": [
+"Particle physics theoretical and experimental studies"
+],
+"parts": [
+0.0,
+0.0,
+0.04,
+0.0,
+0.0
+],
+"score": 0.2,
+"nrefs": 24
+},
+{
 "id": "W7225718024",
 "doi": "10.1103/d9jc-w2yc",
 "title": "Ghost and its secret partner",
@@ -13949,77 +14348,6 @@
 ],
 "score": 0.2,
 "nrefs": 32
-},
-{
-"id": "W7204532814",
-"doi": "10.1007/jhep12(2026)168",
-"title": "Casimir operators of 4D, $$ \\mathcal{N} $$ = 2 supersymmetry in the harmonic approach",
-"date": "2026-12-16",
-"type": "article",
-"venue": "Journal of High Energy Physics",
-"url": "https://doi.org/10.1007/jhep12(2026)168",
-"authors": [
-"Egor Eremeev",
-"Evgeny Alexeevich Ivanov"
-],
-"author_ids": [
-"A5080756906",
-"A5032969725"
-],
-"topics": [
-[
-"T10025",
-"Black Holes and Theoretical Physics",
-0.9878000020980835
-],
-[
-"T10048",
-"Particle physics theoretical and experimental studies",
-0.004699999932199717
-],
-[
-"T10287",
-"Algebraic structures and combinatorial models",
-0.003700000001117587
-]
-],
-"abstract": "We construct Casimir operators of 4 D, $$ \\mathcal{N} $$ N = 2 supersymmetry algebra in the harmonic superspace approach, and provide the explicit expressions for them in terms of covariant derivatives in the analytic basis. Specifically, the superisospin operator C I is expressed in terms of new ‘long’ harmonic derivatives ∇ ±±, ∇ 0 as $$ {C}_I=\\frac{1}{4}{\\left({\\nabla}^0\\right)}^2+\\frac{1}{2}\\left\\{{\\nabla}^{++},{\\nabla}^{--}\\right\\} $$ C I = 1 4 ∇ 0 2 + 1 2 ∇ + + ∇ − −. These derivatives involve non-local terms with the inverse Box operator □ −1 and satisfy modified SU(2) algebra relations in which the eigenvalues of ∇ 0 on analytic superfields are shifted by -2 relative to the standard U(1) harmonic charges. We also construct $$ \\mathcal{N} $$ N = 2 superhelicity and super-isohelicity operators relevant to the massless case (with vanishing □) and find their eigenvalues for few instructive examples of 4 D, $$ \\mathcal{N} $$ N = 2 superfield theories.",
-"arxiv": "2608.27412",
-"journal_version": true,
-"created": "2026-08-29",
-"fit": 0.025,
-"gate": 0.25,
-"citR": [],
-"citE": [],
-"topR": [],
-"topE": [
-[
-0.014552765929161084,
-"W2144624554"
-],
-[
-0.010046484715446169,
-"W2161783279"
-],
-[
-0.008245879630699093,
-"W3041586415"
-]
-],
-"isme": false,
-"coauthors": [],
-"your_topics": [
-"Particle physics theoretical and experimental studies"
-],
-"parts": [
-0.0,
-0.0,
-0.04,
-0.0,
-0.0
-],
-"score": 0.2,
-"nrefs": 24
 },
 {
 "id": "W7225154631",
@@ -14891,75 +15219,6 @@
 "nrefs": 95
 },
 {
-"id": "W7140318964",
-"doi": "10.1007/jhep12(2026)169",
-"title": "Sub-eikonal structure of high-energy deep-inelastic scattering",
-"date": "2026-12-16",
-"type": "article",
-"venue": "Journal of High Energy Physics",
-"url": "https://doi.org/10.1007/jhep12(2026)169",
-"authors": [
-"Giovanni Antonio Chirilli"
-],
-"author_ids": [
-"A5050852440"
-],
-"topics": [
-[
-"T10224",
-"Quantum Chromodynamics and Particle Interactions",
-0.989300012588501
-],
-[
-"T10048",
-"Particle physics theoretical and experimental studies",
-0.00570000009611249
-],
-[
-"T10527",
-"High-Energy Particle Collisions Research",
-0.0026000000070780516
-]
-],
-"abstract": "I develop a mixed-space formulation of high-energy deep-inelastic scattering at sub-eikonal order, deriving shock-wave Feynman rules through LSZ reduction, including instantaneous contributions. I calculate the inclusive quark-antiquark, quark-gluon, and antiquark-gluon channels, which complement the one-particle channels γ ∗ → q and $$ {\\gamma}^{\\ast}\\to \\overline{q} $$ γ ∗ → q ¯ that give the leading sub-eikonal quark contribution I derived in ref. [1]. When the explicit Bjorken- x dependence of the sub-eikonal operators is neglected, these channels give vanishing corrections to the longitudinal and transverse structure functions. This follows from charge conjugation: the C -even vector light-ray operator is odd in the momentum fraction of the target quark and vanishes when that fraction is set to zero, so the cancellation is not the small- x limit of the physical result. Keeping the longitudinal phase of the photon vertex, the quark-gluon and antiquark-gluon channels reproduce the Altarelli-Martinelli quark contribution in the massless, dilute leading-twist limit. The helicity-dependent structure function receives gluonic contributions and a correction of relative order α s to the leading quark term. The quark contribution exhibits longitudinal endpoint and transverse short-distance logarithms. Its endpoint logarithm, including the mixing with the gluonic operator, is one step of the rapidity evolution of the leading quark term.",
-"arxiv": "2603.23428",
-"journal_version": true,
-"created": "2026-03-26",
-"fit": 0.012,
-"gate": 0.12,
-"citR": [],
-"citE": [],
-"topR": [],
-"topE": [
-[
-0.015152291820483346,
-"W2258584306"
-],
-[
-0.008045638605164242,
-"W4311771933"
-],
-[
-0.0078012728278381415,
-"W4407073277"
-]
-],
-"isme": false,
-"coauthors": [],
-"your_topics": [
-"Particle physics theoretical and experimental studies"
-],
-"parts": [
-0.0,
-0.0,
-0.04,
-0.0,
-0.01
-],
-"score": 0.1,
-"nrefs": 76
-},
-{
 "id": "W7161700827",
 "doi": "10.1007/jhep12(2026)172",
 "title": "Isolated critical points for Scherk-Schwarz compactifications of M-theory",
@@ -15027,6 +15286,75 @@
 ],
 "score": 0.1,
 "nrefs": 33
+},
+{
+"id": "W7140318964",
+"doi": "10.1007/jhep12(2026)169",
+"title": "Sub-eikonal structure of high-energy deep-inelastic scattering",
+"date": "2026-12-16",
+"type": "article",
+"venue": "Journal of High Energy Physics",
+"url": "https://doi.org/10.1007/jhep12(2026)169",
+"authors": [
+"Giovanni Antonio Chirilli"
+],
+"author_ids": [
+"A5050852440"
+],
+"topics": [
+[
+"T10224",
+"Quantum Chromodynamics and Particle Interactions",
+0.989300012588501
+],
+[
+"T10048",
+"Particle physics theoretical and experimental studies",
+0.00570000009611249
+],
+[
+"T10527",
+"High-Energy Particle Collisions Research",
+0.0026000000070780516
+]
+],
+"abstract": "I develop a mixed-space formulation of high-energy deep-inelastic scattering at sub-eikonal order, deriving shock-wave Feynman rules through LSZ reduction, including instantaneous contributions. I calculate the inclusive quark-antiquark, quark-gluon, and antiquark-gluon channels, which complement the one-particle channels γ ∗ → q and $$ {\\gamma}^{\\ast}\\to \\overline{q} $$ γ ∗ → q ¯ that give the leading sub-eikonal quark contribution I derived in ref. [1]. When the explicit Bjorken- x dependence of the sub-eikonal operators is neglected, these channels give vanishing corrections to the longitudinal and transverse structure functions. This follows from charge conjugation: the C -even vector light-ray operator is odd in the momentum fraction of the target quark and vanishes when that fraction is set to zero, so the cancellation is not the small- x limit of the physical result. Keeping the longitudinal phase of the photon vertex, the quark-gluon and antiquark-gluon channels reproduce the Altarelli-Martinelli quark contribution in the massless, dilute leading-twist limit. The helicity-dependent structure function receives gluonic contributions and a correction of relative order α s to the leading quark term. The quark contribution exhibits longitudinal endpoint and transverse short-distance logarithms. Its endpoint logarithm, including the mixing with the gluonic operator, is one step of the rapidity evolution of the leading quark term.",
+"arxiv": "2603.23428",
+"journal_version": true,
+"created": "2026-03-26",
+"fit": 0.012,
+"gate": 0.12,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [
+[
+0.015152291820483346,
+"W2258584306"
+],
+[
+0.008045638605164242,
+"W4311771933"
+],
+[
+0.0078012728278381415,
+"W4407073277"
+]
+],
+"isme": false,
+"coauthors": [],
+"your_topics": [
+"Particle physics theoretical and experimental studies"
+],
+"parts": [
+0.0,
+0.0,
+0.04,
+0.0,
+0.01
+],
+"score": 0.1,
+"nrefs": 76
 },
 {
 "id": "W7252608185",
@@ -16092,6 +16420,62 @@
 "nrefs": 43
 },
 {
+"id": "W7253951937",
+"doi": "10.2172/17434556",
+"title": "Effective field theory and the NN evaluation: Contact interactions, polarization observables, and the onset of pion production",
+"date": "2026-12-16",
+"type": "report",
+"venue": "OSTI OAI (U.S. Department of Energy Office of Scientific and Technical Information)",
+"url": "https://doi.org/10.2172/17434556",
+"authors": [
+"Mark W. Paris"
+],
+"author_ids": [
+"A5059767793"
+],
+"topics": [
+[
+"T10093",
+"Nuclear physics research studies",
+0.9229000210762024
+],
+[
+"T10224",
+"Quantum Chromodynamics and Particle Interactions",
+0.04610000178217888
+],
+[
+"T10048",
+"Particle physics theoretical and experimental studies",
+0.006000000052154064
+]
+],
+"abstract": "",
+"arxiv": "",
+"journal_version": false,
+"created": "2026-12-23",
+"fit": 0.0,
+"gate": 1.0,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [],
+"isme": false,
+"coauthors": [],
+"your_topics": [
+"Particle physics theoretical and experimental studies"
+],
+"parts": [
+0.0,
+0.0,
+0.0,
+0.0,
+0.01
+],
+"score": 0.1,
+"nrefs": 0
+},
+{
 "id": "W7222725236",
 "doi": "10.1103/pmdm-m966",
 "title": "Quantum critical collapse in the large D limit",
@@ -16445,6 +16829,116 @@
 "nrefs": 29
 },
 {
+"id": "W7252688257",
+"doi": "10.48550/arxiv.2612.27180",
+"title": "Quasisymmetry Rigidity Theorem: From strong quasisymmetry to axisymmetry in toroidal magnetohydrostatic equilibria",
+"date": "2026-12-16",
+"type": "preprint",
+"venue": "arXiv",
+"url": "https://arxiv.org/abs/2612.27180",
+"authors": [
+"Li Hengyu",
+"The University of Tokyo"
+],
+"author_ids": [
+"A5169463756",
+"A5169514445"
+],
+"topics": [
+[
+"T10346",
+"Magnetic confinement fusion research",
+0.7728999853134155
+],
+[
+"T13769",
+"Fusion and Plasma Physics Studies",
+0.15839999914169312
+],
+[
+"T10940",
+"Navier-Stokes equation solutions",
+0.00559999980032444
+]
+],
+"abstract": "In its geometric form, the Garren-Boozer conjecture asks whether exact quasisymmetry forces a toroidal plasma equilibrium to be axisymmetric. We prove this implication for strong quasisymmetry in smooth magnetohydrostatic equilibria on a solid torus. The field is nowhere zero and the isotropic pressure is constant on flux surfaces. The global flux function is constant on the boundary and its critical set consists of a single interior curve with definite normal Hessian. We show that the magnetic axis is a circle and that the same equilibrium admits a Euclidean rotation as a quasisymmetry generator. The rotation may replace the original generator, with every flux surface preserved by a smooth monotone relabelling. We identify the axis from the field alone and propagate rotational symmetry from a circular axis to the boundary. To exclude noncircular axes we combine periodicity with differential and algebraic constraints on transverse expansions. The proof includes formal verification in Lean. For stellarator design, the result rules out a prescribed noncircular axis in this exact class. It supplies no quantitative lower bound on a symmetry defect.",
+"arxiv": "2612.27180",
+"journal_version": false,
+"created": "2026-12-18",
+"fit": 0.0,
+"gate": 1.0,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [],
+"isme": false,
+"coauthors": [],
+"your_topics": [],
+"parts": [
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+],
+"score": 0.0,
+"nrefs": 32
+},
+{
+"id": "W7252702689",
+"doi": "10.5281/zenodo.25312075",
+"title": "PVGU — Princípio da Vibração Geométrica Universal (UGF): auditable archive v2026.12.16",
+"date": "2026-12-16",
+"type": "other",
+"venue": "Zenodo (CERN European Organization for Nuclear Research)",
+"url": "https://doi.org/10.5281/zenodo.25312075",
+"authors": [
+"Isaías Balthazar da Silva"
+],
+"author_ids": [
+"A5124294600"
+],
+"topics": [
+[
+"T11415",
+"Noncommutative and Quantum Gravity Theories",
+0.4918999969959259
+],
+[
+"T11960",
+"Relativity and Gravitational Theory",
+0.47269999980926514
+],
+[
+"T12516",
+"Advanced Mathematical Theories and Applications",
+0.013500000350177288
+]
+],
+"abstract": "Arquivo auditável de um programa de pesquisa independente e exploratório sobre geometria efetiva do espaço-tempo: pré-registros, código, dados, CPC-05A, registros R6/SIG/R7 e resultados negativos/nulos. Auditable archive of an independent, exploratory research program on effective spacetime geometry: preregistrations, code, data, CPC-05A, R6/SIG/R7 records, and negative/null results. Status: exploratório. Nenhuma teoria validada ou descoberta é alegada. / Exploratory. No validated theory or discovery is claimed. Licença / License: MIT para o código e para este registro; documentos/papers CC BY 4.0 salvo indicação contrária. / MIT for the code and for this record; documents/papers CC BY 4.0 unless otherwise stated.",
+"arxiv": "",
+"journal_version": false,
+"created": "2026-12-18",
+"fit": 0.0,
+"gate": 1.0,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [],
+"isme": false,
+"coauthors": [],
+"your_topics": [],
+"parts": [
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+],
+"score": 0.0,
+"nrefs": 0
+},
+{
 "id": "W7167933078",
 "doi": "10.1007/jhep12(2026)165",
 "title": "Acceleration in 3D Einstein-Gauss-Bonnet gravity",
@@ -16753,20 +17247,20 @@
 [
 "T10025",
 "Black Holes and Theoretical Physics",
-0.5210000276565552
+0.3328000009059906
 ],
 [
 "T11830",
 "Point processes and geometric inequalities",
-0.11079999804496765
+0.17419999837875366
 ],
 [
 "T10229",
 "Geometric Analysis and Curvature Flows",
-0.08649999648332596
+0.13729999959468842
 ]
 ],
-"abstract": "A recent construction in Strassen's asymptotic spectrum of tensors assigns prices to tensors whose indices are placed at points of a Euclidean space (OpenAI 2026a). A wire between two points costs their distance, and a label with $q$ values shared among a finite set $S$ of points costs $W(S)\\log_2 q$, where $W(S) = \\sqrt{2\\pi}\\,\\mathbb E\\max_{s\\in S} \\langle g, s\\rangle$ is the first intrinsic volume of the convex hull of $S$. Separately, a closed convex hypersurface $\\Sigma$ in flat four-space carries a thermodynamics along its normal flow [G1]. With entropy $S = W_1/4G$ and energy $E = W_2/4\\pi G$, where $W_k = \\int_\\Sigma\\sigma_k\\,dV$ are its curvature integrals, Steiner's chain is a first law whose temperature is $T = 1/2\\pi\\bar h$, with $\\bar h$ the mean support function. We show that the two meet exactly. The price of one bit shared among the points of $\\Sigma$ is $GE$, with coefficient one, because Steiner's formula gives $W_2 = 4\\pi V_1$. The price therefore depends on $\\Sigma$ only through $\\bar h$, grows at the rate $3\\pi/2$ along the normal flow, obeys $d(GE) = G\\,T\\,dS$, and satisfies $T\\times\\text{price} = 3/4$, so the energy is a function of the temperature alone, $E = 3/4GT$, with negative heat capacity for every convex $\\Sigma$. If $\\Sigma$ is a spatial slice of a solution of Einstein's equations at a moment of time symmetry, Gauss's equation and the Hamiltonian constraint turn the price into $2GM$, with $M$ the proper mass: one bit shared across the slice costs its Schwarzschild radius. Gauss's equation makes the price intrinsic, $\\frac1{8\\pi}\\int_\\Sigma R\\,dV$, so it can be heard: it is $6\\sqrt\\pi$ times the $t^{-1/2}$ coefficient of the heat trace of $\\Sigma$'s Laplacian, and convex hypersurfaces with the same spectrum have the same price. Convexity is needed: on the equal double bubble the price, which sees only the convex hull, falls below $GE$. The same tensor geometry gives the exponent $9/4$ of matrix multiplication from a tripod's shared-label rate $D_* = \\sum a_i - (\\sum a_i^{-1})^{-1}$ (OpenAI 2026b). We note that $D_*$ is the tripod's length less its effective resistance from centre to tips, which is the conditional variance of a Gaussian free field's centre given the tips, that the pairwise wire lengths are the tip-to-tip resistances of the same network, and that the $d$-leg ratio $d^2/(d+1)$ is the Fisher information in scale of the conformal family on $\\mathbb R^d$ [M5]. The identities are checked numerically on non-round hypersurfaces from their fundamental forms and intrinsic metrics alone. Version 1.1 adds Corollary 3.3(d), (e) (E = 3/4GT with negative heat capacity; the entropy bound in price form), Corollary 3.5 (the price is heard in the Laplace spectrum), Remark 3.7 (convexity is needed: the equal double bubble), the tripod ratio on one resistor network, and the stack's middle-leaf variance as the two-leg resistance with a mass, checked by the new script test 684 (24 checks in all).",
+"abstract": "A recent construction in Strassen's asymptotic spectrum of tensors assigns prices to tensors whose indices are placed at points of a Euclidean space (OpenAI 2026a). A wire between two points costs their distance, and a label with $q$ values shared among a finite set $S$ of points costs $W(S)\\log_2 q$, where $W(S) = \\sqrt{2\\pi}\\,\\mathbb E\\max_{s\\in S} \\langle g, s\\rangle$ is the first intrinsic volume of the convex hull of $S$. Separately, a closed convex hypersurface $\\Sigma$ in flat four-space carries a thermodynamics along its normal flow [G1]. With entropy $S = W_1/4G$ and energy $E = W_2/4\\pi G$, where $W_k = \\int_\\Sigma\\sigma_k\\,dV$ are its curvature integrals, Steiner's chain is a first law whose temperature is $T = 1/2\\pi\\bar h$, with $\\bar h$ the mean support function. We show that the two meet exactly. The price of one bit shared among the points of $\\Sigma$ is $GE$, with coefficient one, because Steiner's formula gives $W_2 = 4\\pi V_1$. In ambient dimension $n \\ge 3$, $GE/V_1 = (n-2)(n-1)\\kappa_{n-1}/8\\pi$ equals $1$ and $W_{n-2}$ equals $\\frac12\\int_\\Sigma R\\,dV$ only at $n = 4$. The price therefore depends on $\\Sigma$ only through $\\bar h$, grows at the rate $3\\pi/2$ along the normal flow, obeys $d(GE) = G\\,T\\,dS$, and satisfies $T\\times\\text{price} = 3/4$, so the energy is a function of the temperature alone, $E = 3/4GT$, with negative heat capacity for every convex $\\Sigma$. If $\\Sigma$ is a spatial slice of a solution of Einstein's equations at a moment of time symmetry, Gauss's equation and the Hamiltonian constraint turn the price into $2GM$, with $M$ the proper mass: one bit shared across the slice costs the Schwarzschild radius $2GM$ associated to its proper mass $M$. Gauss's equation makes the price intrinsic, $\\frac1{8\\pi}\\int_\\Sigma R\\,dV$, so it can be heard: it is $6\\sqrt\\pi$ times the $t^{-1/2}$ coefficient of the heat trace of $\\Sigma$'s Laplacian, and convex hypersurfaces with the same spectrum have the same price. Convexity is needed: on the equal double bubble the price, which sees only the convex hull, falls below $GE$. In the same tensor geometry, a tripod's shared-label rate $D_* = \\sum a_i - (\\sum a_i^{-1})^{-1}$ gives the exponent $9/4$ of matrix multiplication (OpenAI 2026b). We note that $D_*$ is the tripod's length less its effective resistance from centre to tips, which is the conditional variance of a Gaussian free field's centre given the tips, and that the pairwise wire lengths are the tip-to-tip resistances of the same network. On $d$ arms, two ladders part: the resistor formula $L - R_{\\rm eff}$ yields the ratio $d^2/(d+1)$, which is the Fisher information in scale of the conformal family on $\\mathbb R^d$ [M5], while the sharp $d$-star shared-label rate is Zhou's quadratic mass $Q_d^*(a) = \\max_{p\\in\\Delta_d} 4\\sum_i a_i p_i(1-p_i)$ ($= L - (d-2)^2 R_{\\rm eff}$ when all arms are active), yielding the complete-graph tensor ratio $d^2/4$ (Zhou 2026; Pokutta 2026; Grenfell 2026). The two ladders intersect uniquely at $d = 3$, at $9/4$, and Thomson's principle on the star says why: Zhou's objective is the star's length less the power dissipated by arm currents whose total the simplex fixes at $d - 2$, so it is the length less the effective resistance only when that total is one. The identities are checked numerically on non-round hypersurfaces from their fundamental forms and intrinsic metrics alone. Version 1.2 separates two ladders on $d$ arms, the resistor and conformal Fisher ladder $d^2/(d+1)$ and the complete-graph tensor ladder $d^2/4$ of Zhou's quadratic mass, which cross only at $d = 3$ (Proposition 4.2), and gives the reason by Thomson's principle on the star (Remark 4.3). Remark 3.6 adds the $n$-dimensional table that shows why $n = 4$ is special. Checked by the new scripts test 688, test 3093 and test 3101 (55 checks in all). This paper: concept DOI 10.5281/zenodo.25300589. The verification bundle carries the paper's source, its verification scripts (tests 651, 683, 684, 688, 3093 and 3101) and their run log; Appendix V of the paper indexes every displayed result against them. Also on aiXiv 2612.06085, Hexagon hexagon:2612.03025 and alphaXiv. The paper, its scripts and their run log are also in the public repository, papers/physics/G2. The author's other work is archived at concept DOI 10.5281/zenodo.21264118.",
 "arxiv": "",
 "journal_version": false,
 "created": "2026-12-17",
@@ -17060,114 +17554,73 @@
 "nrefs": 0
 },
 {
-"id": "W7252688257",
-"doi": "10.48550/arxiv.2612.27180",
-"title": "Quasisymmetry Rigidity Theorem: From strong quasisymmetry to axisymmetry in toroidal magnetohydrostatic equilibria",
+"id": "W7252867552",
+"doi": "10.48550/arxiv.2612.27369",
+"title": "Leading stringy corrections to bouncing singularities",
 "date": "2026-12-16",
 "type": "preprint",
 "venue": "arXiv",
-"url": "https://arxiv.org/abs/2612.27180",
+"url": "https://arxiv.org/abs/2612.27369",
 "authors": [
-"Li Hengyu",
-"The University of Tokyo"
+"Joydeep Chakravarty",
+"Shivam K. Sharma"
 ],
 "author_ids": [
-"A5169463756",
-"A5169514445"
+"A5078443841",
+"A5169567961"
 ],
 "topics": [
 [
-"T10346",
-"Magnetic confinement fusion research",
-0.7728999853134155
+"T10025",
+"Black Holes and Theoretical Physics",
+0.9990000128746033
 ],
 [
-"T13769",
-"Fusion and Plasma Physics Studies",
-0.15839999914169312
+"T10527",
+"High-Energy Particle Collisions Research",
+9.999999747378752e-05
 ],
 [
-"T10940",
-"Navier-Stokes equation solutions",
-0.00559999980032444
+"T10224",
+"Quantum Chromodynamics and Particle Interactions",
+9.999999747378752e-05
 ]
 ],
-"abstract": "In its geometric form, the Garren-Boozer conjecture asks whether exact quasisymmetry forces a toroidal plasma equilibrium to be axisymmetric. We prove this implication for strong quasisymmetry in smooth magnetohydrostatic equilibria on a solid torus. The field is nowhere zero and the isotropic pressure is constant on flux surfaces. The global flux function is constant on the boundary and its critical set consists of a single interior curve with definite normal Hessian. We show that the magnetic axis is a circle and that the same equilibrium admits a Euclidean rotation as a quasisymmetry generator. The rotation may replace the original generator, with every flux surface preserved by a smooth monotone relabelling. We identify the axis from the field alone and propagate rotational symmetry from a circular axis to the boundary. To exclude noncircular axes we combine periodicity with differential and algebraic constraints on transverse expansions. The proof includes formal verification in Lean. For stellarator design, the result rules out a prescribed noncircular axis in this exact class. It supplies no quantitative lower bound on a symmetry defect.",
-"arxiv": "2612.27180",
+"abstract": "In holography, the black hole singularity leaves an imprint on thermal correlators through geodesics that bounce off it, and the same bounce controls the high quasinormal modes. For light probes, waves of higher frequency bounce closer to the singularity, where string corrections are larger. We compute the leading string correction to the bounce for the stress tensor of planar $\\mathcal N =4$ SYM, and extend the results to ABJM theory and the six-dimensional $(2,0)$ theory. At large real frequency the correction weakens the imprint, and it bends the tower of high quasinormal modes counter-clockwise. At fixed temperature, the singularity in complex time stays at the same point and only acquires more singular terms. Whether it survives is decided at frequencies where all orders in $α'$ contribute.",
+"arxiv": "2612.27369",
 "journal_version": false,
-"created": "2026-12-18",
-"fit": 0.0,
-"gate": 1.0,
+"created": "2026-12-19",
+"fit": 0.004,
+"gate": 0.04,
 "citR": [],
 "citE": [],
 "topR": [],
-"topE": [],
+"topE": [
+[
+0.008711227282392523,
+"W2099822476"
+],
+[
+0.0012106174005349732,
+"W4399404957"
+],
+[
+0.001130625002994623,
+"W7125705324"
+]
+],
 "isme": false,
 "coauthors": [],
 "your_topics": [],
 "parts": [
 0.0,
 0.0,
-0.0,
-0.0,
-0.0
-],
-"score": 0.0,
-"nrefs": 32
-},
-{
-"id": "W7252702689",
-"doi": "10.5281/zenodo.25312075",
-"title": "PVGU — Princípio da Vibração Geométrica Universal (UGF): auditable archive v2026.12.16",
-"date": "2026-12-16",
-"type": "other",
-"venue": "Zenodo (CERN European Organization for Nuclear Research)",
-"url": "https://doi.org/10.5281/zenodo.25312075",
-"authors": [
-"Isaías Balthazar da Silva"
-],
-"author_ids": [
-"A5124294600"
-],
-"topics": [
-[
-"T11415",
-"Noncommutative and Quantum Gravity Theories",
-0.4918999969959259
-],
-[
-"T11960",
-"Relativity and Gravitational Theory",
-0.47269999980926514
-],
-[
-"T12516",
-"Advanced Mathematical Theories and Applications",
-0.013500000350177288
-]
-],
-"abstract": "Arquivo auditável de um programa de pesquisa independente e exploratório sobre geometria efetiva do espaço-tempo: pré-registros, código, dados, CPC-05A, registros R6/SIG/R7 e resultados negativos/nulos. Auditable archive of an independent, exploratory research program on effective spacetime geometry: preregistrations, code, data, CPC-05A, R6/SIG/R7 records, and negative/null results. Status: exploratório. Nenhuma teoria validada ou descoberta é alegada. / Exploratory. No validated theory or discovery is claimed. Licença / License: MIT para o código e para este registro; documentos/papers CC BY 4.0 salvo indicação contrária. / MIT for the code and for this record; documents/papers CC BY 4.0 unless otherwise stated.",
-"arxiv": "",
-"journal_version": false,
-"created": "2026-12-18",
-"fit": 0.0,
-"gate": 1.0,
-"citR": [],
-"citE": [],
-"topR": [],
-"topE": [],
-"isme": false,
-"coauthors": [],
-"your_topics": [],
-"parts": [
-0.0,
-0.0,
-0.0,
+0.02,
 0.0,
 0.0
 ],
 "score": 0.0,
-"nrefs": 0
+"nrefs": 121
 },
 {
 "id": "W4416133825",
@@ -17238,14 +17691,14 @@
 "authors": [
 "Abdelmalek Bouzenada",
 "A. R. P. Moreira",
-"Shi-Hai Dong",
+"Shi‐Hai Dong",
 "Guo-Hua Sun",
 "Muhammad Sharif"
 ],
 "author_ids": [
 "A5013086690",
 "A5025567984",
-"A5128643797",
+"A5019426116",
 "A5060511140",
 "A5010593762"
 ],
@@ -17829,7 +18282,7 @@
 "F. Pastore",
 "Adriano Mele",
 "Olivier Sauter",
-"M. Baruzzo",
+"Matteo Baruzzo",
 "Tuomas J J Tala",
 "the DIII-D Team",
 "the KSTAR Project Team",
@@ -17899,7 +18352,7 @@
 0.0
 ],
 "score": 0.0,
-"nrefs": 56
+"nrefs": 58
 },
 {
 "id": "W7239789161",
@@ -18022,9 +18475,9 @@
 "venue": "Nuclear Fusion",
 "url": "https://doi.org/10.1088/1741-4326/aec96d",
 "authors": [
-"I. Predebon",
+"Italo Predebon",
 "Carine Giroud",
-"A. Mariani",
+"Alberto Mariani",
 "P. Innocente",
 "Fulvio Auriemma",
 "B. Chapman",
@@ -18196,7 +18649,7 @@
 {
 "id": "W7252390066",
 "doi": "10.5281/zenodo.25259642",
-"title": "MCSPAN: Monte Carlo Simulation of Peripheral antiproton Annihilation on Nuclei",
+"title": "MCSPAAN: Monte Carlo Simulation of Peripheral Antiproton Annihilation on Nuclei",
 "date": "2026-12-16",
 "type": "software",
 "venue": "Zenodo (CERN European Organization for Nuclear Research)",
@@ -18220,7 +18673,7 @@
 [
 "T10224",
 "Quantum Chromodynamics and Particle Interactions",
-0.0010999999940395355
+0.0012000000569969416
 ],
 [
 "T10527",
@@ -18665,7 +19118,7 @@
 "E. J. Hume",
 "M. S. Khan",
 "K. L. Lancaster",
-"D. Mancelli",
+"Donaldi Mancelli",
 "Paul Neumayer",
 "Serguey PIKUZ",
 "Benoist Grau",
@@ -18743,7 +19196,7 @@
 "url": "https://doi.org/10.1088/1741-4326/aecf35",
 "authors": [
 "R. A. Tinguely",
-"M. Muraca",
+"Marco Muraca",
 "P. J. Bonofiglo"
 ],
 "author_ids": [
@@ -20291,7 +20744,7 @@
 "url": "https://doi.org/10.1103/kt3q-71n8",
 "authors": [
 "Biswajit Das",
-"R. Palit",
+"Rudrajyoti Palit",
 "A. Mukherjee",
 "A. Kundu",
 "Md. S. R. Laskar",
@@ -20410,6 +20863,60 @@
 "nrefs": 7
 },
 {
+"id": "W7252593994",
+"doi": "10.5281/zenodo.25293849",
+"title": "Black Holes, Universal Horizons, and Regular Condensate Cores in the Screened Local Inflation Model (SLIM)",
+"date": "2026-12-16",
+"type": "other",
+"venue": "Zenodo (CERN European Organization for Nuclear Research)",
+"url": "https://doi.org/10.5281/zenodo.25293849",
+"authors": [
+"Chulkov.V."
+],
+"author_ids": [
+"A5169319980"
+],
+"topics": [
+[
+"T10025",
+"Black Holes and Theoretical Physics",
+0.760699987411499
+],
+[
+"T10095",
+"Cosmology and Gravitation Theories",
+0.15299999713897705
+],
+[
+"T10744",
+"Astrophysical Phenomena and Observations",
+0.024299999698996544
+]
+],
+"abstract": "Theoretical Note XIII: Black Holes, Universal Horizons, and Regular Condensate Cores in the Screened Local Inflation Model (SLIM). This note develops the strong-field black hole physics of SLIM, demonstrating how Gordon–Unruh acoustic horizons (r_H = r_S / (1 − β_H)) and universal horizons replace classical curvature singularities with regular superfluid condensate cores. At ultra-high core densities, quantum Bohm pressure drives the condensate equation of state toward p_cond → −ρ_sat c², rendering the active gravitational invariant negative (I_m^eff = −2ρ_sat < 0) and bounding the Kretschmann scalar globally (K(0) = 24 / r_-⁴ < ∞) across the natural scale hierarchy r_- ≪ r_core = (r_S r_-²)^(1/3) ≪ r_S. Exterior black hole shadows remain indistinguishable from Kerr General Relativity to better than 10⁻⁶⁰, ensuring full compliance with Event Horizon Telescope (EHT) observations. Finally, we compute modified quasinormal modes (QNMs) and predict damped post-merger gravitational-wave echo windows of 9.5–18.0 ms for 10 M☉ stellar-mass remnants (observable with Einstein Telescope and Cosmic Explorer) and 1.34–2.46 hr for Sgr A*-mass supermassive black holes (observable with LISA). Primary Series Repository: doi.org",
+"arxiv": "",
+"journal_version": false,
+"created": "2026-12-17",
+"fit": 0.0,
+"gate": 1.0,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [],
+"isme": false,
+"coauthors": [],
+"your_topics": [],
+"parts": [
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+],
+"score": 0.0,
+"nrefs": 0
+},
+{
 "id": "W7252595555",
 "doi": "10.1103/5vwj-xyvf",
 "title": "First γ -ray spectroscopy of 57 Sc 36 and 59 Sc 38: A look toward the N = 40 subshell closure",
@@ -20425,7 +20932,7 @@
 "N. Pietralla",
 "V. Werner",
 "S. M. Lenzi",
-"F. Nowacki",
+"Frédéric Nowacki",
 "K. Ogata",
 "T. Otsuka",
 "N. Shimizu",
@@ -20435,7 +20942,7 @@
 "Nadia Lynda Achouri",
 "H. Baba",
 "F. Browne",
-"D. Calvet",
+"Denis Calvet",
 "F. Château",
 "S. Chen",
 "N. Chiga",
@@ -20457,7 +20964,7 @@
 "N. Paul",
 "W. Rodriguez",
 "H Sakurai",
-"M. Sasano",
+"Masaki Sasano",
 "David Steppenbeck",
 "Laszlo Stuhl",
 "Y. L. Sun",
@@ -21139,6 +21646,62 @@
 "nrefs": 0
 },
 {
+"id": "W7252606179",
+"doi": "10.1016/j.jspc.2026.100615",
+"title": "Production of unstable light nuclei 4Li and 5Li in Au+Au collisions at sNN=3 GeV at STAR",
+"date": "2026-12-16",
+"type": "article",
+"venue": "Journal of Subatomic Particles and Cosmology",
+"url": "https://doi.org/10.1016/j.jspc.2026.100615",
+"authors": [
+"Junlin Wu",
+"Chenlu Hu"
+],
+"author_ids": [
+"A5101787789",
+"A5112330173"
+],
+"topics": [
+[
+"T10527",
+"High-Energy Particle Collisions Research",
+0.6625999808311462
+],
+[
+"T10093",
+"Nuclear physics research studies",
+0.32760000228881836
+],
+[
+"T10224",
+"Quantum Chromodynamics and Particle Interactions",
+0.0032999999821186066
+]
+],
+"abstract": "",
+"arxiv": "",
+"journal_version": false,
+"created": "2026-12-17",
+"fit": 0.0,
+"gate": 1.0,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [],
+"isme": false,
+"coauthors": [],
+"your_topics": [],
+"parts": [
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+],
+"score": 0.0,
+"nrefs": 13
+},
+{
 "id": "W7252608315",
 "doi": "10.1016/j.nima.2026.172306",
 "title": "Analysis and compensation of a nonsymplectic integrator for dynamic aperture evaluation",
@@ -21691,7 +22254,7 @@
 "Soshi Ishitani",
 "Mitsunori Fukuda",
 "Gen Takayama",
-"D. Nishimura",
+"Daiki Nishimura",
 "Masaomi Tanaka",
 "Maya Takechi",
 "Ryo Taguchi",
@@ -21700,8 +22263,8 @@
 "Takuji Izumikawa",
 "Ronja Kehl",
 "Atsushi KITAGAWA",
-"M. Mihara",
-"S. Momota",
+"Mototsugu Mihara",
+"Sadao Momota",
 "Tetsuaki Moriguchi",
 "Norihide Noguchi",
 "Takashi Ohtsubo",
@@ -22328,7 +22891,7 @@
 "author_ids": [
 "A5169418841",
 "A5025968934",
-"A5169397431"
+"A5010785831"
 ],
 "topics": [
 [
@@ -22399,7 +22962,7 @@
 "KyuBeen Kwon",
 "Ben Zhu",
 "David Eldon",
-"Johannes van de Wetering",
+"Johannes J. van de Wetering",
 "Hyungho Lee",
 "Junghoo Hwang"
 ],
@@ -22594,7 +23157,7 @@
 "Benjamin Dudson",
 "KyuBeen Kwon",
 "David Eldon",
-"Johannes van de Wetering"
+"Johannes J. van de Wetering"
 ],
 "author_ids": [
 "A5013837384",
@@ -22824,7 +23387,7 @@
 "Trivesh Kant",
 "F J Artola",
 "Amit K. Singh",
-"I. Bandyopadhyay"
+"Indranil Bandyopadhyay"
 ],
 "author_ids": [
 "A5064007296",
@@ -23071,7 +23634,7 @@
 ],
 "author_ids": [
 "A5169508143",
-"A5169457195",
+"A5069007436",
 "A5169508919"
 ],
 "topics": [
@@ -24246,75 +24809,6 @@
 "nrefs": 0
 },
 {
-"id": "W7252867552",
-"doi": "10.48550/arxiv.2612.27369",
-"title": "Leading stringy corrections to bouncing singularities",
-"date": "2026-12-16",
-"type": "preprint",
-"venue": "arXiv",
-"url": "https://arxiv.org/abs/2612.27369",
-"authors": [
-"Joydeep Chakravarty",
-"Shivam K. Sharma"
-],
-"author_ids": [
-"A5078443841",
-"A5169567961"
-],
-"topics": [
-[
-"T10025",
-"Black Holes and Theoretical Physics",
-0.9990000128746033
-],
-[
-"T10527",
-"High-Energy Particle Collisions Research",
-9.999999747378752e-05
-],
-[
-"T10224",
-"Quantum Chromodynamics and Particle Interactions",
-9.999999747378752e-05
-]
-],
-"abstract": "In holography, the black hole singularity leaves an imprint on thermal correlators through geodesics that bounce off it, and the same bounce controls the high quasinormal modes. For light probes, waves of higher frequency bounce closer to the singularity, where string corrections are larger. We compute the leading string correction to the bounce for the stress tensor of planar $\\mathcal N =4$ SYM, and extend the results to ABJM theory and the six-dimensional $(2,0)$ theory. At large real frequency the correction weakens the imprint, and it bends the tower of high quasinormal modes counter-clockwise. At fixed temperature, the singularity in complex time stays at the same point and only acquires more singular terms. Whether it survives is decided at frequencies where all orders in $α'$ contribute.",
-"arxiv": "2612.27369",
-"journal_version": false,
-"created": "2026-12-19",
-"fit": 0.004,
-"gate": 0.04,
-"citR": [],
-"citE": [],
-"topR": [],
-"topE": [
-[
-0.008711227282392523,
-"W2099822476"
-],
-[
-0.0012106174005349732,
-"W4399404957"
-],
-[
-0.001130625002994623,
-"W7125705324"
-]
-],
-"isme": false,
-"coauthors": [],
-"your_topics": [],
-"parts": [
-0.0,
-0.0,
-0.02,
-0.0,
-0.0
-],
-"score": 0.0,
-"nrefs": 121
-},
-{
 "id": "W7252867606",
 "doi": "10.48550/arxiv.2612.27356",
 "title": "Smoothing the Page Curve of Reflected Entropy",
@@ -24498,6 +24992,132 @@
 "nrefs": 74
 },
 {
+"id": "W7253956221",
+"doi": "10.2172/17434554",
+"title": "Completion of the 233U(n,f) Prompt Fission Neutron Spectrum Strategic Priority List Task",
+"date": "2026-12-16",
+"type": "report",
+"venue": "OSTI OAI (U.S. Department of Energy Office of Scientific and Technical Information)",
+"url": "https://doi.org/10.2172/17434554",
+"authors": [
+"Keegan John Kelly",
+"Matthew James Devlin",
+"Jason Surbrook",
+"Patrick Alexander Copp",
+"John M. O'Donnell",
+"Denise Neudecker",
+"Amy Elizabeth Lovell",
+"Ching-Yen Wu",
+"Roger A. Henderson",
+"Daniel Rhodes"
+],
+"author_ids": [
+"A5031176285",
+"A5033903009",
+"A5039813288",
+"A5018871205",
+"A5045196115",
+"A5046602111",
+"A5078857500",
+"A5170537862",
+"A5086079034",
+"A5104201641"
+],
+"topics": [
+[
+"T10093",
+"Nuclear physics research studies",
+0.6904000043869019
+],
+[
+"T10597",
+"Nuclear reactor physics and engineering",
+0.29100000858306885
+],
+[
+"T11949",
+"Nuclear Physics and Applications",
+0.009700000286102295
+]
+],
+"abstract": "",
+"arxiv": "",
+"journal_version": false,
+"created": "2026-12-23",
+"fit": 0.0,
+"gate": 1.0,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [],
+"isme": false,
+"coauthors": [],
+"your_topics": [],
+"parts": [
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+],
+"score": 0.0,
+"nrefs": 0
+},
+{
+"id": "W7254005223",
+"doi": "10.2172/17434555",
+"title": "6Li(n,t) low-energy data and USU considerations",
+"date": "2026-12-16",
+"type": "report",
+"venue": "OSTI OAI (U.S. Department of Energy Office of Scientific and Technical Information)",
+"url": "https://doi.org/10.2172/17434555",
+"authors": [
+"Mark W. Paris"
+],
+"author_ids": [
+"A5059767793"
+],
+"topics": [
+[
+"T10093",
+"Nuclear physics research studies",
+0.9976000189781189
+],
+[
+"T10597",
+"Nuclear reactor physics and engineering",
+0.0007999999797903001
+],
+[
+"T10224",
+"Quantum Chromodynamics and Particle Interactions",
+0.00019999999494757503
+]
+],
+"abstract": "",
+"arxiv": "",
+"journal_version": false,
+"created": "2026-12-23",
+"fit": 0.0,
+"gate": 1.0,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [],
+"isme": false,
+"coauthors": [],
+"your_topics": [],
+"parts": [
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+],
+"score": 0.0,
+"nrefs": 0
+},
+{
 "id": "W7253820098",
 "doi": "10.1016/j.physletb.2026.141283",
 "title": "Swam intelligence based analysis of modular $A_4$ symmetric two-loop neutrino mass model",
@@ -24544,8 +25164,8 @@
 "gate": 1.0,
 "citR": [],
 "citE": [
-"W4226251765",
 "W3164767128",
+"W4226251765",
 "W3084217314",
 "W3215779436",
 "W2060888141",
@@ -24715,63 +25335,6 @@
 "nrefs": 0
 },
 {
-"id": "W7253890460",
-"doi": "10.1016/j.jspc.2026.100633",
-"title": "Induced magnetic field by the chiral transitions",
-"date": "2026-12-01",
-"type": "article",
-"venue": "Journal of Subatomic Particles and Cosmology",
-"url": "https://doi.org/10.1016/j.jspc.2026.100633",
-"authors": [
-"Toshitaka Tatsumi"
-],
-"author_ids": [
-"A5112588879"
-],
-"topics": [
-[
-"T10048",
-"Particle physics theoretical and experimental studies",
-0.4465000033378601
-],
-[
-"T11683",
-"Quantum and Classical Electrodynamics",
-0.20010000467300415
-],
-[
-"T10527",
-"High-Energy Particle Collisions Research",
-0.04610000178217888
-]
-],
-"abstract": "",
-"arxiv": "",
-"journal_version": false,
-"created": "2026-12-22",
-"fit": 0.0,
-"gate": 1.0,
-"citR": [],
-"citE": [],
-"topR": [],
-"topE": [],
-"isme": false,
-"coauthors": [],
-"your_topics": [
-"Particle physics theoretical and experimental studies"
-],
-"parts": [
-0.0,
-0.0,
-0.0,
-0.0,
-0.65
-],
-"score": 6.5,
-"late": true,
-"nrefs": 16
-},
-{
 "id": "W7253813540",
 "doi": "10.1088/1748-0221/21/12/p12025",
 "title": "LGAD simulation, design and development using Teledyne e2v process",
@@ -24878,6 +25441,74 @@
 "score": 2.7,
 "late": true,
 "nrefs": 31
+},
+{
+"id": "W7253879411",
+"doi": "10.26083/tuda-8636",
+"title": "Simulation of Wakefield and Space-Charge Effects in Electron Accelerators",
+"date": "2026-11-24",
+"type": "dissertation",
+"venue": "TUbilio (Technical University of Darmstadt)",
+"url": "http://tubiblio.ulb.tu-darmstadt.de/163405/",
+"authors": [
+"Jonas Christ"
+],
+"author_ids": [
+"A5005211794"
+],
+"topics": [
+[
+"T11367",
+"Particle accelerators and beam dynamics",
+0.9506999850273132
+],
+[
+"T10559",
+"Particle Accelerators and Free-Electron Lasers",
+0.033399999141693115
+],
+[
+"T11175",
+"Gyrotron and Vacuum Electronics Research",
+0.0044999998062849045
+]
+],
+"abstract": "Design and analysis of particle accelerator components require reliable predictions of their impact on the particle beam. For non-trivial setups, this requires numerical simulation studies to optimize conceptual designs or to diagnose unexpected behavior. Commonly, collective electromagnetic effects are treated in separate simulations for particle-particle interactions, so called space-charge and Coherent Synchrotron Radiation models, and for beam-wall interactions, so called wakefield models. However, this separation is no longer adequate for beams of lower energy inside narrow accelerator structures. To overcome this limitation, this work presents a simulation approach which couples up to three specialized solvers by means of a scattered-field formulation for Maxwell’s equations. The formulation is derived for perfectly electrically conducting as well as surface impedance boundary conditions in both staircase and conformal representation. The near-field particle interactions are accounted for in the space-charge solver, while the presence of the geometry of the chamber is dealt with in the wakefield solver. Decisively, the wakefield solver is now excited by the far-field of the particle bunch at the surface of the geometry. Each subproblem thereby retains the approach best suited to it. An integrated Green’s function solver computes the space-charge field on a local mesh around the particles. A finite integration technique solver computes the wakefields on a moving-window mesh, free of numerical dispersion along the direction of beam propagation. The far-field of the bunch is supplied by a fast multipole method solver for predominantly linear motion. Alternatively, for bunches on bent trajectories, the far-field is computed by a temporal Continuous Charge model derived in this work, which attributes a finite extent in retarded time to each macroparticle and thereby avoids the shot noise artifacts of the point-particle Liénard-Wiechert model. Comparison with analytical solutions for a rigid beam in a uniform accelerator pipe shows that the new excitation term preserves the mesh convergence of the underlying finite integration technique. Second-order convergence is retained for perfectly electrically conducting boundaries in both staircase and conformal representation. The same holds for surface impedance boundary conditions, up to the intrinsic accuracy of the boundary model. Applied to a corrugated waveguide used for Structure Wakefield Acceleration experiments, the approach agrees within 8% with measurements from literature. It inherently admits non-trivial bunch distributions and accounts for beam loading, neither of which is possible with conventional wakefield solvers. Simulation studies of the multi-cell Radio Frequency photo-gun installed at the SuperKEKB collider facility show that the coupled effect of space charge and wakefields increases the energy spread by about 14% compared to a simulation with only space-charge effects. Compared with a conventional Electromagnetic Particle-In-Cell simulation, the coupled simulation requires 1/6 of the computational time for comparable accuracy. For the bunch compressor BC0 of the European X-Ray Free Electron Laser, indirect Coherent Synchrotron Radiation effects mediated by the chamber walls are computed for a bunch undergoing compression. Here, the Continuous Charge far-field proves essential to suppress shot noise artifacts.",
+"arxiv": "",
+"journal_version": false,
+"created": "2026-12-22",
+"fit": 0.0,
+"gate": 1.0,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [
+[
+0.011658560192774928,
+"W4304893763"
+],
+[
+0.011344804722797067,
+"W4410431682"
+],
+[
+0.010379573400155877,
+"W4415078217"
+]
+],
+"isme": false,
+"coauthors": [],
+"your_topics": [],
+"parts": [
+0.0,
+0.0,
+0.03,
+0.0,
+0.0
+],
+"score": 0.5,
+"late": true,
+"nrefs": 142
 },
 {
 "id": "W7253815019",
@@ -25113,61 +25744,6 @@
 "nrefs": 0
 },
 {
-"id": "W7253879411",
-"doi": "10.26083/tuda-8636",
-"title": "Simulation of Wakefield and Space-Charge Effects in Electron Accelerators",
-"date": "2026-11-24",
-"type": "dissertation",
-"venue": "Technischen Universität Darmstadt",
-"url": "https://doi.org/10.26083/tuda-8636",
-"authors": [
-"Jonas Christ"
-],
-"author_ids": [
-"A5005211794"
-],
-"topics": [
-[
-"T11367",
-"Particle accelerators and beam dynamics",
-0.9506999850273132
-],
-[
-"T10559",
-"Particle Accelerators and Free-Electron Lasers",
-0.033399999141693115
-],
-[
-"T11175",
-"Gyrotron and Vacuum Electronics Research",
-0.0044999998062849045
-]
-],
-"abstract": "Design and analysis of particle accelerator components require reliable predictions of their impact on the particle beam. For non-trivial setups, this requires numerical simulation studies to optimize conceptual designs or to diagnose unexpected behavior. Commonly, collective electromagnetic effects are treated in separate simulations for particle-particle interactions, so called space-charge and Coherent Synchrotron Radiation models, and for beam-wall interactions, so called wakefield models. However, this separation is no longer adequate for beams of lower energy inside narrow accelerator structures. To overcome this limitation, this work presents a simulation approach which couples up to three specialized solvers by means of a scattered-field formulation for Maxwell’s equations. The formulation is derived for perfectly electrically conducting as well as surface impedance boundary conditions in both staircase and conformal representation. The near-field particle interactions are accounted for in the space-charge solver, while the presence of the geometry of the chamber is dealt with in the wakefield solver. Decisively, the wakefield solver is now excited by the far-field of the particle bunch at the surface of the geometry. Each subproblem thereby retains the approach best suited to it. An integrated Green’s function solver computes the space-charge field on a local mesh around the particles. A finite integration technique solver computes the wakefields on a moving-window mesh, free of numerical dispersion along the direction of beam propagation. The far-field of the bunch is supplied by a fast multipole method solver for predominantly linear motion. Alternatively, for bunches on bent trajectories, the far-field is computed by a temporal Continuous Charge model derived in this work, which attributes a finite extent in retarded time to each macroparticle and thereby avoids the shot noise artifacts of the point-particle Liénard-Wiechert model. Comparison with analytical solutions for a rigid beam in a uniform accelerator pipe shows that the new excitation term preserves the mesh convergence of the underlying finite integration technique. Second-order convergence is retained for perfectly electrically conducting boundaries in both staircase and conformal representation. The same holds for surface impedance boundary conditions, up to the intrinsic accuracy of the boundary model. Applied to a corrugated waveguide used for Structure Wakefield Acceleration experiments, the approach agrees within 8% with measurements from literature. It inherently admits non-trivial bunch distributions and accounts for beam loading, neither of which is possible with conventional wakefield solvers. Simulation studies of the multi-cell Radio Frequency photo-gun installed at the SuperKEKB collider facility show that the coupled effect of space charge and wakefields increases the energy spread by about 14% compared to a simulation with only space-charge effects. Compared with a conventional Electromagnetic Particle-In-Cell simulation, the coupled simulation requires 1/6 of the computational time for comparable accuracy. For the bunch compressor BC0 of the European X-Ray Free Electron Laser, indirect Coherent Synchrotron Radiation effects mediated by the chamber walls are computed for a bunch undergoing compression. Here, the Continuous Charge far-field proves essential to suppress shot noise artifacts.",
-"arxiv": "",
-"journal_version": false,
-"created": "2026-12-22",
-"fit": 0.0,
-"gate": 1.0,
-"citR": [],
-"citE": [],
-"topR": [],
-"topE": [],
-"isme": false,
-"coauthors": [],
-"your_topics": [],
-"parts": [
-0.0,
-0.0,
-0.0,
-0.0,
-0.0
-],
-"score": 0.0,
-"late": true,
-"nrefs": 0
-},
-{
 "id": "W7253882263",
 "doi": "10.2172/17433827",
 "title": "Recent advances in high-Q/high-gradient at Fermilab",
@@ -25221,6 +25797,61 @@
 "score": 0.0,
 "late": true,
 "nrefs": 0
+},
+{
+"id": "W7253890460",
+"doi": "10.1016/j.jspc.2026.100633",
+"title": "Induced magnetic field by the chiral transitions",
+"date": "2026-12-01",
+"type": "article",
+"venue": "Journal of Subatomic Particles and Cosmology",
+"url": "https://doi.org/10.1016/j.jspc.2026.100633",
+"authors": [
+"Toshitaka Tatsumi"
+],
+"author_ids": [
+"A5112588879"
+],
+"topics": [
+[
+"T10527",
+"High-Energy Particle Collisions Research",
+0.6718999743461609
+],
+[
+"T10224",
+"Quantum Chromodynamics and Particle Interactions",
+0.2883000075817108
+],
+[
+"T10463",
+"Pulsars and Gravitational Waves Research",
+0.011099999770522118
+]
+],
+"abstract": "",
+"arxiv": "",
+"journal_version": false,
+"created": "2026-12-22",
+"fit": 0.0,
+"gate": 1.0,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [],
+"isme": false,
+"coauthors": [],
+"your_topics": [],
+"parts": [
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+],
+"score": 0.0,
+"late": true,
+"nrefs": 16
 },
 {
 "id": "W7253895545",
@@ -25429,19 +26060,19 @@
 ],
 "topics": [
 [
-"T11044",
-"Particle Detector Development and Performance",
-0.415800005197525
-],
-[
 "T10946",
 "Radioactivity and Radon Measurements",
-0.2070000022649765
+0.9990000128746033
 ],
 [
 "T11216",
 "Radiation Detection and Scintillator Technologies",
-0.16869999468326569
+0.0005000000237487257
+],
+[
+"T13414",
+"Radioactive Decay and Measurement Techniques",
+0.00039999998989515007
 ]
 ],
 "abstract": "",

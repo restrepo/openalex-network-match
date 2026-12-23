@@ -1,9 +1,56 @@
 [
  {
+  "date": "2026-12-17",
+  "from": "2026-12-17",
+  "page": "day-2026-12-17.html",
+  "built": "2026-12-23",
+  "code": "4d2f2fc2b0a4",
+  "late": [
+   "W7253941307",
+   "W7253947770",
+   "W7253949360",
+   "W7253960405",
+   "W7253964717",
+   "W7253971561",
+   "W7253971667",
+   "W7253973350",
+   "W7253978054",
+   "W7253986109",
+   "W7253988806",
+   "W7253997403",
+   "W7253999384",
+   "W7254006770",
+   "W7254007790",
+   "W7254092635",
+   "W7254113894"
+  ],
+  "nlist": 346,
+  "nrel": 17,
+  "nlate": 17,
+  "nlate_rel": 0,
+  "top": [
+   {
+    "title": "A strong electroweak phase transition through a singlet phase: gravitational waves, neutrino masses, and dark matter in the scoto-singlet model",
+    "score": 59.2,
+    "url": "https://doi.org/10.48550/arxiv.2612.28295"
+   },
+   {
+    "title": "Unifying flavor hierarchies, neutrino masses, and dark matter",
+    "score": 58.9,
+    "url": "https://doi.org/10.48550/arxiv.2612.28731"
+   },
+   {
+    "title": "P -wave dominant Majorana dark matter and its self-interactions in a gauged U (1) L μ − L τ model",
+    "score": 51.5,
+    "url": "https://doi.org/10.1103/bvdp-w219"
+   }
+  ]
+ },
+ {
   "date": "2026-12-16",
   "from": "2026-12-16",
   "page": "day-2026-12-16.html",
-  "built": "2026-12-22",
+  "built": "2026-12-23",
   "code": "4d2f2fc2b0a4",
   "late": [
    "W7253813540",
@@ -22,8 +69,8 @@
    "W7253912236",
    "W7253915655"
   ],
-  "nlist": 354,
-  "nrel": 19,
+  "nlist": 363,
+  "nrel": 20,
   "nlate": 15,
   "nlate_rel": 1,
   "top": [
@@ -223,55 +270,6 @@
     "title": "Constraining the Inner Galactic Dark Matter Density Profile with the Cherenkov Telescope Array Observatory",
     "score": 49.7,
     "url": "https://doi.org/10.48550/arxiv.2612.18570"
-   }
-  ]
- },
- {
-  "date": "2026-12-10",
-  "from": "2026-12-10",
-  "page": "day-2026-12-10.html",
-  "built": "2026-12-21",
-  "code": "4d2f2fc2b0a4",
-  "late": [
-   "W7252387876",
-   "W7252393998",
-   "W7252395111",
-   "W7252398928",
-   "W7252399730",
-   "W7252415222",
-   "W7252419126",
-   "W7252433228",
-   "W7252440336",
-   "W7252446674",
-   "W7252461538",
-   "W7252462903",
-   "W7252469006",
-   "W7252476255",
-   "W7252483821",
-   "W7252484217",
-   "W7252492525",
-   "W7252494130",
-   "W7252512306"
-  ],
-  "nlist": 350,
-  "nrel": 21,
-  "nlate": 19,
-  "nlate_rel": 0,
-  "top": [
-   {
-    "title": "Probing Blazar-Boosted Dark Matter with Paleodetectors",
-    "score": 45.3,
-    "url": "https://doi.org/10.48550/arxiv.2612.16850"
-   },
-   {
-    "title": "Lepton Double Charge Exchange Reactions as Probes for Lepton Number Violation",
-    "score": 41.3,
-    "url": "https://doi.org/10.1103/fyv5-zmx4"
-   },
-   {
-    "title": "Dark Matter Production during Pauli-Blocked Seesaw Cosmology",
-    "score": 38.0,
-    "url": "https://doi.org/10.48550/arxiv.2612.17544"
    }
   ]
  }
