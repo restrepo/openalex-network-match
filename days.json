@@ -1,9 +1,52 @@
 [
  {
+  "date": "2026-12-21",
+  "from": "2026-12-19",
+  "page": "day-2026-12-21.html",
+  "built": "2026-12-25",
+  "code": "4d2f2fc2b0a4",
+  "late": [
+   "W7254245319",
+   "W7254255390",
+   "W7254262330",
+   "W7254262778",
+   "W7254267358",
+   "W7254267592",
+   "W7254314510",
+   "W7254316966",
+   "W7254329514",
+   "W7254333783",
+   "W7254334155",
+   "W7254347965",
+   "W7254357041"
+  ],
+  "nlist": 751,
+  "nrel": 45,
+  "nlate": 13,
+  "nlate_rel": 0,
+  "top": [
+   {
+    "title": "Kinematic Footprints of New Physics in the Four-Fold Angular Distribution of $B^-\\to D^{*0}(\\to Dπ)\\,τ^-\\barν_τ$",
+    "score": 72.9,
+    "url": "https://doi.org/10.48550/arxiv.2612.32037"
+   },
+   {
+    "title": "Matching scotogenic seesaw model onto SMEFT extended with new light particles",
+    "score": 62.7,
+    "url": "https://doi.org/10.48550/arxiv.2612.33051"
+   },
+   {
+    "title": "Large Neutrino Magnetic Moments from Inverse Seesaw with Novel Horizontal Symmetry",
+    "score": 61.9,
+    "url": "https://doi.org/10.48550/arxiv.2612.35055"
+   }
+  ]
+ },
+ {
   "date": "2026-12-18",
   "from": "2026-12-18",
   "page": "day-2026-12-18.html",
-  "built": "2026-12-24",
+  "built": "2026-12-25",
   "code": "4d2f2fc2b0a4",
   "late": [
    "W7254154396",
@@ -14,7 +57,7 @@
    "W7254203419",
    "W7254214410"
   ],
-  "nlist": 375,
+  "nlist": 377,
   "nrel": 28,
   "nlate": 7,
   "nlate_rel": 0,
@@ -204,54 +247,6 @@
     "title": "Displaced $eμ$ Vertices and Precision Timing as a Probe of the Dark Linear Seesaw at the HL-LHC",
     "score": 54.4,
     "url": "https://doi.org/10.48550/arxiv.2612.23810"
-   }
-  ]
- },
- {
-  "date": "2026-12-14",
-  "from": "2026-12-12",
-  "page": "day-2026-12-14.html",
-  "built": "2026-12-21",
-  "code": "4d2f2fc2b0a4",
-  "late": [
-   "W7252674817",
-   "W7252682743",
-   "W7252694347",
-   "W7252701255",
-   "W7252703014",
-   "W7252704291",
-   "W7252719332",
-   "W7252724167",
-   "W7252725284",
-   "W7252725364",
-   "W7252725756",
-   "W7252729770",
-   "W7252729967",
-   "W7252742642",
-   "W7252744343",
-   "W7252748563",
-   "W7252750399",
-   "W7252756404"
-  ],
-  "nlist": 769,
-  "nrel": 45,
-  "nlate": 18,
-  "nlate_rel": 0,
-  "top": [
-   {
-    "title": "Global analysis of a minimally extended scotogenic model",
-    "score": 67.4,
-    "url": "https://doi.org/10.1103/zc1g-jqc8"
-   },
-   {
-    "title": "From Anarchy to Order: The Case of the Zee-Babu Model",
-    "score": 65.5,
-    "url": "https://doi.org/10.48550/arxiv.2612.23207"
-   },
-   {
-    "title": "Electroweak phase transition in the presence of a two-component Dark Matter",
-    "score": 63.2,
-    "url": "https://doi.org/10.48550/arxiv.2612.23187"
    }
   ]
  }

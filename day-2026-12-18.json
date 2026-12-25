@@ -52,8 +52,8 @@
 "W2174087929",
 "W1996218638",
 "W1561532168",
-"W4285044823",
 "W1965311100",
+"W4285044823",
 "W2180262730",
 "W2124410456",
 "W2101073879",
@@ -69,17 +69,17 @@
 "W2964516972"
 ],
 [
-0.07540262151114425,
+0.07540262151114424,
 "W2155117982"
 ],
 [
-0.06570660619005166,
+0.06570660619005164,
 "W2951068726"
 ]
 ],
 "topE": [
 [
-0.0910416016635828,
+0.09104160166358279,
 "W7111134378"
 ],
 [
@@ -178,7 +178,7 @@
 "W2095641574"
 ],
 [
-0.08097306909864879,
+0.0809730690986488,
 "W2099546158"
 ]
 ],
@@ -343,8 +343,8 @@
 "W2277743091",
 "W2010410835",
 "W2109600105",
-"W2032859797",
 "W2049981267",
+"W2032859797",
 "W3101840178",
 "W2142210256",
 "W2180262730",
@@ -368,7 +368,7 @@
 "W2131009540"
 ],
 [
-0.04278966432637088,
+0.04278966432637089,
 "W2345517140"
 ]
 ],
@@ -378,11 +378,11 @@
 "W4414597376"
 ],
 [
-0.10358067100393513,
+0.10358067100393514,
 "W7223984553"
 ],
 [
-0.08896084184877164,
+0.08896084184877165,
 "W4410367357"
 ]
 ],
@@ -461,7 +461,7 @@
 "W2100199192"
 ],
 [
-0.02986354667097786,
+0.029863546670977858,
 "W1782135045"
 ],
 [
@@ -542,8 +542,8 @@
 "gate": 1.0,
 "citR": [],
 "citE": [
-"W7212064077",
 "W7212004725",
+"W7212064077",
 "W2060003036"
 ],
 "topR": [
@@ -654,11 +654,11 @@
 ],
 "topE": [
 [
-0.06621388072101078,
+0.06621388072101077,
 "W1748267124"
 ],
 [
-0.053708303913331965,
+0.05370830391333197,
 "W7221835739"
 ],
 [
@@ -753,7 +753,7 @@
 "W4391574638"
 ],
 [
-0.06615450202035146,
+0.06615450202035147,
 "W2940235525"
 ],
 [
@@ -912,7 +912,7 @@
 ],
 "topR": [
 [
-0.04658203211085873,
+0.046582032110858734,
 "W4409501049"
 ],
 [
@@ -1115,7 +1115,7 @@
 "W1534360032"
 ],
 [
-0.05553086844916138,
+0.0555308684491614,
 "W2170693860"
 ],
 [
@@ -1187,7 +1187,7 @@
 ],
 "topR": [
 [
-0.052360340290351304,
+0.0523603402903513,
 "W4409501049"
 ],
 [
@@ -1205,7 +1205,7 @@
 "W1534360032"
 ],
 [
-0.05567726092171841,
+0.055677260921718416,
 "W1962172028"
 ],
 [
@@ -1274,7 +1274,7 @@
 ],
 "topR": [
 [
-0.02617809760455216,
+0.026178097604552156,
 "W2284270222"
 ],
 [
@@ -1292,7 +1292,7 @@
 "W4383066938"
 ],
 [
-0.0566673627291452,
+0.056667362729145195,
 "W4320915710"
 ],
 [
@@ -1359,8 +1359,8 @@
 "citE": [
 "W2037540720",
 "W2165037242",
-"W2125102738",
 "W2061044423",
+"W2125102738",
 "W1987435915",
 "W2110999179"
 ],
@@ -1370,7 +1370,7 @@
 "W2629818931"
 ],
 [
-0.03245764036622661,
+0.032457640366226614,
 "W2758844066"
 ],
 [
@@ -1380,7 +1380,7 @@
 ],
 "topE": [
 [
-0.1567003044115127,
+0.15670030441151267,
 "W3122349657"
 ],
 [
@@ -1474,7 +1474,7 @@
 ],
 "topE": [
 [
-0.09728829621910574,
+0.09728829621910577,
 "W3043943043"
 ],
 [
@@ -1666,11 +1666,11 @@
 ],
 "topE": [
 [
-0.06171218012640384,
+0.06171218012640383,
 "W2056878789"
 ],
 [
-0.04138248801688892,
+0.04138248801688893,
 "W7239394136"
 ],
 [
@@ -1857,7 +1857,7 @@
 "W3122349657"
 ],
 [
-0.0682084997749581,
+0.06820849977495809,
 "W4388481611"
 ]
 ],
@@ -1937,11 +1937,11 @@
 ],
 "topE": [
 [
-0.23944001922555194,
+0.23944001922555197,
 "W4281262608"
 ],
 [
-0.1795063881071108,
+0.17950638810711078,
 "W4362736477"
 ],
 [
@@ -2016,7 +2016,7 @@
 "W2629818931"
 ],
 [
-0.028509046082490927,
+0.02850904608249092,
 "W4410303288"
 ],
 [
@@ -2026,7 +2026,7 @@
 ],
 "topE": [
 [
-0.1259743852381265,
+0.12597438523812654,
 "W4391450537"
 ],
 [
@@ -2034,7 +2034,7 @@
 "W2056878789"
 ],
 [
-0.09298720869437949,
+0.0929872086943795,
 "W4402984395"
 ]
 ],
@@ -2125,7 +2125,7 @@
 "W4410367357"
 ],
 [
-0.04094496186516238,
+0.040944961865162395,
 "W2010410835"
 ]
 ],
@@ -2206,11 +2206,11 @@
 "W4408755749"
 ],
 [
-0.12311798622641908,
+0.12311798622641909,
 "W4353061343"
 ],
 [
-0.09781380677175759,
+0.0978138067717576,
 "W4416589100"
 ]
 ],
@@ -2296,7 +2296,7 @@
 "W2061044423"
 ],
 [
-0.06933442204765623,
+0.06933442204765625,
 "W3210232953"
 ]
 ],
@@ -2475,11 +2475,11 @@
 "W2110999179"
 ],
 [
-0.08435440725602691,
+0.08435440725602693,
 "W2125102738"
 ],
 [
-0.08314769780365892,
+0.08314769780365894,
 "W2156379501"
 ]
 ],
@@ -2562,7 +2562,7 @@
 "W2045402092"
 ],
 [
-0.06116751830762528,
+0.061167518307625277,
 "W3199208556"
 ],
 [
@@ -2651,7 +2651,7 @@
 ],
 "topE": [
 [
-0.06777667345160152,
+0.06777667345160153,
 "W3122349657"
 ],
 [
@@ -2745,7 +2745,7 @@
 ],
 "topE": [
 [
-0.08809737086155334,
+0.08809737086155335,
 "W4220770340"
 ],
 [
@@ -3026,7 +3026,7 @@
 "W2125102738"
 ],
 [
-0.04708264535517704,
+0.04708264535517703,
 "W2110999179"
 ],
 [
@@ -3347,7 +3347,7 @@
 "W7155399845"
 ],
 [
-0.04472375667506616,
+0.044723756675066166,
 "W4225346164"
 ]
 ],
@@ -3440,7 +3440,7 @@
 "W4414597376"
 ],
 [
-0.06268676036334878,
+0.06268676036334876,
 "W4405494428"
 ]
 ],
@@ -3635,7 +3635,7 @@
 "W2125102738"
 ],
 [
-0.05370707693934119,
+0.053707076939341195,
 "W7221980379"
 ],
 [
@@ -3815,11 +3815,11 @@
 ],
 "topE": [
 [
-0.03837208838142683,
+0.038372088381426826,
 "W3127784318"
 ],
 [
-0.02026196080902709,
+0.020261960809027098,
 "W7125705324"
 ],
 [
@@ -4345,15 +4345,15 @@
 "topR": [],
 "topE": [
 [
-0.030867719900508024,
+0.030867719900508028,
 "W7214213815"
 ],
 [
-0.02408004522053951,
+0.024080045220539508,
 "W7221980379"
 ],
 [
-0.023842007824815922,
+0.023842007824815926,
 "W4309582568"
 ]
 ],
@@ -5394,11 +5394,11 @@
 ],
 "topE": [
 [
-0.08055552717523819,
+0.0805555271752382,
 "W4410367357"
 ],
 [
-0.06608969287207589,
+0.06608969287207588,
 "W7223984553"
 ],
 [
@@ -5481,7 +5481,7 @@
 "topR": [],
 "topE": [
 [
-0.02471068595039851,
+0.024710685950398513,
 "W7125705324"
 ],
 [
@@ -5721,7 +5721,7 @@
 ],
 "topE": [
 [
-0.03982073788238781,
+0.03982073788238782,
 "W3026823392"
 ],
 [
@@ -6009,7 +6009,7 @@
 "G. Cerati",
 "Andrew Chappell",
 "Y. Chen",
-"Y. Chen",
+"Janet M. Conrad",
 "M. Convery",
 "M. R. Convery",
 "J. I. Crespo-Anadón",
@@ -6111,7 +6111,7 @@
 "A5076989550",
 "A5110542037",
 "A5169537640",
-"A5153775687",
+"A5021088707",
 "A5169637080",
 "A5148696014",
 "A5169601136",
@@ -6589,11 +6589,11 @@
 ],
 "topE": [
 [
-0.04618764954559744,
+0.04618764954559743,
 "W4410367357"
 ],
 [
-0.03754602940700075,
+0.037546029407000754,
 "W1993938676"
 ],
 [
@@ -6743,11 +6743,11 @@
 ],
 "topE": [
 [
-0.055003725200883355,
+0.05500372520088335,
 "W2791667475"
 ],
 [
-0.037587026619996806,
+0.0375870266199968,
 "W4411717731"
 ],
 [
@@ -6943,7 +6943,7 @@
 "W2132653891"
 ],
 [
-0.031654503692132366,
+0.03165450369213236,
 "W3201280339"
 ],
 [
@@ -7304,7 +7304,7 @@
 "W2131642595"
 ],
 [
-0.03402109741912129,
+0.034021097419121286,
 "W7225829134"
 ],
 [
@@ -7504,7 +7504,7 @@
 "topR": [],
 "topE": [
 [
-0.03346991646057461,
+0.033469916460574616,
 "W4399404957"
 ],
 [
@@ -7771,15 +7771,15 @@
 "topR": [],
 "topE": [
 [
-0.1050636128993324,
+0.10506361289933241,
 "W4311771933"
 ],
 [
-0.03414629173523609,
+0.03414629173523608,
 "W7221825041"
 ],
 [
-0.02717113149110727,
+0.027171131491107264,
 "W7110665118"
 ]
 ],
@@ -8015,7 +8015,7 @@
 "W4220770340"
 ],
 [
-0.03343384593710034,
+0.033433845937100345,
 "W2161783279"
 ],
 [
@@ -8421,11 +8421,11 @@
 ],
 "topE": [
 [
-0.031998194462051245,
+0.03199819446205124,
 "W2168442976"
 ],
 [
-0.028076316017656026,
+0.028076316017656023,
 "W2159449603"
 ],
 [
@@ -8655,89 +8655,6 @@
 "nrefs": 85
 },
 {
-"id": "W7240941874",
-"doi": "10.5281/zenodo.24641617",
-"title": "Observational Constraints, Parameter Space, and Phenomenological Predictions of the Sub–Planckian 4D Hyperscreen Model (ℳ, 𝒞). Empirical Bounds on the Cell Scale ℓ, Hyperspherical Coordinates (R, χ), Gauge Unification Thresholds, and Primordial Gravitational–Wave Signatures",
-"date": "2026-12-18",
-"type": "article",
-"venue": "Zenodo (CERN European Organization for Nuclear Research)",
-"url": "https://doi.org/10.5281/zenodo.24641617",
-"authors": [
-"Robert Wójcik"
-],
-"author_ids": [
-"A5018395274"
-],
-"topics": [
-[
-"T11415",
-"Noncommutative and Quantum Gravity Theories",
-0.5346999764442444
-],
-[
-"T10095",
-"Cosmology and Gravitation Theories",
-0.43849998712539673
-],
-[
-"T12516",
-"Advanced Mathematical Theories and Applications",
-0.007699999958276749
-]
-],
-"abstract": "Discrete 4D Hyperscreen (ℳ, 𝒞) Research Series Building upon the discrete–continuous spacetime architecture (ℳ, 𝒞) with compact hyperspherical topology ℳ ≅ S⁴ and sub–dimensional inter–pixel energy carriers established in previous work, we confront the model with precision cosmological, astrophysical, and particle–physics observations to constrain its fundamental parameter space. By combining Cosmic Microwave Background (CMB) spatial flatness bounds (|Ωk| < 0.005) with the holographic dark energy scaling ρΛ ~ (ℓₚ/R)2 we determine the global curvature radius of the hypersphere to be R ~ 6.0 × 1027 m (≈ 635 Gly) and locate the present cosmological epoch at a small polar angle χnow ≈ 8 ÷ 19 degrees from the Big Bang pole, well ahead of the equatorial turning point χ = 90 degrees. Furthermore, confronting high–energy gamma–ray dispersion limits (Fermi–LAT) with cold dark matter structure–formation bounds on sub–Planckian black hole relics (mrel ≈ ε0 mp) restricts the dimensionless inter–pixel entanglement parameter to the broad, natural window 1.6 × 10–24 < ε0 ≪ 1 corresponding to an elementary cell scale 2.6 × 10–59 m < ℓ0 ≪ 1.6 × 10–35 m. We also evaluate the renormalization–group gap Δα–1 ≈ 5.6 bridged by lattice threshold corrections above the Planck scale, verify the cell–harmonic fermion mass hierarchy alongside the empirical Koide relation to within 6.2 × 10–6 and derive concrete sensitivity benchmarks for LISA, the Einstein Telescope, and CTAO",
-"arxiv": "",
-"journal_version": false,
-"created": "2026-11-30",
-"fit": 0.053,
-"gate": 0.53,
-"citR": [],
-"citE": [
-"W4401211033",
-"W4288079944"
-],
-"topR": [
-[
-0.017683004773923514,
-"W4410303288"
-],
-[
-0.012832507844075674,
-"W4404120433"
-],
-[
-0.007845988354008014,
-"W2886932741"
-]
-],
-"topE": [
-[
-0.06110253844436368,
-"W7203452702"
-],
-[
-0.0539040947033927,
-"W4411850085"
-],
-[
-0.03877608471515908,
-"W4412013708"
-]
-],
-"isme": false,
-"coauthors": [],
-"your_topics": [],
-"parts": [
-0.11,
-0.05,
-0.17,
-0.0,
-0.0
-],
-"score": 4.4,
-"nrefs": 10
-},
-{
 "id": "W7253787645",
 "doi": "10.48550/arxiv.2612.29851",
 "title": "Building Better Bases for the Amplitude Bootstrap",
@@ -8809,6 +8726,89 @@
 ],
 "score": 4.4,
 "nrefs": 52
+},
+{
+"id": "W7240941874",
+"doi": "10.5281/zenodo.24641617",
+"title": "Observational Constraints, Parameter Space, and Phenomenological Predictions of the Sub–Planckian 4D Hyperscreen Model (ℳ, 𝒞). Empirical Bounds on the Cell Scale ℓ, Hyperspherical Coordinates (R, χ), Gauge Unification Thresholds, and Primordial Gravitational–Wave Signatures",
+"date": "2026-12-18",
+"type": "article",
+"venue": "Zenodo (CERN European Organization for Nuclear Research)",
+"url": "https://doi.org/10.5281/zenodo.24641617",
+"authors": [
+"Robert Wójcik"
+],
+"author_ids": [
+"A5018395274"
+],
+"topics": [
+[
+"T11415",
+"Noncommutative and Quantum Gravity Theories",
+0.8687000274658203
+],
+[
+"T10095",
+"Cosmology and Gravitation Theories",
+0.11089999973773956
+],
+[
+"T10025",
+"Black Holes and Theoretical Physics",
+0.005400000140070915
+]
+],
+"abstract": "Discrete 4D Hyperscreen (ℳ, 𝒞) Research Series Building upon the discrete–continuous spacetime framework (ℳ, 𝒞) with compact hyperspherical topology ℳ ≅ S⁴ and lower–dimensional inter–pixel energy carriers, we confront the model with cosmological, astrophysical, and particle–physics observations to constrain its parameter space. Combining Cosmic Microwave Background spatial flatness bounds (|Ωk| < 0.005) with holographic dark energy scaling ρΛ ~ (ℓₚ/Rhor)2ρₚ fixes the global hypersphere curvature radius to R ~ 6.0 × 1027 m (≈ 635 Gly) and places the present epoch at a small polar angle χnow ≈ 8 ÷ 19 degrees from the Big Bang pole, well ahead of the equatorial turning point χ = 90 degrees. Confronting high–energy gamma–ray dispersion limits (Fermi–LAT) with cold dark matter structure–formation bounds on sub–Planckian black hole relics (mrel ≈ 0.5 ε0 mp) restricts the inter–pixel entanglement parameter to 1.6 × 10–24 < ε0 ≪ 1 and the cell scale to 2.6 × 10–59 m < ℓ0 ≪ 1.6 × 10–35 m. We also quantify the gauge coupling separation Δα–1(E0) ≈ 92.38 bridged by affine Casimir trans–Planckian lattice thresholds, verify the cell–harmonic fermion mass hierarchy alongside the Koide relation to within 6.2 × 10–6 and provide observational benchmarks for LISA, the Einstein Telescope, and CTAO.",
+"arxiv": "",
+"journal_version": false,
+"created": "2026-11-30",
+"fit": 0.053,
+"gate": 0.53,
+"citR": [],
+"citE": [
+"W4401211033",
+"W4288079944"
+],
+"topR": [
+[
+0.017683004773923514,
+"W4410303288"
+],
+[
+0.012832507844075674,
+"W4404120433"
+],
+[
+0.007845988354008014,
+"W2886932741"
+]
+],
+"topE": [
+[
+0.06110253844436368,
+"W7203452702"
+],
+[
+0.05390409470339269,
+"W4411850085"
+],
+[
+0.03877608471515908,
+"W4412013708"
+]
+],
+"isme": false,
+"coauthors": [],
+"your_topics": [],
+"parts": [
+0.11,
+0.05,
+0.17,
+0.0,
+0.0
+],
+"score": 4.4,
+"nrefs": 10
 },
 {
 "id": "W7253821099",
@@ -9573,75 +9573,6 @@
 "nrefs": 73
 },
 {
-"id": "W7252849870",
-"doi": "10.5281/zenodo.25367340",
-"title": "Free Neutron Beta Decay in Order-Two Taub–NUT Geometry - The Absolute Lifetime, Proton Recoil, and Horizontal–Vertical Spin Transfer",
-"date": "2026-12-18",
-"type": "article",
-"venue": "Zenodo (CERN European Organization for Nuclear Research)",
-"url": "https://doi.org/10.5281/zenodo.25367340",
-"authors": [
-"Gregory Williams Patterson"
-],
-"author_ids": [
-"A5158888119"
-],
-"topics": [
-[
-"T10048",
-"Particle physics theoretical and experimental studies",
-0.8192999958992004
-],
-[
-"T11960",
-"Relativity and Gravitational Theory",
-0.08569999784231186
-],
-[
-"T12516",
-"Advanced Mathematical Theories and Applications",
-0.04309999942779541
-]
-],
-"abstract": "The five scalar traces and mass laws of order-two Taub–NUT geometry give the absolute length coefficient L₀ = 5263.28746 light-seconds for free neutron beta decay without a measured Fermi constant or neutron–proton mass splitting. At the Taub–NUT center the unit spinors in ℂ² form a round three-sphere. The Hopf projection removes the common phase, leaving two horizontal directions over a two-sphere of curvature four and one vertical direction along the phase circle. Identifying the two central signs gives the frame space U(2)/{±1}. The first trace I₁ = 4π³ is the frame volume. The second, I₂ = 4π, integrates the curvature of the base and supplies each lepton solid angle. The decay measure gives I₂²/[2(2π)⁵] = 1/I₁. The third trace I₃ = (2/3)² = 4/9 measures the horizontal weight of an ordered pair. The fourth and fifth traces count the curvature excess and the joint spin components, I₄ = 3/V₂ and I₅ = 4/(I₁V₂), with V₂ = 128π⁵. Their common normalization α = (∑ⱼ Iⱼ)⁻¹ enters the electron and quark mass laws. The values of α⁻¹, G_P, G_F⁽⁰⁾, mμ/mₑ, mτ/mₑ, mₚ/mₑ and mₙ − mₚ lie within 1.7 quoted standard uncertainties of their respective reference values. These laws give rᵥ = v_P/mₑ = 481839.9031 and, in electron units, the mass difference d = √I₃(R_d − R_u) + 4/𝖭 + αI₃/16 = 2.5309883169, where R_d, R_u are the light quark singular values and 𝖭 is the fiber length in electron cells. For reduced electron Compton wavelength ℓₑ, quark mixing coefficient |V_ud|, axial ratio λ and inclusive radiative and recoil factor 𝒞, the phase integral f₀(d) gives cτᵦ |V_ud|² (1 + 3λ²) 𝒞 = L₀ = ℓₑ I₁rᵥ⁴/f₀(d) = 5263.28746 light-seconds. The proper decay length cτᵦ is the distance light travels during the mean rest-frame lifetime. Its value in light-seconds equals the lifetime in seconds. Resolving the Hopf axis along each recoil gives horizontal and vertical weights 2T = 1.50560225 and L = 1.49439775. Their sum fixes the inclusive axial trace. Their difference 2T − L = 0.01120450 enters longitudinal spin transfer. The signed proton spin quadrupole Q₂⁽⁰⁾ at static allowed order and the lifetime obey cτᵦ |V_ud|² 𝒞/L₀ + 15Q₂⁽⁰⁾/[2(L − 1)] = 1. The two terms measure the vector and axial fractions. The PERKEO III axial ratio gives a proton asymmetry of −0.23833, compared with −0.2377 ± 0.0026 measured. Transport to a common weak doublet gives |V_ud| = 0.97424990. Relative to the neutron values tabulated by the Particle Data Group, the differences are +0.29σ for the best single measurements and −0.18σ for the averages. The 2026 average axial ratio and inclusive correction give 878.49 ± 1.50 s against 878.3 ± 0.4 s from storage, a difference of 0.12 combined standard deviations. The PERKEO III axial ratio and the electron–antineutrino angular average give 877.22 ± 0.68 s and 886.79 ± 2.72 s for the same partial lifetime. The errors propagate external inputs at fixed geometric parameters. Proton counting gives 887.7 ± 2.25 s. The full spin trace cancels the signed contribution to the 9.40 ± 2.28 s separation.",
-"arxiv": "",
-"journal_version": false,
-"created": "2026-12-19",
-"fit": 0.036,
-"gate": 0.36,
-"citR": [],
-"citE": [],
-"topR": [],
-"topE": [
-[
-0.038005773385883956,
-"W7234089322"
-],
-[
-0.011973785248247909,
-"W4292875581"
-],
-[
-0.011719223748282192,
-"W4288079944"
-]
-],
-"isme": false,
-"coauthors": [],
-"your_topics": [
-"Particle physics theoretical and experimental studies"
-],
-"parts": [
-0.0,
-0.0,
-0.11,
-0.0,
-0.87
-],
-"score": 3.7,
-"nrefs": 15
-},
-{
 "id": "W7253860230",
 "doi": "10.48550/arxiv.2612.31269",
 "title": "One-loop effective potential for the non-local scalar electrodynamics",
@@ -9953,7 +9884,7 @@
 "W4417010022"
 ],
 [
-0.02008947934560177,
+0.020089479345601773,
 "W4225346164"
 ]
 ],
@@ -10165,20 +10096,20 @@
 [
 "T11415",
 "Noncommutative and Quantum Gravity Theories",
-0.9473000168800354
+0.9707000255584717
 ],
 [
 "T11960",
 "Relativity and Gravitational Theory",
-0.04899999871850014
+0.026599999517202377
 ],
 [
 "T10025",
 "Black Holes and Theoretical Physics",
-0.0008999999845400453
+0.0007999999797903001
 ]
 ],
-"abstract": "Discrete 4D Hyperscreen (ℳ, 𝒞) Research Series This work presents a conceptual and mathematical model of spacetime as a pair (ℳ, 𝒞), where ℳ is a four-dimensional compact differential manifold with the topology of a hypersphere S⁴ and 𝒞 ⊂ ℳ represents an embedded discrete, statistically isotropic structure of elementary cells (4D pixels) at a deeply sub-Planckian scale ℓ₀ ≪ ℓₚ. It is shown that both spacetime curvature in General Relativity (GR) and wave evolution in Quantum Mechanics (QM) emerge as different aspects of an observer's subjective slicing (foliation) of the same underlying structure. We derive the Schwarzschild metric in flow coordinates, the geodesic equation, emergent Einstein field equations, the Schrödinger equation on a curved lattice, Maxwell's equations with electric charge quantization, the relativistic Dirac equation, and a CPT-symmetric global cosmology on S⁴ with sub-Planckian black hole relics as cold dark matter.",
+"abstract": "Discrete 4D Hyperscreen (ℳ, 𝒞) Research Series This work presents a geometric–informational model of spacetime as a pair (ℳ, 𝒞), where ℳ is a four–dimensional compact smooth manifold with the topology of a hypersphere S⁴ and 𝒞 ⊂ ℳ is an embedded, statistically isotropic Poisson structure of discrete elementary cells (4D pixels) at a deeply sub–Planckian scale ℓ₀ ≪ ℓₚ. Both spacetime curvature in General Relativity and wave evolution in Quantum Mechanics emerge from an observer’s subjective foliation of this underlying structure. Local indentation of the pixel lattice yields the Schwarzschild metric in flow coordinates, the geodesic equation, and emergent Einstein field equations from horizon entanglement thermodynamics. On the discrete lattice, path summation recovers the curved–space Schrödinger equation, compact S¹ cell phases yield Maxwell’s equations and electric charge quantization, and a covariant quantum walk produces the relativistic Dirac equation for spin-1/2 particles. Globally, ℳ ≅ S⁴ features two edge poles and CPT symmetry across the equator of maximum expansion, while halting primordial black hole evaporation at ℓ₀ leaves stable sub–Planckian relics (mrel ≪ mₚ) as cold dark matter candidates. Appendix A outlines an extension to the full Standard Model gauge group and graviton quantization",
 "arxiv": "",
 "journal_version": false,
 "created": "2026-11-23",
@@ -10228,6 +10159,75 @@
 ],
 "score": 2.7,
 "nrefs": 18
+},
+{
+"id": "W7252849870",
+"doi": "10.5281/zenodo.25367340",
+"title": "Free Neutron Beta Decay in Order-Two Taub–NUT Geometry: The Absolute Lifetime, Proton Spin Transfer, and the Nine-Second Beam–Storage Separation",
+"date": "2026-12-18",
+"type": "article",
+"venue": "Zenodo (CERN European Organization for Nuclear Research)",
+"url": "https://doi.org/10.5281/zenodo.25367340",
+"authors": [
+"Gregory Williams Patterson"
+],
+"author_ids": [
+"A5158888119"
+],
+"topics": [
+[
+"T10048",
+"Particle physics theoretical and experimental studies",
+0.4878000020980835
+],
+[
+"T11960",
+"Relativity and Gravitational Theory",
+0.3366999924182892
+],
+[
+"T12516",
+"Advanced Mathematical Theories and Applications",
+0.08330000191926956
+]
+],
+"abstract": "The five scalar traces and mass laws of order-two Taub–NUT geometry give the absolute length coefficient \\(L_0=5263.28746\\) light-seconds for free neutron beta decay without a measured Fermi constant or neutron–proton mass splitting. The same traces determine a \\(0.210311\\%\\) Coulomb reduction of the signed proton spin quadrupole at static allowed order. At the Taub–NUT center the unit spinors in \\(\\mathbb C^2\\) form a round three-sphere. The Hopf projection removes the common phase, leaving two horizontal directions over a two-sphere of curvature four and one vertical direction along the phase circle. Identifying the central signs gives the frame space \\(U(2)/\\{\\pm\\mathbf 1\\}\\). The frame volume \\(I_1=4\\pi^3\\) and integrated base curvature \\(I_2=4\\pi\\) fix the decay measure through \\(I_2^2/[2(2\\pi)^5]=1/I_1\\). The horizontal weight of an ordered pair is \\(I_3=4/9\\). The curvature excess and joint spin components give \\(I_4=3/V_2\\) and \\(I_5=4/(I_1V_2)\\), with \\(V_2=128\\pi^5\\). The reciprocal \\(\\alpha=(\\sum_j I_j)^{-1}\\) enters the mass laws and fixes the Coulomb strength. The weak scale \\(r_v=481839.9031\\) and neutron–proton difference \\(d=2.5309883169\\) in electron units give \\[ c\\tau_\\beta |V_{ud}|^2(1+3\\lambda^2)\\mathcal C =L_0=\\ell_e\\,\\frac{I_1r_v^4}{f_0(d)}. \\] The proper decay length in light-seconds equals the mean rest-frame lifetime in seconds. With the geometric \\(|V_{ud}|=0.97424990\\), the inclusive correction \\(\\mathcal C\\) and the Particle Data Group axial average \\(\\lambda=-1.2753(13)\\), the lifetime is \\(878.49\\pm1.50\\) s, within \\(0.12\\) standard deviations of the storage average \\(878.3\\pm0.4\\) s. The PERKEO III axial ratio and the electron–antineutrino angular average give \\(877.22\\pm0.68\\) s and \\(886.79\\pm2.72\\) s. Their separation of \\(9.57\\pm2.79\\) s compares with \\(9.40\\pm2.28\\) s between proton counting and storage. Along the recoil axis the static longitudinal excess is \\(X_0=2\\sqrt{I_3}\\langle E_\\nu\\rangle_0/(m_n-m_p)\\) in natural units. The point-Coulomb weight lowers it from \\(0.49439775\\) to \\(X_F=0.49335798\\) at fixed axial trace. The ordered spin planes carry the isotropic remainder \\(r_{\\mathrm{iso}}=f_A(1-X_F/X_0)\\) equally on the three spatial axes, where \\(f_A=3\\lambda^2/(1+3\\lambda^2)\\). The lifetime and signed proton spin quadrupole obey \\[ \\frac{c\\tau_\\beta |V_{ud}|^2\\mathcal C}{L_0} +\\frac{15Q_{2,F}}{2X_0} +r_{\\mathrm{iso}}=1. \\] At the PERKEO III coupling, reading the quadrupole with \\(X_0\\) assigns \\(r_{\\mathrm{iso}}\\) to the vector charge and raises the inferred lifetime by \\(9.02\\) s. The spin-transfer trace increases by \\(0.00698\\) at fixed quadrupole. The fractional displacements from counting and spin data lie \\(0.17\\) and \\(0.20\\) quoted standard uncertainties above the geometric reduction. A logarithmic moment of unpolarized recoil recovers the same quadrupole. Its static vector reference contributes \\(-18.42\\) s, giving a net shift of \\(-9.40\\) s. In a variable-length trap the common end response enters the intercept and cancels from the production slope. The complete count retains the full free-proton strength. The signed monopole and quadrupole measure the redistribution without a lifetime input.",
+"arxiv": "",
+"journal_version": false,
+"created": "2026-12-19",
+"fit": 0.036,
+"gate": 0.36,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [
+[
+0.038005773385883956,
+"W7234089322"
+],
+[
+0.011973785248247909,
+"W4292875581"
+],
+[
+0.011719223748282192,
+"W4288079944"
+]
+],
+"isme": false,
+"coauthors": [],
+"your_topics": [
+"Particle physics theoretical and experimental studies"
+],
+"parts": [
+0.0,
+0.0,
+0.11,
+0.0,
+0.54
+],
+"score": 2.5,
+"nrefs": 15
 },
 {
 "id": "W7221100453",
@@ -10590,7 +10590,7 @@
 "W1983474736"
 ],
 [
-0.017559341951085796,
+0.017559341951085793,
 "W4292545695"
 ],
 [
@@ -11378,7 +11378,7 @@
 "W1962172028"
 ],
 [
-0.02882123946000502,
+0.028821239460005022,
 "W3127784318"
 ]
 ],
@@ -11554,6 +11554,90 @@
 ],
 "score": 1.4,
 "nrefs": 71
+},
+{
+"id": "W7253787184",
+"doi": "10.48550/arxiv.2612.29866",
+"title": "Towards Next-to-Next-to-Next-to-Leading Order QCD Predictions for Deeply Virtual Compton Scattering",
+"date": "2026-12-18",
+"type": "preprint",
+"venue": "arXiv",
+"url": "https://arxiv.org/abs/2612.29866",
+"authors": [
+"Long-Bin Chen",
+"Yao Ji",
+"Bo-Xuan Shi"
+],
+"author_ids": [
+"A5014303492",
+"A5169818423",
+"A5101243721"
+],
+"topics": [
+[
+"T10224",
+"Quantum Chromodynamics and Particle Interactions",
+0.9932000041007996
+],
+[
+"T10048",
+"Particle physics theoretical and experimental studies",
+0.004800000227987766
+],
+[
+"T10527",
+"High-Energy Particle Collisions Research",
+0.00039999998989515007
+]
+],
+"abstract": "Deeply virtual Compton scattering stands as the golden channel for determining generalized parton distributions and imaging the inner structure of hadrons. We provide its flavor-nonsinglet vector coefficient function at three loops, and perform phenomenological analysis at the next-to-next-to-next-to-leading order (${\\rm N^3LO}$) to reveal the three-loop effect on the corresponding Compton form factors $\\mathcal H$ and $\\mathcal E$.The analytic result is expressible in terms of harmonic polylogarithms with indices 0 and 1 only.",
+"arxiv": "2612.29866",
+"journal_version": false,
+"created": "2026-12-21",
+"fit": 0.044,
+"gate": 0.44,
+"citR": [],
+"citE": [
+"W2132653891"
+],
+"topR": [
+[
+0.006904521441991163,
+"W2964516972"
+],
+[
+0.0056230093278858435,
+"W4410303288"
+]
+],
+"topE": [
+[
+0.01242316785236875,
+"W2113808159"
+],
+[
+0.012084961797094639,
+"W3201280339"
+],
+[
+0.01062122487646292,
+"W2109600105"
+]
+],
+"isme": false,
+"coauthors": [],
+"your_topics": [
+"Particle physics theoretical and experimental studies"
+],
+"parts": [
+0.06,
+0.02,
+0.04,
+0.0,
+0.01
+],
+"score": 1.4,
+"nrefs": 72
 },
 {
 "id": "W7253921062",
@@ -11892,90 +11976,6 @@
 "nrefs": 14
 },
 {
-"id": "W7253787184",
-"doi": "10.48550/arxiv.2612.29866",
-"title": "Towards Next-to-Next-to-Next-to-Leading Order QCD Predictions for Deeply Virtual Compton Scattering",
-"date": "2026-12-18",
-"type": "preprint",
-"venue": "arXiv",
-"url": "https://arxiv.org/abs/2612.29866",
-"authors": [
-"Long-Bin Chen",
-"Yao Ji",
-"Bo-Xuan Shi"
-],
-"author_ids": [
-"A5014303492",
-"A5169818423",
-"A5101243721"
-],
-"topics": [
-[
-"T10224",
-"Quantum Chromodynamics and Particle Interactions",
-0.9932000041007996
-],
-[
-"T10048",
-"Particle physics theoretical and experimental studies",
-0.004800000227987766
-],
-[
-"T10527",
-"High-Energy Particle Collisions Research",
-0.00039999998989515007
-]
-],
-"abstract": "Deeply virtual Compton scattering stands as the golden channel for determining generalized parton distributions and imaging the inner structure of hadrons. We provide its flavor-nonsinglet vector coefficient function at three loops, and perform phenomenological analysis at the next-to-next-to-next-to-leading order (${\\rm N^3LO}$) to reveal the three-loop effect on the corresponding Compton form factors $\\mathcal H$ and $\\mathcal E$.The analytic result is expressible in terms of harmonic polylogarithms with indices 0 and 1 only.",
-"arxiv": "2612.29866",
-"journal_version": false,
-"created": "2026-12-21",
-"fit": 0.044,
-"gate": 0.44,
-"citR": [],
-"citE": [
-"W2132653891"
-],
-"topR": [
-[
-0.006904521441991163,
-"W2964516972"
-],
-[
-0.0056230093278858435,
-"W4410303288"
-]
-],
-"topE": [
-[
-0.01242316785236875,
-"W2113808159"
-],
-[
-0.012084961797094639,
-"W3201280339"
-],
-[
-0.01062122487646292,
-"W2109600105"
-]
-],
-"isme": false,
-"coauthors": [],
-"your_topics": [
-"Particle physics theoretical and experimental studies"
-],
-"parts": [
-0.06,
-0.02,
-0.04,
-0.0,
-0.01
-],
-"score": 1.4,
-"nrefs": 72
-},
-{
 "id": "W7214055039",
 "doi": "10.1103/3njd-7dmv",
 "title": "Analytic results on the massive three-loop form factors: Gluonic contributions",
@@ -12070,20 +12070,20 @@
 [
 "T11415",
 "Noncommutative and Quantum Gravity Theories",
-0.9452999830245972
+0.9473000168800354
 ],
 [
 "T10095",
 "Cosmology and Gravitation Theories",
-0.03629999980330467
+0.030700000002980232
 ],
 [
 "T11960",
 "Relativity and Gravitational Theory",
-0.007300000172108412
+0.009999999776482582
 ]
 ],
-"abstract": "Discrete 4D Hyperscreen (ℳ, 𝒞) Research Series Building upon the discrete–continuous spacetime framework (ℳ, 𝒞) with compact hyperspherical topology ℳ ≅ S⁴ and deeply sub-Planckian cell scale ℓ₀ ≪ ℓp established in previous work, we investigate the dynamical role of the lower-dimensional geometric structures between elementary 4D pixels. Using Discrete Exterior Calculus (DEC) and Regge calculus on the dual Voronoi–Delaunay simplicial complex, we postulate that while local matter states reside at pixel vertices, fundamental carriers of interaction energy, momentum, and spacetime curvature are localized on lower-dimensional boundary submanifolds: 1-dimensional links (exy) and 2-dimensional dual plaquettes ⊡μν We demonstrate that near the cosmological pole (χ → 0) the geometric dominance of boundary area and edge length over cell volume induces a natural dimensional reduction of the effective equation of state, regularizing the primordial energy density and generating a smooth quantum bounce without an ad hoc inflaton field. Furthermore, we show that 2-dimensional inter-pixel hinges yield Regge gravitational curvature and direct holographic horizon entropy, global boundary entanglement across S4 naturally suppresses the cosmological constant to ρΛ ~ (ℓp/R)2ρp and 1-dimensional inter-pixel flux tubes generate linear quark confinement in SU(3)C Finally, we outline falsifiable observational signatures in the stochastic gravitational-wave background and large-angle CMB polarization.",
+"abstract": "Discrete 4D Hyperscreen (ℳ, 𝒞) Research Series Building upon the discrete–continuous spacetime framework (ℳ, 𝒞) with compact hyperspherical topology ℳ ≅ S⁴ and deeply sub-Planckian cell scale ℓ₀ ≪ ℓp established in previous work, we investigate the dynamical role of the lower–dimensional geometric structures between elementary 4D pixels. Using Discrete Exterior Calculus (DEC) and Regge calculus on the dual Voronoi–Delaunay simplicial complex, we postulate that while local matter states reside at pixel vertices, fundamental carriers of interaction energy, momentum, and spacetime curvature are localized on lower–dimensional boundary submanifolds: 1–dimensional links (exy) and 2-dimensional dual plaquettes ⊡μν We demonstrate that near the cosmological pole (χ → 0) the geometric dominance of boundary area and edge length over cell volume induces a dimensional reduction of the effective equation of state, regularizing the primordial energy density and generating a smooth quantum bounce without invoking a scalar inflaton field. Furthermore, we show that 2–dimensional inter–pixel hinges yield Regge gravitational curvature and holographic horizon entropy, global boundary entanglement across the causal horizon suppresses the cosmological constant to ρΛ ~ (ℓp/Rhor)2ρp, and 1–dimensional inter–pixel flux tubes generate linear quark confinement in SU(3)C. Finally, we outline falsifiable observational signatures in the stochastic gravitational–wave background and large–angle CMB polarization.",
 "arxiv": "",
 "journal_version": false,
 "created": "2026-11-28",
@@ -13990,6 +13990,91 @@
 "nrefs": 61
 },
 {
+"id": "W7253927849",
+"doi": "10.48550/arxiv.2612.31533",
+"title": "Precise Determination of Pion and Kaon Distribution Amplitudes from Lattice QCD",
+"date": "2026-12-18",
+"type": "preprint",
+"venue": "arXiv",
+"url": "https://arxiv.org/abs/2612.31533",
+"authors": [
+"Lattice Parton Collaboration",
+"Ji-Hao Wang",
+"Mengchu Cai",
+"Jun Hua",
+"Xiangdong Ji",
+"Jian Liang",
+"Andreas Schäfer",
+"Wei Wang",
+"Yi-Bo Yang",
+"Jian-Hui Zhang",
+"Qi-An Zhang"
+],
+"author_ids": [
+"A5170226383",
+"A5108321964",
+"A5013935501",
+"A5165754518",
+"A5170290140",
+"A5100300050",
+"A5170288845",
+"A5170216929",
+"A5087295345",
+"A5170382833",
+"A5170312409"
+],
+"topics": [
+[
+"T10224",
+"Quantum Chromodynamics and Particle Interactions",
+0.9980000257492065
+],
+[
+"T10048",
+"Particle physics theoretical and experimental studies",
+0.0008999999845400453
+],
+[
+"T10527",
+"High-Energy Particle Collisions Research",
+0.00019999999494757503
+]
+],
+"abstract": "We present a precision lattice-QCD determination of the $x$-dependent leading-twist pion and kaon light-cone distribution amplitudes (LCDAs) within large-momentum effective theory (LaMET). Operator selection based on LaMET power counting reduces statistical uncertainties in the correlator ratio by a factor of 5 to 6, enabling systematic control of excited-state contamination. Combining Wilson-line self-renormalization, leading-renormalon resummation, next-to-next-to-leading-order (NNLO) matching, and asymptotic long-distance continuation yields better control on the systematic uncertainties and then the most precise lattice determinations of these LCDAs to date. By replacing the first and second moments of the LCDA with values obtained from local operators that are consistent within uncertainties but more precise, our LCDA predictions are further improved. NNLO predictions for pion and kaon electromagnetic form factors demonstrate the importance of LCDA shape information beyond the lowest moments and the potential of our precision LCDAs to improve predictions for hard exclusive processes.",
+"arxiv": "2612.31533",
+"journal_version": false,
+"created": "2026-12-22",
+"fit": 0.0,
+"gate": 1.0,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [
+[
+0.014190092360004587,
+"W4405979982"
+],
+[
+0.011687598538323787,
+"W7151364163"
+]
+],
+"isme": false,
+"coauthors": [],
+"your_topics": [
+"Particle physics theoretical and experimental studies"
+],
+"parts": [
+0.0,
+0.0,
+0.04,
+0.0,
+0.0
+],
+"score": 0.6,
+"nrefs": 53
+},
+{
 "id": "W7253839496",
 "doi": "10.48550/arxiv.2612.31124",
 "title": "Estimation of charged-current neutrino cross sections on $^{208}$Pb",
@@ -14196,91 +14281,6 @@
 ],
 "score": 0.6,
 "nrefs": 33
-},
-{
-"id": "W7253927849",
-"doi": "10.48550/arxiv.2612.31533",
-"title": "Precise Determination of Pion and Kaon Distribution Amplitudes from Lattice QCD",
-"date": "2026-12-18",
-"type": "preprint",
-"venue": "arXiv",
-"url": "https://arxiv.org/abs/2612.31533",
-"authors": [
-"Lattice Parton Collaboration",
-"Ji-Hao Wang",
-"Mengchu Cai",
-"Jun Hua",
-"Xiangdong Ji",
-"Jian Liang",
-"Andreas Schäfer",
-"Wei Wang",
-"Yi-Bo Yang",
-"Jian-Hui Zhang",
-"Qi-An Zhang"
-],
-"author_ids": [
-"A5170226383",
-"A5108321964",
-"A5013935501",
-"A5165754518",
-"A5170290140",
-"A5100300050",
-"A5170288845",
-"A5170216929",
-"A5087295345",
-"A5170382833",
-"A5170312409"
-],
-"topics": [
-[
-"T10224",
-"Quantum Chromodynamics and Particle Interactions",
-0.9980000257492065
-],
-[
-"T10048",
-"Particle physics theoretical and experimental studies",
-0.0008999999845400453
-],
-[
-"T10527",
-"High-Energy Particle Collisions Research",
-0.00019999999494757503
-]
-],
-"abstract": "We present a precision lattice-QCD determination of the $x$-dependent leading-twist pion and kaon light-cone distribution amplitudes (LCDAs) within large-momentum effective theory (LaMET). Operator selection based on LaMET power counting reduces statistical uncertainties in the correlator ratio by a factor of 5 to 6, enabling systematic control of excited-state contamination. Combining Wilson-line self-renormalization, leading-renormalon resummation, next-to-next-to-leading-order (NNLO) matching, and asymptotic long-distance continuation yields better control on the systematic uncertainties and then the most precise lattice determinations of these LCDAs to date. By replacing the first and second moments of the LCDA with values obtained from local operators that are consistent within uncertainties but more precise, our LCDA predictions are further improved. NNLO predictions for pion and kaon electromagnetic form factors demonstrate the importance of LCDA shape information beyond the lowest moments and the potential of our precision LCDAs to improve predictions for hard exclusive processes.",
-"arxiv": "2612.31533",
-"journal_version": false,
-"created": "2026-12-22",
-"fit": 0.0,
-"gate": 1.0,
-"citR": [],
-"citE": [],
-"topR": [],
-"topE": [
-[
-0.014190092360004587,
-"W4405979982"
-],
-[
-0.011687598538323787,
-"W7151364163"
-]
-],
-"isme": false,
-"coauthors": [],
-"your_topics": [
-"Particle physics theoretical and experimental studies"
-],
-"parts": [
-0.0,
-0.0,
-0.04,
-0.0,
-0.0
-],
-"score": 0.6,
-"nrefs": 53
 },
 {
 "id": "W7213434941",
@@ -15410,6 +15410,73 @@
 "nrefs": 64
 },
 {
+"id": "W7254206312",
+"doi": "10.5281/zenodo.25331184",
+"title": "A sextic coupling as a clock: relational time and structure growth in an open GFT condensate",
+"date": "2026-12-18",
+"type": "preprint",
+"venue": "Zenodo (CERN European Organization for Nuclear Research)",
+"url": "https://doi.org/10.5281/zenodo.25331184",
+"authors": [
+"Alessandro Contin"
+],
+"author_ids": [
+"A5088308469"
+],
+"topics": [
+[
+"T11415",
+"Noncommutative and Quantum Gravity Theories",
+0.8490999937057495
+],
+[
+"T10095",
+"Cosmology and Gravitation Theories",
+0.14380000531673431
+],
+[
+"T11960",
+"Relativity and Gravitational Theory",
+0.0013000000035390258
+]
+],
+"abstract": "In a previous paper, GFT condensate cosmology as an open system: ordinary matter as a dephasing environment and the emergent Newton coupling (doi:10.5281/zenodo.23918003), an environment that records the volume of a single-mode GFT condensate, read as the number of quanta, weakens the emergent Newton coupling by an exact law, with a massless scalar field as relational clock. Here we ask how far that clock reaches, what structure growth sees of the environment, and what the environment reads. The environment is postulated, not derived: it acts per unit of the scalar clock. Clocks. Classically, on an expanding branch whose late-time dominant component has w < 1, a single massless scalar clock runs out: only a finite stretch of it is left, and an environment acting per unit of that clock accumulates only a finite brake on growth, at first order and on the mean. With the volume read as the squared modulus of the mean field, the sextic coupling of the condensate can be promoted to a variable whose conjugate time does not stop where the scalar clock does; in a one-mode quantum model this clock needs no boundary rule at infinite volume and its expanding part does not recollapse. The construction can be embedded in a GFT extended with a global pair; it is not derived from one. Growth. In a two-mode model, inside the horizon and for an environment that records the number of quanta, the distribution of the quanta of the perturbation is exactly conserved, on the mean and on each realisation of a classical noise: its power, which is what growth data measure, does not change (in the runs, within 0.07 ε up to ε = 0.01). The brake of about −1.5 ε on the mean over the realisations acts on the correlation between background and perturbation, a loss of phase. Where the model is read, ε ≤ 0.01, even that brake is below the sensitivity of current growth measurements, which therefore do not see the environment, under the stated hypothesis that the shift of the volume perturbation is that of the matter perturbation. The amplitude of the primordial spectrum allows a local piece of the environment only with a strength per mode below about 3×10⁻¹⁴ for white noise, and up to 2×10⁻¹¹ for a noise with memory, far below the range studied for the uniform environment. An environment on the sextic clock. If the environment acts per unit of the sextic clock instead (a stated hypothesis, with the strength taken from the mean number of quanta), its strength grows as the cube of the volume and the first-order brake is not bounded. Beyond first order, in the two-mode model (a test not evaluable as pre-registered, read after the numbers), the rate of the brake on the correlation between background and perturbation saturates at its Zeno limits, −3(1−q²)/4 and −3/4 per e-fold of the scale factor on the two branches (−0.56 at q = 0.5, and −0.75), if the total number of quanta is recorded, and grows as −6ε² if each mode is; the values depend on the correlation read, and for the power the two environments coincide. The environment. If it records the squared modulus, the mean of the volume gives G_eff > G: the ceiling G_eff ≤ G of that paper holds for environments that record the number of quanta. Which reading of the volume is the physical one, and what the environment is made of, remain open. Of the 28 tests in Table 1, 15 held as pre-registered, 10 held only with amendments made after the numbers, and 3 were not evaluable as written and are read after the numbers; the expectations that failed are reported. Files: the paper (pdf and LaTeX source); the reproducibility package (codes, outputs, pre-registrations, with an md5 manifest and a check script); the register of the names of the checks used in Appendix A; the register of the notes removed from the text, which links each sentence of the paper to its sources. An Italian reading translation is included (pdf); the English text is the reference.",
+"arxiv": "",
+"journal_version": false,
+"created": "2026-12-24",
+"fit": 0.04,
+"gate": 0.4,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [
+[
+0.021809291456350195,
+"W4288079944"
+],
+[
+0.01702279599423873,
+"W4414344378"
+],
+[
+0.014855350941542415,
+"W4292875581"
+]
+],
+"isme": false,
+"coauthors": [],
+"your_topics": [],
+"parts": [
+0.0,
+0.0,
+0.06,
+0.0,
+0.0
+],
+"score": 0.4,
+"nrefs": 38
+},
+{
 "id": "W7235339270",
 "doi": "10.1142/s0218301327410059",
 "title": "Charm quark energy loss fluctuations in clumpy color string medium",
@@ -15455,7 +15522,7 @@
 "topR": [],
 "topE": [
 [
-0.017283686046962208,
+0.017283686046962204,
 "W4407073277"
 ],
 [
@@ -16373,6 +16440,77 @@
 "nrefs": 45
 },
 {
+"id": "W7253880273",
+"doi": "10.48550/arxiv.2612.31208",
+"title": "Complete D3-brane actions at order $(α')^2$",
+"date": "2026-12-18",
+"type": "preprint",
+"venue": "arXiv",
+"url": "https://arxiv.org/abs/2612.31208",
+"authors": [
+"Federico Compagnin",
+"Andreas Schachner"
+],
+"author_ids": [
+"A5082684679",
+"A5080368051"
+],
+"topics": [
+[
+"T10025",
+"Black Holes and Theoretical Physics",
+1.0
+],
+[
+"T10048",
+"Particle physics theoretical and experimental studies",
+0
+],
+[
+"T11415",
+"Noncommutative and Quantum Gravity Theories",
+0
+]
+],
+"abstract": "We determine the corrections at order $(α')^2$ to the bosonic Dirac-Born-Infeld and Wess-Zumino actions of a single D3-brane at disk level, up to and including four fields. The M-theory calculation of the companion paper arXiv:2612.27028 determines these interactions for a restricted set of light-cone polarisations. To obtain a covariant action, including the worldvolume gauge field, we combine this information with T-duality, S-duality, supersymmetry Ward identities and disk amplitudes. Among others, we compute novel tree-level scattering amplitudes involving massless closed-string states scattering off a flat D3-brane, up to four points and including RR states. These results, including the new disk amplitudes and couplings in both frames, are available on GitHub https://github.com/Federico-Compagnin/d3-brane-alpha2-couplings. We provide a proposal for the $(α')^2$ corrections to all orders in the string coupling by organising the disk couplings according to their $U(1)_R$ charge and proposing a modular completion using the coefficient functions derived in arXiv:2612.27028. As an application and verification, we evaluate these couplings for different background solutions. We also compute the potential of a D3-brane probe in the Klebanov-Strassler throat. The corrections cancel even upon adding a supersymmetry-breaking component to the imaginary self-dual three-form flux and adjusting the warp factor accordingly.",
+"arxiv": "2612.31208",
+"journal_version": false,
+"created": "2026-12-22",
+"fit": 0.047,
+"gate": 0.47,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [
+[
+0.012156371892948917,
+"W4300925895"
+],
+[
+0.010946724130299295,
+"W2099822476"
+],
+[
+0.009854822519565374,
+"W2037228718"
+]
+],
+"isme": false,
+"coauthors": [],
+"your_topics": [
+"Particle physics theoretical and experimental studies"
+],
+"parts": [
+0.0,
+0.0,
+0.03,
+0.0,
+0.0
+],
+"score": 0.2,
+"nrefs": 77
+},
+{
 "id": "W7165042025",
 "doi": "10.1007/jhep12(2026)218",
 "title": "Precision renormalisation and improvement of Nf = 3 lattice QCD with Wilson fermions",
@@ -16638,77 +16776,6 @@
 ],
 "score": 0.2,
 "nrefs": 51
-},
-{
-"id": "W7253880273",
-"doi": "10.48550/arxiv.2612.31208",
-"title": "Complete D3-brane actions at order $(α')^2$",
-"date": "2026-12-18",
-"type": "preprint",
-"venue": "arXiv",
-"url": "https://arxiv.org/abs/2612.31208",
-"authors": [
-"Federico Compagnin",
-"Andreas Schachner"
-],
-"author_ids": [
-"A5082684679",
-"A5080368051"
-],
-"topics": [
-[
-"T10025",
-"Black Holes and Theoretical Physics",
-1.0
-],
-[
-"T10048",
-"Particle physics theoretical and experimental studies",
-0
-],
-[
-"T11415",
-"Noncommutative and Quantum Gravity Theories",
-0
-]
-],
-"abstract": "We determine the corrections at order $(α')^2$ to the bosonic Dirac-Born-Infeld and Wess-Zumino actions of a single D3-brane at disk level, up to and including four fields. The M-theory calculation of the companion paper arXiv:2612.27028 determines these interactions for a restricted set of light-cone polarisations. To obtain a covariant action, including the worldvolume gauge field, we combine this information with T-duality, S-duality, supersymmetry Ward identities and disk amplitudes. Among others, we compute novel tree-level scattering amplitudes involving massless closed-string states scattering off a flat D3-brane, up to four points and including RR states. These results, including the new disk amplitudes and couplings in both frames, are available on GitHub https://github.com/Federico-Compagnin/d3-brane-alpha2-couplings. We provide a proposal for the $(α')^2$ corrections to all orders in the string coupling by organising the disk couplings according to their $U(1)_R$ charge and proposing a modular completion using the coefficient functions derived in arXiv:2612.27028. As an application and verification, we evaluate these couplings for different background solutions. We also compute the potential of a D3-brane probe in the Klebanov-Strassler throat. The corrections cancel even upon adding a supersymmetry-breaking component to the imaginary self-dual three-form flux and adjusting the warp factor accordingly.",
-"arxiv": "2612.31208",
-"journal_version": false,
-"created": "2026-12-22",
-"fit": 0.047,
-"gate": 0.47,
-"citR": [],
-"citE": [],
-"topR": [],
-"topE": [
-[
-0.012156371892948917,
-"W4300925895"
-],
-[
-0.010946724130299295,
-"W2099822476"
-],
-[
-0.009854822519565374,
-"W2037228718"
-]
-],
-"isme": false,
-"coauthors": [],
-"your_topics": [
-"Particle physics theoretical and experimental studies"
-],
-"parts": [
-0.0,
-0.0,
-0.03,
-0.0,
-0.0
-],
-"score": 0.2,
-"nrefs": 77
 },
 {
 "id": "W7253927771",
@@ -17390,7 +17457,7 @@
 "A5126252054",
 "A5170297598",
 "A5122183930",
-"",
+"A5170804158",
 "A5170319380",
 "A5149763760",
 "A5122115549",
@@ -18796,6 +18863,114 @@
 "nrefs": 58
 },
 {
+"id": "W7252866260",
+"doi": "10.5281/zenodo.25385812",
+"title": "Energy asks for geometry: a linear Regge law with stiffness-controlled G from entanglement fabrics",
+"date": "2026-12-18",
+"type": "other",
+"venue": "Zenodo (CERN European Organization for Nuclear Research)",
+"url": "https://doi.org/10.5281/zenodo.25385812",
+"authors": [
+"Rolando Erices"
+],
+"author_ids": [
+"A5169637270"
+],
+"topics": [
+[
+"T11415",
+"Noncommutative and Quantum Gravity Theories",
+0.9883000254631042
+],
+[
+"T11960",
+"Relativity and Gravitational Theory",
+0.004999999888241291
+],
+[
+"T10025",
+"Black Holes and Theoretical Physics",
+0.0027000000700354576
+]
+],
+"abstract": "We test whether the entanglement stiffness that holds locality in an emergent-space fabricresponds to energy like gravity. In Gaussian lattice fermion models we find the following. (i)A static mass relaxes a self-consistent (Gross–Neveu-type) stiffness (δm ≈ −0.05) and shortensnearby emergent distances (Δℓ ≈ −0.10 to −0.15), with a short (Yukawa) range. (ii) Next tothe mass, entanglement moves from inside each node to the network (+10% mutual informationwith neighbours). (iii) In an isotropic two-orbital fabric, a node with five instead of six threadsproduces an emergent cone whose local energy is linear in the deficit angle and carries the signof 2 + 1 gravity (deficit → positive energy); the effective coupling Geff = δ/8πE grows with thestiffness from ≈ 1.5 to ≈ 4.4, and in three dimensions curvature sits on hinges with energy ∝length ×δ, the form of the Regge action; E/δ is independent of system size and integration radiusto four digits. (iv) With dynamical threads, removing threads next to a mass lowers the energy.(v) In the same fabric, a cone made by straining threads costs a non-linear energy that growswith the area (elasticity), whereas one made by missing threads costs E ∝ δ locally (Regge);Geff ∝ Δ1.1(tv)−0.7, i.e. node stiffness over thread strength. (vi) Disc entropies obey an arealaw S = sNb + c (residuals ≤ 0.1%), 1/G grows with the entanglement per boundary thread,and cones satisfy a first law δE = T δS with T ≈ 0.74×gap (±13%); the entropic and Reggecouplings are, however, not related by a universal factor. We also report negative results: scalarstiffness gives no long range even at criticality, orientational cones obey an almost quadratic(elastic) law, and local thread flips produce no attraction between masses because they conservetotal curvature. No claim is made about physical spacetime.",
+"arxiv": "",
+"journal_version": false,
+"created": "2026-12-19",
+"fit": 0.0,
+"gate": 1.0,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [],
+"isme": false,
+"coauthors": [],
+"your_topics": [],
+"parts": [
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+],
+"score": 0.0,
+"nrefs": 0
+},
+{
+"id": "W4417000435",
+"doi": "10.1007/jhep12(2026)208",
+"title": "Generalized Schur limit, modular differential equations and quantum monodromy traces",
+"date": "2026-12-18",
+"type": "article",
+"venue": "Journal of High Energy Physics",
+"url": "https://doi.org/10.1007/jhep12(2026)208",
+"authors": [
+"Anirudh Deb"
+],
+"author_ids": [
+"A5094106145"
+],
+"topics": [
+[
+"T10025",
+"Black Holes and Theoretical Physics",
+0.7279999852180481
+],
+[
+"T10287",
+"Algebraic structures and combinatorial models",
+0.24819999933242798
+],
+[
+"T10061",
+"Algebraic Geometry and Number Theory",
+0.010900000110268593
+]
+],
+"abstract": "We explore some aspects of the generalized Schur limit, defined in [1]. Based on several examples, we conjecture that the generalized Schur limit as a function of α solves a modular linear differential equation of fixed order, with coefficients depending on α. We also observe in examples that for Argyres-Douglas theories of type (A 1, G) with G = A n, D n, the generalized Schur limit for certain negative integer values of α, coincides with the trace of higher powers of the quantum monodromy operator. This hints at a more general correspondence between the wall-crossing invariant traces on the Coulomb branch and the generalized Schur limit, which is related to the Higgs branch.",
+"arxiv": "2512.02102",
+"journal_version": true,
+"created": "2025-12-04",
+"fit": 0.0,
+"gate": 1.0,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [],
+"isme": false,
+"coauthors": [],
+"your_topics": [],
+"parts": [
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+],
+"score": 0.0,
+"nrefs": 48
+},
+{
 "id": "W7153071837",
 "doi": "10.1103/jb3m-277h",
 "title": "Gaussian pseudo-gauge invariant hydrodynamics with spin",
@@ -18986,114 +19161,6 @@
 ],
 "score": 0.0,
 "nrefs": 60
-},
-{
-"id": "W7252866260",
-"doi": "10.5281/zenodo.25385812",
-"title": "Energy asks for geometry: a linear Regge law with stiffness-controlled G from entanglement fabrics",
-"date": "2026-12-18",
-"type": "other",
-"venue": "Zenodo (CERN European Organization for Nuclear Research)",
-"url": "https://doi.org/10.5281/zenodo.25385812",
-"authors": [
-"Rolando Erices"
-],
-"author_ids": [
-"A5169637270"
-],
-"topics": [
-[
-"T11415",
-"Noncommutative and Quantum Gravity Theories",
-0.9883000254631042
-],
-[
-"T11960",
-"Relativity and Gravitational Theory",
-0.004999999888241291
-],
-[
-"T10025",
-"Black Holes and Theoretical Physics",
-0.0027000000700354576
-]
-],
-"abstract": "We test whether the entanglement stiffness that holds locality in an emergent-space fabricresponds to energy like gravity. In Gaussian lattice fermion models we find the following. (i)A static mass relaxes a self-consistent (Gross–Neveu-type) stiffness (δm ≈ −0.05) and shortensnearby emergent distances (Δℓ ≈ −0.10 to −0.15), with a short (Yukawa) range. (ii) Next tothe mass, entanglement moves from inside each node to the network (+10% mutual informationwith neighbours). (iii) In an isotropic two-orbital fabric, a node with five instead of six threadsproduces an emergent cone whose local energy is linear in the deficit angle and carries the signof 2 + 1 gravity (deficit → positive energy); the effective coupling Geff = δ/8πE grows with thestiffness from ≈ 1.5 to ≈ 4.4, and in three dimensions curvature sits on hinges with energy ∝length ×δ, the form of the Regge action; E/δ is independent of system size and integration radiusto four digits. (iv) With dynamical threads, removing threads next to a mass lowers the energy.(v) In the same fabric, a cone made by straining threads costs a non-linear energy that growswith the area (elasticity), whereas one made by missing threads costs E ∝ δ locally (Regge);Geff ∝ Δ1.1(tv)−0.7, i.e. node stiffness over thread strength. (vi) Disc entropies obey an arealaw S = sNb + c (residuals ≤ 0.1%), 1/G grows with the entanglement per boundary thread,and cones satisfy a first law δE = T δS with T ≈ 0.74×gap (±13%); the entropic and Reggecouplings are, however, not related by a universal factor. We also report negative results: scalarstiffness gives no long range even at criticality, orientational cones obey an almost quadratic(elastic) law, and local thread flips produce no attraction between masses because they conservetotal curvature. No claim is made about physical spacetime.",
-"arxiv": "",
-"journal_version": false,
-"created": "2026-12-19",
-"fit": 0.0,
-"gate": 1.0,
-"citR": [],
-"citE": [],
-"topR": [],
-"topE": [],
-"isme": false,
-"coauthors": [],
-"your_topics": [],
-"parts": [
-0.0,
-0.0,
-0.0,
-0.0,
-0.0
-],
-"score": 0.0,
-"nrefs": 0
-},
-{
-"id": "W4417000435",
-"doi": "10.1007/jhep12(2026)208",
-"title": "Generalized Schur limit, modular differential equations and quantum monodromy traces",
-"date": "2026-12-18",
-"type": "article",
-"venue": "Journal of High Energy Physics",
-"url": "https://doi.org/10.1007/jhep12(2026)208",
-"authors": [
-"Anirudh Deb"
-],
-"author_ids": [
-"A5094106145"
-],
-"topics": [
-[
-"T10025",
-"Black Holes and Theoretical Physics",
-0.7279999852180481
-],
-[
-"T10287",
-"Algebraic structures and combinatorial models",
-0.24819999933242798
-],
-[
-"T10061",
-"Algebraic Geometry and Number Theory",
-0.010900000110268593
-]
-],
-"abstract": "We explore some aspects of the generalized Schur limit, defined in [1]. Based on several examples, we conjecture that the generalized Schur limit as a function of α solves a modular linear differential equation of fixed order, with coefficients depending on α. We also observe in examples that for Argyres-Douglas theories of type (A 1, G) with G = A n, D n, the generalized Schur limit for certain negative integer values of α, coincides with the trace of higher powers of the quantum monodromy operator. This hints at a more general correspondence between the wall-crossing invariant traces on the Coulomb branch and the generalized Schur limit, which is related to the Higgs branch.",
-"arxiv": "2512.02102",
-"journal_version": true,
-"created": "2025-12-04",
-"fit": 0.0,
-"gate": 1.0,
-"citR": [],
-"citE": [],
-"topR": [],
-"topE": [],
-"isme": false,
-"coauthors": [],
-"your_topics": [],
-"parts": [
-0.0,
-0.0,
-0.0,
-0.0,
-0.0
-],
-"score": 0.0,
-"nrefs": 48
 },
 {
 "id": "W7203663051",
@@ -19292,6 +19359,64 @@
 ],
 "score": 0.0,
 "nrefs": 39
+},
+{
+"id": "W7252817441",
+"doi": "10.5281/zenodo.25387058",
+"title": "Strong-Coupling Spectral Gaps and Confinement for SU(N) Lattice Gauge Hamiltonians",
+"date": "2026-12-18",
+"type": "preprint",
+"venue": "Zenodo (CERN European Organization for Nuclear Research)",
+"url": "https://doi.org/10.5281/zenodo.25387058",
+"authors": [
+"Bryan W. Daugherty",
+"Gregory Ward",
+"Shawn Ryan"
+],
+"author_ids": [
+"A5136199524",
+"A5130692634",
+"A5130633856"
+],
+"topics": [
+[
+"T10224",
+"Quantum Chromodynamics and Particle Interactions",
+0.7979000210762024
+],
+[
+"T11022",
+"Spectral Theory in Mathematical Physics",
+0.15600000321865082
+],
+[
+"T11152",
+"Stochastic processes and statistical mechanics",
+0.003100000089034438
+]
+],
+"abstract": "Volume-Uniform Bounds, Adjoint Screening, and Spatial Wilson Loops at Fixed 't Hooft Coupling We study the Kogut–Susskind Hamiltonian of pure SU(N) lattice gauge theory, H = −aΔ + b Σ_p (1 − F_p), with Δ the Laplace–Beltrami operator of the product of the link groups and F_p = N⁻¹ Re tr U_p, at strong coupling, in explicit coupling windows. The ground state Ψ₀ is strictly positive, and conjugation by it turns H − E₀ into −a times a diffusion generator with potential w = −2 log Ψ₀. By the Bakry–Émery criterion, a pointwise lower bound Ric + Hess w ≥ κ > 0 gives a spectral gap of at least aκ on the whole Hilbert space, with no dependence on the number of links. We prove such bounds by a priori estimates for the Hessian of w, obtained from the eigenvalue equation by maximum principles, with explicit trial functions and lattice sums computed in exact arithmetic. Results, for finite lattices (open boxes and tori of sufficient side), uniform in the volume; the dependence on N of each bound is the one displayed. For SU(2) and SU(3) in three dimensions: explicit gaps on explicit coupling windows. For every N ≥ 3: in three dimensions a gap of at least (4/25)·N·a whenever b/a ≤ N(N²−1)/125; with a = g²/2 and b = 2N/g², at least (2/25)·g²N whenever g²N ≥ 23.8, a window uniform at fixed 't Hooft coupling; on d-dimensional lattices a gap of at least (3/20)·N·a whenever b/a ≤ (3/200)·N(N²−1)/(d−1). Poincaré and logarithmic Sobolev inequalities for the vacuum; the covariance of two normalised Wilson loops of lengths ℓ₁, ℓ₂ is at most a constant times √(ℓ₁ℓ₂)·N⁻²; exponential clustering with a rate independent of the volume and of N; convergence of local vacuum expectations as the volume grows, with an explicit rate and the same limit for open and periodic boundary conditions. New in version 1.3. (1) The infinite-volume vacuum in the ground-state representation: the imaginary-time semigroups converge to a self-adjoint semigroup on L² of the limit measure whose generator has a simple ground state and a gap; this is for functions of the link variables, and no state on an algebra containing the electric fields is constructed. (2) Confinement of static charges: for a quark and an antiquark at lattice distance R the energy above the vacuum lies between (4/25)·N·a·R and ((N²−1)/(2N))·a·R, for every N ≥ 3 and g²N ≥ 23.8; the lower bound holds for any pair of opposite non-zero N-alities. (3) At stronger coupling the energy above the vacuum of a pair of adjoint charges is at most 36·a·N at every distance. (4) A one-sided bound for a centre-vortex ('t Hooft) insertion: minus the logarithm of its vacuum expectation is at most a constant, of order N² at fixed 't Hooft coupling, times the length of the vortex loop. (5) An area-law upper bound for equal-time Wilson loops in the vacuum: |⟨τ(U_C)⟩| ≤ (5/9)^(R·T) for a rectangle of sides R and T in a coordinate plane (on a torus, not winding), whenever b/a ≤ N(N²−1)/(1300·(d−1)), a bound in which neither the volume nor N appears; the proof conditions the space-time path measure of the Hamiltonian on the links outside the layers crossed by the loop and uses parabolic maximum principles. These are finite-lattice Hamiltonian statements at strong coupling and statements about the vacuum measure on functions of the link variables. The static-potential bounds are linear upper and lower bounds, not a value of a string tension; the area law is an upper bound only. No continuum limit and no continuum mass-gap conclusion is asserted. New in version 1.4. (1) Comparison of the whole spectrum with the electric spectrum: in every lattice dimension d, for x = (d−1)·b/(aN(N²−1)) ≤ 1/80 (in three dimensions, every g²N ≥ 26.9), in every sector of static charges and on the whole space, the k-th eigenvalue of H − E₀ lies between θ and 1/θ times the k-th eigenvalue of −aΔ, with θ = 1 − 32x − 810x² ≥ 47/100. The proof transports the vacuum measure to the Haar measure by the heat-flow map of Kim and Milman, which here is gauge-equivariant and Lipschitz with its inverse, with constants independent of the volume and of N. Consequences: the gap on gauge-invariant states is 4·a·C_F up to these factors, C_F = (N²−1)/(2N); the energy of static charges in the k-index antisymmetric representation and its dual at distance R is a·C_k·R up to these factors; a pair of adjoint charges has energy at most 8·a·C_F/θ at every distance. (2) For the infinite three-dimensional lattice, the gap m on gauge-invariant functions of the links satisfies |m/(g²N(1 − N⁻²)) − 1| ≤ 288/(g²N)² + 65610/(g²N)⁴ for g²N ≥ 42.5. (3) The potential V(R) defined by rectangular Wilson loops in the infinite-volume theory is concave, by reflection positivity of the path measure in hyperplanes through sites and in hyperplanes bisecting links, and has a string tension σ = lim V(R)/R with θ·a·C_F ≤ σ ≤ a·C_F; the gap on gauge-invariant states is 4σ up to factors 1 + O(λ). V is not identified with the bottom of the spectrum of the charged sector. (4) The Euclidean lattice Yang–Mills measure with Wilson's action in 't Hooft scaling is, for |β| < 1/(32(d−1)), a gauge-equivariant bi-Lipschitz image of the Haar measure, uniformly in the volume and in N. (5) Quantitative estimates for the integration of a subset of the link variables and for the decimation of disjoint pairs of consecutive links: after one decimation step at x ≤ 1/200 the blocked vacuum measure again satisfies the hypotheses of the transport argument, with parameter at least 9/20. Limits, stated in the paper. Every result is for the lattice Hamiltonian at fixed lattice spacing in a window of strong coupling. The decimation constants degrade at every step and are lost after a number of steps of order 1/x. On tori with sides divisible by N the pointwise curvature bound on which the method rests fails when x > 1/(4c_N), c_N = 1 or cos(π/N); for SU(3) in three dimensions this is g²N < 3√2. The results contain no renormalisation-group or multiscale estimate, give no control of intermediate or weak coupling, and say nothing about a continuum limit. Verification status. Machine-checked: the exact lattice sums and their bounds (released checker, exact rational arithmetic) and 44 Lean theorems on the standard axioms, which are lemmas used in the proofs (polynomial inequalities, identities, combinatorial and scalar steps), not the main theorems. Proved in the text only: the analytic arguments, including the proofs of the results new in versions 1.3 and 1.4. The bundle was replayed by the authors from a fresh copy; it has not been independently replayed or refereed. Changes since version 1.4.0 References [53] to [59] and the corresponding comparisons with related work: trivializing maps for lattice gauge theory (Lüscher), a logarithmic Sobolev inequality for the two-dimensional theory at all couplings (Piazza and Shen), an earlier obstruction to single-scale Bakry–Émery curvature for the Euclidean Wilson measure (Peng), other recent strong-coupling deposits, flow-based sampling, and the 2026 construction of four-dimensional Yang–Mills theory as a scaling limit with its assessment. The exact constant of Shen, Zhu and Zhu is quoted in the remark after Proposition 56 (the window of Proposition 56 is half as long as theirs). No statement or proof is changed; the checkers, the Lean files and the recorded sums are those of version 1.4.0. Changes since version 1.3.0 Section 18: Theorems 21 to 24, Lemmas 51 to 55 and 57, Propositions 53, 56 and 58. Abstract, scope and dependency tables, limitations and related work updated; references [41] to [52] added. Bundle: Lean theorem spectral_all_d; a checker for the central configurations of Theorem 24; exact checks of the new constants in the number generator.",
+"arxiv": "",
+"journal_version": false,
+"created": "2026-12-19",
+"fit": 0.0,
+"gate": 1.0,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [],
+"isme": false,
+"coauthors": [],
+"your_topics": [],
+"parts": [
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+],
+"score": 0.0,
+"nrefs": 54
 },
 {
 "id": "W7252934509",
@@ -19611,64 +19736,6 @@
 "nrefs": 74
 },
 {
-"id": "W7252817441",
-"doi": "10.5281/zenodo.25387058",
-"title": "Strong-Coupling Spectral Gaps and Confinement for SU(N) Lattice Gauge Hamiltonians",
-"date": "2026-12-18",
-"type": "preprint",
-"venue": "Zenodo (CERN European Organization for Nuclear Research)",
-"url": "https://doi.org/10.5281/zenodo.25387058",
-"authors": [
-"Bryan W. Daugherty",
-"Gregory Ward",
-"Shawn Ryan"
-],
-"author_ids": [
-"A5136199524",
-"A5130692634",
-"A5130633856"
-],
-"topics": [
-[
-"T10224",
-"Quantum Chromodynamics and Particle Interactions",
-0.7979000210762024
-],
-[
-"T11022",
-"Spectral Theory in Mathematical Physics",
-0.15600000321865082
-],
-[
-"T11152",
-"Stochastic processes and statistical mechanics",
-0.003100000089034438
-]
-],
-"abstract": "Volume-Uniform Bounds, Adjoint Screening, and Spatial Wilson Loops at Fixed 't Hooft Coupling We study the Kogut–Susskind Hamiltonian of pure SU(N) lattice gauge theory, H = −aΔ + b Σ_p (1 − F_p), with Δ the Laplace–Beltrami operator of the product of the link groups and F_p = N⁻¹ Re tr U_p, at strong coupling, in explicit coupling windows. The ground state Ψ₀ is strictly positive, and conjugation by it turns H − E₀ into −a times a diffusion generator with potential w = −2 log Ψ₀. By the Bakry–Émery criterion, a pointwise lower bound Ric + Hess w ≥ κ > 0 gives a spectral gap of at least aκ on the whole Hilbert space, with no dependence on the number of links. We prove such bounds by a priori estimates for the Hessian of w, obtained from the eigenvalue equation by maximum principles, with explicit trial functions and lattice sums computed in exact arithmetic. Results, for finite lattices (open boxes and tori of sufficient side), uniform in the volume; the dependence on N of each bound is the one displayed. For SU(2) and SU(3) in three dimensions: explicit gaps on explicit coupling windows. For every N ≥ 3: in three dimensions a gap of at least (4/25)·N·a whenever b/a ≤ N(N²−1)/125; with a = g²/2 and b = 2N/g², at least (2/25)·g²N whenever g²N ≥ 23.8, a window uniform at fixed 't Hooft coupling; on d-dimensional lattices a gap of at least (3/20)·N·a whenever b/a ≤ (3/200)·N(N²−1)/(d−1). Poincaré and logarithmic Sobolev inequalities for the vacuum; the covariance of two normalised Wilson loops of lengths ℓ₁, ℓ₂ is at most a constant times √(ℓ₁ℓ₂)·N⁻²; exponential clustering with a rate independent of the volume and of N; convergence of local vacuum expectations as the volume grows, with an explicit rate and the same limit for open and periodic boundary conditions. New in version 1.3. (1) The infinite-volume vacuum in the ground-state representation: the imaginary-time semigroups converge to a self-adjoint semigroup on L² of the limit measure whose generator has a simple ground state and a gap; this is for functions of the link variables, and no state on an algebra containing the electric fields is constructed. (2) Confinement of static charges: for a quark and an antiquark at lattice distance R the energy above the vacuum lies between (4/25)·N·a·R and ((N²−1)/(2N))·a·R, for every N ≥ 3 and g²N ≥ 23.8; the lower bound holds for any pair of opposite non-zero N-alities. (3) At stronger coupling the energy above the vacuum of a pair of adjoint charges is at most 36·a·N at every distance. (4) A one-sided bound for a centre-vortex ('t Hooft) insertion: minus the logarithm of its vacuum expectation is at most a constant, of order N² at fixed 't Hooft coupling, times the length of the vortex loop. (5) An area-law upper bound for equal-time Wilson loops in the vacuum: |⟨τ(U_C)⟩| ≤ (5/9)^(R·T) for a rectangle of sides R and T in a coordinate plane (on a torus, not winding), whenever b/a ≤ N(N²−1)/(1300·(d−1)), a bound in which neither the volume nor N appears; the proof conditions the space-time path measure of the Hamiltonian on the links outside the layers crossed by the loop and uses parabolic maximum principles. These are finite-lattice Hamiltonian statements at strong coupling and statements about the vacuum measure on functions of the link variables. The static-potential bounds are linear upper and lower bounds, not a value of a string tension; the area law is an upper bound only. No continuum limit and no continuum mass-gap conclusion is asserted. New in version 1.4. (1) Comparison of the whole spectrum with the electric spectrum: in every lattice dimension d, for x = (d−1)·b/(aN(N²−1)) ≤ 1/80 (in three dimensions, every g²N ≥ 26.9), in every sector of static charges and on the whole space, the k-th eigenvalue of H − E₀ lies between θ and 1/θ times the k-th eigenvalue of −aΔ, with θ = 1 − 32x − 810x² ≥ 47/100. The proof transports the vacuum measure to the Haar measure by the heat-flow map of Kim and Milman, which here is gauge-equivariant and Lipschitz with its inverse, with constants independent of the volume and of N. Consequences: the gap on gauge-invariant states is 4·a·C_F up to these factors, C_F = (N²−1)/(2N); the energy of static charges in the k-index antisymmetric representation and its dual at distance R is a·C_k·R up to these factors; a pair of adjoint charges has energy at most 8·a·C_F/θ at every distance. (2) For the infinite three-dimensional lattice, the gap m on gauge-invariant functions of the links satisfies |m/(g²N(1 − N⁻²)) − 1| ≤ 288/(g²N)² + 65610/(g²N)⁴ for g²N ≥ 42.5. (3) The potential V(R) defined by rectangular Wilson loops in the infinite-volume theory is concave, by reflection positivity of the path measure in hyperplanes through sites and in hyperplanes bisecting links, and has a string tension σ = lim V(R)/R with θ·a·C_F ≤ σ ≤ a·C_F; the gap on gauge-invariant states is 4σ up to factors 1 + O(λ). V is not identified with the bottom of the spectrum of the charged sector. (4) The Euclidean lattice Yang–Mills measure with Wilson's action in 't Hooft scaling is, for |β| < 1/(32(d−1)), a gauge-equivariant bi-Lipschitz image of the Haar measure, uniformly in the volume and in N. (5) Quantitative estimates for the integration of a subset of the link variables and for the decimation of disjoint pairs of consecutive links: after one decimation step at x ≤ 1/200 the blocked vacuum measure again satisfies the hypotheses of the transport argument, with parameter at least 9/20. Limits, stated in the paper. Every result is for the lattice Hamiltonian at fixed lattice spacing in a window of strong coupling. The decimation constants degrade at every step and are lost after a number of steps of order 1/x. On tori with sides divisible by N the pointwise curvature bound on which the method rests fails when x > 1/(4c_N), c_N = 1 or cos(π/N); for SU(3) in three dimensions this is g²N < 3√2. The results contain no renormalisation-group or multiscale estimate, give no control of intermediate or weak coupling, and say nothing about a continuum limit. Verification status. Machine-checked: the exact lattice sums and their bounds (released checker, exact rational arithmetic) and 44 Lean theorems on the standard axioms, which are lemmas used in the proofs (polynomial inequalities, identities, combinatorial and scalar steps), not the main theorems. Proved in the text only: the analytic arguments, including the proofs of the results new in versions 1.3 and 1.4. The bundle was replayed by the authors from a fresh copy; it has not been independently replayed or refereed. Changes since version 1.4.0 References [53] to [59] and the corresponding comparisons with related work: trivializing maps for lattice gauge theory (Lüscher), a logarithmic Sobolev inequality for the two-dimensional theory at all couplings (Piazza and Shen), an earlier obstruction to single-scale Bakry–Émery curvature for the Euclidean Wilson measure (Peng), other recent strong-coupling deposits, flow-based sampling, and the 2026 construction of four-dimensional Yang–Mills theory as a scaling limit with its assessment. The exact constant of Shen, Zhu and Zhu is quoted in the remark after Proposition 56 (the window of Proposition 56 is half as long as theirs). No statement or proof is changed; the checkers, the Lean files and the recorded sums are those of version 1.4.0. Changes since version 1.3.0 Section 18: Theorems 21 to 24, Lemmas 51 to 55 and 57, Propositions 53, 56 and 58. Abstract, scope and dependency tables, limitations and related work updated; references [41] to [52] added. Bundle: Lean theorem spectral_all_d; a checker for the central configurations of Theorem 24; exact checks of the new constants in the number generator.",
-"arxiv": "",
-"journal_version": false,
-"created": "2026-12-19",
-"fit": 0.0,
-"gate": 1.0,
-"citR": [],
-"citE": [],
-"topR": [],
-"topE": [],
-"isme": false,
-"coauthors": [],
-"your_topics": [],
-"parts": [
-0.0,
-0.0,
-0.0,
-0.0,
-0.0
-],
-"score": 0.0,
-"nrefs": 54
-},
-{
 "id": "W7252874182",
 "doi": "10.5281/zenodo.25388216",
 "title": "Long-range attraction and curvature screening of matter in entanglement fabrics",
@@ -19700,6 +19767,60 @@
 ]
 ],
 "abstract": "AbstractIn earlier work, emergent geometry was built by controlling entanglement stiffness [1], andthe curvature of missing threads was shown to follow a linear Regge-type law with a stiffnesscontrolledcoupling, an area law and a first law δE = T δS with T set by the gap [2]. Here westudy how such fabrics respond to matter at long distance. (i) In a gapped relativistic (Dirac)fabric without Fermi surface, the self-consistent stiffness mode becomes massless as its couplingapproaches the condensation threshold gc = 1/χ(0), although the fermions remain gapped: therange diverges as (1 − g/gc)−1/2 (0.4 → 12.7 sites), the tail is monotonic, it is logarithmicin 2D, and in 3D r δm(r) is constant, giving a 1/r potential and attraction between sources.(ii) Curvature carries scalar charge of the opposite sign to matter: a cone with energy E has(Q/E)Δ between −0.35 and −1.6, so the equivalence principle fails in its naive form. (iii)Consistently, when threads can be removed, the fabric screens matter: the scalar charge of atrapped particle drops by 86%, and neutrality is reached after ≈ 9.6 removed threads per particle,independently of the strain stiffness. (iv) The screening does not stop at neutrality: removal-typedynamics fracture the fabric, flips cannot create net curvature, and strain relaxation replaces theconnectivity response by elasticity. All results concern many-body models and make no claimabout physical spacetime.",
+"arxiv": "",
+"journal_version": false,
+"created": "2026-12-19",
+"fit": 0.0,
+"gate": 1.0,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [],
+"isme": false,
+"coauthors": [],
+"your_topics": [],
+"parts": [
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+],
+"score": 0.0,
+"nrefs": 0
+},
+{
+"id": "W7252913392",
+"doi": "10.5281/zenodo.25399379",
+"title": "Counting entanglement: an induced Einstein–Hilbert term and a Gauss law in thread counts, with lapse-weighted energy ratios consistent with γ = 1, in fixed-quantum entanglement fabrics",
+"date": "2026-12-18",
+"type": "other",
+"venue": "Zenodo (CERN European Organization for Nuclear Research)",
+"url": "https://doi.org/10.5281/zenodo.25399379",
+"authors": [
+"R. Erices"
+],
+"author_ids": [
+"A5169561103"
+],
+"topics": [
+[
+"T11415",
+"Noncommutative and Quantum Gravity Theories",
+0.9487000107765198
+],
+[
+"T11960",
+"Relativity and Gravitational Theory",
+0.03139999881386757
+],
+[
+"T10095",
+"Cosmology and Gravitation Theories",
+0.009600000455975533
+]
+],
+"abstract": "AbstractIn a previous paper, static entanglement fabrics in which geometry is carried by threadstrengths gave only a fourth-order conformal response with the sign of an ordinary material. Here geometry is carried by counting: every thread carries the same entanglement quantum,volume is the number of nodes and curvature is the local deficit of threads. For time-symmetric,conformally flat spatial geometries, random fabrics give a coordination deficit Δz = −CRℓ2with C → 1.02–1.04 at long wavelengths (ℓ the node spacing); on H3 the response is nonlinear. The zero-point energy of bosonic threads contains a term linear in R with the gravitational sign(G ≈ 0.28 in units of ℓ, from small curved fabrics without error analysis); fermionic threads givethe opposite sign. The lapse is taken to act as a Lagrange multiplier; in 2+1-dimensional causalfabrics a local counting clock reads it (L ∝ N0.997±0.013), threads inside clock-defined layers readthe spatial curvature to 1% and are blind to the lapse, and the lapse then enters the energylinearly if the energy is additive over events. Fabrics built at the constraint geometry carrythe integrated thread deficit of the Gauss law, also in strong field, and a relaxation rule thatuses the Gauss-law target converges to within about 15% of that solution; these tests check thecurvature–count relation, not the dynamics. Given the lapse ansatz, the ratio of lapse-weightedenergies is consistent with a local, linear energy response, 2X/Y → 0.985±0.030 (γ), over severalmodes and boxes up to 403. The cubic lapse vertex reaches the Einstein value 3 at the longestwavelengths (3.08 ± 0.11), but its extrapolation depends on the fit form, so β is not determinedbeyond order unity. Which dynamics selects the lapse remains open. All results concern latticemodels",
 "arxiv": "",
 "journal_version": false,
 "created": "2026-12-19",
@@ -20060,6 +20181,60 @@
 "nrefs": 18
 },
 {
+"id": "W7252890213",
+"doi": "10.5281/zenodo.25391914",
+"title": "Clocks made of threads: weak-field Schwarzschild in entanglement fabrics, conditioned on a Gauss-law constraint",
+"date": "2026-12-18",
+"type": "article",
+"venue": "Zenodo (CERN European Organization for Nuclear Research)",
+"url": "https://doi.org/10.5281/zenodo.25391914",
+"authors": [
+"Rolando Erices"
+],
+"author_ids": [
+"A5169637270"
+],
+"topics": [
+[
+"T10025",
+"Black Holes and Theoretical Physics",
+0.5268999934196472
+],
+[
+"T11415",
+"Noncommutative and Quantum Gravity Theories",
+0.3529999852180481
+],
+[
+"T11960",
+"Relativity and Gravitational Theory",
+0.07029999792575836
+]
+],
+"abstract": "AbstractWe ask which ingredients make emergent geometry in fermionic entanglement fabrics, wheredistances are read from the mutual information of neighbouring nodes, reproduce the weak-fieldSchwarzschild metric (γ = β = 1 with a 1/r profile). (i) Ensembles of fabrics remove the shearcost but not the volume cost: around a mass, clocks slow and space stretches only within one ortwo neighbour shells. Bond strain in elastic fabrics is that of a dilation centre, traceless outsidethe source, and a grand-canonical fabric shows no excess of nodes; a fabric with locally conservednodes is flat outside the source. (ii) If the volume obeys a Gauss-law (Hamiltonian) constraint,γ = 1/χ, with χ = −d ln ω/d ln ℓ the clock–stretch susceptibility. An invariant local signal speedrequires a gapless fabric whose clocks are made of threads, so that γ = λ/ℓ; with the constraintimposed, exact clocks track space at every radius and give γ = 1.00–1.01 for a weak source.(iii) The exponential length law of earlier papers gives β ≈ 0.77–0.80 (analytically 3/4), whichMercury excludes. In the infinite lattice a thread’s mutual information follows I ∝ f1.23, andβ = 0.99 if −log I is read as the conformal factor. (iv) The lattice modular Hamiltonian ofballs approaches the local Bisognano–Wichmann form (ratio 0.96 at R = 6), but the vacuumresponse to deformations does not reproduce Jacobson’s entanglement equilibrium, because thearea in cutoff units is fixed. Further tests show a Weyl-like conformal sector, softened transversetracelessthread modes and an induced curvature term with the sign of an ordinary material. The constraint remains an input; a causal time structure appears to be the missing ingredient. All results concern lattice models and make no claim about physical spacetime.",
+"arxiv": "",
+"journal_version": false,
+"created": "2026-12-19",
+"fit": 0.0,
+"gate": 1.0,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [],
+"isme": false,
+"coauthors": [],
+"your_topics": [],
+"parts": [
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+],
+"score": 0.0,
+"nrefs": 13
+},
+{
 "id": "W7252892342",
 "doi": "10.5281/zenodo.25366096",
 "title": "Feedback catch of a kicked eternal traversable wormhole in the Maldacena-Qi reduced model: an exact bound",
@@ -20091,60 +20266,6 @@
 ]
 ],
 "abstract": "v4 (not reviewed by any expert). v4 is a correction: it removes wording in v3 that implied expert review. It has not been reviewed. Content is otherwise as in v3. v3. Reduced Maldacena-Qi model with a feedback-raised coupling capped at F times eta0. Energy conservation gives the largest catchable kick K_max/K_c = sqrt((F - Delta)/(1 - Delta)) for a single channel of dimension Delta. For the physical q = 4 SYK case (Delta = 1/4) and F = 3 this is 1.915. The earlier headline value sqrt(5) = 2.236 is the Delta = 1/2 case. That corresponds to q = 2 SYK, which is quadratic and non-chaotic, so the reduced Schwarzian model does not apply. Those numbers now illustrate the method only. The bound is the escape velocity from the boosted well and is not claimed as a new result on its own. The reduced model is expected to fail before the limit, through heating and conformal-tower excitation. Also includes the closed-form reaction deadline (Delta = 1/2 illustration) and a comparison of several channels. AI disclosure: derived with Claude (Anthropic), with blind checks by ChatGPT and Gemini. AI agreement is not independent human review.",
-"arxiv": "",
-"journal_version": false,
-"created": "2026-12-19",
-"fit": 0.0,
-"gate": 1.0,
-"citR": [],
-"citE": [],
-"topR": [],
-"topE": [],
-"isme": false,
-"coauthors": [],
-"your_topics": [],
-"parts": [
-0.0,
-0.0,
-0.0,
-0.0,
-0.0
-],
-"score": 0.0,
-"nrefs": 0
-},
-{
-"id": "W7252913392",
-"doi": "10.5281/zenodo.25399379",
-"title": "Counting entanglement: an induced Einstein–Hilbert term and a Gauss law in thread counts, with lapse-weighted energy ratios consistent with γ = 1, in fixed-quantum entanglement fabrics",
-"date": "2026-12-18",
-"type": "other",
-"venue": "Zenodo (CERN European Organization for Nuclear Research)",
-"url": "https://doi.org/10.5281/zenodo.25399379",
-"authors": [
-"R. Erices"
-],
-"author_ids": [
-"A5169561103"
-],
-"topics": [
-[
-"T11415",
-"Noncommutative and Quantum Gravity Theories",
-0.9487000107765198
-],
-[
-"T11960",
-"Relativity and Gravitational Theory",
-0.03139999881386757
-],
-[
-"T10095",
-"Cosmology and Gravitation Theories",
-0.009600000455975533
-]
-],
-"abstract": "AbstractIn a previous paper, static entanglement fabrics in which geometry is carried by threadstrengths gave only a fourth-order conformal response with the sign of an ordinary material. Here geometry is carried by counting: every thread carries the same entanglement quantum,volume is the number of nodes and curvature is the local deficit of threads. For time-symmetric,conformally flat spatial geometries, random fabrics give a coordination deficit Δz = −CRℓ2with C → 1.02–1.04 at long wavelengths (ℓ the node spacing); on H3 the response is nonlinear. The zero-point energy of bosonic threads contains a term linear in R with the gravitational sign(G ≈ 0.28 in units of ℓ, from small curved fabrics without error analysis); fermionic threads givethe opposite sign. The lapse is taken to act as a Lagrange multiplier; in 2+1-dimensional causalfabrics a local counting clock reads it (L ∝ N0.997±0.013), threads inside clock-defined layers readthe spatial curvature to 1% and are blind to the lapse, and the lapse then enters the energylinearly if the energy is additive over events. Fabrics built at the constraint geometry carrythe integrated thread deficit of the Gauss law, also in strong field, and a relaxation rule thatuses the Gauss-law target converges to within about 15% of that solution; these tests check thecurvature–count relation, not the dynamics. Given the lapse ansatz, the ratio of lapse-weightedenergies is consistent with a local, linear energy response, 2X/Y → 0.985±0.030 (γ), over severalmodes and boxes up to 403. The cubic lapse vertex reaches the Einstein value 3 at the longestwavelengths (3.08 ± 0.11), but its extrapolation depends on the fit form, so β is not determinedbeyond order unity. Which dynamics selects the lapse remains open. All results concern latticemodels",
 "arxiv": "",
 "journal_version": false,
 "created": "2026-12-19",
@@ -21615,7 +21736,7 @@
 0.0
 ],
 "score": 0.0,
-"nrefs": 6
+"nrefs": 12
 },
 {
 "id": "W7252751261",
@@ -22244,6 +22365,60 @@
 "nrefs": 0
 },
 {
+"id": "W7252840147",
+"doi": "10.1016/j.net.2026.104933",
+"title": "Simple pedestal model based on multi-tokamak confinement scaling laws",
+"date": "2026-12-18",
+"type": "article",
+"venue": "Nuclear Engineering and Technology",
+"url": "https://doi.org/10.1016/j.net.2026.104933",
+"authors": [
+"Jaemin Seo"
+],
+"author_ids": [
+"A5088507688"
+],
+"topics": [
+[
+"T10346",
+"Magnetic confinement fusion research",
+0.9872999787330627
+],
+[
+"T13769",
+"Fusion and Plasma Physics Studies",
+0.010700000450015068
+],
+[
+"T10592",
+"Fusion materials and technologies",
+0.0010000000474974513
+]
+],
+"abstract": "As fusion energy progresses from theory toward demonstration, reliable prediction of the edge pedestal becomes increasingly important. The performance of H-mode plasmas depends strongly on the pedestal pressure, which sets the boundary condition for the confined core. Existing physics-based models estimate the maximum pedestal height allowed by magnetohydrodynamic stability. Although these models provide an essential stability limit, they are computationally demanding and do not directly predict the operational pedestal under subcritical conditions. In this work, we introduce a simple pedestal model obtained by separating the pedestal contribution from widely used multi-machine confinement scaling laws. The model interprets the difference between H-mode and L-mode confinement as the enhancement by the pedestal. Despite its simple algebraic form, the upper envelope of the model agrees well with the stability-limited ceiling predicted by a physics-based surrogate. Validation against a multi-machine database further shows that our model provides reasonable operational pedestal predictions. Our model depends only on global design parameters. It is therefore computationally inexpensive, continuously differentiable, and applicable to integrated modeling and scenario optimization without iterative convergence.",
+"arxiv": "",
+"journal_version": false,
+"created": "2026-12-19",
+"fit": 0.0,
+"gate": 1.0,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [],
+"isme": false,
+"coauthors": [],
+"your_topics": [],
+"parts": [
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+],
+"score": 0.0,
+"nrefs": 30
+},
+{
 "id": "W7252842314",
 "doi": "10.13140/rg.2.2.22971.25125",
 "title": "Can Heavy-Ion Collisions Calibrate the Deconfinement Threshold of Compact Stars? What Bayesian Constraints on Baryon Stopping Can and Cannot Establish",
@@ -22859,7 +23034,7 @@
 0.0
 ],
 "score": 0.0,
-"nrefs": 11
+"nrefs": 18
 },
 {
 "id": "W7252856792",
@@ -23513,60 +23688,6 @@
 "nrefs": 0
 },
 {
-"id": "W7252890213",
-"doi": "10.5281/zenodo.25391914",
-"title": "Clocks made of threads: weak-field Schwarzschild in entanglement fabrics, conditioned on a Gauss-law constraint",
-"date": "2026-12-18",
-"type": "article",
-"venue": "Zenodo (CERN European Organization for Nuclear Research)",
-"url": "https://doi.org/10.5281/zenodo.25391914",
-"authors": [
-"Rolando Erices"
-],
-"author_ids": [
-"A5169637270"
-],
-"topics": [
-[
-"T10025",
-"Black Holes and Theoretical Physics",
-0.5268999934196472
-],
-[
-"T11415",
-"Noncommutative and Quantum Gravity Theories",
-0.3529999852180481
-],
-[
-"T11960",
-"Relativity and Gravitational Theory",
-0.07029999792575836
-]
-],
-"abstract": "AbstractWe ask which ingredients make emergent geometry in fermionic entanglement fabrics, wheredistances are read from the mutual information of neighbouring nodes, reproduce the weak-fieldSchwarzschild metric (γ = β = 1 with a 1/r profile). (i) Ensembles of fabrics remove the shearcost but not the volume cost: around a mass, clocks slow and space stretches only within one ortwo neighbour shells. Bond strain in elastic fabrics is that of a dilation centre, traceless outsidethe source, and a grand-canonical fabric shows no excess of nodes; a fabric with locally conservednodes is flat outside the source. (ii) If the volume obeys a Gauss-law (Hamiltonian) constraint,γ = 1/χ, with χ = −d ln ω/d ln ℓ the clock–stretch susceptibility. An invariant local signal speedrequires a gapless fabric whose clocks are made of threads, so that γ = λ/ℓ; with the constraintimposed, exact clocks track space at every radius and give γ = 1.00–1.01 for a weak source.(iii) The exponential length law of earlier papers gives β ≈ 0.77–0.80 (analytically 3/4), whichMercury excludes. In the infinite lattice a thread’s mutual information follows I ∝ f1.23, andβ = 0.99 if −log I is read as the conformal factor. (iv) The lattice modular Hamiltonian ofballs approaches the local Bisognano–Wichmann form (ratio 0.96 at R = 6), but the vacuumresponse to deformations does not reproduce Jacobson’s entanglement equilibrium, because thearea in cutoff units is fixed. Further tests show a Weyl-like conformal sector, softened transversetracelessthread modes and an induced curvature term with the sign of an ordinary material. The constraint remains an input; a causal time structure appears to be the missing ingredient. All results concern lattice models and make no claim about physical spacetime.",
-"arxiv": "",
-"journal_version": false,
-"created": "2026-12-19",
-"fit": 0.0,
-"gate": 1.0,
-"citR": [],
-"citE": [],
-"topR": [],
-"topE": [],
-"isme": false,
-"coauthors": [],
-"your_topics": [],
-"parts": [
-0.0,
-0.0,
-0.0,
-0.0,
-0.0
-],
-"score": 0.0,
-"nrefs": 13
-},
-{
 "id": "W7252892018",
 "doi": "10.5281/zenodo.25369830",
 "title": "VISUAL ATLAS OF MATTER • CHAPTER TWENTY-SIX YTTRIUM (Y) AND ZIRCONIUM (Zr): THE 4d GATEKEEPERS, SUPERCONDUCTORS, AND NUCLEAR CERAMICS",
@@ -23619,6 +23740,66 @@
 ],
 "score": 0.0,
 "nrefs": 3
+},
+{
+"id": "W7252892651",
+"doi": "10.1016/j.nima.2026.172349",
+"title": "Radiation damage studies of APDs using reactor neutrons up to 2×1014 n/cm2",
+"date": "2026-12-18",
+"type": "article",
+"venue": "Nuclear Instruments and Methods in Physics Research Section A: Accelerators, Spectrometers, Detectors and Associated Equipment",
+"url": "https://doi.org/10.1016/j.nima.2026.172349",
+"authors": [
+"Y. Musienko",
+"A. Heering",
+"Anton Karneyeu",
+"M. Wayne"
+],
+"author_ids": [
+"A5100817210",
+"A5110548278",
+"A5105724921",
+"A5107899165"
+],
+"topics": [
+[
+"T11044",
+"Particle Detector Development and Performance",
+0.9843999743461609
+],
+[
+"T11216",
+"Radiation Detection and Scintillator Technologies",
+0.010200000368058681
+],
+[
+"T11005",
+"Radiation Effects in Electronics",
+0.0017000000225380063
+]
+],
+"abstract": "",
+"arxiv": "",
+"journal_version": false,
+"created": "2026-12-19",
+"fit": 0.0,
+"gate": 1.0,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [],
+"isme": false,
+"coauthors": [],
+"your_topics": [],
+"parts": [
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+],
+"score": 0.0,
+"nrefs": 4
 },
 {
 "id": "W7252894985",
@@ -26257,7 +26438,7 @@
 "C. Ripoli",
 "M. Rizzi",
 "B. Sabiu",
-"G. Sartorelli",
+"Gabriella Sartorelli",
 "E. Scapparone",
 "M. Schioppa",
 "G. Scioli",
@@ -27178,60 +27359,6 @@
 "nrefs": 25
 },
 {
-"id": "W7254206312",
-"doi": "10.5281/zenodo.25331184",
-"title": "A sextic coupling as a clock: relational time and structure growth in an open GFT condensate",
-"date": "2026-12-18",
-"type": "preprint",
-"venue": "Zenodo (CERN European Organization for Nuclear Research)",
-"url": "https://doi.org/10.5281/zenodo.25331184",
-"authors": [
-"Alessandro Contin"
-],
-"author_ids": [
-"A5088308469"
-],
-"topics": [
-[
-"T11415",
-"Noncommutative and Quantum Gravity Theories",
-0.8490999937057495
-],
-[
-"T10095",
-"Cosmology and Gravitation Theories",
-0.14380000531673431
-],
-[
-"T11960",
-"Relativity and Gravitational Theory",
-0.0013000000035390258
-]
-],
-"abstract": "In a previous paper, GFT condensate cosmology as an open system: ordinary matter as a dephasing environment and the emergent Newton coupling (doi:10.5281/zenodo.23918003), an environment that records the volume of a single-mode GFT condensate, read as the number of quanta, weakens the emergent Newton coupling by an exact law, with a massless scalar field as relational clock. Here we ask how far that clock reaches, what structure growth sees of the environment, and what the environment reads. The environment is postulated, not derived: it acts per unit of the scalar clock. Clocks. Classically, on an expanding branch whose late-time dominant component has w < 1, a single massless scalar clock runs out: only a finite stretch of it is left, and an environment acting per unit of that clock accumulates only a finite brake on growth, at first order and on the mean. With the volume read as the squared modulus of the mean field, the sextic coupling of the condensate can be promoted to a variable whose conjugate time does not stop where the scalar clock does; in a one-mode quantum model this clock needs no boundary rule at infinite volume and its expanding part does not recollapse. The construction can be embedded in a GFT extended with a global pair; it is not derived from one. Growth. In a two-mode model, inside the horizon and for an environment that records the number of quanta, the distribution of the quanta of the perturbation is exactly conserved, on the mean and on each realisation of a classical noise: its power, which is what growth data measure, does not change (in the runs, within 0.07 ε up to ε = 0.01). The brake of about −1.5 ε on the mean over the realisations acts on the correlation between background and perturbation, a loss of phase. Where the model is read, ε ≤ 0.01, even that brake is below the sensitivity of current growth measurements, which therefore do not see the environment, under the stated hypothesis that the shift of the volume perturbation is that of the matter perturbation. The amplitude of the primordial spectrum allows a local piece of the environment only with a strength per mode below about 3×10⁻¹⁴ for white noise, and up to 2×10⁻¹¹ for a noise with memory, far below the range studied for the uniform environment. An environment on the sextic clock. If the environment acts per unit of the sextic clock instead (a stated hypothesis, with the strength taken from the mean number of quanta), its strength grows as the cube of the volume and the first-order brake is not bounded. Beyond first order, in the two-mode model (a test not evaluable as pre-registered, read after the numbers), the rate of the brake on the correlation between background and perturbation saturates at its Zeno limits, −3(1−q²)/4 and −3/4 per e-fold of the scale factor on the two branches (−0.56 at q = 0.5, and −0.75), if the total number of quanta is recorded, and grows as −6ε² if each mode is; the values depend on the correlation read, and for the power the two environments coincide. The environment. If it records the squared modulus, the mean of the volume gives G_eff > G: the ceiling G_eff ≤ G of that paper holds for environments that record the number of quanta. Which reading of the volume is the physical one, and what the environment is made of, remain open. Of the 28 tests in Table 1, 15 held as pre-registered, 10 held only with amendments made after the numbers, and 3 were not evaluable as written and are read after the numbers; the expectations that failed are reported. Files: the paper (pdf and LaTeX source); the reproducibility package (codes, outputs, pre-registrations, with an md5 manifest and a check script); the register of the names of the checks used in Appendix A; the register of the notes removed from the text, which links each sentence of the paper to its sources. An Italian reading translation is included (pdf); the English text is the reference.",
-"arxiv": "",
-"journal_version": false,
-"created": "2026-12-24",
-"fit": 0.0,
-"gate": 1.0,
-"citR": [],
-"citE": [],
-"topR": [],
-"topE": [],
-"isme": false,
-"coauthors": [],
-"your_topics": [],
-"parts": [
-0.0,
-0.0,
-0.0,
-0.0,
-0.0
-],
-"score": 0.0,
-"nrefs": 0
-},
-{
 "id": "W7254203419",
 "doi": "10.48550/arxiv.2612.36918",
 "title": "Weighing the Quantum: Quantum Gravity, Quantum Spacetime and Gravitized Quantum Theory",
@@ -27309,6 +27436,78 @@
 "score": 1.0,
 "late": true,
 "nrefs": 97
+},
+{
+"id": "W7254168630",
+"doi": "10.37652/juaps.2026.168764.1972",
+"title": "Investigation of nuclear structure for selected halo nuclei (²²N, ²³O, and ²⁴F) using phenomenological nuclear density distributions",
+"date": "2026-12-01",
+"type": "article",
+"venue": "Journal of university of Anbar for pure science",
+"url": "https://doi.org/10.37652/juaps.2026.168764.1972",
+"authors": [
+"Lubna Abduljabbar Mahmood",
+"Lumaa Jamal Abbas",
+"Ghaith Naima Flaiyh"
+],
+"author_ids": [
+"A5069862856",
+"A5170728559",
+"A5028444164"
+],
+"topics": [
+[
+"T10093",
+"Nuclear physics research studies",
+0.9994999766349792
+],
+[
+"T13458",
+"Astronomical and nuclear sciences",
+0.00019999999494757503
+],
+[
+"T10224",
+"Quantum Chromodynamics and Particle Interactions",
+0
+]
+],
+"abstract": "This study aims to examine nuclear matter density profiles, root-mean-square (rms) radii, and elastic charge form factors of the neutron-rich isotopes ²²N, ²³O, and ²⁴F. A double-folding model (FM) framework was employed to incorporate the essential effects of center-of-mass motion and the Pauli exclusion principle through effective two-nucleon interactions. The model expresses two-body density distributions using a pair correlation function, making it suitable for describing weakly bound halo nuclei. Within the two-frequency shell model, the nucleon density is regulated by two distinct harmonic-oscillator parameters: b_core for the compact inner region and b_valence for the extended halo region. The analysis supports neutron-halo structures in nuclei where valence neutrons occupy the 2s₁/₂ orbital. The calculated matter and neutron density distributions exhibit notable spatial extensions (long-range tails), which are key signatures of halo configurations. Moreover, the theoretical predictions agree closely with the cited experimental observations, supporting the applicability of the model.",
+"arxiv": "",
+"journal_version": false,
+"created": "2026-12-24",
+"fit": 0.018,
+"gate": 0.18,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [
+[
+0.0193012864432462,
+"W2036836787"
+],
+[
+0.012816002160628644,
+"W4407385499"
+],
+[
+0.0068390050188085515,
+"W4311771933"
+]
+],
+"isme": false,
+"coauthors": [],
+"your_topics": [],
+"parts": [
+0.0,
+0.0,
+0.06,
+0.0,
+0.0
+],
+"score": 0.1,
+"late": true,
+"nrefs": 21
 },
 {
 "id": "W7254171962",
@@ -27438,9 +27637,9 @@
 "doi": "10.58015/anagnostopoulou-vasiliki_phd2026-12-11",
 "title": "Design of Neutron and Gamma-ray Diagnostics for the Divertor Tokamak Test Facility",
 "date": "2026-12-11",
-"type": "other",
-"venue": "Università degli Studi di Roma Tor Vergata",
-"url": "https://doi.org/10.58015/anagnostopoulou-vasiliki_phd2026-12-11",
+"type": "dissertation",
+"venue": "Cineca Institutional Research Information System (Tor Vergata University)",
+"url": "https://hdl.handle.net/2108/477303",
 "authors": [
 "Vasiliki Anagnostopoulou"
 ],
@@ -27451,79 +27650,20 @@
 [
 "T10346",
 "Magnetic confinement fusion research",
-0.9711999893188477
+0.9193999767303467
 ],
 [
 "T10592",
 "Fusion materials and technologies",
-0.009100000374019146
+0.021800000220537186
 ],
 [
-"T11367",
-"Particle accelerators and beam dynamics",
-0.003700000001117587
+"T11949",
+"Nuclear Physics and Applications",
+0.021700000390410423
 ]
 ],
-"abstract": "",
-"arxiv": "",
-"journal_version": false,
-"created": "2026-12-24",
-"fit": 0.0,
-"gate": 1.0,
-"citR": [],
-"citE": [],
-"topR": [],
-"topE": [],
-"isme": false,
-"coauthors": [],
-"your_topics": [],
-"parts": [
-0.0,
-0.0,
-0.0,
-0.0,
-0.0
-],
-"score": 0.0,
-"late": true,
-"nrefs": 0
-},
-{
-"id": "W7254168630",
-"doi": "10.37652/juaps.2026.168764.1972",
-"title": "Investigation of nuclear structure for selected halo nuclei (²²N, ²³O, and ²⁴F) using phenomenological nuclear density distributions",
-"date": "2026-12-01",
-"type": "article",
-"venue": "Journal of university of Anbar for pure science",
-"url": "https://doi.org/10.37652/juaps.2026.168764.1972",
-"authors": [
-"Lubna Abduljabbar Mahmood",
-"Lumaa Jamal Abbas",
-"Ghaith Naima Flaiyh"
-],
-"author_ids": [
-"A5069862856",
-"A5170728559",
-"A5028444164"
-],
-"topics": [
-[
-"T10093",
-"Nuclear physics research studies",
-0.9994999766349792
-],
-[
-"T13458",
-"Astronomical and nuclear sciences",
-0.00019999999494757503
-],
-[
-"T10224",
-"Quantum Chromodynamics and Particle Interactions",
-0
-]
-],
-"abstract": "This study aims to examine nuclear matter density profiles, root-mean-square (rms) radii, and elastic charge form factors of the neutron-rich isotopes ²²N, ²³O, and ²⁴F. A double-folding model (FM) framework was employed to incorporate the essential effects of center-of-mass motion and the Pauli exclusion principle through effective two-nucleon interactions. The model expresses two-body density distributions using a pair correlation function, making it suitable for describing weakly bound halo nuclei. Within the two-frequency shell model, the nucleon density is regulated by two distinct harmonic-oscillator parameters: b_core for the compact inner region and b_valence for the extended halo region. The analysis supports neutron-halo structures in nuclei where valence neutrons occupy the 2s₁/₂ orbital. The calculated matter and neutron density distributions exhibit notable spatial extensions (long-range tails), which are key signatures of halo configurations. Moreover, the theoretical predictions agree closely with the cited experimental observations, supporting the applicability of the model.",
+"abstract": "The Divertor Tokamak Test (DTT) facility is a fusion research device under construction at ENEA Frascati, Italy, designed to test alternative divertor concepts and explore advanced tokamak physics. Neutron diagnostics are essential for characterising plasma performance, but the intense radiation fields and harsh operating environment pose significant challenges. These systems must measure neutron yield and its temporal and spatial evolution, focusing on 2.45 MeV neutrons from deuterium–deuterium (DD) reactions and the smaller contribution of 14.1 MeV neutrons from triton burn-up. Gamma rays and hard X-rays can also affect detector signals, although the focus remains on neutron measurements, accounting for photon contributions where relevant. This thesis investigates the design, performance and calibration of three DTT neutron and gamma-ray diagnostic systems: the Neutron Activation System (NAS), Neutron Yield Monitors (NYM) and Neutron Camera (NC). The NAS uses activation foils to measure neutron yield and investigate information on neutron energy. The NYM combine 235U fission chambers and BF3 counters for neutron yield rate monitoring. Their design was extended to include a detector set for measuring the 14.1 MeV triton burn-up neutrons and dedicated detectors for runaway-electron measurements. The NC uses collimated lines of sight equipped with liquid and plastic scintillators, single-crystal diamond detector matrices and pressurised 4He gas scintillators to provide spatially resolved neutron-emission measurements. A common methodology was developed to study and design the three systems. MCNP models of the tokamak, covering 20° and 360° geometries, were used to estimate neutron and photon fields at detector locations. These results were combined with detector-response calculations to assess measurement ranges and expected counting statistics. Dedicated MCNP detector models were developed for two different 235U fission chambers, two BF3 detector configurations and a pressurised 4He gas scintillator. Design optimisations were also investigated to extend operational ranges, improve statistics and provide overlapping measurement ranges to ensure redundancy. Moreover, a detailed strategy for the in-vessel calibration of the NAS and NYM has been defined. Experience from other tokamaks, dedicated MCNP simulations and source deployment constraints in DTT were combined to evaluate different calibration scenarios. The proposed strategy defines a staged calibration sequence and estimates measurement times required to achieve the target statistical accuracy for 2.45 MeV and 14.1 MeV neutrons. This work advances the design and performance assessment of DTT neutron diagnostics, extending their capabilities beyond baseline configurations. The results provide a foundation for further development, while the modelling approaches, detector studies and optimisation strategies may also benefit other tokamaks, taking into consideration differences in geometry, neutron spectra and operating conditions.",
 "arxiv": "",
 "journal_version": false,
 "created": "2026-12-24",
@@ -27569,17 +27709,17 @@
 [
 "T10093",
 "Nuclear physics research studies",
-0.7778000235557556
+0.7089999914169312
 ],
 [
 "T11395",
 "Radiopharmaceutical Chemistry and Applications",
-0.16609999537467957
+0.23229999840259552
 ],
 [
 "T11949",
 "Nuclear Physics and Applications",
-0.0340999998152256
+0.034699998795986176
 ]
 ],
 "abstract": "",
