@@ -44,13 +44,13 @@
 "gate": 1.0,
 "citR": [],
 "citE": [
-"W4324109795",
 "W4403247932",
+"W4324109795",
 "W1780501209"
 ],
 "topR": [
 [
-0.24929944183686317,
+0.24929944183686323,
 "W2801044354"
 ],
 [
@@ -64,11 +64,11 @@
 ],
 "topE": [
 [
-0.4122884631641719,
+0.41228846316417206,
 "W4324109795"
 ],
 [
-0.25318129719194005,
+0.2531812971919401,
 "W4403247932"
 ],
 [
@@ -140,10 +140,10 @@
 "W4312044829",
 "W3191078250",
 "W2111396801",
-"W2085101728",
 "W1598066046",
-"W2133746488",
+"W2085101728",
 "W2010410835",
+"W2133746488",
 "W3124317300",
 "W1801815847",
 "W2131642595",
@@ -157,7 +157,7 @@
 ],
 "topR": [
 [
-0.06733781507847522,
+0.06733781507847524,
 "W4409501049"
 ],
 [
@@ -175,7 +175,7 @@
 "W4312063042"
 ],
 [
-0.15906341086721063,
+0.1590634108672106,
 "W4414627430"
 ],
 [
@@ -258,7 +258,7 @@
 "W3151647418"
 ],
 [
-0.022797873959486823,
+0.02279787395948682,
 "W1967455469"
 ],
 [
@@ -276,7 +276,7 @@
 "W2084956059"
 ],
 [
-0.12353926006117147,
+0.12353926006117145,
 "W4404395821"
 ]
 ],
@@ -350,7 +350,7 @@
 ],
 "topR": [
 [
-0.11825835700928941,
+0.1182583570092894,
 "W4409501049"
 ],
 [
@@ -439,8 +439,8 @@
 "gate": 1.0,
 "citR": [],
 "citE": [
-"W4226251765",
 "W3164767128",
+"W4226251765",
 "W3084217314",
 "W3215779436",
 "W2060888141",
@@ -465,7 +465,7 @@
 ],
 "topE": [
 [
-0.27910101062135323,
+0.2791010106213532,
 "W4226251765"
 ],
 [
@@ -646,7 +646,7 @@
 ],
 "topR": [
 [
-0.10844512338813242,
+0.1084451233881324,
 "W2036321523"
 ],
 [
@@ -654,7 +654,7 @@
 "W2131009540"
 ],
 [
-0.02713984843112906,
+0.027139848431129064,
 "W4289526938"
 ]
 ],
@@ -764,7 +764,7 @@
 "W1855389807"
 ],
 [
-0.0579259238263709,
+0.05792592382637089,
 "W7165865721"
 ]
 ],
@@ -849,11 +849,11 @@
 "W7242542452"
 ],
 [
-0.11235269235678566,
+0.11235269235678569,
 "W4309582568"
 ],
 [
-0.09015926545121555,
+0.09015926545121558,
 "W4319927288"
 ]
 ],
@@ -1132,15 +1132,15 @@
 ],
 "topE": [
 [
-0.21640396635251172,
+0.2164039663525117,
 "W4411717731"
 ],
 [
-0.16685277300382945,
+0.1668527730038295,
 "W3194505134"
 ],
 [
-0.1373754345548238,
+0.13737543455482382,
 "W4388481611"
 ]
 ],
@@ -1221,7 +1221,7 @@
 ],
 "topE": [
 [
-0.09868887354491508,
+0.0986888735449151,
 "W4200631028"
 ],
 [
@@ -1312,7 +1312,7 @@
 ],
 "topR": [
 [
-0.027861587635888467,
+0.02786158763588847,
 "W4289526938"
 ],
 [
@@ -1326,11 +1326,11 @@
 ],
 "topE": [
 [
-0.24271120271969165,
+0.24271120271969168,
 "W2045878225"
 ],
 [
-0.04669605577483355,
+0.04669605577483356,
 "W2112299944"
 ],
 [
@@ -1511,7 +1511,7 @@
 "W4415067475"
 ],
 [
-0.05021617278361903,
+0.05021617278361902,
 "W7225196636"
 ],
 [
@@ -2047,7 +2047,7 @@
 ],
 "topR": [
 [
-0.03686273050474697,
+0.03686273050474696,
 "W1967455469"
 ],
 [
@@ -2061,7 +2061,7 @@
 ],
 "topE": [
 [
-0.09939286527620673,
+0.09939286527620675,
 "W4226276855"
 ],
 [
@@ -2353,7 +2353,7 @@
 "W3194505134"
 ],
 [
-0.2934026668983102,
+0.29340266689831024,
 "W4388481611"
 ]
 ],
@@ -2518,11 +2518,11 @@
 ],
 "topR": [
 [
-0.05859376044689063,
+0.05859376044689064,
 "W2629818931"
 ],
 [
-0.024839601378691824,
+0.024839601378691827,
 "W4410303288"
 ],
 [
@@ -2612,7 +2612,7 @@
 ],
 "topR": [
 [
-0.01932506075952529,
+0.019325060759525295,
 "W2974772295"
 ],
 [
@@ -2634,7 +2634,7 @@
 "W4417292547"
 ],
 [
-0.05812856470357087,
+0.058128564703570855,
 "W7221825041"
 ]
 ],
@@ -2705,7 +2705,7 @@
 "W2047997675"
 ],
 [
-0.04183481672936289,
+0.0418348167293629,
 "W2100199192"
 ],
 [
@@ -3000,11 +3000,11 @@
 ],
 "topE": [
 [
-0.28048258070780846,
+0.2804825807078085,
 "W4411717731"
 ],
 [
-0.20691385133261367,
+0.20691385133261364,
 "W3194505134"
 ],
 [
@@ -3284,7 +3284,7 @@
 ],
 "topE": [
 [
-0.04719565184808201,
+0.047195651848082,
 "W4385803528"
 ],
 [
@@ -3292,7 +3292,7 @@
 "W1964733056"
 ],
 [
-0.03017222486209123,
+0.030172224862091233,
 "W4394709467"
 ]
 ],
@@ -3368,7 +3368,7 @@
 "W2742667923"
 ],
 [
-0.028627243333396585,
+0.02862724333339659,
 "W2801044354"
 ],
 [
@@ -3463,7 +3463,7 @@
 "W2742667923"
 ],
 [
-0.0319599867566738,
+0.03195998675667381,
 "W2345517140"
 ],
 [
@@ -3477,11 +3477,11 @@
 "W4414597616"
 ],
 [
-0.056959994676950024,
+0.05695999467695004,
 "W2791667475"
 ],
 [
-0.05260133348164267,
+0.05260133348164268,
 "W4391385920"
 ]
 ],
@@ -3638,15 +3638,15 @@
 ],
 "topE": [
 [
-0.06254836435107432,
+0.0625483643510743,
 "W4391417168"
 ],
 [
-0.05973875621672215,
+0.059738756216722144,
 "W7165538949"
 ],
 [
-0.04535419314860467,
+0.04535419314860468,
 "W7221537607"
 ]
 ],
@@ -3812,15 +3812,15 @@
 ],
 "topE": [
 [
-0.24052422662797604,
+0.24052422662797607,
 "W2990410656"
 ],
 [
-0.12178924202888894,
+0.12178924202888898,
 "W4242130214"
 ],
 [
-0.1212505346513148,
+0.12125053465131479,
 "W1813212307"
 ]
 ],
@@ -4009,11 +4009,11 @@
 ],
 "topE": [
 [
-0.05639119086864124,
+0.05639119086864123,
 "W4223919837"
 ],
 [
-0.051965383187069766,
+0.05196538318706976,
 "W4416512631"
 ],
 [
@@ -4207,11 +4207,11 @@
 ],
 "topE": [
 [
-0.08806423080736453,
+0.08806423080736454,
 "W4402984395"
 ],
 [
-0.0844992607360754,
+0.08449926073607542,
 "W4391450537"
 ],
 [
@@ -4240,7 +4240,7 @@
 "doi": "10.51746/9789612979867",
 "title": "Proceedings to the 29th Workshop ’What Comes Beyond the Standard Models’ Bled, July 6–15, 2026",
 "date": "2026-12-21",
-"type": "conference-paper",
+"type": "book",
 "venue": "",
 "url": "https://doi.org/10.51746/9789612979867",
 "authors": [
@@ -4309,7 +4309,7 @@
 "W2027090055"
 ],
 [
-0.023723332030562493,
+0.02372333203056249,
 "W1898022907"
 ],
 [
@@ -4380,7 +4380,7 @@
 ],
 "topR": [
 [
-0.026017889870650845,
+0.02601788987065085,
 "W4409501049"
 ],
 [
@@ -4398,7 +4398,7 @@
 "W1859677373"
 ],
 [
-0.02763078050923291,
+0.027630780509232913,
 "W2170693860"
 ],
 [
@@ -4478,7 +4478,7 @@
 ],
 "topE": [
 [
-0.0744246515618395,
+0.07442465156183951,
 "W4401432105"
 ],
 [
@@ -4650,7 +4650,7 @@
 "W4409501049"
 ],
 [
-0.010403804657486925,
+0.010403804657486927,
 "W2964516972"
 ]
 ],
@@ -4664,7 +4664,7 @@
 "W7241946600"
 ],
 [
-0.06669448283129052,
+0.06669448283129054,
 "W4285044823"
 ]
 ],
@@ -4840,11 +4840,11 @@
 ],
 "topE": [
 [
-0.07239244633820222,
+0.07239244633820223,
 "W7214213815"
 ],
 [
-0.06587710633794025,
+0.06587710633794024,
 "W4220770340"
 ],
 [
@@ -4929,7 +4929,7 @@
 "W2925978588"
 ],
 [
-0.13148096725575825,
+0.13148096725575828,
 "W2734484308"
 ],
 [
@@ -5010,15 +5010,15 @@
 ],
 "topE": [
 [
-0.11133830612107437,
+0.11133830612107434,
 "W7110665118"
 ],
 [
-0.09494660498919691,
+0.09494660498919692,
 "W4362736477"
 ],
 [
-0.07260826960032535,
+0.07260826960032533,
 "W4407073277"
 ]
 ],
@@ -5268,7 +5268,7 @@
 "W2629818931"
 ],
 [
-0.02321478610411552,
+0.023214786104115523,
 "W4410303288"
 ],
 [
@@ -5282,7 +5282,7 @@
 "W2056878789"
 ],
 [
-0.0794274436275552,
+0.07942744362755519,
 "W4391450537"
 ],
 [
@@ -5372,7 +5372,7 @@
 ],
 "topE": [
 [
-0.10496713717636884,
+0.10496713717636882,
 "W7110665118"
 ],
 [
@@ -5380,7 +5380,7 @@
 "W7221825041"
 ],
 [
-0.05171851869640039,
+0.051718518696400394,
 "W2971866495"
 ]
 ],
@@ -5798,7 +5798,7 @@
 ],
 "topR": [
 [
-0.029358312151231747,
+0.02935831215123175,
 "W4410303288"
 ],
 [
@@ -5812,15 +5812,15 @@
 ],
 "topE": [
 [
-0.08724298110781607,
+0.08724298110781606,
 "W4416512631"
 ],
 [
-0.07191737469057552,
+0.07191737469057553,
 "W2056878789"
 ],
 [
-0.04957824356491208,
+0.0495782435649121,
 "W4389333415"
 ]
 ],
@@ -5999,7 +5999,7 @@
 ],
 "topE": [
 [
-0.061490364534774175,
+0.06149036453477417,
 "W2125102738"
 ],
 [
@@ -6007,7 +6007,7 @@
 "W2110999179"
 ],
 [
-0.03981905476759318,
+0.0398190547675932,
 "W7221980379"
 ]
 ],
@@ -6077,7 +6077,7 @@
 "W2629818931"
 ],
 [
-0.01837699504110508,
+0.018376995041105085,
 "W4410303288"
 ],
 [
@@ -6091,11 +6091,11 @@
 "W2056878789"
 ],
 [
-0.07621923143877914,
+0.07621923143877915,
 "W2068940578"
 ],
 [
-0.07422467332652276,
+0.07422467332652274,
 "W3210232953"
 ]
 ],
@@ -6181,7 +6181,7 @@
 "W4401432105"
 ],
 [
-0.032193955457369014,
+0.03219395545736902,
 "W4414627430"
 ],
 [
@@ -6267,7 +6267,7 @@
 ],
 "topE": [
 [
-0.07215368571738634,
+0.07215368571738633,
 "W4417292547"
 ],
 [
@@ -6293,6 +6293,99 @@
 ],
 "score": 16.9,
 "nrefs": 41
+},
+{
+"id": "W7254577507",
+"doi": "10.48550/arxiv.2612.41149",
+"title": "Ultra-stable cavity coupled with a dark matter scalar field with quadratic, quartic and sombrero potentials",
+"date": "2026-12-21",
+"type": "preprint",
+"venue": "arXiv",
+"url": "https://arxiv.org/abs/2612.41149",
+"authors": [
+"Yara Hariri",
+"Pierre Roset",
+"Jacques Millo",
+"David Viennot",
+"Jonathan Gillot"
+],
+"author_ids": [
+"A5093026555",
+"A5109819107",
+"A5027861169",
+"A5075326242",
+"A5061340257"
+],
+"topics": [
+[
+"T11090",
+"Dark Matter and Cosmic Phenomena",
+0.9585000276565552
+],
+[
+"T10463",
+"Pulsars and Gravitational Waves Research",
+0.014499999582767487
+],
+[
+"T11449",
+"Mechanical and Optical Resonators",
+0.007699999958276749
+]
+],
+"abstract": "Astronomical observations indicate the presence of an unknown form of matter in the Universe within the framework of the $\\varLambda$CDM model. Dark matter research spans a broad range of energy scales, from massive compact objects to ultra-light scalar fields, the latter forming the focus of this work. Ultra-light scalar fields are hypothesized to induce variations in the length of material objects while leaving the speed of light unaffected. Consequently, Fabry-Perot cavities provide particularly suitable instruments for detecting ultra-light dark matter, as length fluctuations of the cavity translate into measurable frequency shifts of a laser stabilized to it. Dark matter scalar fields are usually modeled with a harmonic potential, however, the only detected scalar field yet - the Higgs field - presents a ``sombrero'' potential which is a combination of harmonic and quartic terms. In this work, we explore the consequences of dealing with different types of potentials (quadratic, quartic and sombrero) and we emphasize that the anharmonicity of the potential increases the sensitivity of the ultra-stable cavity. We apply these findings to an ultra-stable silicon cavity in development at FEMTO-ST, designed to probe ultra-light dark matter in the $10^{-10}$~eV energy range.",
+"arxiv": "2612.41149",
+"journal_version": false,
+"created": "2026-12-26",
+"fit": 0.109,
+"gate": 1.0,
+"citR": [],
+"citE": [
+"W2085101728",
+"W2167727518"
+],
+"topR": [
+[
+0.020025117520867684,
+"W2974772295"
+],
+[
+0.013033574768524474,
+"W2951068726"
+],
+[
+0.011913992827351137,
+"W2964516972"
+]
+],
+"topE": [
+[
+0.030887887731447888,
+"W1863437298"
+],
+[
+0.026733099049367375,
+"W1969024872"
+],
+[
+0.021974289767851287,
+"W4402984395"
+]
+],
+"isme": false,
+"coauthors": [],
+"your_topics": [
+"Dark Matter and Cosmic Phenomena"
+],
+"parts": [
+0.11,
+0.06,
+0.09,
+0.0,
+0.98
+],
+"score": 16.9,
+"nrefs": 32
 },
 {
 "id": "W7253930503",
@@ -6817,7 +6910,7 @@
 "W2110999179"
 ],
 [
-0.03476546898295471,
+0.0347654689829547,
 "W2159449603"
 ]
 ],
@@ -6899,15 +6992,15 @@
 ],
 "topE": [
 [
-0.04557289140827566,
+0.045572891408275654,
 "W4407989238"
 ],
 [
-0.037956783058481686,
+0.03795678305848168,
 "W7151038682"
 ],
 [
-0.03757893760858533,
+0.03757893760858532,
 "W3194505134"
 ]
 ],
@@ -6983,7 +7076,7 @@
 "W2788308032"
 ],
 [
-0.04894413206089116,
+0.04894413206089115,
 "W4302303870"
 ]
 ],
@@ -7147,7 +7240,7 @@
 "W2629818931"
 ],
 [
-0.02172460527226374,
+0.021724605272263747,
 "W4410303288"
 ],
 [
@@ -7161,11 +7254,11 @@
 "W2056878789"
 ],
 [
-0.04932250704135174,
+0.04932250704135175,
 "W4402984395"
 ],
 [
-0.04648346527240708,
+0.046483465272407085,
 "W4391450537"
 ]
 ],
@@ -7324,7 +7417,7 @@
 ],
 "topE": [
 [
-0.044720511113696224,
+0.04472051111369624,
 "W2791667475"
 ],
 [
@@ -7417,11 +7510,11 @@
 "W7155399845"
 ],
 [
-0.05709360631082308,
+0.057093606310823074,
 "W4404288111"
 ],
 [
-0.0554054727569484,
+0.05540547275694839,
 "W4415849730"
 ]
 ],
@@ -7697,7 +7790,7 @@
 ],
 "topE": [
 [
-0.09952521984845325,
+0.09952521984845326,
 "W4416590475"
 ],
 [
@@ -7705,7 +7798,7 @@
 "W2597669283"
 ],
 [
-0.0782775272135773,
+0.07827752721357728,
 "W4417516162"
 ]
 ],
@@ -7785,7 +7878,7 @@
 ],
 "topE": [
 [
-0.10311610884846154,
+0.10311610884846155,
 "W4417292547"
 ],
 [
@@ -7793,7 +7886,7 @@
 "W4392222992"
 ],
 [
-0.05647405148322162,
+0.05647405148322163,
 "W4417016781"
 ]
 ],
@@ -7866,7 +7959,7 @@
 "W4399404957"
 ],
 [
-0.04871056138052895,
+0.04871056138052894,
 "W7125705324"
 ]
 ],
@@ -7952,7 +8045,7 @@
 "W7172413302"
 ],
 [
-0.021110542638501522,
+0.021110542638501525,
 "W4405494428"
 ],
 [
@@ -8035,7 +8128,7 @@
 ],
 "topE": [
 [
-0.04395540058124862,
+0.043955400581248624,
 "W3080647091"
 ],
 [
@@ -8354,11 +8447,11 @@
 "topR": [],
 "topE": [
 [
-0.07559583821642231,
+0.0755958382164223,
 "W2791667475"
 ],
 [
-0.05931198996333062,
+0.059311989963330605,
 "W2125102738"
 ],
 [
@@ -8435,7 +8528,7 @@
 "W4309582568"
 ],
 [
-0.028160834776757317,
+0.02816083477675732,
 "W4401844074"
 ],
 [
@@ -10040,11 +10133,11 @@
 ],
 "topE": [
 [
-0.09847660724194199,
+0.098476607241942,
 "W4223919837"
 ],
 [
-0.04767095845944262,
+0.047670958459442615,
 "W4416512631"
 ],
 [
@@ -11493,6 +11586,75 @@
 "nrefs": 0
 },
 {
+"id": "W7253940570",
+"doi": "10.48550/arxiv.2612.33953",
+"title": "Hamiltonian Formulation of Chiral Lattice Gauge Theories",
+"date": "2026-12-21",
+"type": "preprint",
+"venue": "arXiv",
+"url": "https://arxiv.org/abs/2612.33953",
+"authors": [
+"Nathaniel J. Craig"
+],
+"author_ids": [
+"A5007614029"
+],
+"topics": [
+[
+"T10048",
+"Particle physics theoretical and experimental studies",
+0.6875
+],
+[
+"T10224",
+"Quantum Chromodynamics and Particle Interactions",
+0.2583000063896179
+],
+[
+"T10025",
+"Black Holes and Theoretical Physics",
+0.0066999997943639755
+]
+],
+"abstract": "We present a Hamiltonian lattice formulation of chiral gauge theories in $3+1$ dimensions whose mirror fermions are gapped by a pairing field that preserves the gauge symmetry. Our approach is illustrated with two realizations of a gauge-invariant Hamiltonian coupling three generations of $\\mathbf{10}\\oplus\\overline{\\mathbf5}$ fermions to dynamical $\\mathrm{SU}(5)$ gauge fields; the same matter interaction admits the Standard Model gauge group. The first realization provides a rigorous proof of principle, while the second suggests realistic prospects for simulation.",
+"arxiv": "2612.33953",
+"journal_version": false,
+"created": "2026-12-23",
+"fit": 0.123,
+"gate": 1.0,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [
+[
+0.03655425317263142,
+"W2947162622"
+],
+[
+0.036342956619232744,
+"W2021613497"
+],
+[
+0.02753612883109046,
+"W2083182815"
+]
+],
+"isme": false,
+"coauthors": [],
+"your_topics": [
+"Particle physics theoretical and experimental studies"
+],
+"parts": [
+0.0,
+0.0,
+0.1,
+0.0,
+0.72
+],
+"score": 8.8,
+"nrefs": 180
+},
+{
 "id": "W7253132869",
 "doi": "10.5281/zenodo.25442828",
 "title": "Nonperturbative Dynamics on the Five-Dimensional Hyperbolic Orthoplex Honeycomb",
@@ -11553,7 +11715,7 @@
 "W2100146052"
 ],
 [
-0.02659341867830994,
+0.026593418678309937,
 "W4409414315"
 ],
 [
@@ -11575,75 +11737,6 @@
 ],
 "score": 8.8,
 "nrefs": 39
-},
-{
-"id": "W7253940570",
-"doi": "10.48550/arxiv.2612.33953",
-"title": "Hamiltonian Formulation of Chiral Lattice Gauge Theories",
-"date": "2026-12-21",
-"type": "preprint",
-"venue": "arXiv",
-"url": "https://arxiv.org/abs/2612.33953",
-"authors": [
-"Nathaniel J. Craig"
-],
-"author_ids": [
-"A5007614029"
-],
-"topics": [
-[
-"T10048",
-"Particle physics theoretical and experimental studies",
-0.6875
-],
-[
-"T10224",
-"Quantum Chromodynamics and Particle Interactions",
-0.2583000063896179
-],
-[
-"T10025",
-"Black Holes and Theoretical Physics",
-0.0066999997943639755
-]
-],
-"abstract": "We present a Hamiltonian lattice formulation of chiral gauge theories in $3+1$ dimensions whose mirror fermions are gapped by a pairing field that preserves the gauge symmetry. Our approach is illustrated with two realizations of a gauge-invariant Hamiltonian coupling three generations of $\\mathbf{10}\\oplus\\overline{\\mathbf5}$ fermions to dynamical $\\mathrm{SU}(5)$ gauge fields; the same matter interaction admits the Standard Model gauge group. The first realization provides a rigorous proof of principle, while the second suggests realistic prospects for simulation.",
-"arxiv": "2612.33953",
-"journal_version": false,
-"created": "2026-12-23",
-"fit": 0.123,
-"gate": 1.0,
-"citR": [],
-"citE": [],
-"topR": [],
-"topE": [
-[
-0.03655425317263141,
-"W2947162622"
-],
-[
-0.036342956619232744,
-"W2021613497"
-],
-[
-0.02753612883109046,
-"W2083182815"
-]
-],
-"isme": false,
-"coauthors": [],
-"your_topics": [
-"Particle physics theoretical and experimental studies"
-],
-"parts": [
-0.0,
-0.0,
-0.1,
-0.0,
-0.72
-],
-"score": 8.8,
-"nrefs": 180
 },
 {
 "id": "W7253029070",
@@ -11871,64 +11964,6 @@
 "nrefs": 0
 },
 {
-"id": "W7253892819",
-"doi": "10.1103/ggqm-vgpj",
-"title": "Galaxy-cluster cool cores as calorimeters of evaporating primordial black holes",
-"date": "2026-12-21",
-"type": "article",
-"venue": "Physical Review D",
-"url": "https://doi.org/10.1103/ggqm-vgpj",
-"authors": [
-"Ramananda Santra",
-"Samik Mitra"
-],
-"author_ids": [
-"A5122908775",
-"A5015429089"
-],
-"topics": [
-[
-"T11090",
-"Dark Matter and Cosmic Phenomena",
-0.8270999789237976
-],
-[
-"T10818",
-"Astrophysics and Cosmic Phenomena",
-0.10580000281333923
-],
-[
-"T10026",
-"Galaxies: Formation, Evolution, Phenomena",
-0.027899999171495438
-]
-],
-"abstract": "Primordial black holes (PBHs) can release electrons and positrons through Hawking evaporation. In cool-core galaxy clusters, some of the lepton kinetic energy is transferred to the hot gas by Coulomb collisions. We examine how much of this heating can be allowed by the observed X-ray cooling luminosity. We calculate the complete final-state lepton emission with and , use shell-dependent cooling emissivities from ACCEPT, and model PBH injection with dark-matter rather than total-mass profiles. Lepton escape is estimated using a local diffusion timescale. For 22 systems, assuming Navarro–Frenk–White dark-matter profiles, a 2 k p c aperture and transport boundary, and D 0 = 10 27 c m 2 s − 1 with energy-independent diffusion, the upper limit at $M_{\\rm PBH}=10^{15}\\,\\mathrm{g}$ is $f_{\\rm PBH}\\simeq1.1\\times10^{-5}$ . The exact primary Hawking spectrum yields about 4 – 7 times more deposited power than the analytic approximation to the primary spectrum. The extra heating comes from low-energy electrons and positrons underrepresented by that approximation. Decays of unstable Hawking products add a smaller contribution at lower PBH masses. Including line emission raises the calculated cooling luminosities by factors of 1.8 – 4.7 relative to free–free cooling. The hydrostatic total-density approximation used in the earlier analysis can also give an unphysical negative dark-matter residual after baryons are subtracted. The limits vary by factors of several between published central halo profiles. Varying D 0 from 10 26 to 10 30 c m 2 s − 1 changes the result more strongly, as lepton escape becomes important. Changing the aperture between 1 and 10 k p c has a smaller, mass-dependent effect. These are limits for the stated assumptions, not statistical confidence intervals. They are weaker than the leading Galactic bounds but provide an independent test of PBH heating in extragalactic gas.",
-"arxiv": "",
-"journal_version": false,
-"created": "2026-12-22",
-"fit": 0.0,
-"gate": 1.0,
-"citR": [],
-"citE": [],
-"topR": [],
-"topE": [],
-"isme": false,
-"coauthors": [],
-"your_topics": [
-"Dark Matter and Cosmic Phenomena"
-],
-"parts": [
-0.0,
-0.0,
-0.0,
-0.0,
-0.86
-],
-"score": 8.6,
-"nrefs": 0
-},
-{
 "id": "W7254002633",
 "doi": "10.48550/arxiv.2612.34662",
 "title": "Global analysis of neutrino oscillations and mass ordering in the light of JUNO",
@@ -11989,7 +12024,7 @@
 ],
 "topE": [
 [
-0.07683570184741167,
+0.07683570184741169,
 "W2148306653"
 ],
 [
@@ -12323,6 +12358,86 @@
 "nrefs": 7
 },
 {
+"id": "W7253092821",
+"doi": "10.5281/zenodo.25437795",
+"title": "中子电偶极矩的拓扑预言:从域数九到 cot¹⁰(π/10)",
+"date": "2026-12-20",
+"type": "preprint",
+"venue": "Zenodo (CERN European Organization for Nuclear Research)",
+"url": "https://doi.org/10.5281/zenodo.25437795",
+"authors": [
+"裕哲 陈"
+],
+"author_ids": [
+"A5170000456"
+],
+"topics": [
+[
+"T10048",
+"Particle physics theoretical and experimental studies",
+0.9599999785423279
+],
+[
+"T12516",
+"Advanced Mathematical Theories and Applications",
+0.012900000438094139
+],
+[
+"T11993",
+"Atomic and Subatomic Physics Research",
+0.00839999970048666
+]
+],
+"abstract": "摘要 本文提出中子电偶极矩(nEDM)的一个拓扑推导路径。从\"手性是时空本身的拓扑属性\"这一核心假设出发,以不可定向流形 RP⁹ 的维数给出域数九,构造 cot¹⁰(π/10) 的拓扑手性参数,直接推导出中子电偶极矩预言 |d_n| ≈ 1.2376×10⁻²⁶ e·cm,与当前实验上限偏差约 1%。本推导不经过中间的 CP 破坏相位 θ̄,直接从拓扑不变量到可观测量。推导的自由度被结构唯一锁定,无需拟合参数。该预言可由 n2EDM 实验(约 2027–2028 年)检验。 关键词: 中子电偶极矩;拓扑手性;不可定向流形;域数九;CP 破坏;n2EDM",
+"arxiv": "",
+"journal_version": false,
+"created": "2026-12-21",
+"fit": 0.037,
+"gate": 0.37,
+"citR": [],
+"citE": [
+"W2061044423"
+],
+"topR": [
+[
+0.039199163702062195,
+"W2629818931"
+],
+[
+0.029753121486263925,
+"W2011047112"
+]
+],
+"topE": [
+[
+0.1664089958700103,
+"W2037540720"
+],
+[
+0.1395083321323469,
+"W2061044423"
+],
+[
+0.057404137624786425,
+"W2056878789"
+]
+],
+"isme": false,
+"coauthors": [],
+"your_topics": [
+"Particle physics theoretical and experimental studies"
+],
+"parts": [
+0.06,
+0.11,
+0.48,
+0.0,
+0.98
+],
+"score": 8.2,
+"nrefs": 5
+},
+{
 "id": "W7253907707",
 "doi": "10.32370/ia_2026_04_2",
 "title": "The Source Theory of the Formfactor",
@@ -12468,86 +12583,6 @@
 ],
 "score": 8.1,
 "nrefs": 12
-},
-{
-"id": "W7253092821",
-"doi": "10.5281/zenodo.25437795",
-"title": "域数九与中子电偶极矩:一个拓扑预言",
-"date": "2026-12-20",
-"type": "article",
-"venue": "Zenodo (CERN European Organization for Nuclear Research)",
-"url": "https://doi.org/10.5281/zenodo.25437795",
-"authors": [
-"裕哲 陈"
-],
-"author_ids": [
-"A5170000456"
-],
-"topics": [
-[
-"T10048",
-"Particle physics theoretical and experimental studies",
-0.9409000277519226
-],
-[
-"T10224",
-"Quantum Chromodynamics and Particle Interactions",
-0.050700001418590546
-],
-[
-"T12516",
-"Advanced Mathematical Theories and Applications",
-0.0026000000070780516
-]
-],
-"abstract": "本文提出一个从拓扑结构出发推导 CP 破坏相位的框架。核心公设是时空具有九个拓扑区域(域数九),由两个手性循环群 Z₃ 的乘积 Z₃×Z₃ 构成。从域数九出发,经由角度 α=π/18 和瞬子路径 θ̄_inst=(2π/3)·e^{−8π},结合结构映射路径 θ̄_SW,得到 QCD 真空手性相位 θ̄≈2.53×10⁻¹¹。结合格点 QCD 求和规则系数 κ_CDVW=3.9×10⁻¹⁶,预言中子永久电偶极矩 |d_n|=(1.2376±0.0031)×10⁻²⁶ e·cm。该值在当前实验上限 1.8×10⁻²⁶ e·cm 以内,将在 PSI 的 n2EDM 实验(目标灵敏度 1×10⁻²⁷ e·cm,已进入调试阶段)中被检验。本理论的全部价值取决于 n2EDM 的实验结果",
-"arxiv": "",
-"journal_version": false,
-"created": "2026-12-21",
-"fit": 0.037,
-"gate": 0.37,
-"citR": [],
-"citE": [
-"W2061044423"
-],
-"topR": [
-[
-0.039199163702062195,
-"W2629818931"
-],
-[
-0.029753121486263925,
-"W2011047112"
-]
-],
-"topE": [
-[
-0.1664089958700103,
-"W2037540720"
-],
-[
-0.1395083321323469,
-"W2061044423"
-],
-[
-0.057404137624786425,
-"W2056878789"
-]
-],
-"isme": false,
-"coauthors": [],
-"your_topics": [
-"Particle physics theoretical and experimental studies"
-],
-"parts": [
-0.06,
-0.11,
-0.48,
-0.0,
-0.95
-],
-"score": 8.1,
-"nrefs": 5
 },
 {
 "id": "W7253542360",
@@ -12711,7 +12746,7 @@
 "topR": [],
 "topE": [
 [
-0.026490042334042774,
+0.02649004233404278,
 "W7221537607"
 ],
 [
@@ -12813,7 +12848,7 @@
 "W2137478082"
 ],
 [
-0.026974727583516538,
+0.026974727583516534,
 "W2113808159"
 ],
 [
@@ -13707,7 +13742,7 @@
 "W4394996760"
 ],
 [
-0.04975701829697169,
+0.0497570182969717,
 "W3121089064"
 ]
 ],
@@ -14277,7 +14312,7 @@
 "W2083182815"
 ],
 [
-0.028342823263763594,
+0.02834282326376359,
 "W7221537607"
 ]
 ],
@@ -14437,7 +14472,7 @@
 ],
 "topE": [
 [
-0.10542218268590804,
+0.10542218268590807,
 "W4411717731"
 ],
 [
@@ -14644,7 +14679,7 @@
 "W2132653891"
 ],
 [
-0.018586393090839672,
+0.01858639309083967,
 "W4407385499"
 ]
 ],
@@ -14956,11 +14991,11 @@
 "W4410367357"
 ],
 [
-0.06716057026179419,
+0.06716057026179417,
 "W4405494428"
 ],
 [
-0.06400601415463787,
+0.06400601415463786,
 "W7223984553"
 ]
 ],
@@ -16294,6 +16329,75 @@
 "nrefs": 9
 },
 {
+"id": "W7253889580",
+"doi": "10.5281/zenodo.25485855",
+"title": "Projected Sensitivity Shortfall and Conditional Scaling Bounds for Terahertz Antiferromagnetic Axion-Magnon Haloscopes (v4.0.0)",
+"date": "2026-12-21",
+"type": "preprint",
+"venue": "Zenodo (CERN European Organization for Nuclear Research)",
+"url": "https://doi.org/10.5281/zenodo.25485855",
+"authors": [
+"Robert Kadlec"
+],
+"author_ids": [
+"A5164455646"
+],
+"topics": [
+[
+"T11090",
+"Dark Matter and Cosmic Phenomena",
+0.9140999913215637
+],
+[
+"T11993",
+"Atomic and Subatomic Physics Research",
+0.008799999952316284
+],
+[
+"T11682",
+"Advanced Condensed Matter Physics",
+0.00430000014603138
+]
+],
+"abstract": "Version 4.0.0 (supersedes v3.0.0 record 25581539; Concept DOI 10.5281/zenodo.25485855): Gold-master standalone haloscope audit closing all P0/P1 findings from a three-model frontier audit (ChatGPT 6.3 Astra Pro, Claude Opus, Gemini Carbon). Exposure-Budget Reconciliation (Modes A, B, C): Explicitly separates 1-day fixed-frequency search (Mode A: k=28, S90=26.319), 1 day/step × 104 steps = 27.38 yr (Mode B: k=35, S90=34.124), and 1-day total sequential scan across 104 steps (Mode C: k=4, S90=6.680, yielding a 44.244× coupling degradation vs. Mode B), plus classical (5.795) vs. CLs (7.110) 95% CL and exact Poisson inversion t55 = 4.167×106 d. Physics & Material Realities: Discloses the 10.96× normalized-LLG Qr vs. Qr2 ambiguity on compensated hematite AFMR, drops the retracted Rh Morin-suppression recommendation (citing Nature Communications 2021), labels rows transparently as parametric scenarios (Q=1/(2αG)), and validates against QUAX 2020 (42.4–43.1 μeV, 1.29× consistency). Archive Hygiene & Bibliography: Permanently removes broken cross-repository FRB script 08, unrelated AltermagGrandSynthesisTheorems.lean (0 .lean files), and multi-paper figure (replaced with clean 2-panel haloscope diagnostic); corrects authorship of arXiv:2611.25284 to Dannegger et al. and cites Catinari et al. (PRD 2025), MOSAIC (2025), and 2026 stellar limits. Substantive Offline Verification: Sealed against 12/12 hostile mutations; verify_release_v4.py rejects empty JSON, NaN, and negative coupling bad builds offline.",
+"arxiv": "",
+"journal_version": false,
+"created": "2026-12-22",
+"fit": 0.037,
+"gate": 0.37,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [
+[
+0.031673522125277076,
+"W7133312413"
+],
+[
+0.02462386114331695,
+"W4297252790"
+],
+[
+0.02122160695263668,
+"W7125705324"
+]
+],
+"isme": false,
+"coauthors": [],
+"your_topics": [
+"Dark Matter and Cosmic Phenomena"
+],
+"parts": [
+0.0,
+0.0,
+0.09,
+0.0,
+0.99
+],
+"score": 4.1,
+"nrefs": 7
+},
+{
 "id": "W7254015211",
 "doi": "10.48550/arxiv.2612.35926",
 "title": "Affordable Symmetries for Ultrafast Jet Tagging",
@@ -16996,6 +17100,92 @@
 ],
 "score": 3.5,
 "nrefs": 8
+},
+{
+"id": "W7253892819",
+"doi": "10.1103/ggqm-vgpj",
+"title": "Galaxy-cluster cool cores as calorimeters of evaporating primordial black holes",
+"date": "2026-12-21",
+"type": "article",
+"venue": "Physical Review D",
+"url": "https://doi.org/10.1103/ggqm-vgpj",
+"authors": [
+"Ramananda Santra",
+"Samik Mitra"
+],
+"author_ids": [
+"A5122908775",
+"A5015429089"
+],
+"topics": [
+[
+"T11090",
+"Dark Matter and Cosmic Phenomena",
+0.8270999789237976
+],
+[
+"T10818",
+"Astrophysics and Cosmic Phenomena",
+0.10580000281333923
+],
+[
+"T10026",
+"Galaxies: Formation, Evolution, Phenomena",
+0.027899999171495438
+]
+],
+"abstract": "Primordial black holes (PBHs) can release electrons and positrons through Hawking evaporation. In cool-core galaxy clusters, some of the lepton kinetic energy is transferred to the hot gas by Coulomb collisions. We examine how much of this heating can be allowed by the observed X-ray cooling luminosity. We calculate the complete final-state lepton emission with and , use shell-dependent cooling emissivities from ACCEPT, and model PBH injection with dark-matter rather than total-mass profiles. Lepton escape is estimated using a local diffusion timescale. For 22 systems, assuming Navarro–Frenk–White dark-matter profiles, a 2 k p c aperture and transport boundary, and D 0 = 10 27 c m 2 s − 1 with energy-independent diffusion, the upper limit at $M_{\\rm PBH}=10^{15}\\,\\mathrm{g}$ is $f_{\\rm PBH}\\simeq1.1\\times10^{-5}$ . The exact primary Hawking spectrum yields about 4 – 7 times more deposited power than the analytic approximation to the primary spectrum. The extra heating comes from low-energy electrons and positrons underrepresented by that approximation. Decays of unstable Hawking products add a smaller contribution at lower PBH masses. Including line emission raises the calculated cooling luminosities by factors of 1.8 – 4.7 relative to free–free cooling. The hydrostatic total-density approximation used in the earlier analysis can also give an unphysical negative dark-matter residual after baryons are subtracted. The limits vary by factors of several between published central halo profiles. Varying D 0 from 10 26 to 10 30 c m 2 s − 1 changes the result more strongly, as lepton escape becomes important. Changing the aperture between 1 and 10 k p c has a smaller, mass-dependent effect. These are limits for the stated assumptions, not statistical confidence intervals. They are weaker than the leading Galactic bounds but provide an independent test of PBH heating in extragalactic gas.",
+"arxiv": "2612.41266",
+"journal_version": true,
+"created": "2026-12-22",
+"fit": 0.023,
+"gate": 0.23,
+"citR": [],
+"citE": [
+"W2060003036"
+],
+"topR": [
+[
+0.02982271385451481,
+"W4410303288"
+],
+[
+0.008832861891042734,
+"W1997729577"
+],
+[
+0.008454031942510674,
+"W4409501049"
+]
+],
+"topE": [
+[
+0.04279300851482911,
+"W4399404957"
+],
+[
+0.03807043684637629,
+"W7125705324"
+],
+[
+0.035428467230447486,
+"W3186509996"
+]
+],
+"isme": false,
+"coauthors": [],
+"your_topics": [
+"Dark Matter and Cosmic Phenomena"
+],
+"parts": [
+0.06,
+0.08,
+0.12,
+0.0,
+0.86
+],
+"score": 3.4,
+"nrefs": 74
 },
 {
 "id": "W7253982075",
@@ -19056,7 +19246,7 @@
 "W2132653891"
 ],
 [
-0.03611960743771566,
+0.03611960743771567,
 "W3201280339"
 ],
 [
@@ -19292,6 +19482,73 @@
 "nrefs": 2
 },
 {
+"id": "W7253906408",
+"doi": "10.5281/zenodo.25476369",
+"title": "THE YANG-MILLS EXISTENCE AND MASS GAP PROBLEM: A COMPLETE PROOF",
+"date": "2026-12-21",
+"type": "preprint",
+"venue": "Zenodo (CERN European Organization for Nuclear Research)",
+"url": "https://doi.org/10.5281/zenodo.25476369",
+"authors": [
+"Yaao Wang"
+],
+"author_ids": [
+"A5128102063"
+],
+"topics": [
+[
+"T10224",
+"Quantum Chromodynamics and Particle Interactions",
+0.7695000171661377
+],
+[
+"T10899",
+"Advanced Operator Algebra Research",
+0.04879999905824661
+],
+[
+"T11022",
+"Spectral Theory in Mathematical Physics",
+0.030799999833106995
+]
+],
+"abstract": "We prove the full Jaffe–Witten statement: for every compact simple gauge group $G$, a nontrivial quantum Yang–Mills theory exists on $\\mathbb R^4$, satisfies the Osterwalder–Schrader axioms (hence, by reconstruction, the Wightman axioms), and its Hamiltonian possesses a strictly positive mass gap,$$\\operatorname{Spec}(H)\\cap(0,\\Delta)=\\varnothing,\\qquad 0<\\Delta<\\infty .$$The proof is a single finite‑rank construction followed by three structural theorems and the Osterwalder–Schrader reconstruction theorem. The finite‑rank shell is fixed by the integer dimensional exponent matrix $D\\in M_4(\\mathbb Z)$ of $(\\hbar,G,k_B,c)$ in the basis $(M,L,T,\\Theta)$, with $\\det D=-2$ and Smith form $\\operatorname{diag}(1,1,1,2)$; its Gram matrix $g=DD^{\\mathsf T}$ has $\\operatorname{tr}g=32$, $\\det g=4$ and characteristic polynomial $\\chi_g(\\lambda)=\\lambda^4-32\\lambda^3+115\\lambda^2-72\\lambda+4$, whose coefficients $(32,115,72,4)$ are the Cauchy–Binet sums of squares of the $16,36,16,1$ minors of $D$. The moment sequence $H_n=\\operatorname{tr}g^n$ obeys $H_{n+4}=32H_{n+3}-115H_{n+2}+72H_{n+1}-4H_n$ with $(H_0,H_1,H_2,H_3)=(4,32,794,21944)$, $\\det H_4=\\operatorname{disc}\\chi_g=9803170112$ and $\\det H_5=0$, so the moment rank is exactly four. Consequently $\\mathcal Z(\\lambda)=\\ln\\det(\\mathbf 1+\\lambda g)=\\ln P_4(\\lambda)$ with $P_4(\\lambda)=\\lambda^4\\chi_g(-1/\\lambda)=1+32\\lambda+115\\lambda^2+72\\lambda^3+4\\lambda^4$ and $\\mathcal Z'=P_4'/P_4$; the four simple poles $-\\lambda_k^{-1}$ close every Schwinger function, and the radius of convergence is $\\lambda_{\\max}^{-1}=0.0357372782$. Carleman uniqueness, Kronecker's theorem and lattice reflection positivity turn this into all‑order moment rigidity; a single tightness condition, $\\inf_L\\Delta_L\\ge c\\,\\lambda_{\\min}/\\operatorname{tr}g>0$, carries the gap through the continuum limit; 't Hooft anomaly matching with the integer mother $(A,d,k,\\mathsf D,d_1,r,\\eta)=(3,3,4,16,12,13,2)$ fixes $\\beta_0=23/12$, $\\beta_1=29/12$ and the asymptotic‑freedom trajectory $\\beta=\\beta(a)$, and complete analyticity restores Euclidean $SO(4)$ covariance. A fifth independent conversion is excluded by an explicit $S_5$ obstruction: the resulting quintic has Galois group $S_5$, whose derived series terminates at the perfect simple group $A_5$, so no continuous adjustable direction exists. Wilson reflection positivity, Prokhorov tightness, Reed–Simon spectral semicontinuity, Kato–Rellich continuity and Dobrushin–Shlosman complete analyticity weld the chain. Every clause of the official problem statement is verified explicitly.",
+"arxiv": "",
+"journal_version": false,
+"created": "2026-12-22",
+"fit": 0.096,
+"gate": 0.96,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [
+[
+0.0510374545104775,
+"W1994413830"
+],
+[
+0.04683050321673806,
+"W2081194465"
+],
+[
+0.03404107667283711,
+"W7221980379"
+]
+],
+"isme": false,
+"coauthors": [],
+"your_topics": [],
+"parts": [
+0.0,
+0.0,
+0.15,
+0.0,
+0.0
+],
+"score": 2.1,
+"nrefs": 34
+},
+{
 "id": "W7253982506",
 "doi": "10.48550/arxiv.2612.35231",
 "title": "Detectors and data acquisition for muon-catalyzed fusion events in the MuFusE diamond anvil cell",
@@ -19465,6 +19722,65 @@
 "nrefs": 39
 },
 {
+"id": "W7253879876",
+"doi": "10.5281/zenodo.25506207",
+"title": "Induced gravity on a random mesh: a scalar's vacuum loop gives an attractive curvature term on re-connected Delaunay meshes with embedding edge lengths",
+"date": "2026-12-21",
+"type": "preprint",
+"venue": "Zenodo (CERN European Organization for Nuclear Research)",
+"url": "https://doi.org/10.5281/zenodo.25506207",
+"authors": [
+"Hansen Pure"
+],
+"author_ids": [
+"A5161208846"
+],
+"topics": [
+[
+"T11415",
+"Noncommutative and Quantum Gravity Theories",
+0.5088000297546387
+],
+[
+"T10095",
+"Cosmology and Gravitation Theories",
+0.1842000037431717
+],
+[
+"T11960",
+"Relativity and Gravitational Theory",
+0.16259999573230743
+]
+],
+"abstract": "We compute the one-loop vacuum action W = (1/2) log det(−Δ + m²) of one free scalar (minimal coupling, ξ = 0 unless stated) on simplicial meshes, in Euclidean signature, in 3 and 4 dimensions. The Laplacian is the P1 finite-element operator built from edge lengths alone; lengths are in units of a = n^(−1/d), with n the vertex density. The question is Sakharov's: can the gravitational action that the mesh-and-balloon series takes as an input be induced by the vacuum fluctuations of matter? Supported (numerical). (1) A fixed connectivity makes the vacuum an elastic solid. On the series' Kuhn lattice, W changes under volume-preserving shears with a modulus d²W/dt² = 0.25 per vertex at m = 0.1 for the metric shear g = diag(e^t, e^−t, 1), or 1.01 for the position shear (four times larger); the flat lattice also feels a linear shear stress dW/dt = 0.097 per vertex (metric shear). Random Delaunay meshes with fixed connectivity are rigid too: 1.14 (3-D) and 0.94 (4-D) per vertex for the position shear. (2) On Delaunay meshes re-made for each geometry, with edge lengths equal to Euclidean distances in an embedding (chords on the sphere), W(S⁴) − W(T⁴) at equal volume and constant curvature contains a term b0 ∫√g R with b0 = −0.0248 ± 0.0011 (statistical; quenched average over meshes), and −0.0224 to −0.0252 over models of the size dependence. That is the attractive sign: 1/G = −16π b0 ≈ 1.25/a² (1.12–1.27 over the size models) for one scalar, at sphere radii of 3.1 to 7.1 spacings with no size trend. The 3-D analogue gives b0 between −0.034 and −0.044, 6–10 bootstrap standard errors below zero. (3) The edge-length rule matters. Changing the sphere's edge lengths at order l²/R², with points and connectivity fixed, keeps the sign on the admissible side (lengths at or below chords). But it adds a term that grows faster than ∫√g R with mesh size, set by near-degenerate simplices. W has a cusp at the chord rule, so b0 is defined for exact embedding distances. A nearby admissible rule (|λ| ≈ 0.003) is not excluded and would make b0 more negative by about 1.7 standard errors. Toward geodesic lengths, simplices become non-Euclidean at once. Consistency checks. Re-making the Delaunay connectivity in the deformed metric makes the mesh fluid: the shear response is consistent with zero, as the symmetry of a Poisson point set requires. The universal infrared terms are reproduced within the spread between lattice fit terms (3-D: −0.2% to +10.7%; 4-D: κ = 0.89–1.09 at the largest sphere), and in 3-D the infrared term follows (1/6 − ξ). These checks do not test b0. Open. Lorentzian signature; fermions and gauge fields; the induced cosmological term; the dynamics that would re-make the connectivity; curvatures other than constant (and the tensor mode); a construction not built on embedding distances, or a regulator less sensitive to near-degenerate simplices; a 1.4σ size drift of the 3-D coefficient. The value of 1/G depends on the regulator and on the construction; only its sign, for this construction, is the result. For one free scalar with this operator, matter loops on the series' fixed Kuhn lattice come with a shear term of vacuum-energy size; whether other species could cancel it is not tested. The note changes no earlier result of the series. Paper B22 of the mesh-and-balloon series. The zip holds the code, raw outputs, a number-to-script map, a one-command rerun of every analysis, the paper source and the review log. Built with AI assistance, used for design, code and numerical checks; the author established ideas, directed the work and reviewed the results.",
+"arxiv": "",
+"journal_version": false,
+"created": "2026-12-22",
+"fit": 0.0,
+"gate": 1.0,
+"citR": [],
+"citE": [],
+"topR": [
+[
+0.02665683987633258,
+"W4289526938"
+]
+],
+"topE": [],
+"isme": false,
+"coauthors": [],
+"your_topics": [],
+"parts": [
+0.0,
+0.07,
+0.0,
+0.0,
+0.0
+],
+"score": 2.0,
+"nrefs": 20
+},
+{
 "id": "W7253268297",
 "doi": "10.5281/zenodo.25437825",
 "title": "The electron and the positron as ends of Bell pairs on the spacetime network",
@@ -19594,65 +19910,6 @@
 ],
 "score": 2.0,
 "nrefs": 12
-},
-{
-"id": "W7253879876",
-"doi": "10.5281/zenodo.25506207",
-"title": "Induced gravity on a random mesh: a scalar's vacuum loop gives an attractive curvature term on re-connected Delaunay meshes with embedding edge lengths",
-"date": "2026-12-21",
-"type": "preprint",
-"venue": "Zenodo (CERN European Organization for Nuclear Research)",
-"url": "https://doi.org/10.5281/zenodo.25506207",
-"authors": [
-"Hansen Pure"
-],
-"author_ids": [
-"A5161208846"
-],
-"topics": [
-[
-"T11415",
-"Noncommutative and Quantum Gravity Theories",
-0.5088000297546387
-],
-[
-"T10095",
-"Cosmology and Gravitation Theories",
-0.1842000037431717
-],
-[
-"T11960",
-"Relativity and Gravitational Theory",
-0.16259999573230743
-]
-],
-"abstract": "We compute the one-loop vacuum action W = (1/2) log det(−Δ + m²) of one free scalar (minimal coupling, ξ = 0 unless stated) on simplicial meshes, in Euclidean signature, in 3 and 4 dimensions. The Laplacian is the P1 finite-element operator built from edge lengths alone; lengths are in units of a = n^(−1/d), with n the vertex density. The question is Sakharov's: can the gravitational action that the mesh-and-balloon series takes as an input be induced by the vacuum fluctuations of matter? Supported (numerical). (1) A fixed connectivity makes the vacuum an elastic solid. On the series' Kuhn lattice, W changes under volume-preserving shears with a modulus d²W/dt² = 0.25 per vertex at m = 0.1 for the metric shear g = diag(e^t, e^−t, 1), or 1.01 for the position shear (four times larger); the flat lattice also feels a linear shear stress dW/dt = 0.097 per vertex (metric shear). Random Delaunay meshes with fixed connectivity are rigid too: 1.14 (3-D) and 0.94 (4-D) per vertex for the position shear. (2) On Delaunay meshes re-made for each geometry, with edge lengths equal to Euclidean distances in an embedding (chords on the sphere), W(S⁴) − W(T⁴) at equal volume and constant curvature contains a term b0 ∫√g R with b0 = −0.0248 ± 0.0011 (statistical; quenched average over meshes), and −0.0224 to −0.0252 over models of the size dependence. That is the attractive sign: 1/G = −16π b0 ≈ 1.25/a² (1.12–1.27 over the size models) for one scalar, at sphere radii of 3.1 to 7.1 spacings with no size trend. The 3-D analogue gives b0 between −0.034 and −0.044, 6–10 bootstrap standard errors below zero. (3) The edge-length rule matters. Changing the sphere's edge lengths at order l²/R², with points and connectivity fixed, keeps the sign on the admissible side (lengths at or below chords). But it adds a term that grows faster than ∫√g R with mesh size, set by near-degenerate simplices. W has a cusp at the chord rule, so b0 is defined for exact embedding distances. A nearby admissible rule (|λ| ≈ 0.003) is not excluded and would make b0 more negative by about 1.7 standard errors. Toward geodesic lengths, simplices become non-Euclidean at once. Consistency checks. Re-making the Delaunay connectivity in the deformed metric makes the mesh fluid: the shear response is consistent with zero, as the symmetry of a Poisson point set requires. The universal infrared terms are reproduced within the spread between lattice fit terms (3-D: −0.2% to +10.7%; 4-D: κ = 0.89–1.09 at the largest sphere), and in 3-D the infrared term follows (1/6 − ξ). These checks do not test b0. Open. Lorentzian signature; fermions and gauge fields; the induced cosmological term; the dynamics that would re-make the connectivity; curvatures other than constant (and the tensor mode); a construction not built on embedding distances, or a regulator less sensitive to near-degenerate simplices; a 1.4σ size drift of the 3-D coefficient. The value of 1/G depends on the regulator and on the construction; only its sign, for this construction, is the result. For one free scalar with this operator, matter loops on the series' fixed Kuhn lattice come with a shear term of vacuum-energy size; whether other species could cancel it is not tested. The note changes no earlier result of the series. Paper B22 of the mesh-and-balloon series. The zip holds the code, raw outputs, a number-to-script map, a one-command rerun of every analysis, the paper source and the review log. Built with AI assistance, used for design, code and numerical checks; the author established ideas, directed the work and reviewed the results.",
-"arxiv": "",
-"journal_version": false,
-"created": "2026-12-22",
-"fit": 0.0,
-"gate": 1.0,
-"citR": [],
-"citE": [],
-"topR": [
-[
-0.02665683987633258,
-"W4289526938"
-]
-],
-"topE": [],
-"isme": false,
-"coauthors": [],
-"your_topics": [],
-"parts": [
-0.0,
-0.07,
-0.0,
-0.0,
-0.0
-],
-"score": 2.0,
-"nrefs": 20
 },
 {
 "id": "W7223100869",
@@ -20190,7 +20447,7 @@
 ],
 "topE": [
 [
-0.030062908652273693,
+0.03006290865227369,
 "W4306908689"
 ],
 [
@@ -20787,7 +21044,7 @@
 "W2045120204"
 ],
 [
-0.0251359317321678,
+0.025135931732167792,
 "W7221537607"
 ]
 ],
@@ -21063,71 +21320,6 @@
 ],
 "score": 1.6,
 "nrefs": 0
-},
-{
-"id": "W7253889580",
-"doi": "10.5281/zenodo.25485855",
-"title": "Projected Sensitivity Shortfall and Conditional Scaling Bounds for Terahertz Antiferromagnetic Axion-Magnon Haloscopes (v4.0.0)",
-"date": "2026-12-21",
-"type": "preprint",
-"venue": "Zenodo (CERN European Organization for Nuclear Research)",
-"url": "https://doi.org/10.5281/zenodo.25485855",
-"authors": [
-"Robert Kadlec"
-],
-"author_ids": [
-"A5164455646"
-],
-"topics": [
-[
-"T11090",
-"Dark Matter and Cosmic Phenomena",
-0.9140999913215637
-],
-[
-"T11993",
-"Atomic and Subatomic Physics Research",
-0.008799999952316284
-],
-[
-"T11682",
-"Advanced Condensed Matter Physics",
-0.00430000014603138
-]
-],
-"abstract": "Version 4.0.0 (supersedes v3.0.0 record 25581539; Concept DOI 10.5281/zenodo.25485855): Gold-master standalone haloscope audit closing all P0/P1 findings from a three-model frontier audit (ChatGPT 6.3 Astra Pro, Claude Opus, Gemini Carbon). Exposure-Budget Reconciliation (Modes A, B, C): Explicitly separates 1-day fixed-frequency search (Mode A: k=28, S90=26.319), 1 day/step × 104 steps = 27.38 yr (Mode B: k=35, S90=34.124), and 1-day total sequential scan across 104 steps (Mode C: k=4, S90=6.680, yielding a 44.244× coupling degradation vs. Mode B), plus classical (5.795) vs. CLs (7.110) 95% CL and exact Poisson inversion t55 = 4.167×106 d. Physics & Material Realities: Discloses the 10.96× normalized-LLG Qr vs. Qr2 ambiguity on compensated hematite AFMR, drops the retracted Rh Morin-suppression recommendation (citing Nature Communications 2021), labels rows transparently as parametric scenarios (Q=1/(2αG)), and validates against QUAX 2020 (42.4–43.1 μeV, 1.29× consistency). Archive Hygiene & Bibliography: Permanently removes broken cross-repository FRB script 08, unrelated AltermagGrandSynthesisTheorems.lean (0 .lean files), and multi-paper figure (replaced with clean 2-panel haloscope diagnostic); corrects authorship of arXiv:2611.25284 to Dannegger et al. and cites Catinari et al. (PRD 2025), MOSAIC (2025), and 2026 stellar limits. Substantive Offline Verification: Sealed against 12/12 hostile mutations; verify_release_v4.py rejects empty JSON, NaN, and negative coupling bad builds offline.",
-"arxiv": "",
-"journal_version": false,
-"created": "2026-12-22",
-"fit": 0.015,
-"gate": 0.15,
-"citR": [],
-"citE": [],
-"topR": [],
-"topE": [
-[
-0.015185659103426829,
-"W7125705324"
-],
-[
-0.007663032232427716,
-"W4399404957"
-]
-],
-"isme": false,
-"coauthors": [],
-"your_topics": [
-"Dark Matter and Cosmic Phenomena"
-],
-"parts": [
-0.0,
-0.0,
-0.04,
-0.0,
-0.99
-],
-"score": 1.6,
-"nrefs": 4
 },
 {
 "id": "W7253925605",
@@ -22555,7 +22747,7 @@
 ],
 "topE": [
 [
-0.053279683051282785,
+0.05327968305128279,
 "W4223919837"
 ],
 [
@@ -23083,7 +23275,7 @@
 "topR": [],
 "topE": [
 [
-0.021522308400408998,
+0.021522308400409,
 "W7221980379"
 ],
 [
@@ -23159,7 +23351,7 @@
 "W1962172028"
 ],
 [
-0.018579610734799544,
+0.01857961073479954,
 "W3127784318"
 ],
 [
@@ -23460,65 +23652,6 @@
 "nrefs": 12
 },
 {
-"id": "W7253423016",
-"doi": "10.5281/zenodo.25460262",
-"title": "Volume cost of tree transport in an open SU(3) Wilson vacuum - A single-strip criterion at every fixed positive coupling",
-"date": "2026-12-20",
-"type": "preprint",
-"venue": "Zenodo (CERN European Organization for Nuclear Research)",
-"url": "https://doi.org/10.5281/zenodo.25460262",
-"authors": [
-"Ken Umeno"
-],
-"author_ids": [
-"A5001619132"
-],
-"topics": [
-[
-"T10224",
-"Quantum Chromodynamics and Particle Interactions",
-0.9369999766349792
-],
-[
-"T11022",
-"Spectral Theory in Mathematical Physics",
-0.008500000461935997
-],
-[
-"T10591",
-"Theoretical and Computational Physics",
-0.004999999888241291
-]
-],
-"abstract": "How much energy does a trial field acquire when its colour is transported along a growing tree? We study a reduced Wilson Hamiltonian on a three-dimensional open box with a fixed corner defect. If the flat velocity has a nonzero limiting mean on one distant strip, then at every fixed δ > 0 the trial has form energy of order N^3 and squared norm of order N^2, where N is the side length. We prove a positive mean plaquette trace by a centre twist and a local variation. Conditioning two imaginary- time chains controls the traceless part of a transported second derivative. A free-wall estimate gives O(N^−4) convergence of strip means. For six specified loads we prove simultaneous nonvanishing for almost every choice of 550 perturbed weights, and establish the existence of a sufficient subset of at most 117 faces. For these choices the energy cost rules out a volume-independent bound on the fixed-trial displacement. An exact signed subtraction cancels the extensive term. The sharp bound on the physical response and the unperturbed case remain open.",
-"arxiv": "",
-"journal_version": false,
-"created": "2026-12-21",
-"fit": 0.0,
-"gate": 1.0,
-"citR": [],
-"citE": [],
-"topR": [],
-"topE": [
-[
-0.01925392982386125,
-"W7206169807"
-]
-],
-"isme": false,
-"coauthors": [],
-"your_topics": [],
-"parts": [
-0.0,
-0.0,
-0.06,
-0.0,
-0.0
-],
-"score": 0.8,
-"nrefs": 11
-},
-{
 "id": "W7163200666",
 "doi": "10.3390/sym18122162",
 "title": "Emergent Lorentz Invariance in the Selection–Stitch Model: Alternating Checks, the D4 History Lattice, and Reflection Positivity",
@@ -23582,6 +23715,65 @@
 "nrefs": 37
 },
 {
+"id": "W7253423016",
+"doi": "10.5281/zenodo.25460262",
+"title": "Volume cost of tree transport in an open SU(3) Wilson vacuum - A single-strip criterion at every fixed positive coupling",
+"date": "2026-12-20",
+"type": "preprint",
+"venue": "Zenodo (CERN European Organization for Nuclear Research)",
+"url": "https://doi.org/10.5281/zenodo.25460262",
+"authors": [
+"Ken Umeno"
+],
+"author_ids": [
+"A5001619132"
+],
+"topics": [
+[
+"T10224",
+"Quantum Chromodynamics and Particle Interactions",
+0.9369999766349792
+],
+[
+"T11022",
+"Spectral Theory in Mathematical Physics",
+0.008500000461935997
+],
+[
+"T10591",
+"Theoretical and Computational Physics",
+0.004999999888241291
+]
+],
+"abstract": "How much energy does a trial field acquire when its colour is transported along a growing tree? We study a reduced Wilson Hamiltonian on a three-dimensional open box with a fixed corner defect. If the flat velocity has a nonzero limiting mean on one distant strip, then at every fixed δ > 0 the trial has form energy of order N^3 and squared norm of order N^2, where N is the side length. We prove a positive mean plaquette trace by a centre twist and a local variation. Conditioning two imaginary- time chains controls the traceless part of a transported second derivative. A free-wall estimate gives O(N^−4) convergence of strip means. For six specified loads we prove simultaneous nonvanishing for almost every choice of 550 perturbed weights, and establish the existence of a sufficient subset of at most 117 faces. For these choices the energy cost rules out a volume-independent bound on the fixed-trial displacement. An exact signed subtraction cancels the extensive term. The sharp bound on the physical response and the unperturbed case remain open.",
+"arxiv": "",
+"journal_version": false,
+"created": "2026-12-21",
+"fit": 0.0,
+"gate": 1.0,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [
+[
+0.01925392982386125,
+"W7206169807"
+]
+],
+"isme": false,
+"coauthors": [],
+"your_topics": [],
+"parts": [
+0.0,
+0.0,
+0.06,
+0.0,
+0.0
+],
+"score": 0.8,
+"nrefs": 11
+},
+{
 "id": "W7169582336",
 "doi": "10.1103/p4ls-fhnz",
 "title": "Impact of tensor-rank components of chiral three-nucleon forces on the single-particle structure of calcium isotopes",
@@ -23631,7 +23823,7 @@
 "topR": [],
 "topE": [
 [
-0.06026219029847822,
+0.06026219029847823,
 "W4407385499"
 ],
 [
@@ -24920,73 +25112,6 @@
 "nrefs": 30
 },
 {
-"id": "W7253906408",
-"doi": "10.5281/zenodo.25476369",
-"title": "THE YANG-MILLS EXISTENCE AND MASS GAP PROBLEM: A COMPLETE PROOF",
-"date": "2026-12-21",
-"type": "preprint",
-"venue": "Zenodo (CERN European Organization for Nuclear Research)",
-"url": "https://doi.org/10.5281/zenodo.25476369",
-"authors": [
-"Yaao Wang"
-],
-"author_ids": [
-"A5128102063"
-],
-"topics": [
-[
-"T10224",
-"Quantum Chromodynamics and Particle Interactions",
-0.7695000171661377
-],
-[
-"T10899",
-"Advanced Operator Algebra Research",
-0.04879999905824661
-],
-[
-"T11022",
-"Spectral Theory in Mathematical Physics",
-0.030799999833106995
-]
-],
-"abstract": "We prove the full Jaffe–Witten statement: for every compact simple gauge group $G$, a nontrivial quantum Yang–Mills theory exists on $\\mathbb R^4$, satisfies the Osterwalder–Schrader axioms (hence, by reconstruction, the Wightman axioms), and its Hamiltonian possesses a strictly positive mass gap,$$\\operatorname{Spec}(H)\\cap(0,\\Delta)=\\varnothing,\\qquad 0<\\Delta<\\infty .$$The proof is a single finite‑rank construction followed by three structural theorems and the Osterwalder–Schrader reconstruction theorem. The finite‑rank shell is fixed by the integer dimensional exponent matrix $D\\in M_4(\\mathbb Z)$ of $(\\hbar,G,k_B,c)$ in the basis $(M,L,T,\\Theta)$, with $\\det D=-2$ and Smith form $\\operatorname{diag}(1,1,1,2)$; its Gram matrix $g=DD^{\\mathsf T}$ has $\\operatorname{tr}g=32$, $\\det g=4$ and characteristic polynomial $\\chi_g(\\lambda)=\\lambda^4-32\\lambda^3+115\\lambda^2-72\\lambda+4$, whose coefficients $(32,115,72,4)$ are the Cauchy–Binet sums of squares of the $16,36,16,1$ minors of $D$. The moment sequence $H_n=\\operatorname{tr}g^n$ obeys $H_{n+4}=32H_{n+3}-115H_{n+2}+72H_{n+1}-4H_n$ with $(H_0,H_1,H_2,H_3)=(4,32,794,21944)$, $\\det H_4=\\operatorname{disc}\\chi_g=9803170112$ and $\\det H_5=0$, so the moment rank is exactly four. Consequently $\\mathcal Z(\\lambda)=\\ln\\det(\\mathbf 1+\\lambda g)=\\ln P_4(\\lambda)$ with $P_4(\\lambda)=\\lambda^4\\chi_g(-1/\\lambda)=1+32\\lambda+115\\lambda^2+72\\lambda^3+4\\lambda^4$ and $\\mathcal Z'=P_4'/P_4$; the four simple poles $-\\lambda_k^{-1}$ close every Schwinger function, and the radius of convergence is $\\lambda_{\\max}^{-1}=0.0357372782$. Carleman uniqueness, Kronecker's theorem and lattice reflection positivity turn this into all‑order moment rigidity; a single tightness condition, $\\inf_L\\Delta_L\\ge c\\,\\lambda_{\\min}/\\operatorname{tr}g>0$, carries the gap through the continuum limit; 't Hooft anomaly matching with the integer mother $(A,d,k,\\mathsf D,d_1,r,\\eta)=(3,3,4,16,12,13,2)$ fixes $\\beta_0=23/12$, $\\beta_1=29/12$ and the asymptotic‑freedom trajectory $\\beta=\\beta(a)$, and complete analyticity restores Euclidean $SO(4)$ covariance. A fifth independent conversion is excluded by an explicit $S_5$ obstruction: the resulting quintic has Galois group $S_5$, whose derived series terminates at the perfect simple group $A_5$, so no continuous adjustable direction exists. Wilson reflection positivity, Prokhorov tightness, Reed–Simon spectral semicontinuity, Kato–Rellich continuity and Dobrushin–Shlosman complete analyticity weld the chain. Every clause of the official problem statement is verified explicitly.",
-"arxiv": "",
-"journal_version": false,
-"created": "2026-12-22",
-"fit": 0.041,
-"gate": 0.41,
-"citR": [],
-"citE": [],
-"topR": [],
-"topE": [
-[
-0.04221943758894173,
-"W1994413830"
-],
-[
-0.03627266663114782,
-"W7206169807"
-],
-[
-0.02724316223766824,
-"W2788308032"
-]
-],
-"isme": false,
-"coauthors": [],
-"your_topics": [],
-"parts": [
-0.0,
-0.0,
-0.12,
-0.0,
-0.0
-],
-"score": 0.7,
-"nrefs": 22
-},
-{
 "id": "W7253926723",
 "doi": "10.3390/universe12120404",
 "title": "Ground-Level Signatures of Gamma- and Proton-Induced Extensive Air Showers in the PeV Range",
@@ -25344,6 +25469,77 @@
 ],
 "score": 0.6,
 "nrefs": 6
+},
+{
+"id": "W7254015804",
+"doi": "10.48550/arxiv.2612.35849",
+"title": "One-loop matching of polarized quasi- and pseudo-distributions: gluon correlator decomposition and the $γ_5/\\varepsilon$ scheme",
+"date": "2026-12-21",
+"type": "preprint",
+"venue": "arXiv",
+"url": "https://arxiv.org/abs/2612.35849",
+"authors": [
+"Christopher J. Monahan",
+"Tobias Neumann"
+],
+"author_ids": [
+"A5032020553",
+"A5072407971"
+],
+"topics": [
+[
+"T10224",
+"Quantum Chromodynamics and Particle Interactions",
+0.9984999895095825
+],
+[
+"T10048",
+"Particle physics theoretical and experimental studies",
+0.0008999999845400453
+],
+[
+"T10527",
+"High-Energy Particle Collisions Research",
+9.999999747378752e-05
+]
+],
+"abstract": "Lattice QCD determinations of gluon helicity match equal-time correlators onto light-cone PDFs; this matching depends on both the operator and the dimensional-regularization $γ_5/\\varepsilon$ scheme. We compute one-loop polarized quark and gluon quasi- and pseudo-distributions in all four channels in the HVBM scheme, with finite quark renormalization to global-fit $\\overline{\\rm MS}$. We decompose the non-dual gluon correlator into six form factors and a decoupled evanescent one, with their UV mixing matrix, which determines the kernel of any gluon operator with a nonzero tree-level matrix element without a new loop calculation. All kernels are in an ancillary file. We also clarify the pseudo-distribution support proof, which ensures $[-1,1]$ support for Lorentz-invariant form factors. Lattice analyses divide a fixed component by a kinematic factor, with Ioffe-time-dependent weights outside the scope of the proof. In $x$-space, a zero-Ioffe-time pole gives a constant outside $[-1,1]$ unless its amplitude vanishes there; imaginary-Ioffe-time poles (e.g. $1/(P^0)^2$ at finite mass) give an exponential tail. At one loop for massless partons, only a zero-Ioffe-time pole occurs, in gluon-in-quark matching with residue proportional to the quark axial charge, vanishing for the current lattice operator. For a massive hadron, kinematic singularities appear in the covariant decomposition, including a zero-Ioffe-time pole. For the operator used in current lattice determinations, our polarized kernels reproduce those of Balitsky, Morris, and Radyushkin (BMR). In the ratio scheme, normalizing by the zero-momentum unpolarized correlator uses BMR's earlier unpolarized kernel; the finite difference from our $\\overline{\\rm MS}$ kernel suppresses the extracted gluon helicity distribution and total helicity by roughly 20--40% at $\\mathcal{O}(α_s)$ for typical lattice parameters.",
+"arxiv": "2612.35849",
+"journal_version": false,
+"created": "2026-12-23",
+"fit": 0.032,
+"gate": 0.32,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [
+[
+0.04621029006186397,
+"W2132653891"
+],
+[
+0.026567411511805833,
+"W3201280339"
+],
+[
+0.0240470089674338,
+"W7221537607"
+]
+],
+"isme": false,
+"coauthors": [],
+"your_topics": [
+"Particle physics theoretical and experimental studies"
+],
+"parts": [
+0.0,
+0.0,
+0.13,
+0.0,
+0.0
+],
+"score": 0.6,
+"nrefs": 39
 },
 {
 "id": "W7235772186",
@@ -25880,7 +26076,7 @@
 "W7203452702"
 ],
 [
-0.018139911132203472,
+0.018139911132203475,
 "W7130508955"
 ]
 ],
@@ -25963,77 +26159,6 @@
 ],
 "score": 0.6,
 "nrefs": 24
-},
-{
-"id": "W7254015804",
-"doi": "10.48550/arxiv.2612.35849",
-"title": "One-loop matching of polarized quasi- and pseudo-distributions: gluon correlator decomposition and the $γ_5/\\varepsilon$ scheme",
-"date": "2026-12-21",
-"type": "preprint",
-"venue": "arXiv",
-"url": "https://arxiv.org/abs/2612.35849",
-"authors": [
-"Christopher J. Monahan",
-"Tobias Neumann"
-],
-"author_ids": [
-"A5032020553",
-"A5072407971"
-],
-"topics": [
-[
-"T10224",
-"Quantum Chromodynamics and Particle Interactions",
-0.9984999895095825
-],
-[
-"T10048",
-"Particle physics theoretical and experimental studies",
-0.0008999999845400453
-],
-[
-"T10527",
-"High-Energy Particle Collisions Research",
-9.999999747378752e-05
-]
-],
-"abstract": "Lattice QCD determinations of gluon helicity match equal-time correlators onto light-cone PDFs; this matching depends on both the operator and the dimensional-regularization $γ_5/\\varepsilon$ scheme. We compute one-loop polarized quark and gluon quasi- and pseudo-distributions in all four channels in the HVBM scheme, with finite quark renormalization to global-fit $\\overline{\\rm MS}$. We decompose the non-dual gluon correlator into six form factors and a decoupled evanescent one, with their UV mixing matrix, which determines the kernel of any gluon operator with a nonzero tree-level matrix element without a new loop calculation. All kernels are in an ancillary file. We also clarify the pseudo-distribution support proof, which ensures $[-1,1]$ support for Lorentz-invariant form factors. Lattice analyses divide a fixed component by a kinematic factor, with Ioffe-time-dependent weights outside the scope of the proof. In $x$-space, a zero-Ioffe-time pole gives a constant outside $[-1,1]$ unless its amplitude vanishes there; imaginary-Ioffe-time poles (e.g. $1/(P^0)^2$ at finite mass) give an exponential tail. At one loop for massless partons, only a zero-Ioffe-time pole occurs, in gluon-in-quark matching with residue proportional to the quark axial charge, vanishing for the current lattice operator. For a massive hadron, kinematic singularities appear in the covariant decomposition, including a zero-Ioffe-time pole. For the operator used in current lattice determinations, our polarized kernels reproduce those of Balitsky, Morris, and Radyushkin (BMR). In the ratio scheme, normalizing by the zero-momentum unpolarized correlator uses BMR's earlier unpolarized kernel; the finite difference from our $\\overline{\\rm MS}$ kernel suppresses the extracted gluon helicity distribution and total helicity by roughly 20--40% at $\\mathcal{O}(α_s)$ for typical lattice parameters.",
-"arxiv": "2612.35849",
-"journal_version": false,
-"created": "2026-12-23",
-"fit": 0.032,
-"gate": 0.32,
-"citR": [],
-"citE": [],
-"topR": [],
-"topE": [
-[
-0.04621029006186397,
-"W2132653891"
-],
-[
-0.026567411511805833,
-"W3201280339"
-],
-[
-0.0240470089674338,
-"W7221537607"
-]
-],
-"isme": false,
-"coauthors": [],
-"your_topics": [
-"Particle physics theoretical and experimental studies"
-],
-"parts": [
-0.0,
-0.0,
-0.13,
-0.0,
-0.0
-],
-"score": 0.6,
-"nrefs": 39
 },
 {
 "id": "W7253615064",
@@ -26873,6 +26998,62 @@
 "nrefs": 51
 },
 {
+"id": "W7252999314",
+"doi": "10.5281/zenodo.25406887",
+"title": "The Fermi 20 GeV Excess: Persistence and Pluriform Morphology",
+"date": "2026-12-19",
+"type": "article",
+"venue": "Zenodo (CERN European Organization for Nuclear Research)",
+"url": "https://doi.org/10.5281/zenodo.25406887",
+"authors": [
+"Xavier J. Régent"
+],
+"author_ids": [
+"A5134028195"
+],
+"topics": [
+[
+"T10818",
+"Astrophysics and Cosmic Phenomena",
+0.9487000107765198
+],
+[
+"T11090",
+"Dark Matter and Cosmic Phenomena",
+0.04019999876618385
+],
+[
+"T10744",
+"Astrophysical Phenomena and Observations",
+0.0012000000569969416
+]
+],
+"abstract": "This technical note revisits the Galactic gamma-ray excess near 20 GeV in light of the December 2026 reanalysis of Fermi-LAT observations by Foster et al., which establishes the persistence of the spectral excess across multiple diffuse-emission models while revealing a more complex spatial morphology. The reconstructed emission exhibits a pronounced southern enhancement and a spatial correlation with the Fermi bubbles, particularly the southern cocoon. These findings introduce a significant distinction between the persistence of the characteristic energy scale and the geometrical distribution of the emission. Within Cymalogy, the energy scale derives from discrete resonant modes of the khron potential, while the spatial distribution reflects the local conditions governing material–exotic coupling. The general emissivity formalism accommodates pluriform spatial configurations, with spherical halo symmetry representing a particular geometrical realization. This correspondence highlights a fundamental feature of the cymalogical framework: the coexistence of discrete resonant energy scales and geometrically diverse manifestations of the same underlying physical mechanism.",
+"arxiv": "",
+"journal_version": false,
+"created": "2026-12-20",
+"fit": 0.0,
+"gate": 1.0,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [],
+"isme": false,
+"coauthors": [],
+"your_topics": [
+"Dark Matter and Cosmic Phenomena"
+],
+"parts": [
+0.0,
+0.0,
+0.0,
+0.0,
+0.04
+],
+"score": 0.4,
+"nrefs": 6
+},
+{
 "id": "W7224097121",
 "doi": "10.1103/sdyw-vq2h",
 "title": "Search for e + e − → π 0 K + K − J / ψ at s = 4.26 − 4.95 GeV",
@@ -27138,62 +27319,6 @@
 ],
 "score": 0.4,
 "nrefs": 69
-},
-{
-"id": "W7252999314",
-"doi": "10.5281/zenodo.25406887",
-"title": "The Fermi 20 GeV Excess: Persistence and Pluriform Morphology",
-"date": "2026-12-19",
-"type": "article",
-"venue": "Zenodo (CERN European Organization for Nuclear Research)",
-"url": "https://doi.org/10.5281/zenodo.25406887",
-"authors": [
-"Xavier J. Régent"
-],
-"author_ids": [
-"A5134028195"
-],
-"topics": [
-[
-"T10818",
-"Astrophysics and Cosmic Phenomena",
-0.9487000107765198
-],
-[
-"T11090",
-"Dark Matter and Cosmic Phenomena",
-0.04019999876618385
-],
-[
-"T10744",
-"Astrophysical Phenomena and Observations",
-0.0012000000569969416
-]
-],
-"abstract": "This technical note revisits the Galactic gamma-ray excess near 20 GeV in light of the December 2026 reanalysis of Fermi-LAT observations by Foster et al., which establishes the persistence of the spectral excess across multiple diffuse-emission models while revealing a more complex spatial morphology. The reconstructed emission exhibits a pronounced southern enhancement and a spatial correlation with the Fermi bubbles, particularly the southern cocoon. These findings introduce a significant distinction between the persistence of the characteristic energy scale and the geometrical distribution of the emission. Within Cymalogy, the energy scale derives from discrete resonant modes of the khron potential, while the spatial distribution reflects the local conditions governing material–exotic coupling. The general emissivity formalism accommodates pluriform spatial configurations, with spherical halo symmetry representing a particular geometrical realization. This correspondence highlights a fundamental feature of the cymalogical framework: the coexistence of discrete resonant energy scales and geometrically diverse manifestations of the same underlying physical mechanism.",
-"arxiv": "",
-"journal_version": false,
-"created": "2026-12-20",
-"fit": 0.0,
-"gate": 1.0,
-"citR": [],
-"citE": [],
-"topR": [],
-"topE": [],
-"isme": false,
-"coauthors": [],
-"your_topics": [
-"Dark Matter and Cosmic Phenomena"
-],
-"parts": [
-0.0,
-0.0,
-0.0,
-0.0,
-0.04
-],
-"score": 0.4,
-"nrefs": 6
 },
 {
 "id": "W7253114656",
@@ -28646,6 +28771,131 @@
 "nrefs": 51
 },
 {
+"id": "W7253260401",
+"doi": "10.1134/s1063780x26601458",
+"title": "The ITER Neutral Particle Analyzer—a Combined System for Particle Diagnostics of Fusion Plasma",
+"date": "2026-12-20",
+"type": "article",
+"venue": "Plasma Physics Reports",
+"url": "https://doi.org/10.1134/s1063780x26601458",
+"authors": [
+"V. I. Afanasyev",
+"A. Shevelev",
+"T.M. Kormilitsyn",
+"K. K. Artemev",
+"Nikolai Nikolaevich Bakharev",
+"А. А. Богданов",
+"S. A. Bozhenkov",
+"D.N. Doinikov",
+"D. V. Dokhtarenko",
+"Yu. A. Kashchuk",
+"Sergei V. Lebedev",
+"G. Marinin",
+"A. D. Melnik",
+"М. И. Миронов",
+"A.N. Mokeev",
+"A.S. Navolotsky",
+"V. O. Naidenov",
+"В. Г. Несеневич",
+"Anna V. Pankratenko",
+"T. I. Semenov",
+"Mikhail P. Petrov",
+"S. Ya. Petrov",
+"O. M. Skrekel",
+"Roman V. Sokolov",
+"D. V. Terentiev",
+"Yu. V. Tubol’tsev",
+"Evgeniy Khilkevitch",
+"Fedor V. Chernyshev",
+"R.Yu. Shmitov",
+"A.V. Yatsenko"
+],
+"author_ids": [
+"A5068808209",
+"A5016751670",
+"A5083070759",
+"A5059781804",
+"A5013691274",
+"A5044827297",
+"A5169988053",
+"A5012742319",
+"A5170038067",
+"A5072178700",
+"A5058451210",
+"A5024897416",
+"A5054771502",
+"A5084226219",
+"A5007545149",
+"A5037554604",
+"A5009530823",
+"A5036313427",
+"A5066229803",
+"A5169845114",
+"A5073340003",
+"A5058566805",
+"A5091198544",
+"A5076175186",
+"A5170053041",
+"A5113813032",
+"A5007938163",
+"A5090137021",
+"A5099017605",
+"A5000108035"
+],
+"topics": [
+[
+"T10346",
+"Magnetic confinement fusion research",
+0.9750999808311462
+],
+[
+"T10592",
+"Fusion materials and technologies",
+0.007799999788403511
+],
+[
+"T11367",
+"Particle accelerators and beam dynamics",
+0.0044999998062849045
+]
+],
+"abstract": "The neutral particle analyzer (NPA) system is a vital diagnostic tool for the ITER plasma, used to determine the isotopic composition of the fuel and the ion distribution functions. This diagnostic system comprises two atomic analyzers designed to measure the fluxes of hydrogen isotope atoms in the thermal and high-energy ranges. To improve the accuracy of the obtained data, three additional subsystems have been incorporated into the complex: a diamond neutral particle spectrometer (DNPS), a gamma-ray spectrometer (GRS) and a neutron spectrometer (NS). This article presents the main parameters of the neutral particle analyzer tandem and considers the additional subsystems in more detail: the DNPS located in the vacuum channel of the diagnostic system, and the GRS and NS housed in the neutron dump. The DNPS detects atomic fluxes and their spectra in DD discharges and operates as a neutron spectrometer in DT discharges. The GRS contains HPGe and LaBr3(Ce) detectors that detect gamma-rays produced in nuclear reactions involving fast particles, as well as bremsstrahlung from runaway electrons. A neutron attenuator based on pressed lithium hydride (LiH) tablets is installed in the neutron dump in front of the gamma-ray spectrometers. This significantly reduces the neutron flux without noticeably attenuating gamma quanta. The DeGaSum software package has been developed for the control of the recording of spectrometer signals and the processing of experimental data. It contains algorithms that make it possible to reconstruct the distribution functions of fast ions and electrons. The NS subsystem enables the power of fusion reactions, the ion temperature, the nT/nD ratio and the slowing-down time of fast ions to be determined. This includes a stilbene scintillation detector for D–D and D–T neutrons and a CVD diamond detector for D–T neutrons at high power levels. Using neutron and gamma detectors with attenuators together broadens the energy range of measurements and increases the versatility of the system, which is important for the diagnostics of future fusion reactors.",
+"arxiv": "",
+"journal_version": false,
+"created": "2026-12-21",
+"fit": 0.032,
+"gate": 0.32,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [
+[
+0.01906066056737716,
+"W4285044823"
+],
+[
+0.0027924826877788775,
+"W4399404957"
+],
+[
+0.002607967427064268,
+"W7125705324"
+]
+],
+"isme": false,
+"coauthors": [],
+"your_topics": [],
+"parts": [
+0.0,
+0.0,
+0.05,
+0.0,
+0.0
+],
+"score": 0.3,
+"nrefs": 23
+},
+{
 "id": "W7253276352",
 "doi": "10.5281/zenodo.25441213",
 "title": "From the Velocity Ball to the Glueball Spectrum",
@@ -29822,75 +30072,6 @@
 "nrefs": 75
 },
 {
-"id": "W7167646282",
-"doi": "10.1103/dl6t-m6dp",
-"title": "Horizon-to-boundary dictionary linking smooth horizon continuation, pole-skipping, and S L (2,) lowest-weight structure",
-"date": "2026-12-21",
-"type": "article",
-"venue": "Physical Review D",
-"url": "https://doi.org/10.1103/dl6t-m6dp",
-"authors": [
-"Yoon-Seok Choun",
-"K S Kim"
-],
-"author_ids": [
-"A5038486693",
-"A5002460891"
-],
-"topics": [
-[
-"T10025",
-"Black Holes and Theoretical Physics",
-0.9990000128746033
-],
-[
-"T11415",
-"Noncommutative and Quantum Gravity Theories",
-0
-],
-[
-"T10224",
-"Quantum Chromodynamics and Particle Interactions",
-0
-]
-],
-"abstract": "We study pole-skipping for a scalar field in the JT/AdS 2 black-hole background. Previous work established the local mechanism: at a pole-skipping point, a near-horizon recurrence relation becomes degenerate and an additional regular expansion coefficient is left undetermined. We take this local degeneracy as the starting point and track two independent solutions normalized at the AdS boundary, denoted by R 1 and R 2 for the source and response branches, respectively. Let A ̂ and B ̂ denote the source and response coefficients after their common singular factor is removed, and let χ μ denote the universal ingoing horizon factor. In the positive integer horizon-resonance sector, with finite independent boundary branches defined by parameter continuation, we find [ A=0 C^, B=0 C^. ] Thus the source and response zeros correspond separately to horizon smoothness of the two boundary-normalized solutions after the ingoing factor is removed. At integer resonance the local regular solution contains an additional coefficient a N . In the JT/AdS 2 model, continuation of the nonresonant ingoing solution at fixed bulk mass fixes a N = 0 and thereby selects its retarded continuation value, although unrestricted approaches in parameter space remain path dependent. At the endpoint of the pole-skipping lattice, the response branch is a lowest-weight state of the background S L ( 2 , ℝ ) symmetry. An auxiliary static holographic-superconductor diagnostic provides an exact Abel-identity obstruction: two horizon-smooth exterior representatives in that sector cannot remain linearly independent. Consequently, a genuine two-branch pole-zero intersection requires W [ R 1 , R 2 ] ≠ 0 . These results distinguish the known local horizon degeneracy from the global relation between boundary branches and the resonant horizon solution space.",
-"arxiv": "2607.03800",
-"journal_version": true,
-"created": "2026-07-08",
-"fit": 0.009,
-"gate": 0.09,
-"citR": [],
-"citE": [],
-"topR": [],
-"topE": [
-[
-0.04243980871987323,
-"W4412900192"
-],
-[
-0.023056692402254445,
-"W2099822476"
-],
-[
-0.01684195945459531,
-"W3186509996"
-]
-],
-"isme": false,
-"coauthors": [],
-"your_topics": [],
-"parts": [
-0.0,
-0.0,
-0.12,
-0.0,
-0.0
-],
-"score": 0.2,
-"nrefs": 18
-},
-{
 "id": "W7253817460",
 "doi": "10.5281/zenodo.25467470",
 "title": "Strong-Force Confinement in Pi Relativity: C3 Eisenstein Phase Algebra, Hadronic Scales, and Nuclear Magic Numbers on the Discrete N=4 Ledger",
@@ -29955,6 +30136,75 @@
 0.08,
 0.0,
 0.05
+],
+"score": 0.2,
+"nrefs": 18
+},
+{
+"id": "W7167646282",
+"doi": "10.1103/dl6t-m6dp",
+"title": "Horizon-to-boundary dictionary linking smooth horizon continuation, pole-skipping, and S L (2,) lowest-weight structure",
+"date": "2026-12-21",
+"type": "article",
+"venue": "Physical Review D",
+"url": "https://doi.org/10.1103/dl6t-m6dp",
+"authors": [
+"Yoon-Seok Choun",
+"K S Kim"
+],
+"author_ids": [
+"A5038486693",
+"A5002460891"
+],
+"topics": [
+[
+"T10025",
+"Black Holes and Theoretical Physics",
+0.9990000128746033
+],
+[
+"T11415",
+"Noncommutative and Quantum Gravity Theories",
+0
+],
+[
+"T10224",
+"Quantum Chromodynamics and Particle Interactions",
+0
+]
+],
+"abstract": "We study pole-skipping for a scalar field in the JT/AdS 2 black-hole background. Previous work established the local mechanism: at a pole-skipping point, a near-horizon recurrence relation becomes degenerate and an additional regular expansion coefficient is left undetermined. We take this local degeneracy as the starting point and track two independent solutions normalized at the AdS boundary, denoted by R 1 and R 2 for the source and response branches, respectively. Let A ̂ and B ̂ denote the source and response coefficients after their common singular factor is removed, and let χ μ denote the universal ingoing horizon factor. In the positive integer horizon-resonance sector, with finite independent boundary branches defined by parameter continuation, we find [ A=0 C^, B=0 C^. ] Thus the source and response zeros correspond separately to horizon smoothness of the two boundary-normalized solutions after the ingoing factor is removed. At integer resonance the local regular solution contains an additional coefficient a N . In the JT/AdS 2 model, continuation of the nonresonant ingoing solution at fixed bulk mass fixes a N = 0 and thereby selects its retarded continuation value, although unrestricted approaches in parameter space remain path dependent. At the endpoint of the pole-skipping lattice, the response branch is a lowest-weight state of the background S L ( 2 , ℝ ) symmetry. An auxiliary static holographic-superconductor diagnostic provides an exact Abel-identity obstruction: two horizon-smooth exterior representatives in that sector cannot remain linearly independent. Consequently, a genuine two-branch pole-zero intersection requires W [ R 1 , R 2 ] ≠ 0 . These results distinguish the known local horizon degeneracy from the global relation between boundary branches and the resonant horizon solution space.",
+"arxiv": "2607.03800",
+"journal_version": true,
+"created": "2026-07-08",
+"fit": 0.009,
+"gate": 0.09,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [
+[
+0.04243980871987323,
+"W4412900192"
+],
+[
+0.023056692402254445,
+"W2099822476"
+],
+[
+0.01684195945459531,
+"W3186509996"
+]
+],
+"isme": false,
+"coauthors": [],
+"your_topics": [],
+"parts": [
+0.0,
+0.0,
+0.12,
+0.0,
+0.0
 ],
 "score": 0.2,
 "nrefs": 18
@@ -31401,6 +31651,140 @@
 "nrefs": 32
 },
 {
+"id": "W7252996294",
+"doi": "10.5281/zenodo.25404307",
+"title": "Two Hawking Quanta Can Veto a Soft Purifier",
+"date": "2026-12-19",
+"type": "preprint",
+"venue": "Zenodo (CERN European Organization for Nuclear Research)",
+"url": "https://doi.org/10.5281/zenodo.25404307",
+"authors": [
+"Jiaxu Wen"
+],
+"author_ids": [
+"A5122398349"
+],
+"topics": [
+[
+"T10025",
+"Black Holes and Theoretical Physics",
+0.989300012588501
+],
+[
+"T12220",
+"Quantum Electrodynamics and Casimir Effect",
+0.0008999999845400453
+],
+[
+"T11415",
+"Noncommutative and Quantum Gravity Theories",
+0.000699999975040555
+]
+],
+"abstract": "Result. Rigid common-origin recoil of an evaporating black hole (Planck-unit mass M ≫ 1) leaves every joint law of completed angular energy flux strictly invariant, while a single angular octave M ≤ l < 2M carries ≥ (3/19 + o(1)) M² nats at recoil-scale single-ray width ⟨J²⟩^(1/2) = √((5M²−1)/2). Rotating two outgoing rays in disjoint O(1/M) frequency bands about their fixed total momentum with an arrival-time coincidence gate Λ = M² cancels common translations identically and bounds the Holevo information of any independent coherent electric-memory purifier with O(1) pair cost by χ = O(M^(4/3)) ≪ 4π M². Any area-order covariant purifier (χ ≥ c M²) forces four-point visibility lim sup V(a/M) < 1 (e.g., V_∞(1) = 0.3504), whereas moving-source Hawking packets and quantum center-of-mass recoil both yield 1 − V(a/M) = O(M^(−2)). Method. Divergence-free momentum-preserving two-ray flow, shifted-annihilator commutator bounds, dyadic Bernstein dictionaries, and deterministic Legendre/multipole sums. Scope. Bounds apply to an independent coherent universal-response electric-memory register in a regulated hard–soft–remainder split; nonadditive infrared couplings, spin memory, and dressed non-commuting splits remain distinct. Files. Preprint PDF, LaTeX source, anc/Figure_1.pdf, README.md, and scripts/data (anc/shell.py, anc/spectrum.py). Part of Torchbearer (https://github.com/jiaxu-wen/Torchbearer). Produced with AI assistance (ChatGPT); no external peer review; the author takes full responsibility for all results.",
+"arxiv": "",
+"journal_version": false,
+"created": "2026-12-20",
+"fit": 0.003,
+"gate": 0.03,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [
+[
+0.09413824353110094,
+"W4412900192"
+],
+[
+0.014776808609685712,
+"W3186509996"
+],
+[
+0.014711124125969635,
+"W3121089064"
+]
+],
+"isme": false,
+"coauthors": [],
+"your_topics": [],
+"parts": [
+0.0,
+0.0,
+0.27,
+0.0,
+0.0
+],
+"score": 0.1,
+"nrefs": 23
+},
+{
+"id": "W7253041224",
+"doi": "10.5281/zenodo.25404301",
+"title": "Quantum Information Transmission via Hydrodynamic Sound",
+"date": "2026-12-19",
+"type": "preprint",
+"venue": "Zenodo (CERN European Organization for Nuclear Research)",
+"url": "https://doi.org/10.5281/zenodo.25404301",
+"authors": [
+"Jiaxu Wen"
+],
+"author_ids": [
+"A5122398349"
+],
+"topics": [
+[
+"T10025",
+"Black Holes and Theoretical Physics",
+0.9940999746322632
+],
+[
+"T10020",
+"Quantum Information and Cryptography",
+0.0006000000284984708
+],
+[
+"T10527",
+"High-Energy Particle Collisions Research",
+0.0005000000237487257
+]
+],
+"abstract": "Result. In the large-central-charge operator Gaussian fluctuation limit of a normal conformal fluid in d spatial dimensions, right-moving sound launched on (0, L) and captured on (D, D+L) at t = D/c (ρ = D/L > 1) reduces to independent unit-gain additive Gaussian channels with noise n_m = m n_*, n_* = 4π(d−1)(Tη/w)ρ, and slab capacity lim_{x↓0} x Q_slab(x) = K ∈ [1/(e ln 2), 1]. Across two-derivative holographic plasmas with η/s = 1/(4π): (i) 5D Einstein–Maxwell black branes transmit a Fock qubit with entanglement fidelity > 0.9485 outside the butterfly cone (5.30 v_B); (ii) 4D N = 4 three-charge STU thermodynamic stability forces v_B > c and n_* > ρ/2 > 1/2 (zero unassisted capacity); (iii) on the M2 normal branch (ρ = 1.03), an integer-certified Fock code achieves I_c ≥ 4.105 × 10^(−4) bits/mode above T_c/μ = 0.17391 where every multimode Gaussian input fails. Method. Periodic Poincaré lower bound, distributed two-pulse transducer, charge-Hessian minor bounds, integer-quantized spectral certification, and one-loop long-time-tail integrals. Scope. Results hold in the stated large-rank/long-flight order of limits; global dominance over all Kaluza–Klein phases of AdS_4 × S^7 is not claimed. Files. Preprint PDF, LaTeX source, anc/Figure_1.pdf, README.md, and scripts/data (anc/physics.py, anc/finite_code.py). Part of Torchbearer (https://github.com/jiaxu-wen/Torchbearer). Produced with AI assistance (ChatGPT); no external peer review; the author takes full responsibility for all results.",
+"arxiv": "",
+"journal_version": false,
+"created": "2026-12-20",
+"fit": 0.01,
+"gate": 0.1,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [
+[
+0.017960884625905563,
+"W2076707509"
+],
+[
+0.014349332745291469,
+"W7166563198"
+],
+[
+0.012577544493721657,
+"W4223919837"
+]
+],
+"isme": false,
+"coauthors": [],
+"your_topics": [],
+"parts": [
+0.0,
+0.0,
+0.05,
+0.0,
+0.0
+],
+"score": 0.1,
+"nrefs": 35
+},
+{
 "id": "W7253407326",
 "doi": "10.5281/zenodo.25465063",
 "title": "A uniform lower bound for two-slice plaquette variance in SU(2) lattice gauge theory",
@@ -31455,6 +31839,191 @@
 ],
 "score": 0.1,
 "nrefs": 2
+},
+{
+"id": "W7253724138",
+"doi": "10.1134/s1063780x26601975",
+"title": "Vertical Neutron Camera for Measurement of ITER Neutron Source Profile and Fusion Power Density",
+"date": "2026-12-20",
+"type": "article",
+"venue": "Plasma Physics Reports",
+"url": "https://doi.org/10.1134/s1063780x26601975",
+"authors": [
+"G. Nemtsev",
+"P. Reviakin",
+"А. Zharov",
+"Roman Rodionov",
+"R. Khafizov",
+"V. Golachev",
+"N. Nagornyi",
+"D.I. Guzhev",
+"Yu. A. Kashchuk",
+"S. A. Bozhenkov",
+"S. B. Stepanov",
+"S.Yu. Obudovsky",
+"S. A. Meshchaninov",
+"V. Rodionova",
+"M. Samoilenko",
+"N. B. Rodionov",
+"М.V. Ivantsivskiy",
+"A.S. Taskaev",
+"D. Gavrilenko",
+"Viktor S. Modestov",
+"A.M. Lobachev",
+"I.R. Murtazin",
+"A. A. Kudryavtsev",
+"I. Kirienko",
+"S. Nikolaev",
+"S. Isaev",
+"V. A. Krasilnikov",
+"D. Gin",
+"A. Polevoi",
+"Bruno Coriton",
+"Luciano Bertalot",
+"M. Walsh"
+],
+"author_ids": [
+"A5077131215",
+"A5107021831",
+"A5063437511",
+"A5047099650",
+"A5018666124",
+"A5170153815",
+"A5032284549",
+"A5093549191",
+"A5072178700",
+"A5169988053",
+"A5125973151",
+"A5043776560",
+"A5037114812",
+"A5170033462",
+"A5170132711",
+"A5054797682",
+"A5014549971",
+"A5090629904",
+"A5169851072",
+"A5057136353",
+"A5113874671",
+"A5010887219",
+"A5101960829",
+"A5170158018",
+"A5169980936",
+"A5170181344",
+"A5108117813",
+"A5169819945",
+"A5170120378",
+"A5010437498",
+"A5091073926",
+"A5170025742"
+],
+"topics": [
+[
+"T10346",
+"Magnetic confinement fusion research",
+0.9887999892234802
+],
+[
+"T10592",
+"Fusion materials and technologies",
+0.004399999976158142
+],
+[
+"T10384",
+"Laser-Plasma Interactions and Diagnostics",
+0.00139999995008111
+]
+],
+"abstract": "The paper presents an overview of the ITER Vertical Neutron Camera (VNC) diagnostic system. The primary task of the diagnostic is the reconstruction of fusion plasma neutron source parameters: profile of neutron and α-source in poloidal cross-section, total neutron flux, fusion power density profile and total fusion power. VNC is located inside ITER vacuum vessel in upper port #18 and lower port #14. It is composed of 11 collimators, covering almost the entire volume of the plasma. The VNC uses CVD diamond detectors and fission chambers as neutron detectors. Development of the VNC required solving a series of scientific and technical challenges, many of which had not been addressed before during the development of similar systems for older-generation tokamaks. The paper presents results of the research performed for the VNC development and its current design status. It is demonstrated that VNC will be able to reconstruct the neutron source profile in real time in compliance with the ITER requirements, including a measurement uncertainty of better than 10% in DT plasmas.",
+"arxiv": "",
+"journal_version": false,
+"created": "2026-12-21",
+"fit": 0.017,
+"gate": 0.17,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [
+[
+0.01865520480966956,
+"W7151038682"
+],
+[
+0.013797757046926158,
+"W4409163176"
+],
+[
+0.012763347002855708,
+"W4376956097"
+]
+],
+"isme": false,
+"coauthors": [],
+"your_topics": [],
+"parts": [
+0.0,
+0.0,
+0.05,
+0.0,
+0.0
+],
+"score": 0.1,
+"nrefs": 37
+},
+{
+"id": "W7253851861",
+"doi": "10.5281/zenodo.25503119",
+"title": "Periodic SU(2) Wilson pressure through β = 0.8123 and a zero-free domain for complex plaquette couplings",
+"date": "2026-12-21",
+"type": "preprint",
+"venue": "Zenodo (CERN European Organization for Nuclear Research)",
+"url": "https://doi.org/10.5281/zenodo.25503119",
+"authors": [
+"Hassan Tino Rajabu"
+],
+"author_ids": [
+"A5143660852"
+],
+"topics": [
+[
+"T10224",
+"Quantum Chromodynamics and Particle Interactions",
+0.9613999724388123
+],
+[
+"T10048",
+"Particle physics theoretical and experimental studies",
+0.006000000052154064
+],
+[
+"T13234",
+"p-Adic Analysis and Mathematical Physics",
+0.0032999999821186066
+]
+],
+"abstract": "We give a computer-assisted bound for the thermal doubling defect in four-dimensional SU(2) Wilson lattice gauge theory. For the ordinary real half-trace convention on untwisted periodic tori with all four periods even and at least 1012, the common-spatial-volume defect satisfies 0 ≤ 2 log ZΛ(T) − log ZΛ(2T) ≤ 0.004045 |Λ| exp(−0.000236 T) throughout 0 ≤ β ≤ 0.8123. The physical transfer energy gap is at least 0.000236 in lattice units throughout this range and at least 0.029768 through β = 0.806. We also prove nonvanishing of the partition function for independently varying complex plaquette coefficients in the product of closed ellipses with real and imaginary semiaxes 0.8123 and 0.771. A finite-memory estimate for repeated visits in nonbacktracking walks controls the long returns. The paper includes ten fixed-spacing benchmarks and a connected plaquette correlation bound. The archive contains LaTeX source, finite enumerations, exact arithmetic replays, verification transcripts and 64 Lean 4 theorem declarations. Lean checks finite statements with supplied inputs. The analytic arguments remain subject to independent mathematical review. AI assistance was used in the analysis, implementation, internal checks and manuscript preparation. The results concern fixed lattice spacing. They do not establish a uniform matched continuum estimate or the continuum Yang–Mills mass gap.",
+"arxiv": "",
+"journal_version": false,
+"created": "2026-12-22",
+"fit": 0.0,
+"gate": 1.0,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [],
+"isme": false,
+"coauthors": [],
+"your_topics": [
+"Particle physics theoretical and experimental studies"
+],
+"parts": [
+0.0,
+0.0,
+0.0,
+0.0,
+0.01
+],
+"score": 0.1,
+"nrefs": 4
 },
 {
 "id": "W7253901879",
@@ -32070,73 +32639,6 @@
 "nrefs": 5
 },
 {
-"id": "W7252996294",
-"doi": "10.5281/zenodo.25404307",
-"title": "Two Hawking Quanta Can Veto a Soft Purifier",
-"date": "2026-12-19",
-"type": "preprint",
-"venue": "Zenodo (CERN European Organization for Nuclear Research)",
-"url": "https://doi.org/10.5281/zenodo.25404307",
-"authors": [
-"Jiaxu Wen"
-],
-"author_ids": [
-"A5122398349"
-],
-"topics": [
-[
-"T10025",
-"Black Holes and Theoretical Physics",
-0.989300012588501
-],
-[
-"T12220",
-"Quantum Electrodynamics and Casimir Effect",
-0.0008999999845400453
-],
-[
-"T11415",
-"Noncommutative and Quantum Gravity Theories",
-0.000699999975040555
-]
-],
-"abstract": "Result. Rigid common-origin recoil of an evaporating black hole (Planck-unit mass M ≫ 1) leaves every joint law of completed angular energy flux strictly invariant, while a single angular octave M ≤ l < 2M carries ≥ (3/19 + o(1)) M² nats at recoil-scale single-ray width ⟨J²⟩^(1/2) = √((5M²−1)/2). Rotating two outgoing rays in disjoint O(1/M) frequency bands about their fixed total momentum with an arrival-time coincidence gate Λ = M² cancels common translations identically and bounds the Holevo information of any independent coherent electric-memory purifier with O(1) pair cost by χ = O(M^(4/3)) ≪ 4π M². Any area-order covariant purifier (χ ≥ c M²) forces four-point visibility lim sup V(a/M) < 1 (e.g., V_∞(1) = 0.3504), whereas moving-source Hawking packets and quantum center-of-mass recoil both yield 1 − V(a/M) = O(M^(−2)). Method. Divergence-free momentum-preserving two-ray flow, shifted-annihilator commutator bounds, dyadic Bernstein dictionaries, and deterministic Legendre/multipole sums. Scope. Bounds apply to an independent coherent universal-response electric-memory register in a regulated hard–soft–remainder split; nonadditive infrared couplings, spin memory, and dressed non-commuting splits remain distinct. Files. Preprint PDF, LaTeX source, anc/Figure_1.pdf, README.md, and scripts/data (anc/shell.py, anc/spectrum.py). Part of Torchbearer (https://github.com/jiaxu-wen/Torchbearer). Produced with AI assistance (ChatGPT); no external peer review; the author takes full responsibility for all results.",
-"arxiv": "",
-"journal_version": false,
-"created": "2026-12-20",
-"fit": 0.003,
-"gate": 0.03,
-"citR": [],
-"citE": [],
-"topR": [],
-"topE": [
-[
-0.09413824353110094,
-"W4412900192"
-],
-[
-0.014776808609685712,
-"W3186509996"
-],
-[
-0.014711124125969635,
-"W3121089064"
-]
-],
-"isme": false,
-"coauthors": [],
-"your_topics": [],
-"parts": [
-0.0,
-0.0,
-0.27,
-0.0,
-0.0
-],
-"score": 0.1,
-"nrefs": 23
-},
-{
 "id": "W7253021265",
 "doi": "10.5281/zenodo.25407439",
 "title": "Collapse of the static-pair gap at an open edge",
@@ -32249,73 +32751,6 @@
 "nrefs": 0
 },
 {
-"id": "W7253041224",
-"doi": "10.5281/zenodo.25404301",
-"title": "Quantum Information Transmission via Hydrodynamic Sound",
-"date": "2026-12-19",
-"type": "preprint",
-"venue": "Zenodo (CERN European Organization for Nuclear Research)",
-"url": "https://doi.org/10.5281/zenodo.25404301",
-"authors": [
-"Jiaxu Wen"
-],
-"author_ids": [
-"A5122398349"
-],
-"topics": [
-[
-"T10025",
-"Black Holes and Theoretical Physics",
-0.9940999746322632
-],
-[
-"T10020",
-"Quantum Information and Cryptography",
-0.0006000000284984708
-],
-[
-"T10527",
-"High-Energy Particle Collisions Research",
-0.0005000000237487257
-]
-],
-"abstract": "Result. In the large-central-charge operator Gaussian fluctuation limit of a normal conformal fluid in d spatial dimensions, right-moving sound launched on (0, L) and captured on (D, D+L) at t = D/c (ρ = D/L > 1) reduces to independent unit-gain additive Gaussian channels with noise n_m = m n_*, n_* = 4π(d−1)(Tη/w)ρ, and slab capacity lim_{x↓0} x Q_slab(x) = K ∈ [1/(e ln 2), 1]. Across two-derivative holographic plasmas with η/s = 1/(4π): (i) 5D Einstein–Maxwell black branes transmit a Fock qubit with entanglement fidelity > 0.9485 outside the butterfly cone (5.30 v_B); (ii) 4D N = 4 three-charge STU thermodynamic stability forces v_B > c and n_* > ρ/2 > 1/2 (zero unassisted capacity); (iii) on the M2 normal branch (ρ = 1.03), an integer-certified Fock code achieves I_c ≥ 4.105 × 10^(−4) bits/mode above T_c/μ = 0.17391 where every multimode Gaussian input fails. Method. Periodic Poincaré lower bound, distributed two-pulse transducer, charge-Hessian minor bounds, integer-quantized spectral certification, and one-loop long-time-tail integrals. Scope. Results hold in the stated large-rank/long-flight order of limits; global dominance over all Kaluza–Klein phases of AdS_4 × S^7 is not claimed. Files. Preprint PDF, LaTeX source, anc/Figure_1.pdf, README.md, and scripts/data (anc/physics.py, anc/finite_code.py). Part of Torchbearer (https://github.com/jiaxu-wen/Torchbearer). Produced with AI assistance (ChatGPT); no external peer review; the author takes full responsibility for all results.",
-"arxiv": "",
-"journal_version": false,
-"created": "2026-12-20",
-"fit": 0.01,
-"gate": 0.1,
-"citR": [],
-"citE": [],
-"topR": [],
-"topE": [
-[
-0.017960884625905563,
-"W2076707509"
-],
-[
-0.014349332745291469,
-"W7166563198"
-],
-[
-0.012577544493721657,
-"W4223919837"
-]
-],
-"isme": false,
-"coauthors": [],
-"your_topics": [],
-"parts": [
-0.0,
-0.0,
-0.05,
-0.0,
-0.0
-],
-"score": 0.1,
-"nrefs": 35
-},
-{
 "id": "W7253042881",
 "doi": "10.5281/zenodo.25424873",
 "title": "Decay of a gauge-invariant correlator on the SU(2) lattice: numerical results and a validation protocol",
@@ -32403,60 +32838,6 @@
 ]
 ],
 "abstract": "AbstractModern cosmology and quantum field theory confront four foundational enigmas: the ultra-light mass and flavor oscillations of neutrinos, the 120-order-of-magnitude discrepancy between quantum vacuum energy and the observed cosmological constant (Λ), the geometric origin of quantum spin-1/2 and magnetic moments, and the area-scaling law of Bekenstein–Hawking black hole entropy. Guided by Occam’s razor, this paper resolves all four phenomena within the discrete 3D elastic lattice defined by minimum cell radius (r_p = 1.616255 × 10⁻³⁵ m), active equilibrium tension (F_net = 6.0513 × 10⁴³ N), transverse shear modulus (μ_lattice = 4.6331 × 10¹¹³ Pa), and the 0.5 elastic compression barrier. First, we model neutrinos as unknotted longitudinal compression solitons rather than closed topological vortex rings, deriving an upper-bound gravitational passport of ≤ 7.14 × 10⁻⁴⁸ m³/s² (distributed deflection r_s ≤ 1.59 × 10⁻⁶⁴ m; rest energy ≤ 0.06 eV) and explaining flavor oscillations as acoustic phase dispersion. Second, we resolve the 10¹²⁰ vacuum energy catastrophe identically: dividing the microscopic lattice shear modulus (4.6331 × 10¹¹³ Pa) by the cosmic horizon area scaling ratio (R_U / r_p)² = 7.41 × 10¹²² directly yields the observed dark energy density (6.25 × 10⁻¹⁰ J/m³) and cosmological constant (Λ ≈ 1.55 × 10⁻⁵³ m⁻²). Third, we derive electron spin-1/2 (0.5 × ħ = 5.2729 × 10⁻³⁵ J·s) as the rotational invariant of the 0.5 elastic barrier and calculate the 12.51 T Bohr-orbit magnetic field responsible for the 21 cm hydrogen hyperfine line. Finally, we prove that Bekenstein–Hawking horizon entropy counts discrete Planck cells (A / (4 × r_p²)), yielding 1.049 × 10⁷⁷ bits for the Sun and 2.328 × 10¹²³ bits for the observable universe—matching the exact scaling factor governing dark energy—followed by five falsifiable experimental predictions.",
-"arxiv": "",
-"journal_version": false,
-"created": "2026-12-21",
-"fit": 0.0,
-"gate": 1.0,
-"citR": [],
-"citE": [],
-"topR": [],
-"topE": [],
-"isme": false,
-"coauthors": [],
-"your_topics": [],
-"parts": [
-0.0,
-0.0,
-0.0,
-0.0,
-0.01
-],
-"score": 0.1,
-"nrefs": 0
-},
-{
-"id": "W7253191240",
-"doi": "10.5281/zenodo.25449300",
-"title": "kappa_equals_fifty: Hybrid-Whitney Discrete Exterior Calculus on the 3D Ammann-Kramer-Neri Quasicrystal",
-"date": "2026-12-20",
-"type": "software",
-"venue": "Zenodo (CERN European Organization for Nuclear Research)",
-"url": "https://doi.org/10.5281/zenodo.25449300",
-"authors": [
-"Marco Lindenbeck"
-],
-"author_ids": [
-"A5130317457"
-],
-"topics": [
-[
-"T11415",
-"Noncommutative and Quantum Gravity Theories",
-0.2615000009536743
-],
-[
-"T12516",
-"Advanced Mathematical Theories and Applications",
-0.1889999955892563
-],
-[
-"T11887",
-"Quasicrystal Structures and Properties",
-0.18129999935626984
-]
-],
-"abstract": "A modular, zero-FFT, structure-preserving Hybrid-Whitney Discrete Exterior Calculus (DEC) computational physics suite on the 6D-to-3D Ammann-Kramer-Neri (AKN) golden rhombohedral quasicrystal and 120-cell / Poincaré dodecahedral geometry. Covers metric-consistent Whitney Hodge duals, curved-lapse Dirac-sea Hawking radiation, coupled semiclassical Born-Infeld gravity and ADM Kerr clocks, periodic Fibonacci approximant I* subset SU(2) Yang-Mills audits, a hybrid 3D-bulk and 12-qubit icosahedral horizon scrambler, Bloch-twisted 1-loop QED/Yukawa preferred-frame renormalization, pure-3D elastic-metric strain waves with live collapse Hawking turn-on, and 3D regular black-hole lasing versus fermionic Pauli quenching.",
 "arxiv": "",
 "journal_version": false,
 "created": "2026-12-21",
@@ -32704,7 +33085,7 @@
 {
 "id": "W7253732627",
 "doi": "10.5281/zenodo.25462461",
-"title": "A reduction of the area law for three-dimensional SU(3) lattice Yang–Mills theory to a single-link transport bound, with numerical evidence up to β_W ≈ 2",
+"title": "Wilson's area law for SU(3) lattice Yang–Mills theory at β_W ≤ 1.8 in three dimensions and β_W ≤ 1.2 in four dimensions: a computer-assisted proof",
 "date": "2026-12-20",
 "type": "preprint",
 "venue": "Zenodo (CERN European Organization for Nuclear Research)",
@@ -32719,20 +33100,20 @@
 [
 "T10224",
 "Quantum Chromodynamics and Particle Interactions",
-0.9413999915122986
+0.9297000169754028
 ],
 [
 "T10048",
 "Particle physics theoretical and experimental studies",
-0.004999999888241291
+0.0066999997943639755
 ],
 [
 "T10591",
 "Theoretical and Computational Physics",
-0.004800000227987766
+0.004399999976158142
 ]
 ],
-"abstract": "We study SU(3) lattice Yang–Mills theory with the Wilson action in dimensions 3 and 4. Proved: Wilson's area law, with an explicit string-tension bound, follows from a single inequality about one link. The inequality concerns the matrix-Fisher law on SU(3), for fields in t·conv(SU(3)). The argument combines the Durhuus–Fröhlich slab reduction with Dobrushin's uniqueness theorem in Wasserstein form, using that the slab's boundary fields are SU(3)-valued. A computer-assisted bound shows that this route cannot reach β_W = 2.4 in 3D. Not proved: numerical evidence (optimal transport and Beckmann-flow bounds) that the single-link inequality holds up to β_W ≈ 2.0 in 3D and ≈ 1.34 in 4D. The best proved explicit windows are 0.5625 and 0.375. This note does not prove the area law beyond the known windows; a computer-assisted proof is in progress. Code, data and a full computation record are included. Prepared with extensive AI assistance (Claude, Anthropic); responsibility rests with the author.",
+"abstract": "We study SU(3) lattice Yang–Mills theory with the Wilson weight exp((β_W/3) Σ_p Re Tr U_p) in dimensions d = 3, 4. We prove Wilson's area law, with string tension σ ≥ 0.0513, for every 0 < β_W ≤ 1.8 in d = 3 and every 0 < β_W ≤ 1.2 in d = 4, uniformly in the volume. The proof has two parts. The first reduces the area law to one inequality about a single link: a bound on the Wasserstein (W1) transport constant of the matrix-Fisher law ν_K(dQ) ∝ exp(Re Tr QK) dQ on SU(3), for every field K in t·conv(SU(3)) with t = 2(d−1)β_W/3. It combines the Durhuus–Fröhlich slab reduction, kept with SU(3)-valued boundary fields, with Dobrushin's uniqueness theorem in Wasserstein form. The second part proves that inequality at t = 2.4 by computer: Beckmann-flow bounds evaluated from a certified global expansion of the one-link integral, in ball arithmetic (Arb), on an adaptive cover of the field set (5,029 certified cells), checked by an independent audit and a full recertification. One certificate serves both dimensions: α = t·c*(t) ≤ 0.9499765. The best explicit SU(3) area-law windows we found in the refereed or arXiv literature are β_W < 0.5625 in d = 3 and β_W < 0.375 in d = 4 (Cao–Nissim–Sheffield). A computer-assisted lower bound shows that this route cannot reach β_W = 2.4 in d = 3 (1.6 in d = 4). Status: the proof and its code have been reviewed by the author and by an AI referee, not yet by a human specialist. Files: the paper (PDF and LaTeX source) and SU3_area_law_v1.0_code_data.zip, which contains all code, data, the full cover log, the flows used by every certificate, the audit and recertification outputs, and MANIFEST.sha256. Rerun instructions are in Section 7 of the paper. Changes from v0.9: the single-link inequality is now proved (v0.9 gave numerical evidence only); new cover with stronger exclusion test and refitted flows; all gaps raised in review addressed (generators for all data files, sliver lemma for floating-point cell boundaries, corrected rounding bounds with full recertification). This work was carried out with extensive assistance from AI systems (Claude, Anthropic). Responsibility for the content rests with the author.",
 "arxiv": "",
 "journal_version": false,
 "created": "2026-12-21",
@@ -33246,62 +33627,6 @@
 ],
 "score": 0.1,
 "nrefs": 21
-},
-{
-"id": "W7253851861",
-"doi": "10.5281/zenodo.25503119",
-"title": "Periodic SU(2) Wilson pressure through β = 0.8123 and a zero-free domain for complex plaquette couplings",
-"date": "2026-12-21",
-"type": "preprint",
-"venue": "Zenodo (CERN European Organization for Nuclear Research)",
-"url": "https://doi.org/10.5281/zenodo.25503119",
-"authors": [
-"Hassan Tino Rajabu"
-],
-"author_ids": [
-"A5143660852"
-],
-"topics": [
-[
-"T10224",
-"Quantum Chromodynamics and Particle Interactions",
-0.9613999724388123
-],
-[
-"T10048",
-"Particle physics theoretical and experimental studies",
-0.006000000052154064
-],
-[
-"T13234",
-"p-Adic Analysis and Mathematical Physics",
-0.0032999999821186066
-]
-],
-"abstract": "We give a computer-assisted bound for the thermal doubling defect in four-dimensional SU(2) Wilson lattice gauge theory. For the ordinary real half-trace convention on untwisted periodic tori with all four periods even and at least 1012, the common-spatial-volume defect satisfies 0 ≤ 2 log ZΛ(T) − log ZΛ(2T) ≤ 0.004045 |Λ| exp(−0.000236 T) throughout 0 ≤ β ≤ 0.8123. The physical transfer energy gap is at least 0.000236 in lattice units throughout this range and at least 0.029768 through β = 0.806. We also prove nonvanishing of the partition function for independently varying complex plaquette coefficients in the product of closed ellipses with real and imaginary semiaxes 0.8123 and 0.771. A finite-memory estimate for repeated visits in nonbacktracking walks controls the long returns. The paper includes ten fixed-spacing benchmarks and a connected plaquette correlation bound. The archive contains LaTeX source, finite enumerations, exact arithmetic replays, verification transcripts and 64 Lean 4 theorem declarations. Lean checks finite statements with supplied inputs. The analytic arguments remain subject to independent mathematical review. AI assistance was used in the analysis, implementation, internal checks and manuscript preparation. The results concern fixed lattice spacing. They do not establish a uniform matched continuum estimate or the continuum Yang–Mills mass gap.",
-"arxiv": "",
-"journal_version": false,
-"created": "2026-12-22",
-"fit": 0.0,
-"gate": 1.0,
-"citR": [],
-"citE": [],
-"topR": [],
-"topE": [],
-"isme": false,
-"coauthors": [],
-"your_topics": [
-"Particle physics theoretical and experimental studies"
-],
-"parts": [
-0.0,
-0.0,
-0.0,
-0.0,
-0.01
-],
-"score": 0.1,
-"nrefs": 4
 },
 {
 "id": "W7253865533",
@@ -35288,7 +35613,7 @@
 0.0
 ],
 "score": 0.0,
-"nrefs": 61
+"nrefs": 62
 },
 {
 "id": "W7253035360",
@@ -36183,6 +36508,64 @@
 "nrefs": 10
 },
 {
+"id": "W7253188576",
+"doi": "10.5281/zenodo.25452047",
+"title": "A Partition-Function Finite-Size Criterion for Wilson Lattice Gauge Theory",
+"date": "2026-12-20",
+"type": "preprint",
+"venue": "Zenodo (CERN European Organization for Nuclear Research)",
+"url": "https://doi.org/10.5281/zenodo.25452047",
+"authors": [
+"Bryan W. Daugherty",
+"Gregory Ward",
+"Shawn Ryan"
+],
+"author_ids": [
+"A5136199524",
+"A5130692634",
+"A5130633856"
+],
+"topics": [
+[
+"T10224",
+"Quantum Chromodynamics and Particle Interactions",
+0.6083999872207642
+],
+[
+"T10591",
+"Theoretical and Computational Physics",
+0.2224999964237213
+],
+[
+"T13234",
+"p-Adic Analysis and Mathematical Physics",
+0.01940000057220459
+]
+],
+"abstract": "A Doubling Test for Uniform Transfer-Matrix Gaps in Any Dimension, with a Strong-Coupling Verification and Certified Examples for Finite Groups For a lattice model on periodic boxes whose partition function is, in each coordinate direction, the trace of a power of a positive transfer operator, we give a finite test that implies a spectral gap of the transfer operators uniformly along a sequence of volumes. The test involves only partition functions. The two-dimensional case of this doubling argument is contained in a recent manuscript on the two-dimensional O(4) model, and versions in higher dimensions have appeared in several recent works, which have priority; we give a self-contained proof in every dimension and claim no priority for the mechanism. The hypotheses on the transfer representation hold for lattice gauge theory with Wilson's action, for any compact group and every coupling; the trace runs over all gauge-invariant states, including the sectors of electric flux. The finite-size inequality is a separate hypothesis, which we verify for SU(N) only in an explicit range of strong coupling, with an explicit box size. We also give a sharper form of the test which uses only d + 1 boxes, and certify it, with rigorously rounded arithmetic, for the Z_2 gauge theory in three dimensions up to β = (1/2) log(40/11) (about 0.65; the transition of this model is located numerically near 0.76) and in four dimensions up to β = (1/2) log(25/19) (about 0.14; transition at about 0.44; the last certificate is marginal), and for the non-abelian group S_3 in three dimensions in a range of couplings. The three-dimensional certificates with base sides 2 are confirmed by an independent program in exact integer arithmetic; the others are not. The scalar inequalities, the recursion constants and the scalar steps of the sharper form are formalised in Lean. The results concern a fixed lattice spacing; they give no control of the continuum limit, and at strong coupling the existence of a gap is classical. Files finite_size_criterion.pdf: the paper. zenodo_ymfsc_v1.0.0_2026-12-20.zip: the verification bundle: the paper source and its template, the programs for the exact arithmetic of the examples, the certificate programs (Rust, standard library only) with their recorded outputs, the record of the exact verification, the Lean files and the replay script. Its SHA-256 is in the adjacent .sha256 file; SHA256SUMS inside covers every file. README.md, LICENSE.md: copies of the bundle's front matter. Verification./replay.sh (Rust toolchain; Lean 4 with the pinned Mathlib for the last step) rebuilds the tools, recomputes the recursion constants in exact arithmetic, regenerates the paper from its template and the recorded certificates and compares it with the shipped source, recomputes for every certificate the integer arithmetic of the criterion from the recorded bound, and builds the Lean files with an axiom audit. It does not recompute the certified bounds themselves, which take from minutes to hours and up to 13 GB of memory; the commands are in the README. Scope: lattice statements at fixed lattice spacing. Nothing is claimed about the continuum limit, about SU(N) beyond strong coupling, or about the continuum Yang–Mills mass gap problem. The certified couplings stop short of the transitions of the models. Licence: CC BY-NC 4.0 (LICENSE.md), licensed by SmartLedger Solutions. Commercial-use enquiries: labs@smartledger.solutions. No patent licence is granted by this release.",
+"arxiv": "",
+"journal_version": false,
+"created": "2026-12-21",
+"fit": 0.0,
+"gate": 1.0,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [],
+"isme": false,
+"coauthors": [],
+"your_topics": [],
+"parts": [
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+],
+"score": 0.0,
+"nrefs": 1
+},
+{
 "id": "W7253248884",
 "doi": "10.5281/zenodo.25459111",
 "title": "No universal torus hoop bound holds in five spacetime dimensions",
@@ -37071,6 +37454,242 @@
 "nrefs": 3
 },
 {
+"id": "W7253144956",
+"doi": "10.1134/s1063780x26602002",
+"title": "TRT Diagnostic and Plasma Control Complexes Concepts on the Base and with Drive of the ITER Fusion Technologies Development in Russia",
+"date": "2026-12-20",
+"type": "article",
+"venue": "Plasma Physics Reports",
+"url": "https://doi.org/10.1134/s1063780x26602002",
+"authors": [
+"A. V. Krasilnikov",
+"S. V. Konovalov",
+"Yu. A. Kashchuk",
+"K. K. Artemev",
+"D. Portnov",
+"S. A. Meshchaninov",
+"S. N. Tugarinov",
+"T. M. Kormilitsin",
+"G. Nemtsev",
+"N. B. Rodionov",
+"Igor V. Shikhovtsev",
+"Yu. I. Belchenko",
+"Gregory G. Denisov",
+"Mikhail Yu. Glyavin",
+"A. V. Palitsin",
+"E. N. Bondarchuk",
+"A.M. Gubin",
+"Igor V. Mazul",
+"P. Yu. Piskarev",
+"Evgeniy Z. Gusakov",
+"A. D. Gurchenko",
+"V. I. Afanasyev",
+"Eugene E. Mukhin"
+],
+"author_ids": [
+"A5109137889",
+"A5169983193",
+"A5072178700",
+"A5059781804",
+"A5040286685",
+"A5037114812",
+"A5006166688",
+"A5170044639",
+"A5077131215",
+"A5054797682",
+"A5075657915",
+"A5082826131",
+"A5010200861",
+"A5082767836",
+"A5169919660",
+"A5083407458",
+"A5059752430",
+"A5000121402",
+"A5001777656",
+"A5034983860",
+"A5070555810",
+"A5068808209",
+"A5083127593"
+],
+"topics": [
+[
+"T10346",
+"Magnetic confinement fusion research",
+0.9750999808311462
+],
+[
+"T13769",
+"Fusion and Plasma Physics Studies",
+0.011699999682605267
+],
+[
+"T10592",
+"Fusion materials and technologies",
+0.007400000002235174
+]
+],
+"abstract": "This paper presents the preliminary design of the tokamak with reactor technologies (TRT), a main feature of which is a high-temperature superconducting electromagnetic system developing to provide a magnetic field of Bt = 6–8 T. It describes the TRT research program aimed at achieving quasi-steady-state operation with fusion reactor like plasma. The study examines the preliminary design and option of integration of approximately 30 diagnostic systems required for plasma control and measurement of essential plasma parameters. The plasma control complex developed for TRT during the conceptual and preliminary design phases includes the following systems: neutral beam injection (NBI), electron cyclotron resonance heating (ECRH), ion cyclotron resonance heating (ICRH), ELM pacing and mitigation via pellet injection, a disruption mitigation system, and an advanced divertor featuring neon gas injection and separatrix sweeping.",
+"arxiv": "",
+"journal_version": false,
+"created": "2026-12-21",
+"fit": 0.0,
+"gate": 1.0,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [],
+"isme": false,
+"coauthors": [],
+"your_topics": [],
+"parts": [
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+],
+"score": 0.0,
+"nrefs": 26
+},
+{
+"id": "W7253260413",
+"doi": "10.1134/s1063780x26601963",
+"title": "Divertor Neutron Flux Monitor for ITER Fusion Power Measurement",
+"date": "2026-12-20",
+"type": "article",
+"venue": "Plasma Physics Reports",
+"url": "https://doi.org/10.1134/s1063780x26601963",
+"authors": [
+"T.M. Kormilitsyn",
+"D.S. Fridrikhsen",
+"S.Yu. Obudovsky",
+"V. A. Vorobiev",
+"A. V. Krasilnikov",
+"Yu. A. Kashchuk",
+"A. V. Batyunin",
+"S. B. Stepanov",
+"A.S. Dzhurik",
+"N. V. Leshov",
+"E. S. Afanasenko",
+"D. Portnov",
+"Yu. G. Vysokikh",
+"S. A. Bozhenkov",
+"A. A. Kadyrgulov",
+"D. E. Gavrilenko",
+"М.V. Ivantsivskiy",
+"А. В. Бурдаков",
+"E. S. Martazov",
+"N. A. Selyaev",
+"Yu.A. Paryshkin",
+"V. A. Fedorov",
+"O. M. Skrekel",
+"Nikolai Nikolaevich Bakharev",
+"Victor Tanchuk",
+"Гапионок Елена Игоревна",
+"Alexander V. Belov",
+"Alexey N. Labusov",
+"A. Yu. Konin",
+"S. A. Grigoriev",
+"A. M. Kudriavtseva",
+"V. S. Panov",
+"Victor M. Amoskov",
+"Daria N. Arslanova",
+"V. A. Krasilnikov",
+"M. Walsh",
+"Luciano Bertalot",
+"D. Gin",
+"A. Kovalev",
+"G. Mariano",
+"Bruno Coriton",
+"S. Di Sarra",
+"Quentin Potiron"
+],
+"author_ids": [
+"A5083070759",
+"A5043952320",
+"A5043776560",
+"A5045799124",
+"A5109137889",
+"A5072178700",
+"A5068838651",
+"A5087611591",
+"A5000735407",
+"A5169842896",
+"A5125941832",
+"A5040286685",
+"A5062636500",
+"A5169988053",
+"A5030639131",
+"A5051238448",
+"A5014549971",
+"A5016967212",
+"A5035458107",
+"A5005480618",
+"A5022211639",
+"A5103268880",
+"A5091198544",
+"A5013691274",
+"A5006281774",
+"A5014951286",
+"A5069095703",
+"A5056117310",
+"A5113975540",
+"A5136235004",
+"A5169892012",
+"A5169849774",
+"A5040639708",
+"A5002385882",
+"A5108117813",
+"A5170025742",
+"A5091073926",
+"A5169819945",
+"A5169893541",
+"A5169950427",
+"A5010437498",
+"A5169970763",
+"A5093323668"
+],
+"topics": [
+[
+"T10346",
+"Magnetic confinement fusion research",
+0.9375
+],
+[
+"T10592",
+"Fusion materials and technologies",
+0.02070000022649765
+],
+[
+"T11367",
+"Particle accelerators and beam dynamics",
+0.012500000186264515
+]
+],
+"abstract": "The divertor neutron flux monitor (DNFM) is designed to measure the fusion power of the ITER tokamak. The method is based on local neutron flux measurement with subsequent calculation of the total neutron yield and fusion power. A set of fission chambers with varying sensitivities, enclosed within a common detector housing, are used for these measurements. Each fission chamber is connected to an independent measurement chain, allowing to measure detector signals in multiple modes—counting, fluctuation and current. The installation of the detectors in the proximity of the plasma allows absolute in situ neutron calibration using a compact and powerful neutron generator. However, this location imposes significant thermal and structural loads on the detectors. The structural integrity of the DNFM detectors is made possible through passive cooling via direct interface with the vacuum vessel, as well as with the use of electrical isolation inserts. As part of research and development (R&D) activities, several detector unit mock-ups were prototyped, and their key characteristics were studied. The final detector unit design was extensively tested with the prototype I&C system. These tests were carried out with isotope neutron sources, neutron generators, nuclear reactors and on the Globus-M2 tokamak. The R&D results confirm that the DNFM diagnostic will allow total neutron yield and fusion power measurements in all provisioned ITER tokamak operation scenarios, with the required uncertainty of 10% and time resolution of 1 ms.",
+"arxiv": "",
+"journal_version": false,
+"created": "2026-12-21",
+"fit": 0.0,
+"gate": 1.0,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [],
+"isme": false,
+"coauthors": [],
+"your_topics": [],
+"parts": [
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+],
+"score": 0.0,
+"nrefs": 25
+},
+{
 "id": "W7253318156",
 "doi": "10.5281/zenodo.25455909",
 "title": "Casimir-Weighted Fourier Algebras and Connected Plaquette Expansions for the Strong-Coupling SU(2) Vacuum",
@@ -37341,6 +37960,124 @@
 "nrefs": 14
 },
 {
+"id": "W7253898623",
+"doi": "10.5281/zenodo.25470726",
+"title": "The soft leg of the order-d² kernel on the Kuhn Regge lattice: a null-mode cutoff, the soft limit, and stationarity with L0 = 0 still Open",
+"date": "2026-12-20",
+"type": "preprint",
+"venue": "Zenodo (CERN European Organization for Nuclear Research)",
+"url": "https://doi.org/10.5281/zenodo.25470726",
+"authors": [
+"Hansen Pure"
+],
+"author_ids": [
+"A5161208846"
+],
+"topics": [
+[
+"T11415",
+"Noncommutative and Quantum Gravity Theories",
+0.3244999945163727
+],
+[
+"T10095",
+"Cosmology and Gravitation Theories",
+0.20749999582767487
+],
+[
+"T11960",
+"Relativity and Gravitational Theory",
+0.125900000333786
+]
+],
+"abstract": "A short note in the mesh-and-balloon series (https://doi.org/10.5281/zenodo.24027056; overview v7 https://doi.org/10.5281/zenodo.25395089). Paper B19 (https://doi.org/10.5281/zenodo.25340217) could not compute the order-d² three-point kernel of the Kuhn Regge lattice below a soft-leg ratio t ≈ 5×10⁻³. All results are at τ² = 0.0625 (Lorentzian, continued action), on B6's star directions, with matter held fixed. Supported (numerical): the cause is a relative eigenvalue cutoff in the inherited field code that discards physical modes of the lattice Hessian once a leg is shorter than 5.2×10⁻⁴ (over the 288 directions of B6's grid), plus double-precision rounding in the soft leg's field; a fixed null count with a 40-digit soft-leg interpolant removes both (40-digit kernels matched to 7.6×10⁻⁷ at t ≥ 2.5×10⁻³; the null-count fix alone leaves B7–B17's kernels on their grid unchanged to 5.9×10⁻⁷ of max |P2| over 400 sampled nodes per α). Supported (derivation and numerics): the soft limit of the kernel is the insertion of the leg's constant-metric residue into the cubic vertex, equal to minus the background-metric derivative of the flat Hessian (sign from the continuation phase); the kernels approach it close to linearly over t = 10⁻⁴…10⁻⁵. The soft part of the star integrals is computed node by node down to t = 10⁻⁸ (below a soft leg of 2×10⁻⁴ the field is the continuation of its fit). Supported (numerical): on B6's grid the soft part changes the l = 2 coefficient of the order-d² action by +7.2% in H⁺ and +15.8% in B7's isotropic gauge (flattening 0.2; the same at 0.3), so B19's undecided 14% is consistent with it and its factor 29 was the cutoff; the pulsar margins move by at most 0.6. Open (with the order-d⁰ slope L0 = 0 as a premise): whether the orientation-averaged action is stationary along the null direction. At flattening 0.2 the rule fixed before the results gives \"none\" (D = −0.0184 ± 0.0180 at 2σ, D/σ = −2.05, σ a 24-vs-48-node difference used as a scale), but the direction grid is not varied and an omitted error of 0.23σ would make it Open; B6's Euclidean direction-grid check did not cover the coefficient used. At flattening 0.3, D = +0.0106 ± 0.0159. With the measured L0 the slope is consistent with zero (Open). Nothing in B7–B19 is withdrawn; B7–B17's order-d² l = 2 values are values with the soft cut at t = 0.01. Every tier rests on the premises of B10–B19 (continued Lorentzian action, per-simplex coupling, null edge eliminated at t = 1, stars at rest in the mesh frame, matter fixed). Next tests: a finer direction grid at 24 nodes, then a 96-node base quadrature. Built with AI assistance, used for design, code and numerical checks; the author established ideas, directed the work and reviewed the results.",
+"arxiv": "",
+"journal_version": false,
+"created": "2026-12-22",
+"fit": 0.0,
+"gate": 1.0,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [],
+"isme": false,
+"coauthors": [],
+"your_topics": [],
+"parts": [
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+],
+"score": 0.0,
+"nrefs": 18
+},
+{
+"id": "W7253950190",
+"doi": "10.48550/arxiv.2612.34019",
+"title": "Mode-zero instability driven by the main cavity with PI feedback in double-rf systems",
+"date": "2026-12-21",
+"type": "preprint",
+"venue": "arXiv",
+"url": "https://arxiv.org/abs/2612.34019",
+"authors": [
+"Wenshu Liang",
+"Tianlong He",
+"Qing Luo",
+"Weiwei Li",
+"Zhenghe Bai",
+"Guangyao Feng"
+],
+"author_ids": [
+"A5122775346",
+"A5040606262",
+"A5170530863",
+"A5170558955",
+"A5101572594",
+"A5127788797"
+],
+"topics": [
+[
+"T11367",
+"Particle accelerators and beam dynamics",
+0.9872999787330627
+],
+[
+"T10559",
+"Particle Accelerators and Free-Electron Lasers",
+0.010200000368058681
+],
+[
+"T11175",
+"Gyrotron and Vacuum Electronics Research",
+0.0003000000142492354
+]
+],
+"abstract": "The interplay among the beam, rf cavities, and low-level rf (LLRF) feedback is critical to the longitudinal stability in diffraction-limited storage rings. In double-rf systems employing passive harmonic cavities (HCs), previous studies have focused primarily on HC-driven beam instabilities, while the influence of the main cavity (MC) and its rf feedback on mode-zero stability remains to be systematically investigated. Here, we develop a self-consistent framework for digital in-phase/quadrature (I/Q) proportional--integral (PI) LLRF systems, integrating frequency-domain rigid-bunch and Lebedev analyses with time-domain macroparticle tracking. To ensure consistency across methods, we derive the closed-loop MC impedance directly from the digital feedback model implemented in tracking. Taking the Hefei Advanced Light Facility storage ring as a case study, we perform two-dimensional PI gain scans to determine the mode-zero stability boundaries for superconducting and normal-conducting MC configurations under different bunch-lengthening conditions. The results show that the closed-loop MC impedance alone can drive mode-zero instability, with the two MC configurations differing markedly in both feedback-loop and beam stability. The superconducting MC remains feedback-stable over a much wider proportional-gain range and shows only weak sensitivity to HC detuning over most of the scanned gain plane. In contrast, the normal-conducting MCs are constrained to a much narrower feedback-stable range and, under strong bunch lengthening, exhibit a localized instability at low integral gain that is driven by dipole--quadrupole mode coupling and sensitive to HC detuning. These results clarify the influence of MC feedback on mode-zero stability and provide a basis for selecting PI gains that satisfy both beam and feedback-loop stability requirements in double-rf storage rings.",
+"arxiv": "2612.34019",
+"journal_version": false,
+"created": "2026-12-23",
+"fit": 0.0,
+"gate": 1.0,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [],
+"isme": false,
+"coauthors": [],
+"your_topics": [],
+"parts": [
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+],
+"score": 0.0,
+"nrefs": 43
+},
+{
 "id": "W7253962166",
 "doi": "10.48550/arxiv.2612.35037",
 "title": "Accelerating Kerr-Newman-NUT Black Holes in the Bertotti-Robinson Universe",
@@ -37451,6 +38188,75 @@
 ],
 "score": 0.0,
 "nrefs": 30
+},
+{
+"id": "W7254010809",
+"doi": "10.48550/arxiv.2612.34532",
+"title": "Integrated correlators of twisted Wilson lines: an analytic approach to strong coupling",
+"date": "2026-12-21",
+"type": "preprint",
+"venue": "arXiv",
+"url": "https://arxiv.org/abs/2612.34532",
+"authors": [
+"Lorenzo De Lillo",
+"Alessandro Pini"
+],
+"author_ids": [
+"A5117939222",
+"A5028530763"
+],
+"topics": [
+[
+"T10025",
+"Black Holes and Theoretical Physics",
+0.9926999807357788
+],
+[
+"T10287",
+"Algebraic structures and combinatorial models",
+0.0027000000700354576
+],
+[
+"T10224",
+"Quantum Chromodynamics and Particle Interactions",
+0.001500000013038516
+]
+],
+"abstract": "We study integrated correlators in the four-dimensional $\\mathcal{N}=2$ superconformal quiver gauge theory arising as $\\mathbb{Z}_M$ orbifold of $\\mathcal{N}=4$ super Yang-Mills theory. Specifically, we consider correlators of two moment map operators of conformal dimension two in the presence of $n$ coincident twisted half-BPS Wilson lines. Exploiting supersymmetric localization, we derive exact expressions for these observables in the planar limit, valid for arbitrary values of the 't Hooft coupling, and show that their determination requires only integrated correlators involving two or three Wilson lines, together with ordinary Wilson-loop correlators. By introducing an auxiliary deformation of the underlying matrix model and establishing a set of exact differential relations, we develop a systematic analytic method that allows us to determine their strong-coupling expansions to arbitrary order. Our approach extends the scope of analytic techniques developed in the context of Fredholm determinants and may find applications beyond the class of observables investigated in this work.",
+"arxiv": "2612.34532",
+"journal_version": false,
+"created": "2026-12-23",
+"fit": 0.004,
+"gate": 0.04,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [
+[
+0.012284891867092529,
+"W2099822476"
+],
+[
+0.0017072570116558978,
+"W4399404957"
+],
+[
+0.0015944488019609278,
+"W7125705324"
+]
+],
+"isme": false,
+"coauthors": [],
+"your_topics": [],
+"parts": [
+0.0,
+0.0,
+0.04,
+0.0,
+0.0
+],
+"score": 0.0,
+"nrefs": 61
 },
 {
 "id": "W7165762457",
@@ -38064,6 +38870,68 @@
 ],
 "score": 0.0,
 "nrefs": 0
+},
+{
+"id": "W7252871934",
+"doi": "10.1016/j.nima.2026.172330",
+"title": "Evolution of the MXT camera spectral response after two years in low Earth orbit aboard SVOM",
+"date": "2026-12-19",
+"type": "article",
+"venue": "Nuclear Instruments and Methods in Physics Research Section A: Accelerators, Spectrometers, Detectors and Associated Equipment",
+"url": "https://doi.org/10.1016/j.nima.2026.172330",
+"authors": [
+"M. Moita",
+"Philippe R. Ferrando",
+"Diego Götz",
+"Aline Meuris",
+"Aymeric Sauvageon"
+],
+"author_ids": [
+"A5037561780",
+"A5026268220",
+"A5000697015",
+"A5024283381",
+"A5030584192"
+],
+"topics": [
+[
+"T11044",
+"Particle Detector Development and Performance",
+0.5702999830245972
+],
+[
+"T11992",
+"CCD and CMOS Imaging Sensors",
+0.19519999623298645
+],
+[
+"T12917",
+"Astronomy and Astrophysical Research",
+0.1459999978542328
+]
+],
+"abstract": "",
+"arxiv": "",
+"journal_version": false,
+"created": "2026-12-19",
+"fit": 0.0,
+"gate": 1.0,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [],
+"isme": false,
+"coauthors": [],
+"your_topics": [],
+"parts": [
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+],
+"score": 0.0,
+"nrefs": 11
 },
 {
 "id": "W7252912101",
@@ -39618,7 +40486,7 @@
 0.0142000000923872
 ]
 ],
-"abstract": "Akella (arXiv:2510.08520v1, 9 October 2025, Section 5) asked whether injecting non-stabilizer bulk magic into the [ [5, 1, 3] ] HaPPY pentagon code can restore the holographic tripartite inequality (1)/(2)S^(R)(A:B) + S(C) ≥ S^(3)(A:B:C), and whether the n → 1 analytic continuation of the replica partition function 𝒵_(n)⁽³⁾ behaves cleanly beyond stabilizer states. We solve both questions in exact closed form for every pure bulk qubit state |ϕ⟩ ∈ ℂℙ¹ with Bloch vector (r_(x), r_(y), r_(z)) (p_(i) = r_(i)², p_(x) + p_(y) + p_(z) = 1) under the (2, 1, 2) tripartition. Because the three weight-3 logical Pauli representatives restricted to A = {0, 1} mutually commute, ρ_(AB) is exactly classical–quantum and the 2^(n) × 2^(n) replica transfer matrix collapses to rank ≤ 4 for every integer n ≥ 1. Its 4 × 4 Gram matrix is a pure quaternion matrix for odd n and a Klein-four circulant for even n, yielding an exact polynomial closed form for 𝒵_(n)⁽³⁾(|ϕ_(L)⟩) at all n ≥ 1. From this we prove: (i) S_(n)⁽³⁾(|ϕ_(L)⟩) ≥ 2n + 1 for all n ≥ 2 with equality iff |ϕ⟩ is a stabilizer state; (ii) along the unique globally nonnegative odd-n branch, S_(odd)⁽³⁾(|ϕ_(L)⟩) = 3 identically, so no single-qubit bulk magic state (including |T⟩ and |F⟩) can restore the holographic inequality (M_odd ≤ -(1)/(2) + (1)/(4)log_2 3 ≈ -0.103759 < 0); and (iii) the quaternion factor (±i)^(n) = (−1)^(n/2) triggers a mod-4 replica-parity split making the n → 1 limit non-unique even where both branches are strictly positive and normalized to 1 (certified over ℚ at Pythagorean Bloch vectors (2/7, 3/7, 6/7) and (4/9, 4/9, 7/9)). Every algebraic identity is backed by an exact ℚ[i] standard-library Python verifier (4/4 checks, zero floating-point operations) and a companion pure-Init Lean 4 formalization (7/7 constructive theorems, zero sorryAx, externally certified). No prior all-n closed-form proof was found in arXiv, OpenAlex, or Zenodo (searched 18 December 2026; Google Scholar and MathSciNet were not searched).",
+"abstract": "Akella (arXiv:2510.08520v1, 9 October 2025, Section 5) asked whether injecting non-stabilizer bulk magic into the [ [5, 1, 3] ] HaPPY pentagon code can restore the holographic tripartite inequality (1)/(2)S^(R)(A:B) + S(C) ≥ S^(3)(A:B:C), and whether the n → 1 analytic continuation of the replica partition function 𝒵_(n)⁽³⁾ behaves cleanly beyond stabilizer states. We solve both questions in exact closed form for every pure bulk qubit state |ϕ⟩ ∈ ℂℙ¹ with Bloch vector (r_(x), r_(y), r_(z)) (p_(i) = r_(i)², p_(x) + p_(y) + p_(z) = 1) under the (2, 1, 2) tripartition. Because the three weight-3 logical Pauli representatives restricted to A = {0, 1} mutually commute, ρ_(AB) is exactly classical–quantum and the 2^(n) × 2^(n) replica transfer matrix collapses to rank ≤ 4 for every integer n ≥ 1. Its 4 × 4 Gram matrix is a pure quaternion matrix for odd n and a Klein-four circulant for even n, yielding an exact polynomial closed form for 𝒵_(n)⁽³⁾(|ϕ_(L)⟩) at all n ≥ 1. From this we prove: (i) S_(n)⁽³⁾(|ϕ_(L)⟩) ≥ 2n + 1 for all n ≥ 2 with equality iff |ϕ⟩ is a stabilizer state; (ii) along the unique globally nonnegative odd-n branch, S_(odd)⁽³⁾(|ϕ_(L)⟩) = 3 identically, so no single-qubit bulk magic state (including |T⟩ and |F⟩) can restore the holographic inequality (M_odd ≤ -(1)/(2) + (1)/(4)log_2 3 ≈ -0.103759 < 0); and (iii) the quaternion factor (±i)^(n) = (−1)^(n/2) triggers a mod-4 replica-parity split making the n → 1 limit non-unique even where both branches are strictly positive and normalized to 1 (certified over ℚ at Pythagorean Bloch vectors (2/7, 3/7, 6/7) and (4/9, 4/9, 7/9)). Every algebraic identity is backed by an exact ℚ[i] standard-library Python verifier (4/4 checks, zero floating-point operations) and a companion pure-Init Lean 4 formalization (7/7 constructive theorems, zero sorryAx, externally certified). No prior all-n closed-form proof was found in arXiv, OpenAlex, or Zenodo (searched 18 December 2026; Google Scholar and MathSciNet were not searched). Open question. Multi-pentagon and AME(4, 6) bulk tilings: Theorem (in the paper) settles single-qubit bulk magic in a single [ [5, 1, 3] ] pentagon. Does the exact classical–quantum collapse survive on two glued pentagons or on the non-stabilizer AME(4, 6) square tiling highlighted in [cited in the paper]?",
 "arxiv": "",
 "journal_version": false,
 "created": "2026-12-20",
@@ -41004,64 +41872,6 @@
 "nrefs": 0
 },
 {
-"id": "W7253188576",
-"doi": "10.5281/zenodo.25452047",
-"title": "A Partition-Function Finite-Size Criterion for Wilson Lattice Gauge Theory",
-"date": "2026-12-20",
-"type": "preprint",
-"venue": "Zenodo (CERN European Organization for Nuclear Research)",
-"url": "https://doi.org/10.5281/zenodo.25452047",
-"authors": [
-"Bryan W. Daugherty",
-"Gregory Ward",
-"Shawn Ryan"
-],
-"author_ids": [
-"A5136199524",
-"A5130692634",
-"A5130633856"
-],
-"topics": [
-[
-"T10224",
-"Quantum Chromodynamics and Particle Interactions",
-0.6083999872207642
-],
-[
-"T10591",
-"Theoretical and Computational Physics",
-0.2224999964237213
-],
-[
-"T13234",
-"p-Adic Analysis and Mathematical Physics",
-0.01940000057220459
-]
-],
-"abstract": "A Doubling Test for Uniform Transfer-Matrix Gaps in Any Dimension, with a Strong-Coupling Verification and Certified Examples for Finite Groups For a lattice model on periodic boxes whose partition function is, in each coordinate direction, the trace of a power of a positive transfer operator, we give a finite test that implies a spectral gap of the transfer operators uniformly along a sequence of volumes. The test involves only partition functions. The two-dimensional case of this doubling argument is contained in a recent manuscript on the two-dimensional O(4) model, and versions in higher dimensions have appeared in several recent works, which have priority; we give a self-contained proof in every dimension and claim no priority for the mechanism. The hypotheses on the transfer representation hold for lattice gauge theory with Wilson's action, for any compact group and every coupling; the trace runs over all gauge-invariant states, including the sectors of electric flux. The finite-size inequality is a separate hypothesis, which we verify for SU(N) only in an explicit range of strong coupling, with an explicit box size. We also give a sharper form of the test which uses only d + 1 boxes, and certify it, with rigorously rounded arithmetic, for the Z_2 gauge theory in three dimensions up to β = (1/2) log(40/11) (about 0.65; the transition of this model is located numerically near 0.76) and in four dimensions up to β = (1/2) log(25/19) (about 0.14; transition at about 0.44; the last certificate is marginal), and for the non-abelian group S_3 in three dimensions in a range of couplings. The three-dimensional certificates with base sides 2 are confirmed by an independent program in exact integer arithmetic; the others are not. The scalar inequalities, the recursion constants and the scalar steps of the sharper form are formalised in Lean. The results concern a fixed lattice spacing; they give no control of the continuum limit, and at strong coupling the existence of a gap is classical. Files finite_size_criterion.pdf: the paper. zenodo_ymfsc_v1.0.0_2026-12-20.zip: the verification bundle: the paper source and its template, the programs for the exact arithmetic of the examples, the certificate programs (Rust, standard library only) with their recorded outputs, the record of the exact verification, the Lean files and the replay script. Its SHA-256 is in the adjacent .sha256 file; SHA256SUMS inside covers every file. README.md, LICENSE.md: copies of the bundle's front matter. Verification./replay.sh (Rust toolchain; Lean 4 with the pinned Mathlib for the last step) rebuilds the tools, recomputes the recursion constants in exact arithmetic, regenerates the paper from its template and the recorded certificates and compares it with the shipped source, recomputes for every certificate the integer arithmetic of the criterion from the recorded bound, and builds the Lean files with an axiom audit. It does not recompute the certified bounds themselves, which take from minutes to hours and up to 13 GB of memory; the commands are in the README. Scope: lattice statements at fixed lattice spacing. Nothing is claimed about the continuum limit, about SU(N) beyond strong coupling, or about the continuum Yang–Mills mass gap problem. The certified couplings stop short of the transitions of the models. Licence: CC BY-NC 4.0 (LICENSE.md), licensed by SmartLedger Solutions. Commercial-use enquiries: labs@smartledger.solutions. No patent licence is granted by this release.",
-"arxiv": "",
-"journal_version": false,
-"created": "2026-12-21",
-"fit": 0.0,
-"gate": 1.0,
-"citR": [],
-"citE": [],
-"topR": [],
-"topE": [],
-"isme": false,
-"coauthors": [],
-"your_topics": [],
-"parts": [
-0.0,
-0.0,
-0.0,
-0.0,
-0.0
-],
-"score": 0.0,
-"nrefs": 1
-},
-{
 "id": "W7253192603",
 "doi": "10.5281/zenodo.25445652",
 "title": "Spacetime Singularity Vanishing Paradox in Information-Driven Quantum Gravity — Inverse Penrose-Hawking Theorem Via the Hamzah Equation, Formally Verified in Lean 4 with Zero sorry Statements",
@@ -41170,6 +41980,88 @@
 "nrefs": 0
 },
 {
+"id": "W7253208026",
+"doi": "10.1134/s1063780x26601847",
+"title": "Development of Remote Participation Center for Distributed Experiments Execution in ITER Project",
+"date": "2026-12-20",
+"type": "article",
+"venue": "Plasma Physics Reports",
+"url": "https://doi.org/10.1134/s1063780x26601847",
+"authors": [
+"S.S. Portone",
+"O. I. Semenov",
+"D. N. Stepanov",
+"I.B. Semenov",
+"Ekaterina Mironova",
+"N.V. Nagornyi",
+"A. S. Larionov",
+"Evgeny V. Semenov",
+"D.S. Tushin",
+"A. M. Potapov",
+"Aleksey Stepanov",
+"D.E. Sorokin",
+"Леонид Анатольевич Лобес",
+"E. A. Yukhnin",
+"V. E. Melnikov"
+],
+"author_ids": [
+"A5006949521",
+"A5023569937",
+"A5170171005",
+"A5108554693",
+"A5069168536",
+"A5065137676",
+"A5170035294",
+"A5042229215",
+"A5115797600",
+"A5169948194",
+"A5101154098",
+"A5114978280",
+"A5067828323",
+"A5169997526",
+"A5169948651"
+],
+"topics": [
+[
+"T10346",
+"Magnetic confinement fusion research",
+0.8163999915122986
+],
+[
+"T10715",
+"Distributed and Parallel Computing Systems",
+0.07819999754428864
+],
+[
+"T10592",
+"Fusion materials and technologies",
+0.032600000500679016
+]
+],
+"abstract": "Nowadays, ITER project has reached the stage of delivering a big amount of systems to the ITER site in Cadarache, France. At the first stages of the systems’ operation, they will collect technological and scientific data and send it to the central networks of the installation to provide access to them to all participants of the ITER project. ITER Organization provides scientific and technological data to the participating countries of the project through special remote participation centers in the European Union, India, China, South Korea, Russian Federation, USA and Japan, which form an effective system for consolidating scientific knowledge within the framework of international scientific collaboration in fusion research. “Project Center ITER” (Russian Federation Domestic Agency), together with the IO, has developed the Russian Center for Remote Participation for distributed experiments and uses it as a uniform digital platform for implementation of ITER data processing and analysis methods. ITER project experience gave an impulse to the creation of a unified information platform for performing research in the field of plasma physics and controlled thermonuclear fusion—FusionSpace.ru. FusionSpace.ru in the nearest future will solve an important task—it is planned to provide Russian scientists with access to the ITER scientific and technological data, gathered through the Russian Remote Participation Center, as well as tools for data processing, visualization and analysis. The purpose of this article is to show current status of work and strategic goals of the ITER Remote Participation Center in the Russian Federation. Description of infrastructure evolution, network solutions, software and architectural solutions as well as number of technical tasks that have to be solved in the process of its implementation are presented. “Project Center ITER” invites interested scientific organizations to join the scientific, technical and educational cooperation being implemented within the framework of the Russian fusion program through FusionSpace.ru.",
+"arxiv": "",
+"journal_version": false,
+"created": "2026-12-21",
+"fit": 0.0,
+"gate": 1.0,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [],
+"isme": false,
+"coauthors": [],
+"your_topics": [],
+"parts": [
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+],
+"score": 0.0,
+"nrefs": 4
+},
+{
 "id": "W7253209432",
 "doi": "10.5281/zenodo.25460148",
 "title": "Expresión Completa de la Gravedad Cuántica y el Modelo Estándar en Términos de Gravedad Holográfica Termodinámico-Cuántica (GHTC–QGT)",
@@ -41222,6 +42114,86 @@
 ],
 "score": 0.0,
 "nrefs": 0
+},
+{
+"id": "W7253213882",
+"doi": "10.1134/s1063780x26601434",
+"title": "Optical Path Components for ITER Divertor Thomson Scattering Diagnostics Located on Divertor Cassettes",
+"date": "2026-12-20",
+"type": "article",
+"venue": "Plasma Physics Reports",
+"url": "https://doi.org/10.1134/s1063780x26601434",
+"authors": [
+"N. A. Kungurtsev",
+"А.N. Koval",
+"Eugene E. Mukhin",
+"Sergey Yu. Tolstyakov",
+"A. G. Razdobarin",
+"I.M. Bukreev",
+"К.О. Nikolaenko",
+"I.D. Kirienko",
+"A. A. Zhadkovskij",
+"Viktor S. Modestov",
+"И. А. Попов",
+"V. A. Petrov",
+"D. L. Bogachev",
+"A.N. Mokeev"
+],
+"author_ids": [
+"A5099018236",
+"A5107049914",
+"A5083127593",
+"A5074393701",
+"A5072689229",
+"A5018322260",
+"A5071293445",
+"A5022673046",
+"A5170113033",
+"A5057136353",
+"A5011052775",
+"A5169932999",
+"A5050538329",
+"A5007545149"
+],
+"topics": [
+[
+"T10346",
+"Magnetic confinement fusion research",
+0.9452999830245972
+],
+[
+"T10592",
+"Fusion materials and technologies",
+0.021700000390410423
+],
+[
+"T10781",
+"Low-Pressure Plasma Processing and Diagnostics",
+0.020500000566244125
+]
+],
+"abstract": "The paper presents status of the design and structural justification of components developed for Divertor Thomson scattering (TS) diagnostics located on divertor cassettes of ITER. Technical solutions ensuring influence of extreme radiation, thermal, and electromagnetic loads that are considered, taking into account effects of eddy currents during plasma disruptions in magnetic fields of 6–9 T. Heat dissipation optimization in the laser dump with first mirrors made of single-crystal molybdenum is described. Design of the gas-dynamic protection assembly (Dust Baffle and Dust Visor) featuring a spring-loaded decoupling mechanism compensating thermal expansion is presented, alongside protective shields made of TZM alloy with PAPYEX graphite gaskets.",
+"arxiv": "",
+"journal_version": false,
+"created": "2026-12-21",
+"fit": 0.0,
+"gate": 1.0,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [],
+"isme": false,
+"coauthors": [],
+"your_topics": [],
+"parts": [
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+],
+"score": 0.0,
+"nrefs": 23
 },
 {
 "id": "W7253220592",
@@ -41548,6 +42520,120 @@
 ],
 "score": 0.0,
 "nrefs": 0
+},
+{
+"id": "W7253263616",
+"doi": "10.1134/s1063780x26602038",
+"title": "Status of the Fulfillment of Russian Obligations in International Thermonuclear Project ITER",
+"date": "2026-12-20",
+"type": "article",
+"venue": "Plasma Physics Reports",
+"url": "https://doi.org/10.1134/s1063780x26602038",
+"authors": [
+"A. V. Krasilnikov",
+"V. I. Afanas’ev",
+"А. В. Бурдаков",
+"S. V. Gertsog",
+"Mikhail Yu. Glyavin",
+"Gregory G. Denisov",
+"Rustam Sh. Enikeev",
+"S. A. Ivanov",
+"М.V. Ivantsivskiy",
+"Viktor I Ilgisonis",
+"A. V. Kaplienko",
+"Yu. A. Kashchuk",
+"G. S. Kirnev",
+"K. B. Komarov",
+"S. I. Konovalov",
+"Sergei V. Lebedev",
+"Alexander G. Litvak",
+"A. E. Likhachev",
+"Pavel V. Logachev",
+"Igor V. Mazul",
+"Eugene E. Mukhin",
+"S. Ya. Petrov",
+"P. Yu. Piskarev",
+"I. M. Poznyak",
+"Igor Yu. Rodin",
+"A.N. Romannikov",
+"A. G. Roshal",
+"Maksim Nikolaevich Sviridenko",
+"Yu.S. Strebkov",
+"Oleg G. Filatov",
+"M. V. Kovalchuk"
+],
+"author_ids": [
+"A5109137889",
+"A5170084308",
+"A5016967212",
+"A5170144844",
+"A5082767836",
+"A5010200861",
+"A5017902068",
+"A5169846549",
+"A5014549971",
+"A5046897119",
+"A5169894374",
+"A5072178700",
+"A5169824626",
+"A5170189280",
+"A5066537617",
+"A5058451210",
+"A5031404487",
+"A5169858808",
+"A5030188461",
+"A5000121402",
+"A5083127593",
+"A5058566805",
+"A5001777656",
+"A5019731633",
+"A5111861410",
+"A5034173814",
+"A5170114012",
+"A5113309599",
+"A5049039533",
+"A5066534830",
+"A5103883399"
+],
+"topics": [
+[
+"T10346",
+"Magnetic confinement fusion research",
+0.8080999851226807
+],
+[
+"T10592",
+"Fusion materials and technologies",
+0.1404999941587448
+],
+[
+"T11367",
+"Particle accelerators and beam dynamics",
+0.015799999237060547
+]
+],
+"abstract": "ITER—the largest international scientific—technological project, creating by Russian initiative in the concept of tokamak. Mission of the ITER project—demonstration of scientific and technological possibility to use fusion energy in peaceful goals. At current stage, partners are supplying equipment and International ITER organization performs it assembling and tests on the site of construction following new ITER Baseline 2024. Till today Russian Federation fulfills its obligation in ITER project without delay upon machine construction schedule. Almost all developing in the frame of the project technologies are forming the state of art of world leading-edge technologies. Russian participants of the ITER project already today implement the ITER technological results into science and industry. Participation of the Russian Federation in the ITER project is directly strengthening the high-tech development of the country by granting access to the most leading-edge technologies, expertise and staff education and training.",
+"arxiv": "",
+"journal_version": false,
+"created": "2026-12-21",
+"fit": 0.0,
+"gate": 1.0,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [],
+"isme": false,
+"coauthors": [],
+"your_topics": [],
+"parts": [
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+],
+"score": 0.0,
+"nrefs": 8
 },
 {
 "id": "W7253270295",
@@ -41878,7 +42964,7 @@
 {
 "id": "W7253360799",
 "doi": "10.5281/zenodo.25461919",
-"title": "Local Fluctuations of the Benincasa-Dowker-Glaser Operator in Four Dimensions",
+"title": "Local Fluctuations of the Benincasa-Dowker Operator in Four-Dimensional Minkowski Spacetime",
 "date": "2026-12-20",
 "type": "preprint",
 "venue": "Zenodo (CERN European Organization for Nuclear Research)",
@@ -41893,20 +42979,20 @@
 [
 "T11415",
 "Noncommutative and Quantum Gravity Theories",
-0.600600004196167
-],
-[
-"T10025",
-"Black Holes and Theoretical Physics",
-0.10180000215768814
+0.9839000105857849
 ],
 [
 "T13234",
 "p-Adic Analysis and Mathematical Physics",
-0.03750000149011612
+0.002400000113993883
+],
+[
+"T10899",
+"Advanced Operator Algebra Research",
+0.001500000013038516
 ]
 ],
-"abstract": "We compute the variance of the smeared Benincasa-Dowker-Glaser operator at a fixed point of four-dimensional Minkowski space, on a Poisson sprinkling of a causal diamond, as a function of the retention probability e of the smearing. All coefficients are stated for the constant field; for a general smooth field the constants become functionals of the field on the past light cone, and we give that functional in closed form for the diagonal sector. The variance decomposes exactly into three sectors, one diagonal and two pair sectors, generated by causally comparable and causally incomparable pairs of sprinkled events, and we evaluate all three. The diagonal sector is obtained in closed form for every retention, D(e) = 315 sqrt(pi) e (e^2 + 2e + 3) / (4 (2-e)^(13/2)). The total leading coefficient at full retention is A(1) = 970.0170300526571, of which the diagonal contributes 945 sqrt(pi)/2 and the pair sectors -11.1047159069264088 and +143.637301406727136. The nested sector also has a closed form, which we quote and check to forty digits rather than derive; the incomparable one is given by a certified enclosure resting on a geometry derived here by two independent routes, a lens integral and a triple minimum, which are shown to agree; its closed form is derived rather than fitted, and its two algebraic writings are identical. In the strong-thinning limit the coefficient is linear, A(e) = e C_1 + O(e^2), with C_1 = 2385 sqrt(2 pi) / 512 obtained in closed form: the first chaos reduces to a single one-dimensional moment integral, evaluated exactly. The three sectors carry the exact rational shares 21/53, -8/159 and 104/159. Of these only the diagonal share 21/53 is independent of the quoted nested closed form; the other two are conditional on it. Two external checks are carried out. In two dimensions the same machinery reproduces, in closed form, the published pointwise coefficient 6p(2-p)^(-5), where p is the two-dimensional retention, through its diagonal sector alone and with the axis measure produced by the localization rather than assumed; that the two-dimensional pair sectors are subleading is inferred from that agreement and is not proved here. In four dimensions the diagonal sector agrees exactly with the only previous evaluation, which is restricted to that sector; we exhibit its numerically reported constant in closed form, and we reconstruct the shape of the correlation factor which that work measures by simulation and states it cannot prove, while a constant factor 9/4 in variance remains unaccounted for and the depth dependence of the measured factor runs opposite to ours and is not reproduced. The growth law itself is not new: the variance is linear in the square root of the retained occupancy, hence proportional to the squared depth, and the standard deviation is proportional to the depth. A separate section quantifies how slowly these asymptotics are reached: at the density of the original simulations the leading coefficient overestimates the first-chaos slope by 37 per cent, and a direct simulation of the observable agrees with the finite-density quadrature to 0.07 standard errors. We also obtain a subleading logarithmic term whose value is negative; a Bernstein certificate proves only that it is negative, the digits themselves being a numerical evaluation. We do not establish a central limit theorem at fixed retention, we do not solve the variance of the globally integrated action, and nothing here concerns gauge or tensor fields.",
+"abstract": "We determine the fluctuations of the smeared Benincasa–Dowker operator, the causal-set d'Alembertian, at a point of four-dimensional Minkowski space, for a Poisson sprinkling of a causal diamond. For the constant field and retention probability $\\varepsilon\\in(0,1]$, the variance of the layer sum is $A(\\varepsilon)\\Lambda^{1/2}+B(\\varepsilon)\\log\\Lambda+C(\\varepsilon)+D(\\varepsilon)\\Lambda^{-1/2}+O(\\Lambda^{-4})$, uniformly in $\\varepsilon$, where $\\Lambda$ is the mean number of retained points. The logarithmic coefficient is negative for every $\\varepsilon$, and $A(1)=970.0170300526\\ldots$ is enclosed to thirty digits. For continuous fields the leading variance is a quadratic form in the values of the field on the past light cone. When the nonlocality scale $\\ell_k$ greatly exceeds the discreteness scale $\\ell$ its kernel is elementary, and the standard deviation on the unit field is $3.356\\,\\ell^2T/\\ell_k^5$ for a diamond of proper time $T$. In two dimensions we give the exact variance at every density; it grows like $6\\varepsilon(2-\\varepsilon)^{-5}\\log\\Lambda$. The proofs use the exact measure of causally unrelated pairs and three zeros of the Mellin transform of the layer polynomial. They supply the analytic estimate that Sorkin left open. Version 2 is a rewritten and extended text under a new title. The Python programs are included.",
 "arxiv": "",
 "journal_version": false,
 "created": "2026-12-21",
@@ -41928,6 +43014,76 @@
 ],
 "score": 0.0,
 "nrefs": 10
+},
+{
+"id": "W7253369957",
+"doi": "10.1134/s1063780x26601793",
+"title": "Development and Modeling of the Diagnostic System “Active Spectroscopy” of Peripheral Plasma for the ITER Tokamak",
+"date": "2026-12-20",
+"type": "article",
+"venue": "Plasma Physics Reports",
+"url": "https://doi.org/10.1134/s1063780x26601793",
+"authors": [
+"Г. С. Павлова",
+"S. N. Tugarinov",
+"A. V. Krasilnikov",
+"N. V. Kuz’min",
+"V.V. Serov",
+"A. Yu. Shabashov",
+"N. N. Naumenko",
+"A. V. Zvonkov",
+"Victoria V. Gudkova"
+],
+"author_ids": [
+"A5026282503",
+"A5006166688",
+"A5109137889",
+"A5021924380",
+"A5008771781",
+"A5020950987",
+"A5053470047",
+"A5053150496",
+"A5088736335"
+],
+"topics": [
+[
+"T10346",
+"Magnetic confinement fusion research",
+0.9839000105857849
+],
+[
+"T10781",
+"Low-Pressure Plasma Processing and Diagnostics",
+0.013899999670684338
+],
+[
+"T13769",
+"Fusion and Plasma Physics Studies",
+0.0013000000035390258
+]
+],
+"abstract": "Charge exchange recombination spectroscopy (CXRS) is one of the main diagnostic methods for studying hot plasma, widely used in modern tokamaks and stellarators to measure ion temperature, rotation speed and concentration of light impurities. Three CXRS diagnostics will be implemented at the ITER international fusion reactor, monitoring different regions of the plasma. This article describes one of these diagnostics—CXRS Edge (active spectroscopy of peripheral plasma). A brief overview of its hardware is presented, including a diagnostic atomic beam, a light collection system consisting of four vacuum mirrors, vacuum windows, lens assemblies, light guides, a positioning system, and measuring equipment (spectrometers, calibration system). The issues of preparing diagnostics for operation and the features of analyzing data from active spectroscopic measurements at ITER are considered. A remote calibration system using a retroreflector is presented. The approaches to modeling CXRS diagnostics and the obtained results are presented, which take into account the most important plasma-physical phenomena characteristic of the plasma of thermonuclear devices. Using modeling, their influence on the accuracy of diagnostic measurements was analyzed, and errors in measuring plasma parameters arising from statistical noise were assessed.",
+"arxiv": "",
+"journal_version": false,
+"created": "2026-12-21",
+"fit": 0.0,
+"gate": 1.0,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [],
+"isme": false,
+"coauthors": [],
+"your_topics": [],
+"parts": [
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+],
+"score": 0.0,
+"nrefs": 64
 },
 {
 "id": "W7253377925",
@@ -42092,6 +43248,96 @@
 ],
 "score": 0.0,
 "nrefs": 0
+},
+{
+"id": "W7253398473",
+"doi": "10.1134/s1063780x26601549",
+"title": "H-Alpha and Visible Spectroscopy Diagnostic for ITER: Problems and Solutions",
+"date": "2026-12-20",
+"type": "article",
+"venue": "Plasma Physics Reports",
+"url": "https://doi.org/10.1134/s1063780x26601549",
+"authors": [
+"A. G. Alekseev",
+"A.V. Gorshkov",
+"K.Yu. Vukolov",
+"A. B. Kukushkin",
+"Valerii S. Lisitsa",
+"I. I. Orlovskiy",
+"E.N. Andreenko",
+"D.K. Vukolov",
+"A. A. Morozov",
+"А. В. Рогов",
+"Yu. V. Kapustin",
+"G.M. Asadulin",
+"R. I. Khusnutdinov",
+"S. V. Akhtyrskiy",
+"A.V. Khramenkov",
+"D. A. Fedorov",
+"N. M. Nefedev",
+"N. N. Nefedeva",
+"G. M. Konovalov"
+],
+"author_ids": [
+"A5169911189",
+"A5052782538",
+"A5002872708",
+"A5016243280",
+"A5111384185",
+"A5169897217",
+"A5112629811",
+"A5055256473",
+"A5169867686",
+"A5050246901",
+"A5052806084",
+"A5023270621",
+"A5170199154",
+"A5170125071",
+"A5029516991",
+"A5169864951",
+"A5170145931",
+"A5170139448",
+"A5071614100"
+],
+"topics": [
+[
+"T10346",
+"Magnetic confinement fusion research",
+0.9785000085830688
+],
+[
+"T10781",
+"Low-Pressure Plasma Processing and Diagnostics",
+0.017999999225139618
+],
+[
+"T13769",
+"Fusion and Plasma Physics Studies",
+0.0013000000035390258
+]
+],
+"abstract": "A brief review of main tasks, technical problems and solutions, the current status of development is given for ITER H-alpha and Visible Spectroscopy Diagnostic, as a part of Russian Federation obligations for in-kind contribution to the ITER Project.",
+"arxiv": "",
+"journal_version": false,
+"created": "2026-12-21",
+"fit": 0.0,
+"gate": 1.0,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [],
+"isme": false,
+"coauthors": [],
+"your_topics": [],
+"parts": [
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+],
+"score": 0.0,
+"nrefs": 46
 },
 {
 "id": "W7253399337",
@@ -42530,6 +43776,66 @@
 "nrefs": 0
 },
 {
+"id": "W7253474680",
+"doi": "10.1134/s1063780x26601483",
+"title": "Quality and Reliability Assurance in the ITER Project",
+"date": "2026-12-20",
+"type": "article",
+"venue": "Plasma Physics Reports",
+"url": "https://doi.org/10.1134/s1063780x26601483",
+"authors": [
+"Г.М. Коновалов",
+"P. A. Kozyrev",
+"G. S. Kirnev",
+"D.A. Bryksin"
+],
+"author_ids": [
+"A5137525341",
+"A5169937168",
+"A5047960887",
+"A5107021837"
+],
+"topics": [
+[
+"T10346",
+"Magnetic confinement fusion research",
+0.20559999346733093
+],
+[
+"T12905",
+"Management Systems and Quality Improvement",
+0.19120000302791595
+],
+[
+"T13164",
+"Quality and Management Systems",
+0.17589999735355377
+]
+],
+"abstract": "The article describes approaches to quality assurance and quality control in the construction of the international thermonuclear reactor ITER. The uniqueness of the facility, the variety and multiplicity of various subsystems included in its composition, the number of participating countries and manufacturers, as well as the fact that ITER is classified as a nuclear facility, leading to the need to ensure and control quality and reliability at all stages of development and creation of all subsystems of ITER without exception.",
+"arxiv": "",
+"journal_version": false,
+"created": "2026-12-21",
+"fit": 0.0,
+"gate": 1.0,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [],
+"isme": false,
+"coauthors": [],
+"your_topics": [],
+"parts": [
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+],
+"score": 0.0,
+"nrefs": 6
+},
+{
 "id": "W7253480007",
 "doi": "10.5281/zenodo.25459962",
 "title": "Corpus Integral de Traducción y Clausura: Las 24 Identidades del Anexo D, el Diccionario 𝒯 (Tr.1–Tr.6) y las Identidades de Trazabilidad 𝒯_ext (Tr.7–Tr.12) hacia una Completitud Relacional de Gravedad Cuántica Topológica (QGT)",
@@ -42696,6 +44002,98 @@
 "nrefs": 30
 },
 {
+"id": "W7253513131",
+"doi": "10.1134/s1063780x26601422",
+"title": "Integration of ITER Diagnostic Ports at the BINP SB RAS from Conceptual Level Design to Final Project Level after Completion of the Design Stage",
+"date": "2026-12-20",
+"type": "article",
+"venue": "Plasma Physics Reports",
+"url": "https://doi.org/10.1134/s1063780x26601422",
+"authors": [
+"М.V. Ivantsivskiy",
+"Alexander V. Burdakov",
+"D. E. Gavrilenko",
+"J. Guirao",
+"I.D. Kirienko",
+"D.E. Kravtsov",
+"Viktor S. Modestov",
+"Dmitrii I. Skovorodin",
+"B. N. Solomatin",
+"N. V. Sorokina",
+"S. Pak",
+"D. Portnov",
+"P.A. Seleznev",
+"Yu.S. Sulyaev",
+"A.S. Taskaev",
+"Victor S. Udintsev",
+"O. Shagniev",
+"S.R. Sharafeeva",
+"S.V. Shiyankov",
+"A.A. Shoshin"
+],
+"author_ids": [
+"A5014549971",
+"A5019433203",
+"A5051238448",
+"A5170005146",
+"A5022673046",
+"A5033418718",
+"A5057136353",
+"A5058868434",
+"A5170138085",
+"A5109400328",
+"A5170167577",
+"A5040286685",
+"A5070964322",
+"A5111473056",
+"A5090629904",
+"A5025006877",
+"A5088552596",
+"A5010109890",
+"A5069961726",
+"A5001114414"
+],
+"topics": [
+[
+"T10346",
+"Magnetic confinement fusion research",
+0.9531000256538391
+],
+[
+"T10592",
+"Fusion materials and technologies",
+0.02810000069439411
+],
+[
+"T11367",
+"Particle accelerators and beam dynamics",
+0.00989999994635582
+]
+],
+"abstract": "This article presents the results of the design development for diagnostic equatorial and upper ports at the Budker Institute of Nuclear Physics Siberian Branch Russian Academy of Sciences, under the leadership of the Institution “Project Center ITER.” The diagnostic ports were developed and integrated in close collaboration with the group responsible for diagnostic integration within the ITER Central Team, as well as with a similar team of colleagues in the United States. The article presents the evolution of the diagnostic port design from the generic conceptual design prepared by the ITER Central Team to the final standardized one proposed by the international joint integration team and optimized for accommodating a variety of diagnostic and technological systems within any port.",
+"arxiv": "",
+"journal_version": false,
+"created": "2026-12-21",
+"fit": 0.0,
+"gate": 1.0,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [],
+"isme": false,
+"coauthors": [],
+"your_topics": [],
+"parts": [
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+],
+"score": 0.0,
+"nrefs": 18
+},
+{
 "id": "W7253533337",
 "doi": "10.5281/zenodo.25445972",
 "title": "A Compact Stress Probe for the Maximal Tensor Growth of a Yang–Mills Condensate",
@@ -42755,8 +44153,8 @@
 "title": "Plasma Echoes Suppress Collisionless Heating in Magnetized Turbulence",
 "date": "2026-12-20",
 "type": "preprint",
-"venue": "Zenodo (CERN European Organization for Nuclear Research)",
-"url": "https://doi.org/10.5281/zenodo.25456573",
+"venue": "Hexagon",
+"url": "https://hexagonmath.org/2612.07017",
 "authors": [
 "Dave Goel"
 ],
@@ -43078,6 +44476,74 @@
 "nrefs": 6
 },
 {
+"id": "W7253616577",
+"doi": "10.1134/s1063780x26602464",
+"title": "Transport in the Tokamak Edge Plasma and SOLPS-ITER Code Development",
+"date": "2026-12-20",
+"type": "article",
+"venue": "Plasma Physics Reports",
+"url": "https://doi.org/10.1134/s1063780x26602464",
+"authors": [
+"V. Rozhansky",
+"E. Kaveeva",
+"Veronika Korzueva",
+"Anastasia Poletaeva",
+"I. Senichenkov",
+"Nikita Shtyrkhunov",
+"Irina Veselova",
+"S. Voskoboynikov"
+],
+"author_ids": [
+"A5050160121",
+"A5088217208",
+"A5053842551",
+"A5069494429",
+"A5073476329",
+"A5028282132",
+"A5112632218",
+"A5073737490"
+],
+"topics": [
+[
+"T10346",
+"Magnetic confinement fusion research",
+0.9970999956130981
+],
+[
+"T13769",
+"Fusion and Plasma Physics Studies",
+0.001500000013038516
+],
+[
+"T10592",
+"Fusion materials and technologies",
+0.0007999999797903001
+]
+],
+"abstract": "The SOLPS codes family for a tokamak edge plasma modeling is reviewed. Development of SOLPS-ITER code during last decades is discussed. Verification of the code successive versions during their development on ASDEX Upgrade, MAST, JET, Globus-M is presented, demonstrating good agreement of modeling results to experiment. Physics of impurity leakage/retention in the divertor is reviewed basing on modeling of ASDEX Upgrade and other tokamaks. The analytical approach to this problem developed using simulations results is briefly discussed. Detached and semi-detached regimes modeling results are shown and the physical effects playing major role in divertor asymmetry in these regimes are discussed. Simulations of baseline ITER scenario, DEMO and next generation tokamak reactors with Ne and Ar seeding are presented and discussed. Recent development of extended grid technique and simulation of ITER particle and heat fluxes to the first wall is presented. The dynamic version of SOLPS-ITER application to simulation of X‑point radiator regimes is discussed and the main results are shown. The code modifications are discussed for modeling of impurity transport in the low collisionality regimes of pedestal and the results for such transport of tungsten for ITER are presented. First TRT modeling results on the extended grid are shown. Other fields of SOLPS-ITER applicability are listed and proper references to devoted papers are given.",
+"arxiv": "",
+"journal_version": false,
+"created": "2026-12-21",
+"fit": 0.0,
+"gate": 1.0,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [],
+"isme": false,
+"coauthors": [],
+"your_topics": [],
+"parts": [
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+],
+"score": 0.0,
+"nrefs": 105
+},
+{
 "id": "W7253629381",
 "doi": "10.5281/zenodo.25454570",
 "title": "Fold laws for coexisting marginally trapped surfaces in Kastor–Traschen de Sitter spacetime: exact tests and the cancellation of the third variation",
@@ -43251,6 +44717,218 @@
 ],
 "score": 0.0,
 "nrefs": 0
+},
+{
+"id": "W7253672474",
+"doi": "10.1134/s1063780x26602452",
+"title": "On the Russian Contribution to the Solution of Key Problems of ITER Physics",
+"date": "2026-12-20",
+"type": "article",
+"venue": "Plasma Physics Reports",
+"url": "https://doi.org/10.1134/s1063780x26602452",
+"authors": [
+"S. I. Konovalov",
+"Vladimir D. PUSTOVITOV",
+"N. A. Kirneva",
+"Vasily K Gusev",
+"V. A. Rozhanskii",
+"A. V. Krasilnikov",
+"Nikolai Nikolaevich Bakharev",
+"Н. В. Иванов",
+"Andrej A. Kavin",
+"Denis A. Kislov",
+"A. B. Kukushkin",
+"Gleb S. Kurskiev",
+"V.E. Lukash",
+"Alexander Alexandrovich Martynov",
+"S. Yu. Medvedev",
+"В. Б. Минаев",
+"Pavel V. Minashin",
+"Anatolij B. Mineev",
+"A. N. Novokhatskii",
+"G.E. Notkin",
+"Yu. V. Petrov",
+"Н.В. Сахаров",
+"Rustam R. Khayrutdinov",
+"A.N. Chudnovskii"
+],
+"author_ids": [
+"A5066537617",
+"A5064010876",
+"A5020572271",
+"A5047996158",
+"A5170011710",
+"A5109137889",
+"A5013691274",
+"A5080755312",
+"A5112366924",
+"A5021153774",
+"A5016243280",
+"A5014639800",
+"A5055341850",
+"A5082164627",
+"A5169921674",
+"A5018770822",
+"A5053581596",
+"A5055931264",
+"A5111832927",
+"A5032702874",
+"A5112083052",
+"A5005973427",
+"A5067667622",
+"A5052655043"
+],
+"topics": [
+[
+"T10346",
+"Magnetic confinement fusion research",
+0.9535999894142151
+],
+[
+"T13769",
+"Fusion and Plasma Physics Studies",
+0.0284000001847744
+],
+[
+"T10592",
+"Fusion materials and technologies",
+0.011500000022351742
+]
+],
+"abstract": "A brief overview of the main experimental and theoretical studies carried out in the Russian Federation for the physical justification and solution of the most critical problems of the international thermonuclear reactor ITER, identified during its design and construction, is presented.",
+"arxiv": "",
+"journal_version": false,
+"created": "2026-12-21",
+"fit": 0.0,
+"gate": 1.0,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [],
+"isme": false,
+"coauthors": [],
+"your_topics": [],
+"parts": [
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+],
+"score": 0.0,
+"nrefs": 192
+},
+{
+"id": "W7253677311",
+"doi": "10.1134/s1063780x26602099",
+"title": "Implementation of Collection Optical System for Thomson Scattering Diagnostics in ITER Divertor",
+"date": "2026-12-20",
+"type": "article",
+"venue": "Plasma Physics Reports",
+"url": "https://doi.org/10.1134/s1063780x26602099",
+"authors": [
+"I. B. Tereshchenko",
+"G. V. Marchiy",
+"P. A. Pankratyev",
+"Dmitry Samsonov",
+"Eugene E. Mukhin",
+"N. A. Kungurtsev",
+"А.N. Koval",
+"P. S. Kudryashov",
+"Nikita S. Zhiltsov",
+"N. V. Ermakov",
+"К.О. Nikolaenko",
+"Е. П. Смирнова",
+"E. G. Guk",
+"I. V. Zaborov",
+"Andrei V. Sotnikov",
+"Sergey Yu. Tolstyakov",
+"G. Marinin",
+"D. V. Terentyev",
+"D. B. Nikitin",
+"D. L. Bogachev",
+"I.D. Kirienko",
+"Viktor S. Modestov",
+"V. N. Klimov",
+"V.А. Senichenkov",
+"S. A. Ivanov",
+"M. K. Novozhilova",
+"T. D. Savchenko",
+"O. V. Solovyova",
+"I. A. Stepanov",
+"A.N. Mokeev"
+],
+"author_ids": [
+"A5051558874",
+"A5170025055",
+"A5170158883",
+"A5014619058",
+"A5083127593",
+"A5099018236",
+"A5107049914",
+"A5169966562",
+"A5010376060",
+"A5028656112",
+"A5071293445",
+"A5078777993",
+"A5013612563",
+"A5169921761",
+"A5102856685",
+"A5074393701",
+"A5024897416",
+"A5169817126",
+"A5064214794",
+"A5050538329",
+"A5022673046",
+"A5057136353",
+"A5076879388",
+"A5038338165",
+"A5169846549",
+"A5169958053",
+"A5170167047",
+"A5170169916",
+"A5169867369",
+"A5007545149"
+],
+"topics": [
+[
+"T10346",
+"Magnetic confinement fusion research",
+0.9818999767303467
+],
+[
+"T10781",
+"Low-Pressure Plasma Processing and Diagnostics",
+0.015200000256299973
+],
+[
+"T13769",
+"Fusion and Plasma Physics Studies",
+0.000699999975040555
+]
+],
+"abstract": "The Divertor Thomson Scattering (DTS) diagnostic provides critical measurements of local electron temperature (Te) and density (ne) to investigate plasma detachment and control extreme heat loads in ITER. This paper details the engineering and optical design developed to overcome severe environmental constraints, intense thermal loads, and high background radiation within the divertor region. For the first mirrors, single-crystal molybdenum and nanocrystalline platinum coatings ensure high resistance to plasma cleaning. The second mirrors employ a modular design based on vitrified 316L(N)-IG stainless steel with a multilayer silver coating to achieve over 95% reflectivity in the operational spectral band. Tolerance analysis confirms stable imaging laser probing chord on the ex-vessel fiber bundles, proving that integrated adjustment mechanisms fully compensate for assembly misalignments. Furthermore, numerical simulations demonstrate that combining a nine-channel polychromator (846–1063 nm) with a multi-wavelength laser configuration reduces the relative uncertainty of Te measurements in the 1–200 eV range to 5–8%, whereas single laser wavelength exhibit errors of 10–20%. The proposed modular alignment methodology and remote handling concept enable mirror module replacement during the routine swap of divertor cassettes without requiring subsequent optical alignment inside the hot cell area. The DTS light collection system is currently in its final design stages and is being prepared for manufacturing.",
+"arxiv": "",
+"journal_version": false,
+"created": "2026-12-21",
+"fit": 0.0,
+"gate": 1.0,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [],
+"isme": false,
+"coauthors": [],
+"your_topics": [],
+"parts": [
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+],
+"score": 0.0,
+"nrefs": 24
 },
 {
 "id": "W7253681311",
@@ -43857,6 +45535,88 @@
 ],
 "score": 0.0,
 "nrefs": 13
+},
+{
+"id": "W7253776671",
+"doi": "10.1134/s1063780x26601495",
+"title": "ITER High Field Side Reflectometry Diagnostic",
+"date": "2026-12-20",
+"type": "article",
+"venue": "Plasma Physics Reports",
+"url": "https://doi.org/10.1134/s1063780x26601495",
+"authors": [
+"V.A. Vershkov",
+"V.V. Lukyanov",
+"D. A. Shelukhin",
+"D.V. Sarychev",
+"D.S. Molchanov",
+"R. R. Usmanov",
+"G. M. Konovalov",
+"В. Г. Петров",
+"S. G. Solodovnikov",
+"E. A. Kirillova",
+"Ivan Andreevich Vladimirov",
+"N. M. Nefedev",
+"A. N. Shcherbak",
+"A. B. Buleiko",
+"A.S. Dzhurik"
+],
+"author_ids": [
+"A5025121409",
+"A5113366688",
+"A5015934309",
+"A5074618645",
+"A5106985776",
+"A5085333286",
+"A5071614100",
+"A5071895892",
+"A5066126458",
+"A5170099899",
+"A5061792543",
+"A5170145931",
+"A5169850352",
+"A5170088895",
+"A5000735407"
+],
+"topics": [
+[
+"T10346",
+"Magnetic confinement fusion research",
+0.9818999767303467
+],
+[
+"T10781",
+"Low-Pressure Plasma Processing and Diagnostics",
+0.016599999740719795
+],
+[
+"T11367",
+"Particle accelerators and beam dynamics",
+0.00039999998989515007
+]
+],
+"abstract": "The general principles of reflectometric diagnostics from the high magnetic field side for measuring the density profile and turbulence in a tokamak are presented. The physical requirements of ITER for diagnostics are presented. Based on these requirements, the parameters and design of the diagnostics were selected. The diagnostics is based on the use of rectangular waveguides with a cross-section of 12 by 20 mm as a transmission line in a wide frequency range from 12 to 140 GHz. Since the waveguides are oversized for higher frequencies, the trajectory of all bends was optimized to minimize losses. To measure the plasma density and turbulence profile using the ordinary and lower extraordinary waves, 4 waveguide lines were selected to supply the microwave waves from the upper ports to the antennas at the high-field side in three sections of the ITER. The refractometry diagnostic is located in the equatorial port. The article describes the design of the atmospheric part of the waveguide tracts from the ports to the diagnostic buildings, as well as the elements of the generating and receiving microwave systems and the registration and processing systems. All the key diagnostic elements were successfully tested on mock-ups, and all the technological processes were qualified. It has been shown that the developed diagnostics fully meet all the requirements of ITER. Currently, the diagnostics are at the stage of manufacturing and delivery.",
+"arxiv": "",
+"journal_version": false,
+"created": "2026-12-21",
+"fit": 0.0,
+"gate": 1.0,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [],
+"isme": false,
+"coauthors": [],
+"your_topics": [],
+"parts": [
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+],
+"score": 0.0,
+"nrefs": 16
 },
 {
 "id": "W7253788039",
@@ -46449,6 +48209,68 @@
 "nrefs": 0
 },
 {
+"id": "W7253895545",
+"doi": "10.3103/s0027134926700876",
+"title": "Description of Fragment Mass Distributions in Spontaneous Binary Fission",
+"date": "2026-12-21",
+"type": "article",
+"venue": "Moscow University Physics Bulletin",
+"url": "https://doi.org/10.3103/s0027134926700876",
+"authors": [
+"D. E. Lyubashevsky",
+"L. V. Titova",
+"D. A. Churyumova",
+"Ya. O. Otvodenko",
+"A. I. Ivanchenko"
+],
+"author_ids": [
+"A5015795900",
+"A5060437234",
+"A5170272121",
+"A5029410229",
+"A5170230849"
+],
+"topics": [
+[
+"T10093",
+"Nuclear physics research studies",
+0.9994999766349792
+],
+[
+"T10597",
+"Nuclear reactor physics and engineering",
+9.999999747378752e-05
+],
+[
+"T13458",
+"Astronomical and nuclear sciences",
+9.999999747378752e-05
+]
+],
+"abstract": "This work presents a study of fragment mass distributions in spontaneous binary fission of atomic nuclei. Experimental data for a wide range of nuclei, from plutonium to fermium, are analysed. It is demonstrated that the positions of the maxima of the mass distributions are not directly correlated with either the total kinetic energy of the fragments or the prompt neutron multiplicity. The mass distributions are evaluated within the framework of a quantum-mechanical theory of fission employing a deformation-dependent interaction potential between prefragments. A comparative analysis of three approaches to the calculation of deformation energy indicates the superiority of the Strutinsky method. The model provides a qualitative reproduction of the experimental mass distributions for $${}^{252}$$ Cf, $${}^{244}$$ Cm, and $${}^{248}$$ Cm. The observed discrepancies between theoretical predictions and experimental data are attributed to the neglect of dynamical effects and prescission neutron emission within the present model.",
+"arxiv": "",
+"journal_version": false,
+"created": "2026-12-22",
+"fit": 0.0,
+"gate": 1.0,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [],
+"isme": false,
+"coauthors": [],
+"your_topics": [],
+"parts": [
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+],
+"score": 0.0,
+"nrefs": 13
+},
+{
 "id": "W7253895897",
 "doi": "10.5281/zenodo.25506053",
 "title": "Time Reflection, Hawking Evaporation and the Semiclassical Width of Black Hole Horizons",
@@ -46501,60 +48323,6 @@
 ],
 "score": 0.0,
 "nrefs": 0
-},
-{
-"id": "W7253898623",
-"doi": "10.5281/zenodo.25470726",
-"title": "The soft leg of the order-d² kernel on the Kuhn Regge lattice: a null-mode cutoff, the soft limit, and stationarity with L0 = 0 still Open",
-"date": "2026-12-20",
-"type": "preprint",
-"venue": "Zenodo (CERN European Organization for Nuclear Research)",
-"url": "https://doi.org/10.5281/zenodo.25470726",
-"authors": [
-"Hansen Pure"
-],
-"author_ids": [
-"A5161208846"
-],
-"topics": [
-[
-"T11415",
-"Noncommutative and Quantum Gravity Theories",
-0.3244999945163727
-],
-[
-"T10095",
-"Cosmology and Gravitation Theories",
-0.20749999582767487
-],
-[
-"T11960",
-"Relativity and Gravitational Theory",
-0.125900000333786
-]
-],
-"abstract": "A short note in the mesh-and-balloon series (https://doi.org/10.5281/zenodo.24027056; overview v7 https://doi.org/10.5281/zenodo.25395089). Paper B19 (https://doi.org/10.5281/zenodo.25340217) could not compute the order-d² three-point kernel of the Kuhn Regge lattice below a soft-leg ratio t ≈ 5×10⁻³. All results are at τ² = 0.0625 (Lorentzian, continued action), on B6's star directions, with matter held fixed. Supported (numerical): the cause is a relative eigenvalue cutoff in the inherited field code that discards physical modes of the lattice Hessian once a leg is shorter than 5.2×10⁻⁴ (over the 288 directions of B6's grid), plus double-precision rounding in the soft leg's field; a fixed null count with a 40-digit soft-leg interpolant removes both (40-digit kernels matched to 7.6×10⁻⁷ at t ≥ 2.5×10⁻³; the null-count fix alone leaves B7–B17's kernels on their grid unchanged to 5.9×10⁻⁷ of max |P2| over 400 sampled nodes per α). Supported (derivation and numerics): the soft limit of the kernel is the insertion of the leg's constant-metric residue into the cubic vertex, equal to minus the background-metric derivative of the flat Hessian (sign from the continuation phase); the kernels approach it close to linearly over t = 10⁻⁴…10⁻⁵. The soft part of the star integrals is computed node by node down to t = 10⁻⁸ (below a soft leg of 2×10⁻⁴ the field is the continuation of its fit). Supported (numerical): on B6's grid the soft part changes the l = 2 coefficient of the order-d² action by +7.2% in H⁺ and +15.8% in B7's isotropic gauge (flattening 0.2; the same at 0.3), so B19's undecided 14% is consistent with it and its factor 29 was the cutoff; the pulsar margins move by at most 0.6. Open (with the order-d⁰ slope L0 = 0 as a premise): whether the orientation-averaged action is stationary along the null direction. At flattening 0.2 the rule fixed before the results gives \"none\" (D = −0.0184 ± 0.0180 at 2σ, D/σ = −2.05, σ a 24-vs-48-node difference used as a scale), but the direction grid is not varied and an omitted error of 0.23σ would make it Open; B6's Euclidean direction-grid check did not cover the coefficient used. At flattening 0.3, D = +0.0106 ± 0.0159. With the measured L0 the slope is consistent with zero (Open). Nothing in B7–B19 is withdrawn; B7–B17's order-d² l = 2 values are values with the soft cut at t = 0.01. Every tier rests on the premises of B10–B19 (continued Lorentzian action, per-simplex coupling, null edge eliminated at t = 1, stars at rest in the mesh frame, matter fixed). Next tests: a finer direction grid at 24 nodes, then a 96-node base quadrature. Built with AI assistance, used for design, code and numerical checks; the author established ideas, directed the work and reviewed the results.",
-"arxiv": "",
-"journal_version": false,
-"created": "2026-12-22",
-"fit": 0.0,
-"gate": 1.0,
-"citR": [],
-"citE": [],
-"topR": [],
-"topE": [],
-"isme": false,
-"coauthors": [],
-"your_topics": [],
-"parts": [
-0.0,
-0.0,
-0.0,
-0.0,
-0.0
-],
-"score": 0.0,
-"nrefs": 18
 },
 {
 "id": "W7253901876",
@@ -48035,70 +49803,6 @@
 ],
 "score": 0.0,
 "nrefs": 24
-},
-{
-"id": "W7253950190",
-"doi": "10.48550/arxiv.2612.34019",
-"title": "Mode-zero instability driven by the main cavity with PI feedback in double-rf systems",
-"date": "2026-12-21",
-"type": "preprint",
-"venue": "arXiv",
-"url": "https://arxiv.org/abs/2612.34019",
-"authors": [
-"Wenshu Liang",
-"Tianlong He",
-"Qing Luo",
-"Weiwei Li",
-"Zhenghe Bai",
-"Guangyao Feng"
-],
-"author_ids": [
-"A5122775346",
-"A5040606262",
-"A5170530863",
-"A5170558955",
-"A5101572594",
-"A5127788797"
-],
-"topics": [
-[
-"T11367",
-"Particle accelerators and beam dynamics",
-0.9872999787330627
-],
-[
-"T10559",
-"Particle Accelerators and Free-Electron Lasers",
-0.010200000368058681
-],
-[
-"T11175",
-"Gyrotron and Vacuum Electronics Research",
-0.0003000000142492354
-]
-],
-"abstract": "The interplay among the beam, rf cavities, and low-level rf (LLRF) feedback is critical to the longitudinal stability in diffraction-limited storage rings. In double-rf systems employing passive harmonic cavities (HCs), previous studies have focused primarily on HC-driven beam instabilities, while the influence of the main cavity (MC) and its rf feedback on mode-zero stability remains to be systematically investigated. Here, we develop a self-consistent framework for digital in-phase/quadrature (I/Q) proportional--integral (PI) LLRF systems, integrating frequency-domain rigid-bunch and Lebedev analyses with time-domain macroparticle tracking. To ensure consistency across methods, we derive the closed-loop MC impedance directly from the digital feedback model implemented in tracking. Taking the Hefei Advanced Light Facility storage ring as a case study, we perform two-dimensional PI gain scans to determine the mode-zero stability boundaries for superconducting and normal-conducting MC configurations under different bunch-lengthening conditions. The results show that the closed-loop MC impedance alone can drive mode-zero instability, with the two MC configurations differing markedly in both feedback-loop and beam stability. The superconducting MC remains feedback-stable over a much wider proportional-gain range and shows only weak sensitivity to HC detuning over most of the scanned gain plane. In contrast, the normal-conducting MCs are constrained to a much narrower feedback-stable range and, under strong bunch lengthening, exhibit a localized instability at low integral gain that is driven by dipole--quadrupole mode coupling and sensitive to HC detuning. These results clarify the influence of MC feedback on mode-zero stability and provide a basis for selecting PI gains that satisfy both beam and feedback-loop stability requirements in double-rf storage rings.",
-"arxiv": "2612.34019",
-"journal_version": false,
-"created": "2026-12-23",
-"fit": 0.0,
-"gate": 1.0,
-"citR": [],
-"citE": [],
-"topR": [],
-"topE": [],
-"isme": false,
-"coauthors": [],
-"your_topics": [],
-"parts": [
-0.0,
-0.0,
-0.0,
-0.0,
-0.0
-],
-"score": 0.0,
-"nrefs": 43
 },
 {
 "id": "W7253953920",
@@ -49871,7 +51575,7 @@
 {
 "id": "W7254010617",
 "doi": "10.48550/arxiv.2612.34603",
-"title": "GTC GeFi two fluid and fully kinetic ion simulation for ICRF fast wave propagation",
+"title": "Simulations of ICRF fast-wave propagation in GTC using fully kinetic ion and reduced two-fluid models",
 "date": "2026-12-21",
 "type": "preprint",
 "venue": "arXiv",
@@ -49916,20 +51620,20 @@
 [
 "T10346",
 "Magnetic confinement fusion research",
-0.9848999977111816
+0.9800000190734863
 ],
 [
 "T13769",
 "Fusion and Plasma Physics Studies",
-0.009399999864399433
+0.009800000116229057
 ],
 [
 "T10781",
 "Low-Pressure Plasma Processing and Diagnostics",
-0.001500000013038516
+0.004699999932199717
 ]
 ],
-"abstract": "Ion cyclotron resonance heating (ICRH) is one of the most important auxiliary heating schemes for magnetically confined fusion devices. It involves several key physical processes, including wave propagation, mode conversion, and wave-particle interactions, whose detailed investigation is closely related to the actual heating efficiency. Current simulation studies mainly rely on the coupling of frequency domain full wave codes with transport or velocity distribution function evolution codes. These approaches are based on linear or quasilinear physical pictures and cannot capture complete nonlinear wave-particle interactions, kinetic mode conversion, and other nonlinear effects. To address this limitation, we develop a self-consistent time domain ICRF module based on the GeFi model and the GTC framework, which includes both the FKI model and a reduced two-fluid model. Through comparisons with theoretical predictions and tests in typical toroidal configurations, the accuracy of this module for simulating fast magnetosonic wave propagation is verified.",
+"abstract": "Ion cyclotron resonance heating (ICRF) requires an accurate description of wave propagation, mode conversion, and resonant wave-particle interactions. Here, we develop an antenna-driven, time-domain module in the GTC, based on a reduced GeFi formulation with massless cold-fluid electrons and either fully kinetic ions (FKIs) or cold-fluid ions. The module is benchmarked against analytical fast-wave dispersion relations in a cylindrical configuration. The reported deviations are generally within 5% for perpendicular propagation and within 10% for the finite-parallel-wavenumber cases examined. The module also reproduces an inward-propagating wave pattern in an EAST equilibrium. A preliminary W7-X calculation reveals limitations associated with the available propagation domain and numerical boundary treatment. These results establish a basis for future investigations of ICRF mode conversion and nonlinear ion dynamics.",
 "arxiv": "2612.34603",
 "journal_version": false,
 "created": "2026-12-23",
@@ -49951,75 +51655,6 @@
 ],
 "score": 0.0,
 "nrefs": 39
-},
-{
-"id": "W7254010809",
-"doi": "10.48550/arxiv.2612.34532",
-"title": "Integrated correlators of twisted Wilson lines: an analytic approach to strong coupling",
-"date": "2026-12-21",
-"type": "preprint",
-"venue": "arXiv",
-"url": "https://arxiv.org/abs/2612.34532",
-"authors": [
-"Lorenzo De Lillo",
-"Alessandro Pini"
-],
-"author_ids": [
-"A5117939222",
-"A5028530763"
-],
-"topics": [
-[
-"T10025",
-"Black Holes and Theoretical Physics",
-0.9926999807357788
-],
-[
-"T10287",
-"Algebraic structures and combinatorial models",
-0.0027000000700354576
-],
-[
-"T10224",
-"Quantum Chromodynamics and Particle Interactions",
-0.001500000013038516
-]
-],
-"abstract": "We study integrated correlators in the four-dimensional $\\mathcal{N}=2$ superconformal quiver gauge theory arising as $\\mathbb{Z}_M$ orbifold of $\\mathcal{N}=4$ super Yang-Mills theory. Specifically, we consider correlators of two moment map operators of conformal dimension two in the presence of $n$ coincident twisted half-BPS Wilson lines. Exploiting supersymmetric localization, we derive exact expressions for these observables in the planar limit, valid for arbitrary values of the 't Hooft coupling, and show that their determination requires only integrated correlators involving two or three Wilson lines, together with ordinary Wilson-loop correlators. By introducing an auxiliary deformation of the underlying matrix model and establishing a set of exact differential relations, we develop a systematic analytic method that allows us to determine their strong-coupling expansions to arbitrary order. Our approach extends the scope of analytic techniques developed in the context of Fredholm determinants and may find applications beyond the class of observables investigated in this work.",
-"arxiv": "2612.34532",
-"journal_version": false,
-"created": "2026-12-23",
-"fit": 0.004,
-"gate": 0.04,
-"citR": [],
-"citE": [],
-"topR": [],
-"topE": [
-[
-0.012284891867092529,
-"W2099822476"
-],
-[
-0.0017072570116558978,
-"W4399404957"
-],
-[
-0.0015944488019609278,
-"W7125705324"
-]
-],
-"isme": false,
-"coauthors": [],
-"your_topics": [],
-"parts": [
-0.0,
-0.0,
-0.04,
-0.0,
-0.0
-],
-"score": 0.0,
-"nrefs": 61
 },
 {
 "id": "W7254015199",
@@ -51919,6 +53554,68 @@
 "nrefs": 0
 },
 {
+"id": "W7254262330",
+"doi": "10.5281/zenodo.25051280",
+"title": "Machine-checked Wilson loop theorems for SU(N) lattice gauge theory: the exact area law in two dimensions and strong-coupling area laws in four dimensions",
+"date": "2026-12-10",
+"type": "preprint",
+"venue": "Zenodo (CERN European Organization for Nuclear Research)",
+"url": "https://doi.org/10.5281/zenodo.25051280",
+"authors": [
+"Edgar Mutungisa"
+],
+"author_ids": [
+"A5163030276"
+],
+"topics": [
+[
+"T10224",
+"Quantum Chromodynamics and Particle Interactions",
+0.8335000276565552
+],
+[
+"T10126",
+"Logic, programming, and type systems",
+0.0215000007301569
+],
+[
+"T10048",
+"Particle physics theoretical and experimental studies",
+0.014000000432133675
+]
+],
+"abstract": "This record contains the paper Machine-checked Wilson loop theorems for SU(N) lattice gauge theory: the exact area law in two dimensions and strong-coupling area laws in four dimensions, its LaTeX source, and the Lean 4 formalisation it describes. What is proved in Lean 4 with Mathlib. There is no sorry, no admit and no new axiom. Eighty-two theorems are audited with #print axioms, and each uses only propext, Classical.choice and Quot.sound. Two dimensions, SU(N), free boundary: E tr W = N w^(ab) for every a × b rectangle, and |w| < 1 for N ≥ 2, so the area law holds at every coupling. Any dimension D ≥ 2, SU(N) with N ≥ 2, periodic lattice: a perimeter bound for Wilson loops, and an area law for rectangular loops at strong coupling, uniform in the lattice size. Dimension four: |E tr W| ≤ N (9/4)^(a+b) (49q)^(a·min(b, L−b)), with q = 1 − e^(−2|β|), whenever 49q ≤ 1. Scope. Every mathematical statement here was known before (Gross and Witten 1980; Osterwalder and Seiler 1978). The contribution is the complete machine-checked proofs, two proof arrangements that make formalisation feasible, and a reusable library. Nothing here concerns the continuum limit or the Yang–Mills existence and mass gap problem. Files. wilson_loops.pdf is the paper. wilson_loops_arxiv_source.tar.gz is its LaTeX source. yang_mills_lean.zip is the Lean project (Lean v4.37.0-rc2, Mathlib commit 0c200c9b) at git commit 856cd0a, with the proof-checking script and CI workflow. To check the proofs, run lake exe cache get and then lake build in yang_mills/lean, and run ./tools/check_proofs.sh from the root. The paper is licensed CC BY 4.0. The Lean code is licensed Apache 2.0 (see LICENSE in the archive).",
+"arxiv": "",
+"journal_version": false,
+"created": "2026-12-25",
+"fit": 0.0,
+"gate": 1.0,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [
+[
+0.020209255872905032,
+"W7206169807"
+]
+],
+"isme": false,
+"coauthors": [],
+"your_topics": [
+"Particle physics theoretical and experimental studies"
+],
+"parts": [
+0.0,
+0.0,
+0.06,
+0.0,
+0.02
+],
+"score": 1.0,
+"late": true,
+"nrefs": 10
+},
+{
 "id": "W7254267358",
 "doi": "10.1016/j.jspc.2026.100635",
 "title": "Renormalon-motivated scale-invariant resummation for QCD observables",
@@ -52088,61 +53785,68 @@
 "nrefs": 12
 },
 {
-"id": "W7254262330",
-"doi": "10.5281/zenodo.25051280",
-"title": "Machine-checked Wilson loop theorems for SU(N) lattice gauge theory: the exact area law in two dimensions and strong-coupling area laws in four dimensions",
-"date": "2026-12-10",
-"type": "preprint",
-"venue": "Zenodo (CERN European Organization for Nuclear Research)",
-"url": "https://doi.org/10.5281/zenodo.25051280",
-"authors": [
-"Edgar Mutungisa"
-],
-"author_ids": [
-"A5163030276"
-],
+"id": "W7254333783",
+"doi": "10.14989/310576",
+"title": "令和7年度「短寿命RIを用いた核分光と核物性研究XII」",
+"date": "2026-12-01",
+"type": "report",
+"venue": "Kyoto University Research Information Repository (Kyoto University)",
+"url": "http://hdl.handle.net/2433/310576",
+"authors": [],
+"author_ids": [],
 "topics": [
 [
-"T10224",
-"Quantum Chromodynamics and Particle Interactions",
-0.8335000276565552
+"T10093",
+"Nuclear physics research studies",
+0.7304999828338623
 ],
 [
-"T10126",
-"Logic, programming, and type systems",
-0.0215000007301569
+"T11949",
+"Nuclear Physics and Applications",
+0.12060000002384186
 ],
 [
-"T10048",
-"Particle physics theoretical and experimental studies",
-0.014000000432133675
+"T12762",
+"Crystallography and Radiation Phenomena",
+0.029899999499320984
 ]
 ],
-"abstract": "This record contains the paper Machine-checked Wilson loop theorems for SU(N) lattice gauge theory: the exact area law in two dimensions and strong-coupling area laws in four dimensions, its LaTeX source, and the Lean 4 formalisation it describes. What is proved in Lean 4 with Mathlib. There is no sorry, no admit and no new axiom. Eighty-two theorems are audited with #print axioms, and each uses only propext, Classical.choice and Quot.sound. Two dimensions, SU(N), free boundary: E tr W = N w^(ab) for every a × b rectangle, and |w| < 1 for N ≥ 2, so the area law holds at every coupling. Any dimension D ≥ 2, SU(N) with N ≥ 2, periodic lattice: a perimeter bound for Wilson loops, and an area law for rectangular loops at strong coupling, uniform in the lattice size. Dimension four: |E tr W| ≤ N (9/4)^(a+b) (49q)^(a·min(b, L−b)), with q = 1 − e^(−2|β|), whenever 49q ≤ 1. Scope. Every mathematical statement here was known before (Gross and Witten 1980; Osterwalder and Seiler 1978). The contribution is the complete machine-checked proofs, two proof arrangements that make formalisation feasible, and a reusable library. Nothing here concerns the continuum limit or the Yang–Mills existence and mass gap problem. Files. wilson_loops.pdf is the paper. wilson_loops_arxiv_source.tar.gz is its LaTeX source. yang_mills_lean.zip is the Lean project (Lean v4.37.0-rc2, Mathlib commit 0c200c9b) at git commit 856cd0a, with the proof-checking script and CI workflow. To check the proofs, run lake exe cache get and then lake build in yang_mills/lean, and run ./tools/check_proofs.sh from the root. The paper is licensed CC BY 4.0. The Lean code is licensed Apache 2.0 (see LICENSE in the archive).",
+"abstract": "令和8年2月16日、17日開催 (February 16, 17 2026)",
 "arxiv": "",
 "journal_version": false,
 "created": "2026-12-25",
-"fit": 0.0,
-"gate": 1.0,
+"fit": 0.01,
+"gate": 0.1,
 "citR": [],
 "citE": [],
 "topR": [],
-"topE": [],
+"topE": [
+[
+0.026548255604245737,
+"W2507653005"
+],
+[
+0.020439780101452695,
+"W2746829047"
+],
+[
+0.017167953220506838,
+"W2741255448"
+]
+],
 "isme": false,
 "coauthors": [],
-"your_topics": [
-"Particle physics theoretical and experimental studies"
-],
+"your_topics": [],
 "parts": [
 0.0,
 0.0,
+0.08,
 0.0,
-0.0,
-0.02
+0.0
 ],
-"score": 0.2,
+"score": 0.1,
 "late": true,
-"nrefs": 0
+"nrefs": 52
 },
 {
 "id": "W7254245319",
@@ -52270,7 +53974,7 @@
 ],
 "score": 0.0,
 "late": true,
-"nrefs": 0
+"nrefs": 9
 },
 {
 "id": "W7254262778",
@@ -52462,57 +54166,6 @@
 "score": 0.0,
 "late": true,
 "nrefs": 21
-},
-{
-"id": "W7254333783",
-"doi": "10.14989/310576",
-"title": "令和7年度「短寿命RIを用いた核分光と核物性研究XII」",
-"date": "2026-12-01",
-"type": "report",
-"venue": "Kyoto University Research Information Repository (Kyoto University)",
-"url": "http://hdl.handle.net/2433/310576",
-"authors": [],
-"author_ids": [],
-"topics": [
-[
-"T10093",
-"Nuclear physics research studies",
-0.7304999828338623
-],
-[
-"T11949",
-"Nuclear Physics and Applications",
-0.12060000002384186
-],
-[
-"T12762",
-"Crystallography and Radiation Phenomena",
-0.029899999499320984
-]
-],
-"abstract": "令和8年2月16日、17日開催 (February 16, 17 2026)",
-"arxiv": "",
-"journal_version": false,
-"created": "2026-12-25",
-"fit": 0.0,
-"gate": 1.0,
-"citR": [],
-"citE": [],
-"topR": [],
-"topE": [],
-"isme": false,
-"coauthors": [],
-"your_topics": [],
-"parts": [
-0.0,
-0.0,
-0.0,
-0.0,
-0.0
-],
-"score": 0.0,
-"late": true,
-"nrefs": 0
 },
 {
 "id": "W7254334155",
