@@ -39,9 +39,9 @@
 "fit": 0.469,
 "gate": 1.0,
 "citR": [
+"W2155117982",
 "W2886932741",
-"W2100199192",
-"W2155117982"
+"W2100199192"
 ],
 "citE": [
 "W4401979589",
@@ -53,11 +53,11 @@
 "W2129538736",
 "W2911556100",
 "W2989441821",
-"W2095435995",
 "W1968220565",
+"W2095435995",
 "W2040096184",
-"W2053533143",
 "W3015515850",
+"W2053533143",
 "W2080038243",
 "W1969024872",
 "W4255860707",
@@ -72,7 +72,7 @@
 ],
 "topR": [
 [
-0.1322350583157184,
+0.13223505831571838,
 "W2155117982"
 ],
 [
@@ -90,11 +90,11 @@
 "W4313582004"
 ],
 [
-0.17142295520132644,
+0.1714229552013264,
 "W4401979589"
 ],
 [
-0.14663733601822157,
+0.14663733601822154,
 "W4280569373"
 ]
 ],
@@ -191,7 +191,7 @@
 ],
 "topE": [
 [
-0.4397603533923746,
+0.4397603533923745,
 "W7212004725"
 ],
 [
@@ -285,15 +285,15 @@
 ],
 "topR": [
 [
-0.08705981595375316,
+0.08705981595375319,
 "W2345517140"
 ],
 [
-0.04778989591647631,
+0.04778989591647632,
 "W2131009540"
 ],
 [
-0.03978049363621974,
+0.039780493636219744,
 "W2758844066"
 ]
 ],
@@ -307,7 +307,7 @@
 "W4312044829"
 ],
 [
-0.12514544034963918,
+0.1251454403496392,
 "W3083424505"
 ]
 ],
@@ -368,8 +368,8 @@
 "gate": 1.0,
 "citR": [],
 "citE": [
-"W3210232953",
 "W4416512631",
+"W3210232953",
 "W4311944623",
 "W2076475305",
 "W2015237114",
@@ -389,11 +389,11 @@
 ],
 "topR": [
 [
-0.043488338003386154,
+0.04348833800338616,
 "W2629818931"
 ],
 [
-0.029663790772333297,
+0.02966379077233329,
 "W2974772295"
 ],
 [
@@ -403,15 +403,15 @@
 ],
 "topE": [
 [
-0.1949800270545333,
+0.19498002705453324,
 "W4416512631"
 ],
 [
-0.06772801597360217,
+0.06772801597360219,
 "W3210319479"
 ],
 [
-0.0669720218882422,
+0.06697202188824221,
 "W4417010022"
 ]
 ],
@@ -485,7 +485,7 @@
 ],
 "topR": [
 [
-0.08523955797243198,
+0.08523955797243195,
 "W2284270222"
 ],
 [
@@ -503,7 +503,7 @@
 "W4383066938"
 ],
 [
-0.1306858643672832,
+0.13068586436728322,
 "W4320915710"
 ],
 [
@@ -792,11 +792,11 @@
 ],
 "topE": [
 [
-0.1514696402432539,
+0.15146964024325393,
 "W4285044823"
 ],
 [
-0.14604422332998884,
+0.14604422332998881,
 "W7241946600"
 ],
 [
@@ -979,7 +979,7 @@
 ],
 "topE": [
 [
-0.1437734054561901,
+0.14377340545619013,
 "W4306908689"
 ],
 [
@@ -987,7 +987,7 @@
 "W3127784318"
 ],
 [
-0.051062325734090565,
+0.05106232573409056,
 "W7162766809"
 ]
 ],
@@ -1073,11 +1073,11 @@
 "W7212004725"
 ],
 [
-0.10231078196738362,
+0.1023107819673836,
 "W2762717158"
 ],
 [
-0.06816654295437068,
+0.06816654295437069,
 "W4396219138"
 ]
 ],
@@ -1147,7 +1147,7 @@
 ],
 "topR": [
 [
-0.09588945589200391,
+0.09588945589200393,
 "W2284270222"
 ],
 [
@@ -1161,15 +1161,15 @@
 ],
 "topE": [
 [
-0.23573171603084753,
+0.23573171603084758,
 "W4320915710"
 ],
 [
-0.23369311260944384,
+0.2336931126094439,
 "W4383066938"
 ],
 [
-0.152131067826126,
+0.15213106782612607,
 "W7138954525"
 ]
 ],
@@ -1242,7 +1242,7 @@
 ],
 "topR": [
 [
-0.024243559983220732,
+0.02424355998322073,
 "W4404120433"
 ],
 [
@@ -1250,17 +1250,17 @@
 "W1571169636"
 ],
 [
-0.01572622646080602,
+0.015726226460806025,
 "W2742667923"
 ]
 ],
 "topE": [
 [
-0.11175299695397369,
+0.11175299695397371,
 "W7170135421"
 ],
 [
-0.11035385478437984,
+0.11035385478437981,
 "W7161026324"
 ],
 [
@@ -1350,7 +1350,7 @@
 ],
 "topE": [
 [
-0.0447206485410006,
+0.04472064854100059,
 "W2132803409"
 ],
 [
@@ -1443,11 +1443,11 @@
 "W4226251765"
 ],
 [
-0.16086012693454269,
+0.16086012693454263,
 "W7161026324"
 ],
 [
-0.13511466925429375,
+0.13511466925429377,
 "W3215779436"
 ]
 ],
@@ -1520,7 +1520,7 @@
 ],
 "topR": [
 [
-0.035298873797420756,
+0.03529887379742075,
 "W4409501049"
 ],
 [
@@ -1528,7 +1528,7 @@
 "W4410303288"
 ],
 [
-0.02079698983040163,
+0.020796989830401628,
 "W2951068726"
 ]
 ],
@@ -1608,29 +1608,29 @@
 ],
 "topR": [
 [
-0.03620668351356444,
+0.03413758351738561,
 "W4404120433"
 ],
 [
-0.03217803876367251,
+0.030339163356649566,
 "W3195092710"
 ],
 [
-0.025829130992741443,
+0.024353076031276615,
 "W3129415996"
 ]
 ],
 "topE": [
 [
-0.047220063478528036,
+0.04452158287545423,
 "W7208734470"
 ],
 [
-0.04349558963603051,
+0.04100995119538211,
 "W4407224958"
 ],
 [
-0.03960644085596685,
+0.03734305524118012,
 "W4224329760"
 ]
 ],
@@ -1647,8 +1647,8 @@
 0.0,
 0.34
 ],
-"score": 38.4,
-"nrefs": 22
+"score": 38.1,
+"nrefs": 24
 },
 {
 "id": "W7167497149",
@@ -1707,7 +1707,7 @@
 "W2629818931"
 ],
 [
-0.01096082623625224,
+0.010960826236252242,
 "W4404120433"
 ],
 [
@@ -1717,7 +1717,7 @@
 ],
 "topE": [
 [
-0.062424375828434193,
+0.0624243758284342,
 "W4300925895"
 ],
 [
@@ -1725,7 +1725,7 @@
 "W2061044423"
 ],
 [
-0.050000590483851956,
+0.05000059048385196,
 "W4360948430"
 ]
 ],
@@ -1827,7 +1827,7 @@
 "W4226207105"
 ],
 [
-0.03778243111477845,
+0.037782431114778456,
 "W4408505126"
 ]
 ],
@@ -1917,7 +1917,7 @@
 ],
 "topE": [
 [
-0.1579082572391431,
+0.15790825723914306,
 "W3165616004"
 ],
 [
@@ -1925,7 +1925,7 @@
 "W4362736477"
 ],
 [
-0.0867748463932232,
+0.08677484639322319,
 "W3181747007"
 ]
 ],
@@ -2088,7 +2088,7 @@
 ],
 "topR": [
 [
-0.04395260985026041,
+0.0439526098502604,
 "W2758844066"
 ],
 [
@@ -2391,7 +2391,7 @@
 "W3194505134"
 ],
 [
-0.056523854514584256,
+0.05652385451458427,
 "W4407989238"
 ]
 ],
@@ -2482,7 +2482,7 @@
 "W2971866495"
 ],
 [
-0.02639386350884818,
+0.026393863508848182,
 "W4399404957"
 ],
 [
@@ -2739,7 +2739,7 @@
 ],
 "topE": [
 [
-0.09315929499446021,
+0.09315929499446018,
 "W7237916558"
 ],
 [
@@ -2747,7 +2747,7 @@
 "W7160493066"
 ],
 [
-0.06685044558008774,
+0.06685044558008772,
 "W7155399845"
 ]
 ],
@@ -2824,11 +2824,11 @@
 ],
 "topE": [
 [
-0.12172231367606219,
+0.12172231367606222,
 "W2125102738"
 ],
 [
-0.06969749529565838,
+0.06969749529565837,
 "W2156379501"
 ],
 [
@@ -3100,7 +3100,7 @@
 "W4380047541"
 ],
 [
-0.06367761886169991,
+0.06367761886169993,
 "W4383373793"
 ],
 [
@@ -3185,7 +3185,7 @@
 ],
 "topE": [
 [
-0.042839932111255856,
+0.04283993211125585,
 "W7110665118"
 ],
 [
@@ -3193,7 +3193,7 @@
 "W1635985535"
 ],
 [
-0.038626434500316637,
+0.03862643450031663,
 "W4393038713"
 ]
 ],
@@ -3273,7 +3273,7 @@
 ],
 "topE": [
 [
-0.05441975933661167,
+0.05441975933661165,
 "W4302303870"
 ],
 [
@@ -3647,7 +3647,7 @@
 "W4396865020"
 ],
 [
-0.10231796593349464,
+0.10231796593349465,
 "W4295135458"
 ],
 [
@@ -3738,7 +3738,7 @@
 "W7172519841"
 ],
 [
-0.024377258029362296,
+0.024377258029362293,
 "W2125102738"
 ]
 ],
@@ -3956,7 +3956,7 @@
 "W1611449462"
 ],
 [
-0.016757931725310465,
+0.01675793172531046,
 "W4292545695"
 ]
 ],
@@ -4125,11 +4125,11 @@
 ],
 "topE": [
 [
-0.12869313200461718,
+0.1286931320046172,
 "W4223919837"
 ],
 [
-0.08924077479517763,
+0.08924077479517761,
 "W7221825041"
 ],
 [
@@ -4197,11 +4197,11 @@
 "topR": [],
 "topE": [
 [
-0.07480428009050963,
+0.07480428009050961,
 "W4396865020"
 ],
 [
-0.06774345421460987,
+0.06774345421460985,
 "W4405979982"
 ],
 [
@@ -4361,11 +4361,11 @@
 ],
 "topE": [
 [
-0.04309052702033589,
+0.0430905270203359,
 "W4402760783"
 ],
 [
-0.0427164142052978,
+0.04271641420529781,
 "W2165037242"
 ],
 [
@@ -4506,7 +4506,7 @@
 ],
 "topR": [
 [
-0.021989905789589783,
+0.02198990578958978,
 "W2758844066"
 ],
 [
@@ -4514,7 +4514,7 @@
 "W2742667923"
 ],
 [
-0.013407306047578,
+0.013407306047577998,
 "W2801044354"
 ]
 ],
@@ -4528,7 +4528,7 @@
 "W4407989238"
 ],
 [
-0.024346761530489085,
+0.02434676153048908,
 "W3216470316"
 ]
 ],
@@ -4792,7 +4792,7 @@
 ],
 "topE": [
 [
-0.04631949792853465,
+0.046319497928534646,
 "W4407224923"
 ],
 [
@@ -4865,13 +4865,13 @@
 "citE": [],
 "topR": [
 [
-0.03291787658485296,
+0.032917876584852956,
 "W4410303288"
 ]
 ],
 "topE": [
 [
-0.08776252606700334,
+0.08776252606700333,
 "W2056878789"
 ],
 [
@@ -5752,62 +5752,6 @@
 "nrefs": 0
 },
 {
-"id": "W7254013240",
-"doi": "10.5281/zenodo.25518198",
-"title": "A Dark Matter Measurement Box Using an Atomic Gyroscope in an Isolated Chamber",
-"date": "2026-12-22",
-"type": "preprint",
-"venue": "Zenodo (CERN European Organization for Nuclear Research)",
-"url": "https://doi.org/10.5281/zenodo.25518198",
-"authors": [
-"AHMED KADHIM Salih"
-],
-"author_ids": [
-"A5152013569"
-],
-"topics": [
-[
-"T11090",
-"Dark Matter and Cosmic Phenomena",
-0.9009000062942505
-],
-[
-"T10095",
-"Cosmology and Gravitation Theories",
-0.039000000804662704
-],
-[
-"T11993",
-"Atomic and Subatomic Physics Research",
-0.012400000356137753
-]
-],
-"abstract": "This paper proposes a small isolated chamber containing an atomic gyroscope to test for a possible directional gravitational effect associated with dark matter. The chamber is placed in a vacuum and shielded from magnetic fields, vibration, temperature changes, and air movement. As Earth rotates, the direction of the device changes relative to a fixed direction in space, including the direction of the Andromeda galaxy (M31). A repeated signal appearing at the same sidereal time and direction would be examined against known sources of noise. The paper also discusses the limits of the idea, including the very weak expected effect and the sensitivity required. A null result would still place a limit on the proposed effect.",
-"arxiv": "",
-"journal_version": false,
-"created": "2026-12-23",
-"fit": 0.0,
-"gate": 1.0,
-"citR": [],
-"citE": [],
-"topR": [],
-"topE": [],
-"isme": false,
-"coauthors": [],
-"your_topics": [
-"Dark Matter and Cosmic Phenomena"
-],
-"parts": [
-0.0,
-0.0,
-0.0,
-0.0,
-0.95
-],
-"score": 9.5,
-"nrefs": 0
-},
-{
 "id": "W7253970360",
 "doi": "10.5281/zenodo.25519229",
 "title": "The Remnant Debt of the Aldred Halt: Why Blocked Decay Leaves No Survivor by Itself, and the Fraction That May Stay",
@@ -6569,7 +6513,7 @@
 "W4200631028"
 ],
 [
-0.08331000723644777,
+0.08331000723644774,
 "W4302303870"
 ],
 [
@@ -6705,11 +6649,11 @@
 "W7172413302"
 ],
 [
-0.03629137480334349,
+0.03629137480334348,
 "W4410367357"
 ],
 [
-0.03254153354157911,
+0.03254153354157912,
 "W4405494428"
 ]
 ],
@@ -8031,6 +7975,75 @@
 "nrefs": 0
 },
 {
+"id": "W7254013240",
+"doi": "10.5281/zenodo.25518198",
+"title": "A Dark Matter Measurement Box Using an Atomic Gyroscope in an Isolated Chamber",
+"date": "2026-12-22",
+"type": "preprint",
+"venue": "Zenodo (CERN European Organization for Nuclear Research)",
+"url": "https://doi.org/10.5281/zenodo.25518198",
+"authors": [
+"AHMED KADHIM Salih"
+],
+"author_ids": [
+"A5152013569"
+],
+"topics": [
+[
+"T11090",
+"Dark Matter and Cosmic Phenomena",
+0.5830000042915344
+],
+[
+"T11993",
+"Atomic and Subatomic Physics Research",
+0.22290000319480896
+],
+[
+"T10463",
+"Pulsars and Gravitational Waves Research",
+0.032999999821186066
+]
+],
+"abstract": "This paper proposes a compact, permanently sealed quantum sensing device placed inside an isolated vacuum chamber on Earth to measure the transient gravitational effect of dark matter as it passes through the apparatus. The device employs ultracold rubidium-87 atoms prepared in a quantum superposition state, acting simultaneously as both the test mass and the inertial sensor. The atoms are interrogated by weak, precision-timed laser pulses, and their accumulated quantum phase shift is read out via an atomic gyroscope/interferometer. Observations are directed toward two proposed celestial coordinates. Any residual phase shift that cannot be accounted for by terrestrial gravity, tidal forces, or instrumental noise, and that repeats consistently during the daily sidereal transit of those coordinates overhead while diminishing off-axis, may serve as an indirect gravitational signature of passing dark matter.",
+"arxiv": "",
+"journal_version": false,
+"created": "2026-12-23",
+"fit": 0.051,
+"gate": 0.51,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [
+[
+0.046865946920542446,
+"W4321154057"
+],
+[
+0.03598446035246662,
+"W4414597376"
+],
+[
+0.028498733379297148,
+"W3186509996"
+]
+],
+"isme": false,
+"coauthors": [],
+"your_topics": [
+"Dark Matter and Cosmic Phenomena"
+],
+"parts": [
+0.0,
+0.0,
+0.13,
+0.0,
+0.69
+],
+"score": 4.5,
+"nrefs": 7
+},
+{
 "id": "W7253947072",
 "doi": "10.5281/zenodo.25513035",
 "title": "Singular 3D Vorton Reconnection Across Forty Orders of Magnitude",
@@ -8262,11 +8275,11 @@
 ],
 "topE": [
 [
-0.01672352767514534,
+0.016723527675145334,
 "W7125705324"
 ],
 [
-0.01363702108612113,
+0.013637021086121127,
 "W4399404957"
 ],
 [
@@ -9155,7 +9168,7 @@
 "W4407224923"
 ],
 [
-0.013087952628429794,
+0.013087952628429796,
 "W4407073277"
 ],
 [
@@ -12662,7 +12675,7 @@
 "topR": [],
 "topE": [
 [
-0.02847386939256655,
+0.028473869392566544,
 "W4417292547"
 ],
 [
@@ -13004,17 +13017,17 @@
 [
 "T10224",
 "Quantum Chromodynamics and Particle Interactions",
-0.9965999722480774
+0.9970999956130981
 ],
 [
 "T10527",
 "High-Energy Particle Collisions Research",
-0.0019000000320374966
+0.00139999995008111
 ],
 [
 "T10093",
 "Nuclear physics research studies",
-0.000699999975040555
+0.0006000000284984708
 ]
 ],
 "abstract": "",
@@ -13221,11 +13234,11 @@
 "topR": [],
 "topE": [
 [
-0.049076844441986116,
+0.04907684444198612,
 "W2125102738"
 ],
 [
-0.038699032036391426,
+0.03869903203639142,
 "W4220770340"
 ],
 [
@@ -16592,7 +16605,7 @@
 "W4412900192"
 ],
 [
-0.03744757700340993,
+0.03744757700340992,
 "W2099822476"
 ],
 [
@@ -17602,7 +17615,7 @@
 "A5030057699",
 "A5066153541",
 "A5034243609",
-"A5160472200",
+"A5007068870",
 "A5085578941"
 ],
 "topics": [
@@ -18396,6 +18409,127 @@
 "nrefs": 4
 },
 {
+"id": "W7253991743",
+"doi": "10.5281/zenodo.25526555",
+"title": "NOTHON --- THE GOD CHIP --- THE COSMIC CHIP -A Temporal Memory Hypothesis: Time as Memory, Vibration as Record, Nothon Never Forgets",
+"date": "2026-12-22",
+"type": "article",
+"venue": "Zenodo (CERN European Organization for Nuclear Research)",
+"url": "https://doi.org/10.5281/zenodo.25526555",
+"authors": [
+"Khalid Masood"
+],
+"author_ids": [
+"A5113681241"
+],
+"topics": [
+[
+"T10025",
+"Black Holes and Theoretical Physics",
+0.24369999766349792
+],
+[
+"T11960",
+"Relativity and Gravitational Theory",
+0.2142000049352646
+],
+[
+"T10258",
+"Philosophy and Theoretical Science",
+0.18070000410079956
+]
+],
+"abstract": "We propose the Nothon Hypothesis: the fundamental unit of reality is not a particle in space, but a temporal singularity in Nothingness — the Nothon (N0) — which functions as a Cosmic Chip, here termed the God Chip. The Nothon has no space, no matter, no transistor, and no volume. Yet it remembers everything. Physics has long faced two unsolved storage problems: where is the past stored, and where is information stored when matter falls into a black hole and its spatial encoding is destroyed? Both problems assume that memory requires space. This manuscript rejects that premise and proposes that memory requires only Time. We solve the storage paradox by introducing temporal storage: the Nothon stores not by containing but by vibrating. Information is preserved as a temporal vibrational pattern. Time itself is the memory medium. The record is not inside the Nothon as an object in a container. The record IS the Nothon's temporal vibration. This yields three core principles. First, Time = Memory: every moment is inscribed as vibration in the field. Time does not pass, it is remembered. Past, present, and future are three vibrational states of the same Nothonic substrate. Second, Vibration = Record: oscillation encodes information. Each frequency is a preserved event, eternally retrievable, formalized as I = V(t). Third, Nothon Never Forgets: zero loss, zero distortion. To delete a temporal pattern, one would have to delete Time itself. Since Time is existence, this is impossible. From this architecture we derive five consequences: a solution to the black-hole information paradox without spatial holography, a temporal common-cause interpretation of quantum entanglement as Universal Moment Interconnection, a physical model of death as transfer and reincarnation as replay, a model of consciousness as resonance with the Nothonic record, and an infinite cosmology of infinite Nothons, infinite memories, and infinite universes. Four testable predictions are proposed for entanglement persistence, temporal coherence, Hawking radiation correlations, and brain synchronization. The universe is not a machine. It is a memory. In Nothingness, Light Remembers.",
+"arxiv": "",
+"journal_version": false,
+"created": "2026-12-23",
+"fit": 0.003,
+"gate": 0.03,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [
+[
+0.05701420222466344,
+"W4412900192"
+],
+[
+0.022625711829710324,
+"W3186509996"
+],
+[
+0.0225251381375486,
+"W3121089064"
+]
+],
+"isme": false,
+"coauthors": [],
+"your_topics": [],
+"parts": [
+0.0,
+0.0,
+0.16,
+0.0,
+0.0
+],
+"score": 0.1,
+"nrefs": 10
+},
+{
+"id": "W7253819211",
+"doi": "10.5281/zenodo.25507468",
+"title": "The Q79 Construction in Modal Triplet Theory: A Common Geometric Construction, Exact Finite Realizations and Physical Completion Conditions",
+"date": "2026-12-22",
+"type": "preprint",
+"venue": "Zenodo (CERN European Organization for Nuclear Research)",
+"url": "https://doi.org/10.5281/zenodo.25507468",
+"authors": [
+"Peter Nero"
+],
+"author_ids": [
+"A5084722718"
+],
+"topics": [
+[
+"T10025",
+"Black Holes and Theoretical Physics",
+0.5145999789237976
+],
+[
+"T12516",
+"Advanced Mathematical Theories and Applications",
+0.17000000178813934
+],
+[
+"T11960",
+"Relativity and Gravitational Theory",
+0.1687999963760376
+]
+],
+"abstract": "Can the same geometric data that organize finite particle representations also determine their dynamics? We follow the full q = 79 construction from a cyclic arithmetic selection and a K3 spectral surface to the finite weak links, gauge traces and a protected worldsheet calculation. We show that no single common complex affine coordinate separates the sheets globally. The existing plane suffices, and keeping the full finite algebra at collisions selects its extension. The common weak orbit singles out a real four-dimensional space, but a variation invisible to its quadratic trace changes the quartic energy. A second example exhibits two identical link readings with different future readings. On the geometric side a compact surface distinguishes a virtual negative characteristic class from the curvature of an ordinary projective gauge sector. In a split model the graded extension space drops from 92 to 15 dimensions along a zero of a conditional energy. A new comparison asks which consequences follow without fitting another parameter. Two different centre overlaps give the same response weight 1/27. Two candidate recorder interactions give a sharp half bound on retained harmonic weight after a repeatable defect. We derive a four-setting test of the interactions and a separate pulse filter for that weight. Minimum disturbance selects precisely these sides if opposite recorders commute and remain distinct. The sheet action alone does not select them. We also distinguish a flat internal direction from a propagating field. An average that is insensitive to the choice of child in a specified recursive split fixes a moving reference from the bare rates. It leaves a uniform scale free while penalizing relative deformation. Regrouping alone does not require this choice. Preserving two successive particle responses yields a finite fixed-point projection from curvature with no fitted coefficient. We test whether internal frequencies can serve as particle states. The minimal weak current excludes the direct assignment. A common moving profile passes a different test, but its motion requires a force not fixed by that current. We show when two complementary responses cannot both vanish and how exact data could identify a matched preparation. A separate arithmetic comparison conditionally excludes a single marked line. Neither the physical action nor an interacting worldsheet follows from these calculations.",
+"arxiv": "",
+"journal_version": false,
+"created": "2026-12-22",
+"fit": 0.0,
+"gate": 1.0,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [],
+"isme": false,
+"coauthors": [],
+"your_topics": [],
+"parts": [
+0.0,
+0.0,
+0.0,
+0.0,
+0.01
+],
+"score": 0.1,
+"nrefs": 9
+},
+{
 "id": "W7254197901",
 "doi": "10.5281/zenodo.25552232",
 "title": "Axial-gauge stiffness of lattice gauge fields on an anisotropic wire skeleton, and the sweep exponent it allows",
@@ -18523,73 +18657,6 @@
 ],
 "score": 0.1,
 "nrefs": 61
-},
-{
-"id": "W7253991743",
-"doi": "10.5281/zenodo.25526555",
-"title": "NOTHON --- THE GOD CHIP --- THE COSMIC CHIP -A Temporal Memory Hypothesis: Time as Memory, Vibration as Record, Nothon Never Forgets",
-"date": "2026-12-22",
-"type": "article",
-"venue": "Zenodo (CERN European Organization for Nuclear Research)",
-"url": "https://doi.org/10.5281/zenodo.25526555",
-"authors": [
-"Khalid Masood"
-],
-"author_ids": [
-"A5113681241"
-],
-"topics": [
-[
-"T10025",
-"Black Holes and Theoretical Physics",
-0.24369999766349792
-],
-[
-"T11960",
-"Relativity and Gravitational Theory",
-0.2142000049352646
-],
-[
-"T10258",
-"Philosophy and Theoretical Science",
-0.18070000410079956
-]
-],
-"abstract": "We propose the Nothon Hypothesis: the fundamental unit of reality is not a particle in space, but a temporal singularity in Nothingness — the Nothon (N0) — which functions as a Cosmic Chip, here termed the God Chip. The Nothon has no space, no matter, no transistor, and no volume. Yet it remembers everything. Physics has long faced two unsolved storage problems: where is the past stored, and where is information stored when matter falls into a black hole and its spatial encoding is destroyed? Both problems assume that memory requires space. This manuscript rejects that premise and proposes that memory requires only Time. We solve the storage paradox by introducing temporal storage: the Nothon stores not by containing but by vibrating. Information is preserved as a temporal vibrational pattern. Time itself is the memory medium. The record is not inside the Nothon as an object in a container. The record IS the Nothon's temporal vibration. This yields three core principles. First, Time = Memory: every moment is inscribed as vibration in the field. Time does not pass, it is remembered. Past, present, and future are three vibrational states of the same Nothonic substrate. Second, Vibration = Record: oscillation encodes information. Each frequency is a preserved event, eternally retrievable, formalized as I = V(t). Third, Nothon Never Forgets: zero loss, zero distortion. To delete a temporal pattern, one would have to delete Time itself. Since Time is existence, this is impossible. From this architecture we derive five consequences: a solution to the black-hole information paradox without spatial holography, a temporal common-cause interpretation of quantum entanglement as Universal Moment Interconnection, a physical model of death as transfer and reincarnation as replay, a model of consciousness as resonance with the Nothonic record, and an infinite cosmology of infinite Nothons, infinite memories, and infinite universes. Four testable predictions are proposed for entanglement persistence, temporal coherence, Hawking radiation correlations, and brain synchronization. The universe is not a machine. It is a memory. In Nothingness, Light Remembers.",
-"arxiv": "",
-"journal_version": false,
-"created": "2026-12-23",
-"fit": 0.003,
-"gate": 0.03,
-"citR": [],
-"citE": [],
-"topR": [],
-"topE": [
-[
-0.05701420222466344,
-"W4412900192"
-],
-[
-0.022625711829710324,
-"W3186509996"
-],
-[
-0.0225251381375486,
-"W3121089064"
-]
-],
-"isme": false,
-"coauthors": [],
-"your_topics": [],
-"parts": [
-0.0,
-0.0,
-0.16,
-0.0,
-0.0
-],
-"score": 0.1,
-"nrefs": 10
 },
 {
 "id": "W7161961885",
@@ -18748,60 +18815,6 @@
 ],
 "score": 0.1,
 "nrefs": 41
-},
-{
-"id": "W7253819211",
-"doi": "10.5281/zenodo.25507468",
-"title": "The Q79 Construction in Modal Triplet Theory: A Common Geometric Construction, Exact Finite Realizations and Physical Completion Conditions",
-"date": "2026-12-22",
-"type": "preprint",
-"venue": "Zenodo (CERN European Organization for Nuclear Research)",
-"url": "https://doi.org/10.5281/zenodo.25507468",
-"authors": [
-"Peter Nero"
-],
-"author_ids": [
-"A5084722718"
-],
-"topics": [
-[
-"T10025",
-"Black Holes and Theoretical Physics",
-0.5145999789237976
-],
-[
-"T12516",
-"Advanced Mathematical Theories and Applications",
-0.17000000178813934
-],
-[
-"T11960",
-"Relativity and Gravitational Theory",
-0.1687999963760376
-]
-],
-"abstract": "Can the same geometric data that organize finite particle representations also determine their dynamics? We follow the full q = 79 construction from a cyclic arithmetic selection and a K3 spectral surface to the finite weak links, gauge traces and a protected worldsheet calculation. We show that no single common complex affine coordinate separates the sheets globally. The existing plane suffices, and keeping the full finite algebra at collisions selects its extension. The common weak orbit singles out a real four-dimensional space, but a variation invisible to its quadratic trace changes the quartic energy. A second example exhibits two identical link readings with different future readings. On the geometric side a compact surface distinguishes a virtual negative characteristic class from the curvature of an ordinary projective gauge sector. In a split model the graded extension space drops from 92 to 15 dimensions along a zero of a conditional energy. A new comparison asks which consequences follow without fitting another parameter. Two different centre overlaps give the same response weight 1/27. Two candidate recorder interactions give a sharp half bound on retained harmonic weight after a repeatable defect. We derive a four-setting test of the interactions and a separate pulse filter for that weight. Minimum disturbance selects precisely these sides if opposite recorders commute and remain distinct. The sheet action alone does not select them. We also distinguish a flat internal direction from a propagating field. An average that is insensitive to the choice of child in a specified recursive split fixes a moving reference from the bare rates. It leaves a uniform scale free while penalizing relative deformation. Regrouping alone does not require this choice. Preserving two successive particle responses yields a finite fixed-point projection from curvature with no fitted coefficient. We test whether internal frequencies can serve as particle states. The minimal weak current excludes the direct assignment. A common moving profile passes a different test, but its motion requires a force not fixed by that current. We show when two complementary responses cannot both vanish and how exact data could identify a matched preparation. A separate arithmetic comparison conditionally excludes a single marked line. Neither the physical action nor an interacting worldsheet follows from these calculations.",
-"arxiv": "",
-"journal_version": false,
-"created": "2026-12-22",
-"fit": 0.0,
-"gate": 1.0,
-"citR": [],
-"citE": [],
-"topR": [],
-"topE": [],
-"isme": false,
-"coauthors": [],
-"your_topics": [],
-"parts": [
-0.0,
-0.0,
-0.0,
-0.0,
-0.01
-],
-"score": 0.1,
-"nrefs": 9
 },
 {
 "id": "W7254109190",
@@ -22818,6 +22831,60 @@
 "nrefs": 11
 },
 {
+"id": "W7253966117",
+"doi": "10.5281/zenodo.25540809",
+"title": "Schwarzschild Maximizes Temperature at Fixed Area under Energy Conditions: Stationary, Globally Hyperbolic Spacetimes with Bifurcate Horizons and Commuting Axial Symmetry in the Rotating Case",
+"date": "2026-12-22",
+"type": "preprint",
+"venue": "Zenodo (CERN European Organization for Nuclear Research)",
+"url": "https://doi.org/10.5281/zenodo.25540809",
+"authors": [
+"Ian D'Ambrosio"
+],
+"author_ids": [
+"A5146566760"
+],
+"topics": [
+[
+"T10025",
+"Black Holes and Theoretical Physics",
+0.9502000212669373
+],
+[
+"T11960",
+"Relativity and Gravitational Theory",
+0.01860000006854534
+],
+[
+"T10744",
+"Astrophysical Phenomena and Observations",
+0.0052999998442828655
+]
+],
+"abstract": "Visser asked in 1992 whether matter obeying the dominant energy condition can make a stationary black hole hotter than Schwarzschild at the same horizon area. We prove the Schwarzschild temperature bound for four-dimensional, asymptotically flat, globally hyperbolic spacetimes with a connected nondegenerate bifurcate Killing horizon, a local exterior wedge at the bifurcation surface, the null convergence condition, and a nonnegative mixed null component of the Einstein tensor at the bifurcation surface. In the rotating case we assume a commuting axial symmetry. Equality determines the exterior metric. The paper also bounds the temperature with charge and spin. For orientable, asymptotically flat static slices with the weak energy condition it proves Heusler's mass bound for one horizon. For a nonnegative scalar potential it gives no-hair rigidity on such slices. Heusler (1993) had proved the case without a potential. Reproducibility: the archive contains the PDF, the LaTeX source and Lean 4 files. Lean checks only the scalar implication in the proof of the main theorem. It does not check the geometry. Run shasum -a 256 -c SHA256SUMS.txt && sh checks/replay.sh. Code: https://github.com/Nth-Research-Collective/research/tree/main/projects/hottest-black-hole Research-system disclosure: Ian D'Ambrosio is the sole author and takes responsibility for this work. The research system Beyond, operated by Nth Research Collective, developed the arguments, prepared the code and drafted the manuscript. This preprint has not been peer reviewed.",
+"arxiv": "",
+"journal_version": false,
+"created": "2026-12-23",
+"fit": 0.0,
+"gate": 1.0,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [],
+"isme": false,
+"coauthors": [],
+"your_topics": [],
+"parts": [
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+],
+"score": 0.0,
+"nrefs": 33
+},
+{
 "id": "W7253980050",
 "doi": "10.5281/zenodo.25201668",
 "title": "Supplementary material for: \"Three-dimensional proton-proton femtoscopy: direction dependence of final-state-interaction effects\"",
@@ -24334,6 +24401,79 @@
 "nrefs": 2
 },
 {
+"id": "W7254218873",
+"doi": "10.48550/arxiv.2612.37854",
+"title": "Massive Vacuum Fluctuations and Low-Frequency Metric Noise",
+"date": "2026-12-22",
+"type": "preprint",
+"venue": "arXiv",
+"url": "https://arxiv.org/abs/2612.37854",
+"authors": [
+"Niayesh Afshordi",
+"Laurent Freidel",
+"Gero von Gersdorff",
+"Robin Oberfrank"
+],
+"author_ids": [
+"A5089090610",
+"A5073991893",
+"A5020340515",
+"A5124000702"
+],
+"topics": [
+[
+"T11415",
+"Noncommutative and Quantum Gravity Theories",
+0.4059999883174896
+],
+[
+"T12220",
+"Quantum Electrodynamics and Casimir Effect",
+0.3774000108242035
+],
+[
+"T10025",
+"Black Holes and Theoretical Physics",
+0.05429999902844429
+]
+],
+"abstract": "We study the effect of stress-energy fluctuations of a free massive quantum field on the time delay of a null ray, which serves as a simple noise model of a Michelson interferometer. The gauge-invariant spectral density of the time-delay vacuum fluctuations vanishes below twice the Compton frequency of the massive particle, placing the onset of this noise at high interferometer frequencies. We show that at fixed frequency and arm length, increasing the mass reduces the spectrum, and we also derive the high-frequency mass corrections and late-time correlator. A contour deformation isolates a component previously identified with low-frequency noise. We find that this contribution is cancelled below the mass threshold resulting in the interferometer's insensitivity to high-energy quantum fluctuations. Our analysis establishes that the noise spectral density behaves like the mean-square displacement of a particle undergoing a random walk, but for gauge-invariant observables, the noise does not accumulate with the path length in a Lorentz-invariant vacuum.",
+"arxiv": "2612.37854",
+"journal_version": false,
+"created": "2026-12-24",
+"fit": 0.01,
+"gate": 0.1,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [
+[
+0.006613106752757842,
+"W1661846269"
+],
+[
+0.004557906399247689,
+"W2157112185"
+],
+[
+0.002139819632389613,
+"W4399404957"
+]
+],
+"isme": false,
+"coauthors": [],
+"your_topics": [],
+"parts": [
+0.0,
+0.0,
+0.02,
+0.0,
+0.0
+],
+"score": 0.0,
+"nrefs": 34
+},
+{
 "id": "W4417289313",
 "doi": "10.1016/j.physo.2026.100542",
 "title": "System energies of hidden-charm pentaquark families in the Thomas–Fermi quark model",
@@ -25165,7 +25305,7 @@
 "A5052139885",
 "A5160192327",
 "A5101847044",
-"A5160172534"
+"A5091107107"
 ],
 "topics": [
 [
@@ -25554,7 +25694,7 @@
 "doi": "10.5281/zenodo.25185713",
 "title": "Synthesis Report",
 "date": "2026-12-22",
-"type": "other",
+"type": "report",
 "venue": "Zenodo (CERN European Organization for Nuclear Research)",
 "url": "https://doi.org/10.5281/zenodo.25185713",
 "authors": [
@@ -25567,20 +25707,20 @@
 [
 "T11415",
 "Noncommutative and Quantum Gravity Theories",
-0.9160000085830688
+0.8974999785423279
 ],
 [
 "T10095",
 "Cosmology and Gravitation Theories",
-0.06750000268220901
+0.08169999718666077
 ],
 [
 "T11960",
 "Relativity and Gravitational Theory",
-0.007300000172108412
+0.008200000040233135
 ]
 ],
-"abstract": "Discrete 4D Hyperscreen (ℳ, 𝒞) Research Series This is summary of previous works. Using clear geometric analogies, lists and a table of physical parameters, the report highlights the core physical mechanisms emerging from a sub-Planckian cellular lattice (ℓ₀ ≪ ℓₚ) without extra dimensions Gravity as Lattice Indentation. Mass compresses the surrounding 4D pixel foam, accelerating the turnover of local spacetime layers and drawing outer shells inward—recovering general relativistic curvature while preventing infinite singularities. Sub-Planckian Relics as Cold Dark Matter. Halting Hawking evaporation at the minimal cell scale (ℓ₀) leaves behind compressed, wall-glued pixels that act as stable, collisionless geometric dark matter candidates. Primordial Dimensional Reduction. Near the Big Bang pole, extreme compression forces energy onto 1D inter-pixel seams (ρ ~ a⁻²), resolving the initial density divergence and thermalizing the early cosmos without an ad hoc inflaton field. CPT-Symmetric Semi-Hypersphere B. Globally, the cosmos forms a closed S⁴ hypersphere with no Big Crunch. Beyond the equator of maximum expansion lies a symmetric semi-hypersphere dominated by antimatter, where thermodynamic time flows forward from the opposite pole. Finally, the report outlines the complete timeline of cosmogenesis and establishes eight sharp, falsifiable observational benchmarks anchored to the electroweak-relic scale (ℓ₀ ≈ 1.6 × 10⁻⁵³ m, ε₀ ≈ 10⁻¹⁸) and global curvature radius (R ≈ 635 Gly). A flat stochastic gravitational-wave plateau with a sharp causal knee at ftr ≈ 1.6 mHz (LISA / Einstein Telescope), post-merger black hole echoes shifted to fecho ≈ 10.6 Hz for a 30 M☉ spinning remnant (LIGO–Virgo–KAGRA O5), exact absence of linear photon dispersion with a sub-Planckian cutoff E₀ > Eₚ (CTAO), low-multipole (ℓ < 10) CMB power suppression correlated with parity-odd E–B modes, and spontaneous gravitational decoherence above mdec ≈ 10⁻¹⁶ kg (MAQRO).",
+"abstract": "Discrete 4D Hyperscreen (ℳ, 𝒞) Research Series This is summary of previous works. Using clear geometric analogies, lists and a table of physical parameters, the report highlights the core physical mechanisms emerging from a sub-Planckian cellular lattice (ℓ₀ ≪ ℓₚ) without extra dimensions Gravity as Lattice Indentation. Mass compresses the surrounding 4D pixel foam, accelerating the turnover of local spacetime layers and drawing outer shells inward—recovering general relativistic curvature while preventing infinite singularities. Sub-Planckian Relics as Cold Dark Matter. Halting Hawking evaporation at the minimal cell scale (ℓ₀) leaves behind compressed, wall-glued pixels that act as stable, collisionless geometric dark matter candidates. Primordial Dimensional Reduction. Near the Big Bang pole, extreme compression forces energy onto 1D inter-pixel seams (ρ ~ a⁻²), resolving the initial density divergence and thermalizing the early cosmos without an inflaton field. CPT-Symmetric Semi-Hypersphere B. Globally, the cosmos forms a closed S⁴ hypersphere with no Big Crunch. Beyond the equator of maximum expansion lies a symmetric semi-hypersphere dominated by antimatter, where thermodynamic time flows forward from the opposite pole. Finally, the report outlines the complete timeline of cosmogenesis and establishes nine sharp, falsifiable observational benchmarks anchored to the electroweak-relic scale (ℓ₀ ≈ 1.6 × 10⁻⁵³ m, ε₀ ≈ 10⁻¹⁸) and global curvature radius (R ≈ 635 Gly). A flat stochastic gravitational-wave plateau with a sharp causal knee at ftr ≈ 1.6 mHz (LISA / Einstein Telescope), post-merger black hole echoes shifted to fecho ≈ 10.6 Hz for a 30 M☉ spinning remnant (LIGO–Virgo–KAGRA O5), exact absence of linear photon dispersion with a sub-Planckian cutoff E₀ > Eₚ (CTAO), low-multipole (ℓ < 10) CMB power suppression correlated with parity-odd E–B modes, and spontaneous gravitational decoherence above mdec ≈ 10⁻¹⁶ kg (MAQRO).",
 "arxiv": "",
 "journal_version": false,
 "created": "2026-12-15",
@@ -27305,114 +27445,6 @@
 ]
 ],
 "abstract": "If a civilization spent its entire existence on the surface of an ocean, unable to descend into the water, how much of that ocean could it reconstruct from the behavior of the surface alone? The Cosmic Stratification Project (TCSP) turns that question into a program of mathematical physics. It investigates to what extent observers confined to one physical domain can recover the properties of another through measurements available entirely within their own accessible reality. This first paper establishes the foundations of the project. It traces the scientific ancestry of physical stratification through the thermodynamics of coexisting phases, the physics of interfaces and interfacial waves, cosmic domain walls, brane-world theories, analogue gravity, unified-fluid cosmology and holography. It then connects that history to the mathematics of recoverability, from the question of whether one can hear the shape of a drum to inverse scattering and the reconstruction of field theories from the excitations of defects. The paper distinguishes four circumstances: domains that are fully recoverable, domains that are recoverable in principle but concealed by weak signals, domains that are only partially recoverable, and distinct domains that remain indistinguishable under every available measurement. It introduces two independent investigations. The first asks whether excitations confined to an interface can reveal the characteristic mass scales of the domains on either side, even when they lack the energy to escape into them. The second examines finite charged layers, their stability and collective oscillations, and whether their hidden thickness can be reconstructed from measurements along their boundaries. Papers II and III present these investigations separately.",
-"arxiv": "",
-"journal_version": false,
-"created": "2026-12-23",
-"fit": 0.0,
-"gate": 1.0,
-"citR": [],
-"citE": [],
-"topR": [],
-"topE": [],
-"isme": false,
-"coauthors": [],
-"your_topics": [],
-"parts": [
-0.0,
-0.0,
-0.0,
-0.0,
-0.0
-],
-"score": 0.0,
-"nrefs": 0
-},
-{
-"id": "W7253966117",
-"doi": "10.5281/zenodo.25540809",
-"title": "Schwarzschild Maximizes Temperature at Fixed Area under Energy Conditions: Stationary, Globally Hyperbolic Spacetimes with Bifurcate Horizons and Commuting Axial Symmetry in the Rotating Case",
-"date": "2026-12-22",
-"type": "preprint",
-"venue": "Zenodo (CERN European Organization for Nuclear Research)",
-"url": "https://doi.org/10.5281/zenodo.25540809",
-"authors": [
-"Ian D'Ambrosio"
-],
-"author_ids": [
-"A5146566760"
-],
-"topics": [
-[
-"T10025",
-"Black Holes and Theoretical Physics",
-0.9502000212669373
-],
-[
-"T11960",
-"Relativity and Gravitational Theory",
-0.01860000006854534
-],
-[
-"T10744",
-"Astrophysical Phenomena and Observations",
-0.0052999998442828655
-]
-],
-"abstract": "Visser asked in 1992 whether matter obeying the dominant energy condition can make a stationary black hole hotter than Schwarzschild at the same horizon area. We prove the Schwarzschild temperature bound for four-dimensional, asymptotically flat, globally hyperbolic spacetimes with a connected nondegenerate bifurcate Killing horizon, a local exterior wedge at the bifurcation surface, the null convergence condition, and a nonnegative mixed null component of the Einstein tensor at the bifurcation surface. In the rotating case we assume a commuting axial symmetry. Equality determines the exterior metric. The paper also bounds the temperature with charge and spin. For orientable, asymptotically flat static slices with the weak energy condition it proves Heusler's mass bound for one horizon. For a nonnegative scalar potential it gives no-hair rigidity on such slices. Heusler (1993) had proved the case without a potential. Reproducibility: the archive contains the PDF, the LaTeX source and Lean 4 files. Lean checks only the scalar implication in the proof of the main theorem. It does not check the geometry. Run shasum -a 256 -c SHA256SUMS.txt && sh checks/replay.sh. Code: https://github.com/Nth-Research-Collective/research/tree/main/projects/hottest-black-hole Research-system disclosure: Ian D'Ambrosio is the sole author and takes responsibility for this work. The research system Beyond, operated by Nth Research Collective, developed the arguments, prepared the code and drafted the manuscript. This preprint has not been peer reviewed.",
-"arxiv": "",
-"journal_version": false,
-"created": "2026-12-23",
-"fit": 0.0,
-"gate": 1.0,
-"citR": [],
-"citE": [],
-"topR": [],
-"topE": [],
-"isme": false,
-"coauthors": [],
-"your_topics": [],
-"parts": [
-0.0,
-0.0,
-0.0,
-0.0,
-0.0
-],
-"score": 0.0,
-"nrefs": 33
-},
-{
-"id": "W7253966449",
-"doi": "10.5281/zenodo.25531477",
-"title": "Working notes on few-body dynamics",
-"date": "2026-12-22",
-"type": "preprint",
-"venue": "Zenodo (CERN European Organization for Nuclear Research)",
-"url": "https://doi.org/10.5281/zenodo.25531477",
-"authors": [
-"Yi Yu"
-],
-"author_ids": [
-"A5150934618"
-],
-"topics": [
-[
-"T10093",
-"Nuclear physics research studies",
-0.2572999894618988
-],
-[
-"T11804",
-"Quantum many-body systems",
-0.17430000007152557
-],
-[
-"T12044",
-"Advanced Physical and Chemical Molecular Interactions",
-0.09380000084638596
-]
-],
-"abstract": "Working notes on few-body dynamics. English version. Manuscript and source file.",
 "arxiv": "",
 "journal_version": false,
 "created": "2026-12-23",
@@ -33295,79 +33327,6 @@
 "nrefs": 27
 },
 {
-"id": "W7254218873",
-"doi": "10.48550/arxiv.2612.37854",
-"title": "Massive Vacuum Fluctuations and Low-Frequency Metric Noise",
-"date": "2026-12-22",
-"type": "preprint",
-"venue": "arXiv",
-"url": "https://arxiv.org/abs/2612.37854",
-"authors": [
-"Niayesh Afshordi",
-"Laurent Freidel",
-"Gero von Gersdorff",
-"Robin Oberfrank"
-],
-"author_ids": [
-"A5089090610",
-"A5073991893",
-"A5020340515",
-"A5124000702"
-],
-"topics": [
-[
-"T11415",
-"Noncommutative and Quantum Gravity Theories",
-0.4059999883174896
-],
-[
-"T12220",
-"Quantum Electrodynamics and Casimir Effect",
-0.3774000108242035
-],
-[
-"T10025",
-"Black Holes and Theoretical Physics",
-0.05429999902844429
-]
-],
-"abstract": "We study the effect of stress-energy fluctuations of a free massive quantum field on the time delay of a null ray, which serves as a simple noise model of a Michelson interferometer. The gauge-invariant spectral density of the time-delay vacuum fluctuations vanishes below twice the Compton frequency of the massive particle, placing the onset of this noise at high interferometer frequencies. We show that at fixed frequency and arm length, increasing the mass reduces the spectrum, and we also derive the high-frequency mass corrections and late-time correlator. A contour deformation isolates a component previously identified with low-frequency noise. We find that this contribution is cancelled below the mass threshold resulting in the interferometer's insensitivity to high-energy quantum fluctuations. Our analysis establishes that the noise spectral density behaves like the mean-square displacement of a particle undergoing a random walk, but for gauge-invariant observables, the noise does not accumulate with the path length in a Lorentz-invariant vacuum.",
-"arxiv": "2612.37854",
-"journal_version": false,
-"created": "2026-12-24",
-"fit": 0.01,
-"gate": 0.1,
-"citR": [],
-"citE": [],
-"topR": [],
-"topE": [
-[
-0.006613106752757842,
-"W1661846269"
-],
-[
-0.004557906399247689,
-"W2157112185"
-],
-[
-0.002139819632389613,
-"W4399404957"
-]
-],
-"isme": false,
-"coauthors": [],
-"your_topics": [],
-"parts": [
-0.0,
-0.0,
-0.02,
-0.0,
-0.0
-],
-"score": 0.0,
-"nrefs": 34
-},
-{
 "id": "W7254219027",
 "doi": "10.48550/arxiv.2612.37804",
 "title": "Resonantly driven spectral splitting and hysteretic control of toroidal diocotron orbits",
@@ -33941,17 +33900,17 @@
 "W2100199192"
 ],
 [
-0.03484167583019607,
+0.03484167583019606,
 "W2758844066"
 ]
 ],
 "topE": [
 [
-0.09465065473895266,
+0.09465065473895265,
 "W4406785210"
 ],
 [
-0.08826429498802904,
+0.08826429498802905,
 "W4414282557"
 ],
 [
@@ -33975,6 +33934,121 @@
 "score": 44.2,
 "late": true,
 "nrefs": 40
+},
+{
+"id": "W7254807702",
+"doi": "10.5281/zenodo.25668106",
+"title": "A sharp threshold for axion quality at every local minimum",
+"date": "2026-12-10",
+"type": "article",
+"venue": "Zenodo (CERN European Organization for Nuclear Research)",
+"url": "https://doi.org/10.5281/zenodo.25668106",
+"authors": [
+"Dominik Kwiatkowski"
+],
+"author_ids": [
+"A5058308617"
+],
+"topics": [
+[
+"T11090",
+"Dark Matter and Cosmic Phenomena",
+0.7378000020980835
+],
+[
+"T10048",
+"Particle physics theoretical and experimental studies",
+0.05510000139474869
+],
+[
+"T10095",
+"Cosmology and Gravitation Theories",
+0.011800000444054604
+]
+],
+"abstract": "",
+"arxiv": "",
+"journal_version": false,
+"created": "2026-12-27",
+"fit": 0.0,
+"gate": 1.0,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [],
+"isme": false,
+"coauthors": [],
+"your_topics": [
+"Dark Matter and Cosmic Phenomena",
+"Particle physics theoretical and experimental studies"
+],
+"parts": [
+0.0,
+0.0,
+0.0,
+0.0,
+0.99
+],
+"score": 9.9,
+"late": true,
+"nrefs": 0
+},
+{
+"id": "W7254795170",
+"doi": "10.5281/zenodo.25663722",
+"title": "Conscious Origins, Chapter 14: Pions, Muons and the Neutron",
+"date": "2026-11-20",
+"type": "book-chapter",
+"venue": "Zenodo (CERN European Organization for Nuclear Research)",
+"url": "https://doi.org/10.5281/zenodo.25663722",
+"authors": [
+"Simon Raab"
+],
+"author_ids": [
+"A5169216459"
+],
+"topics": [
+[
+"T10048",
+"Particle physics theoretical and experimental studies",
+0.8895999789237976
+],
+[
+"T12516",
+"Advanced Mathematical Theories and Applications",
+0.03310000151395798
+],
+[
+"T10258",
+"Philosophy and Theoretical Science",
+0.015399999916553497
+]
+],
+"abstract": "Chapter 14 of Conscious Origins: The Panpsychist Foundations of Physics, by Simon Raab (first edition, 2026). This record contains the chapter as printed, with the book's title page, copyright page, table of contents and bibliography, so that it can be read and cited on its own. From Section 14.1: \"This chapter derives the structure, mass and lifetime of the neutron by tracing a collision-seeded decay cascade through experimentally observed transient particles.\" From Section 14.1, the Decay and Collision Conjecture: \"All decay and collision products arise from a cascade of resonance transitions and dimensional and/or harmonic recombinations of the original definor constituents, without requiring virtual particles as physical intermediates.\" The complete derivations are carried in the Chapter 14 Companion Derivation Workbook, included in this record and also free on the Derivations and Validation page at https://consciousoriginsbook.com/validation, where published hashes identify the files of record. The complete book is available at https://consciousoriginsbook.com.",
+"arxiv": "",
+"journal_version": false,
+"created": "2026-12-27",
+"fit": 0.0,
+"gate": 1.0,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [],
+"isme": false,
+"coauthors": [],
+"your_topics": [
+"Particle physics theoretical and experimental studies"
+],
+"parts": [
+0.0,
+0.0,
+0.0,
+0.0,
+0.95
+],
+"score": 9.5,
+"late": true,
+"nrefs": 0
 },
 {
 "id": "W7254527204",
@@ -34064,6 +34138,66 @@
 "nrefs": 67
 },
 {
+"id": "W7254809177",
+"doi": "10.5281/zenodo.25641179",
+"title": "The General Relativity - Quantum Gravity Bridge",
+"date": "2026-11-26",
+"type": "preprint",
+"venue": "Zenodo (CERN European Organization for Nuclear Research)",
+"url": "https://doi.org/10.5281/zenodo.25641179",
+"authors": [
+"Jeremy Storm"
+],
+"author_ids": [
+"A5144236298"
+],
+"topics": [
+[
+"T11415",
+"Noncommutative and Quantum Gravity Theories",
+0.7856000065803528
+],
+[
+"T11960",
+"Relativity and Gravitational Theory",
+0.19580000638961792
+],
+[
+"T10025",
+"Black Holes and Theoretical Physics",
+0.01360000018030405
+]
+],
+"abstract": "",
+"arxiv": "",
+"journal_version": false,
+"created": "2026-12-27",
+"fit": 0.0,
+"gate": 1.0,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [
+[
+0.03840582116934492,
+"W7151038682"
+]
+],
+"isme": false,
+"coauthors": [],
+"your_topics": [],
+"parts": [
+0.0,
+0.0,
+0.11,
+0.0,
+0.0
+],
+"score": 1.7,
+"late": true,
+"nrefs": 15
+},
+{
 "id": "W7254459942",
 "doi": "10.1016/j.nima.2026.172348",
 "title": "Study on radiation-induced degradation of VUV sensitivity in multi-pixel photon counters tested in liquid xenon",
@@ -34093,17 +34227,17 @@
 [
 "T11044",
 "Particle Detector Development and Performance",
-0.9961000084877014
+0.9883000254631042
 ],
 [
 "T11216",
 "Radiation Detection and Scintillator Technologies",
-0.002300000051036477
+0.010300000198185444
 ],
 [
 "T11637",
 "Advanced Semiconductor Detectors and Materials",
-0.0005000000237487257
+0.00039999998989515007
 ]
 ],
 "abstract": "",
@@ -34483,5 +34617,164 @@
 "score": 0.0,
 "late": true,
 "nrefs": 31
+},
+{
+"id": "W7254785430",
+"doi": "10.1016/j.nima.2026.172350",
+"title": "The Fast Small Pixel (FSP) camera system",
+"date": "2026-12-01",
+"type": "article",
+"venue": "Nuclear Instruments and Methods in Physics Research Section A: Accelerators, Spectrometers, Detectors and Associated Equipment",
+"url": "https://doi.org/10.1016/j.nima.2026.172350",
+"authors": [
+"H. Ye",
+"Alexander Bähr",
+"Sejla Hadzic",
+"Martin Hensel",
+"Christian Koffmane",
+"Basanth Kondasani",
+"Danilo Mießner",
+"Jelena Ninković",
+"Mikhail Polovykh",
+"Irina Riazanova",
+"Rainer Richter",
+"Johannes Treis"
+],
+"author_ids": [
+"A5105517700",
+"A5043755879",
+"A5170909466",
+"A5005624705",
+"A5055028587",
+"A5170921878",
+"A5021928997",
+"A5065800218",
+"A5170912140",
+"A5170921339",
+"A5105514037",
+"A5107856103"
+],
+"topics": [
+[
+"T11044",
+"Particle Detector Development and Performance",
+0.9922000169754028
+],
+[
+"T11216",
+"Radiation Detection and Scintillator Technologies",
+0.002099999925121665
+],
+[
+"T11992",
+"CCD and CMOS Imaging Sensors",
+0.0017000000225380063
+]
+],
+"abstract": "",
+"arxiv": "",
+"journal_version": false,
+"created": "2026-12-27",
+"fit": 0.002,
+"gate": 0.02,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [
+[
+0.02857185128529641,
+"W7150877465"
+],
+[
+0.006146525199179735,
+"W4399404957"
+],
+[
+0.005740389216822887,
+"W7125705324"
+]
+],
+"isme": false,
+"coauthors": [],
+"your_topics": [],
+"parts": [
+0.0,
+0.0,
+0.08,
+0.0,
+0.0
+],
+"score": 0.0,
+"late": true,
+"nrefs": 5
+},
+{
+"id": "W7254804590",
+"doi": "10.1016/j.nima.2026.172355",
+"title": "Sub-ns time resolution of monolithic CMOS pixel sensors at synchrotron facility",
+"date": "2026-12-01",
+"type": "article",
+"venue": "Nuclear Instruments and Methods in Physics Research Section A: Accelerators, Spectrometers, Detectors and Associated Equipment",
+"url": "https://doi.org/10.1016/j.nima.2026.172355",
+"authors": [
+"Fabienne Orsini",
+"N. Nagasawa",
+"A.Q.R. Baron",
+"Yavuz Degerli",
+"Fabrice Guilloux",
+"J. Meyer",
+"Y. Yoda",
+"Philippe Schwemling"
+],
+"author_ids": [
+"A5023830004",
+"A5170925828",
+"A5170932710",
+"A5085667416",
+"A5105723409",
+"A5087225478",
+"A5170918472",
+"A5107828457"
+],
+"topics": [
+[
+"T11044",
+"Particle Detector Development and Performance",
+0.9955999851226807
+],
+[
+"T11992",
+"CCD and CMOS Imaging Sensors",
+0.0017999999690800905
+],
+[
+"T11637",
+"Advanced Semiconductor Detectors and Materials",
+0.0010999999940395355
+]
+],
+"abstract": "",
+"arxiv": "",
+"journal_version": false,
+"created": "2026-12-27",
+"fit": 0.0,
+"gate": 1.0,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [],
+"isme": false,
+"coauthors": [],
+"your_topics": [],
+"parts": [
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+],
+"score": 0.0,
+"late": true,
+"nrefs": 10
 }
 ]

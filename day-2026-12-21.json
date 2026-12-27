@@ -44,8 +44,8 @@
 "gate": 1.0,
 "citR": [],
 "citE": [
-"W4403247932",
 "W4324109795",
+"W4403247932",
 "W1780501209"
 ],
 "topR": [
@@ -64,7 +64,7 @@
 ],
 "topE": [
 [
-0.41228846316417195,
+0.41228846316417206,
 "W4324109795"
 ],
 [
@@ -140,8 +140,8 @@
 "W4312044829",
 "W3191078250",
 "W2111396801",
-"W1598066046",
 "W2085101728",
+"W1598066046",
 "W2010410835",
 "W2133746488",
 "W3124317300",
@@ -161,21 +161,21 @@
 "W4409501049"
 ],
 [
-0.06201698947449869,
+0.0620169894744987,
 "W3151647418"
 ],
 [
-0.043538354530544214,
+0.04353835453054421,
 "W2964516972"
 ]
 ],
 "topE": [
 [
-0.2689124689160427,
+0.26891246891604276,
 "W4312063042"
 ],
 [
-0.1590634108672106,
+0.15906341086721063,
 "W4414627430"
 ],
 [
@@ -254,7 +254,7 @@
 ],
 "topR": [
 [
-0.05013544296733963,
+0.05013544296733964,
 "W3151647418"
 ],
 [
@@ -268,11 +268,11 @@
 ],
 "topE": [
 [
-0.5070038946956102,
+0.5070038946956101,
 "W7133312413"
 ],
 [
-0.1529101771216467,
+0.15291017712164673,
 "W2084956059"
 ],
 [
@@ -364,7 +364,7 @@
 ],
 "topE": [
 [
-0.11328852835201011,
+0.11328852835201013,
 "W4200631028"
 ],
 [
@@ -439,10 +439,10 @@
 "gate": 1.0,
 "citR": [],
 "citE": [
-"W3164767128",
 "W4226251765",
-"W3215779436",
+"W3164767128",
 "W3084217314",
+"W3215779436",
 "W2060888141",
 "W2045402092",
 "W2131642595",
@@ -465,7 +465,7 @@
 ],
 "topE": [
 [
-0.27910101062135323,
+0.2791010106213533,
 "W4226251765"
 ],
 [
@@ -473,7 +473,7 @@
 "W7221539182"
 ],
 [
-0.10895013406192006,
+0.10895013406192001,
 "W4309582389"
 ]
 ],
@@ -561,7 +561,7 @@
 ],
 "topE": [
 [
-0.10949653759869762,
+0.10949653759869761,
 "W2045402092"
 ],
 [
@@ -660,11 +660,11 @@
 ],
 "topE": [
 [
-0.06226396058837491,
+0.062263960588374904,
 "W4414597616"
 ],
 [
-0.05631887993588891,
+0.05631887993588892,
 "W7234089322"
 ],
 [
@@ -735,8 +735,8 @@
 "W2165037242",
 "W2010410835",
 "W2258584306",
-"W2202858735",
 "W2159449603",
+"W2202858735",
 "W2110999179",
 "W4288079944"
 ],
@@ -746,7 +746,7 @@
 "W4409501049"
 ],
 [
-0.04136490625454411,
+0.041364906254544115,
 "W2345517140"
 ],
 [
@@ -756,7 +756,7 @@
 ],
 "topE": [
 [
-0.06880632607952775,
+0.06880632607952773,
 "W4382766852"
 ],
 [
@@ -845,11 +845,11 @@
 ],
 "topE": [
 [
-0.1169650587019648,
+0.11696505870196482,
 "W7242542452"
 ],
 [
-0.11235269235678566,
+0.11235269235678569,
 "W4309582568"
 ],
 [
@@ -1126,17 +1126,17 @@
 "W2742667923"
 ],
 [
-0.025267289456015078,
+0.02526728945601508,
 "W2758844066"
 ]
 ],
 "topE": [
 [
-0.21640396635251172,
+0.21640396635251163,
 "W4411717731"
 ],
 [
-0.16685277300382947,
+0.16685277300382945,
 "W3194505134"
 ],
 [
@@ -1312,7 +1312,7 @@
 ],
 "topR": [
 [
-0.02786158763588847,
+0.027861587635888477,
 "W4289526938"
 ],
 [
@@ -1334,7 +1334,7 @@
 "W2112299944"
 ],
 [
-0.04529172015782754,
+0.04529172015782755,
 "W4414627430"
 ]
 ],
@@ -1507,7 +1507,7 @@
 ],
 "topE": [
 [
-0.05318504808323366,
+0.05318504808323368,
 "W4415067475"
 ],
 [
@@ -1599,7 +1599,7 @@
 ],
 "topE": [
 [
-0.06010051488607968,
+0.060100514886079696,
 "W4391450537"
 ],
 [
@@ -1671,7 +1671,7 @@
 ],
 "topR": [
 [
-0.04620964992326606,
+0.04620964992326605,
 "W2284270222"
 ],
 [
@@ -1685,7 +1685,7 @@
 ],
 "topE": [
 [
-0.07020662056651451,
+0.0702066205665145,
 "W3127784318"
 ],
 [
@@ -2061,11 +2061,11 @@
 ],
 "topE": [
 [
-0.09939286527620673,
+0.09939286527620672,
 "W4226276855"
 ],
 [
-0.09788908100841397,
+0.09788908100841394,
 "W7224711693"
 ],
 [
@@ -2345,11 +2345,11 @@
 ],
 "topE": [
 [
-0.4297890494986452,
+0.4297890494986451,
 "W4411717731"
 ],
 [
-0.3366474751536603,
+0.3366474751536602,
 "W3194505134"
 ],
 [
@@ -2441,7 +2441,7 @@
 ],
 "topE": [
 [
-0.1076534226777975,
+0.10765342267779748,
 "W4410367357"
 ],
 [
@@ -2518,7 +2518,7 @@
 ],
 "topR": [
 [
-0.05859376044689063,
+0.05859376044689064,
 "W2629818931"
 ],
 [
@@ -2532,7 +2532,7 @@
 ],
 "topE": [
 [
-0.10131789386459039,
+0.10131789386459038,
 "W2056878789"
 ],
 [
@@ -2715,7 +2715,7 @@
 ],
 "topE": [
 [
-0.127988726687426,
+0.12798872668742597,
 "W7155399845"
 ],
 [
@@ -2986,11 +2986,11 @@
 ],
 "topR": [
 [
-0.04649616075389712,
+0.04649616075389711,
 "W2345517140"
 ],
 [
-0.01943705077591413,
+0.019437050775914125,
 "W2758844066"
 ],
 [
@@ -3000,7 +3000,7 @@
 ],
 "topE": [
 [
-0.2804825807078085,
+0.28048258070780857,
 "W4411717731"
 ],
 [
@@ -3284,7 +3284,7 @@
 ],
 "topE": [
 [
-0.047195651848082006,
+0.047195651848082,
 "W4385803528"
 ],
 [
@@ -3292,7 +3292,7 @@
 "W1964733056"
 ],
 [
-0.03017222486209123,
+0.030172224862091233,
 "W4394709467"
 ]
 ],
@@ -3368,7 +3368,7 @@
 "W2742667923"
 ],
 [
-0.028627243333396585,
+0.02862724333339659,
 "W2801044354"
 ],
 [
@@ -3378,7 +3378,7 @@
 ],
 "topE": [
 [
-0.08701184904776871,
+0.0870118490477687,
 "W4297252790"
 ],
 [
@@ -3459,7 +3459,7 @@
 ],
 "topR": [
 [
-0.04053310887035835,
+0.04053310887035836,
 "W2742667923"
 ],
 [
@@ -3467,7 +3467,7 @@
 "W2345517140"
 ],
 [
-0.03127826358472352,
+0.03127826358472351,
 "W2758844066"
 ]
 ],
@@ -3481,7 +3481,7 @@
 "W2791667475"
 ],
 [
-0.052601333481642684,
+0.05260133348164268,
 "W4391385920"
 ]
 ],
@@ -3562,7 +3562,7 @@
 ],
 "topE": [
 [
-0.07762023991313592,
+0.07762023991313594,
 "W1994413830"
 ],
 [
@@ -3812,15 +3812,15 @@
 ],
 "topE": [
 [
-0.24052422662797604,
+0.240524226627976,
 "W2990410656"
 ],
 [
-0.12178924202888894,
+0.12178924202888898,
 "W4242130214"
 ],
 [
-0.12125053465131479,
+0.1212505346513148,
 "W1813212307"
 ]
 ],
@@ -4067,7 +4067,7 @@
 "A5170381882",
 "A5119593392",
 "A5170237132",
-"A5170359384"
+"A5095941793"
 ],
 "topics": [
 [
@@ -4211,7 +4211,7 @@
 "W4402984395"
 ],
 [
-0.08449926073607539,
+0.08449926073607542,
 "W4391450537"
 ],
 [
@@ -4309,11 +4309,11 @@
 "W2027090055"
 ],
 [
-0.023723332030562493,
+0.02372333203056249,
 "W1898022907"
 ],
 [
-0.023117713717321884,
+0.02311771371732189,
 "W2112163704"
 ]
 ],
@@ -4398,7 +4398,7 @@
 "W1859677373"
 ],
 [
-0.02763078050923291,
+0.027630780509232913,
 "W2170693860"
 ],
 [
@@ -4478,7 +4478,7 @@
 ],
 "topE": [
 [
-0.07442465156183951,
+0.0744246515618395,
 "W4401432105"
 ],
 [
@@ -4572,7 +4572,7 @@
 "W2132653891"
 ],
 [
-0.07835141327025873,
+0.07835141327025874,
 "W3201280339"
 ],
 [
@@ -4660,7 +4660,7 @@
 "W3047979840"
 ],
 [
-0.09044303226182185,
+0.09044303226182183,
 "W7241946600"
 ],
 [
@@ -4752,11 +4752,11 @@
 ],
 "topE": [
 [
-0.16015449069609905,
+0.16015449069609908,
 "W1887781950"
 ],
 [
-0.15821917490313078,
+0.15821917490313073,
 "W2040746152"
 ],
 [
@@ -4840,11 +4840,11 @@
 ],
 "topE": [
 [
-0.07239244633820222,
+0.07239244633820223,
 "W7214213815"
 ],
 [
-0.06587710633794024,
+0.06587710633794025,
 "W4220770340"
 ],
 [
@@ -4925,7 +4925,7 @@
 ],
 "topE": [
 [
-0.14075332922584013,
+0.1407533292258401,
 "W2925978588"
 ],
 [
@@ -5018,7 +5018,7 @@
 "W4362736477"
 ],
 [
-0.07260826960032535,
+0.07260826960032533,
 "W4407073277"
 ]
 ],
@@ -5278,7 +5278,7 @@
 ],
 "topE": [
 [
-0.09469045814091144,
+0.09469045814091143,
 "W2056878789"
 ],
 [
@@ -5286,7 +5286,7 @@
 "W4391450537"
 ],
 [
-0.07217664663058143,
+0.07217664663058146,
 "W4402984395"
 ]
 ],
@@ -5469,11 +5469,11 @@
 ],
 "topE": [
 [
-0.09395243965505579,
+0.09395243965505581,
 "W2159449603"
 ],
 [
-0.09200489309496407,
+0.09200489309496408,
 "W2110999179"
 ],
 [
@@ -5730,7 +5730,7 @@
 "W1975709204"
 ],
 [
-0.07547572863826604,
+0.07547572863826603,
 "W2089723933"
 ],
 [
@@ -5812,7 +5812,7 @@
 ],
 "topE": [
 [
-0.08724298110781606,
+0.08724298110781609,
 "W4416512631"
 ],
 [
@@ -5890,7 +5890,7 @@
 ],
 "topR": [
 [
-0.02969716095465056,
+0.029697160954650553,
 "W4410303288"
 ],
 [
@@ -5904,15 +5904,15 @@
 ],
 "topE": [
 [
-0.03212070313604194,
+0.032120703136041935,
 "W7112488221"
 ],
 [
-0.02951574713796095,
+0.029515747137960954,
 "W4382196088"
 ],
 [
-0.028988127232233256,
+0.028988127232233252,
 "W4309582568"
 ]
 ],
@@ -6003,7 +6003,7 @@
 "W2125102738"
 ],
 [
-0.05446910124883553,
+0.054469101248835534,
 "W2110999179"
 ],
 [
@@ -6077,7 +6077,7 @@
 "W2629818931"
 ],
 [
-0.01837699504110508,
+0.018376995041105085,
 "W4410303288"
 ],
 [
@@ -6091,7 +6091,7 @@
 "W2056878789"
 ],
 [
-0.07621923143877915,
+0.07621923143877914,
 "W2068940578"
 ],
 [
@@ -6205,6 +6205,92 @@
 "nrefs": 104
 },
 {
+"id": "W7252988766",
+"doi": "10.13140/rg.2.2.23793.72805",
+"title": "Hypothesis of the Fundamental Triality of the Universe",
+"date": "2026-12-19",
+"type": "article",
+"venue": "",
+"url": "https://doi.org/10.13140/rg.2.2.23793.72805",
+"authors": [
+"Damir Koprek"
+],
+"author_ids": [
+"A5169697655"
+],
+"topics": [
+[
+"T10048",
+"Particle physics theoretical and experimental studies",
+0.5458999872207642
+],
+[
+"T12516",
+"Advanced Mathematical Theories and Applications",
+0.4009000062942505
+],
+[
+"T11960",
+"Relativity and Gravitational Theory",
+0.034699998795986176
+]
+],
+"abstract": "This paper presents an original comprehensive scientific hypothesis of a fundamental triality underlying the structure of the Universe. The primitive uncreated complex structure is the fundamental symmetry operator T of order 3, defined as the ordered triple T = (J · i · I), equipped with the cyclic automorphism σ of order 3 that satisfies σ(T) = T. The three faces — Equality (J), Relation (i) and Distinction (I) — are equal and co-existing; none is ontologically prior. Ordinary gauge symmetries of the Standard Model, together with the introduced epidimensional residual gauge bosons, appear as residual projections of this higher symmetry. The mathematical foundation rests on the cyclotomic field generated by the primitive cube root of unity ω = e^{2πi/3}, the lifting of Euler’s identity across residual observation of the faces, mutually orthogonal projectors, and residual commutation relations compatible with σ. The projection chain J → i → I serves as a coordinate expression of the action of σ once a base face is chosen for residual observation; it organises the reduction of degrees of freedom 3 → 2 → 1 and the residual bosonic inventory without establishing a hierarchy among the faces. This projection chain reaffirms, and places the classical view of symmetry breaking in a wider perspective. The residual content of the three faces emerges by expansion of the official Standard-Model strong and electroweak forces with the introduction of a third, Quantum Force, required by triality. As a core statement the paper defines Face J (Equality / Space) as SU(3)_c ⊕ Assemblon (8 ⊕ 1), Face i (Relation / Time) as SU(2)_L × U(1)_Y ⊕ two gravitons (4 ⊕ 2), and Face I (Distinction / Quantum) as U(1)_1 × U(1)_2 × U(1)_3. This assignment results in a nine-dimensional continuum of the form 3 × 3 × 3. The continuum comprises three co-equal sectors: Space (three spatial dimensions), Time (the three temporal sectors t⁺, t⁻, tᵢ), and Quantum (three quantum dimensions). Together they constitute an expanded continuum that properly contains the classical spacetime continuum as its spatial–temporal projection, while the third sector supplies the dimensional realisation of generation, quantisation and residual self-identity. The three residual Higgs bosons simultaneously mark transitions of the three symmetry faces and set three distinct Planck units of action. The Assemblon, the unique spin-3 epidimensional residual gauge, couples strongly to the gluonic sector, which supplies an organisational channel for assembly processes that culminate in life, thereby giving the nuclei of atoms a critical role in the phenomenon of life. A structural correspondence with the AdS/CFT framework is noted in which the opposite temporal sector resides on the boundary sphere, the entropy difference between temporal sectors drives cosmic expansion with 2 time-opposite gravitational fields, removing the concept of dark energy, and residual access to the intermediate sector in which all quantum phenomena reside, tᵢ, that accounts for both dark matter and the critical surface of biological organisation. The structure of the hypothesis offers a candidate explanation for the strong CP problem. It proposes that the observed vacuum-energy discrepancy arises from the quantum generation of the photon across three residual Planck scales, and that the introduction of temporal sectors together with the corresponding opposite gravitons can remove the need for a separate dark-energy component. By the introduction of the concept of complex time (t + tᵢ) and a reformed picture of the photon — which is both quantised and strongly bound to laboratory time t but not to the intermediate sector tᵢ — the paper suggests a mechanism for observer-induced collapse of the wave function and a principal origin of time relativity. The hypothesis establishes three residual generations of the Planck scale which, besides accounting for the three generations of fermions, manifest in three distinct Higgs bosons and ultimately in a discrete mixed existence of three photon components. These three discrete mixed photons (arising from the three residual Planck-scale units) are offered as an inevitable consequence and an experimental challenge that can test the entire framework.",
+"arxiv": "",
+"journal_version": false,
+"created": "2026-12-20",
+"fit": 0.138,
+"gate": 1.0,
+"citR": [],
+"citE": [
+"W2061044423",
+"W2951685917",
+"W2102639000"
+],
+"topR": [
+[
+0.03199811884254467,
+"W2194147853"
+],
+[
+0.02531205695660843,
+"W2100199192"
+],
+[
+0.017784320138517915,
+"W2629818931"
+]
+],
+"topE": [
+[
+0.066740330143882,
+"W4412900192"
+],
+[
+0.042347336335771445,
+"W2083182815"
+],
+[
+0.03662656585597544,
+"W2947162622"
+]
+],
+"isme": false,
+"coauthors": [],
+"your_topics": [
+"Particle physics theoretical and experimental studies"
+],
+"parts": [
+0.16,
+0.1,
+0.19,
+0.0,
+0.56
+],
+"score": 17.2,
+"nrefs": 22
+},
+{
 "id": "W7221158005",
 "doi": "10.1007/jhep12(2026)224",
 "title": "Bosonic contribution to parity-violating Møller scattering at NNLO",
@@ -6267,7 +6353,7 @@
 ],
 "topE": [
 [
-0.07215368571738634,
+0.07215368571738633,
 "W4417292547"
 ],
 [
@@ -6346,29 +6432,29 @@
 ],
 "topR": [
 [
-0.020025117520867684,
+0.019668860075174665,
 "W2974772295"
 ],
 [
-0.013033574768524474,
+0.012801700571010034,
 "W2951068726"
 ],
 [
-0.011913992827351137,
+0.011702036585483688,
 "W2964516972"
 ]
 ],
 "topE": [
 [
-0.030887887731447888,
+0.03033837585095123,
 "W1863437298"
 ],
 [
-0.026733099049367375,
+0.026257503059837643,
 "W1969024872"
 ],
 [
-0.021974289767851287,
+0.021583355515632535,
 "W4402984395"
 ]
 ],
@@ -6384,8 +6470,8 @@
 0.0,
 0.98
 ],
-"score": 16.9,
-"nrefs": 32
+"score": 16.8,
+"nrefs": 33
 },
 {
 "id": "W7253930503",
@@ -6821,7 +6907,7 @@
 "W2971866495"
 ],
 [
-0.05668521028087019,
+0.056685210280870195,
 "W7110665118"
 ]
 ],
@@ -6888,7 +6974,7 @@
 ],
 "topR": [
 [
-0.015223135092313376,
+0.015223135092313373,
 "W2801044354"
 ],
 [
@@ -6910,7 +6996,7 @@
 "W2110999179"
 ],
 [
-0.0347654689829547,
+0.03476546898295471,
 "W2159449603"
 ]
 ],
@@ -7167,7 +7253,7 @@
 "W2132952280"
 ],
 [
-0.030421416909337032,
+0.03042141690933703,
 "W1975336526"
 ]
 ],
@@ -7250,15 +7336,15 @@
 ],
 "topE": [
 [
-0.08861218091500869,
+0.08861218091500868,
 "W2056878789"
 ],
 [
-0.04932250704135175,
+0.04932250704135174,
 "W4402984395"
 ],
 [
-0.046483465272407085,
+0.04648346527240708,
 "W4391450537"
 ]
 ],
@@ -7417,7 +7503,7 @@
 ],
 "topE": [
 [
-0.044720511113696224,
+0.04472051111369624,
 "W2791667475"
 ],
 [
@@ -7510,11 +7596,11 @@
 "W7155399845"
 ],
 [
-0.05709360631082307,
+0.057093606310823074,
 "W4404288111"
 ],
 [
-0.05540547275694838,
+0.05540547275694839,
 "W4415849730"
 ]
 ],
@@ -7790,15 +7876,15 @@
 ],
 "topE": [
 [
-0.09952521984845328,
+0.09952521984845325,
 "W4416590475"
 ],
 [
-0.08174035137809561,
+0.08174035137809564,
 "W2597669283"
 ],
 [
-0.07827752721357728,
+0.0782775272135773,
 "W4417516162"
 ]
 ],
@@ -7878,7 +7964,7 @@
 ],
 "topE": [
 [
-0.10311610884846154,
+0.10311610884846155,
 "W4417292547"
 ],
 [
@@ -7886,7 +7972,7 @@
 "W4392222992"
 ],
 [
-0.05647405148322162,
+0.05647405148322163,
 "W4417016781"
 ]
 ],
@@ -7955,11 +8041,11 @@
 "W2132803409"
 ],
 [
-0.050257904516957115,
+0.05025790451695712,
 "W4399404957"
 ],
 [
-0.04871056138052894,
+0.048710561380528955,
 "W7125705324"
 ]
 ],
@@ -8128,7 +8214,7 @@
 ],
 "topE": [
 [
-0.04395540058124862,
+0.043955400581248624,
 "W3080647091"
 ],
 [
@@ -8451,11 +8537,11 @@
 "W2791667475"
 ],
 [
-0.059311989963330605,
+0.05931198996333062,
 "W2125102738"
 ],
 [
-0.05658569299487643,
+0.056585692994876424,
 "W4388481611"
 ]
 ],
@@ -8883,89 +8969,89 @@
 "nrefs": 74
 },
 {
-"id": "W7252988766",
-"doi": "10.13140/rg.2.2.23793.72805",
-"title": "Hypothesis of the Fundamental Triality of the Universe",
-"date": "2026-12-19",
-"type": "article",
-"venue": "",
-"url": "https://doi.org/10.13140/rg.2.2.23793.72805",
+"id": "W7253894835",
+"doi": "10.5281/zenodo.25497725",
+"title": "Primordial Helium Across Cosmic Cycles: Exploring the Physical Viability of Dark Matter in the Theory of Universal Motion",
+"date": "2026-12-21",
+"type": "preprint",
+"venue": "Zenodo (CERN European Organization for Nuclear Research)",
+"url": "https://doi.org/10.5281/zenodo.25497725",
 "authors": [
-"Damir Koprek"
+"Daniel Robert Izzo"
 ],
 "author_ids": [
-"A5169697655"
+"A5147272819"
 ],
 "topics": [
 [
-"T10048",
-"Particle physics theoretical and experimental studies",
-0.5458999872207642
+"T11090",
+"Dark Matter and Cosmic Phenomena",
+0.9599999785423279
 ],
 [
-"T12516",
-"Advanced Mathematical Theories and Applications",
-0.4009000062942505
+"T10095",
+"Cosmology and Gravitation Theories",
+0.033900000154972076
 ],
 [
-"T11960",
-"Relativity and Gravitational Theory",
-0.034699998795986176
+"T10026",
+"Galaxies: Formation, Evolution, Phenomena",
+0.0008999999845400453
 ]
 ],
-"abstract": "This paper presents an original comprehensive scientific hypothesis of a fundamental triality underlying the structure of the Universe. The primitive uncreated complex structure is the fundamental symmetry operator T of order 3, defined as the ordered triple T = (J · i · I), equipped with the cyclic automorphism σ of order 3 that satisfies σ(T) = T. The three faces — Equality (J), Relation (i) and Distinction (I) — are equal and co-existing; none is ontologically prior. Ordinary gauge symmetries of the Standard Model, together with the introduced epidimensional residual gauge bosons, appear as residual projections of this higher symmetry. The mathematical foundation rests on the cyclotomic field generated by the primitive cube root of unity ω = e^{2πi/3}, the lifting of Euler’s identity across residual observation of the faces, mutually orthogonal projectors, and residual commutation relations compatible with σ. The projection chain J → i → I serves as a coordinate expression of the action of σ once a base face is chosen for residual observation; it organises the reduction of degrees of freedom 3 → 2 → 1 and the residual bosonic inventory without establishing a hierarchy among the faces. This projection chain reaffirms, and places the classical view of symmetry breaking in a wider perspective. The residual content of the three faces emerges by expansion of the official Standard-Model strong and electroweak forces with the introduction of a third, Quantum Force, required by triality. As a core statement the paper defines Face J (Equality / Space) as SU(3)_c ⊕ Assemblon (8 ⊕ 1), Face i (Relation / Time) as SU(2)_L × U(1)_Y ⊕ two gravitons (4 ⊕ 2), and Face I (Distinction / Quantum) as U(1)_1 × U(1)_2 × U(1)_3. This assignment results in a nine-dimensional continuum of the form 3 × 3 × 3. The continuum comprises three co-equal sectors: Space (three spatial dimensions), Time (the three temporal sectors t⁺, t⁻, tᵢ), and Quantum (three quantum dimensions). Together they constitute an expanded continuum that properly contains the classical spacetime continuum as its spatial–temporal projection, while the third sector supplies the dimensional realisation of generation, quantisation and residual self-identity. The three residual Higgs bosons simultaneously mark transitions of the three symmetry faces and set three distinct Planck units of action. The Assemblon, the unique spin-3 epidimensional residual gauge, couples strongly to the gluonic sector, which supplies an organisational channel for assembly processes that culminate in life, thereby giving the nuclei of atoms a critical role in the phenomenon of life. A structural correspondence with the AdS/CFT framework is noted in which the opposite temporal sector resides on the boundary sphere, the entropy difference between temporal sectors drives cosmic expansion with 2 time-opposite gravitational fields, removing the concept of dark energy, and residual access to the intermediate sector in which all quantum phenomena reside, tᵢ, that accounts for both dark matter and the critical surface of biological organisation. The structure of the hypothesis offers a candidate explanation for the strong CP problem. It proposes that the observed vacuum-energy discrepancy arises from the quantum generation of the photon across three residual Planck scales, and that the introduction of temporal sectors together with the corresponding opposite gravitons can remove the need for a separate dark-energy component. By the introduction of the concept of complex time (t + tᵢ) and a reformed picture of the photon — which is both quantised and strongly bound to laboratory time t but not to the intermediate sector tᵢ — the paper suggests a mechanism for observer-induced collapse of the wave function and a principal origin of time relativity. The hypothesis establishes three residual generations of the Planck scale which, besides accounting for the three generations of fermions, manifest in three distinct Higgs bosons and ultimately in a discrete mixed existence of three photon components. These three discrete mixed photons (arising from the three residual Planck-scale units) are offered as an inevitable consequence and an experimental challenge that can test the entire framework.",
+"abstract": "Helium-4 possesses an extraordinary physical property: once liquefied at ordinary atmospheric pressure, it cannot freeze into a solid through cooling alone, remaining liquid as its temperature approaches absolute zero. This property forms the foundation of Daniel Robert Izzo’s Tired Helium Hypothesis within the Theory of Universal Motion, which proposes that ancient helium inherited from successive cosmic cycles may contribute to the universe’s missing dark matter. This study investigates whether a hypothetical 111-billion-year-old helium population could develop and retain distinct collective physical properties through repeated cosmic compression, expansion, and cooling. The analysis explores nuclear survival, superfluidity, Bose–Einstein condensation, collective-state persistence, electromagnetic interactions, gravitational clustering, and cosmological abundance constraints. Mathematical models establish conditional requirements for the long-term preservation of inherited helium reservoirs. A controlled laboratory experiment involving repeated helium compression and cooling is also proposed to investigate potential history-dependent physical properties. The study distinguishes established helium physics from the speculative mechanisms of the Tired Helium Hypothesis, providing a framework for further theoretical and experimental investigation without categorically dismissing the possibility of relic helium contributing to dark matter. Academia.edu’s AI co-scientist has raised a legitimate scientific objection to the Tired Helium Hypothesis, but there is an important distinction between ordinary helium-4 and a hypothetical altered state of helium-4 surviving previous cosmic cycles. Ordinary helium-4 faces three major obstacles: Baryonic matter constraints: Cosmological observations strongly constrain how much ordinary baryonic matter the universe contains. Electromagnetic interactions: Neutral helium is not completely electromagnetically invisible. Nuclear survival: Helium nuclei could undergo photodisintegration during sufficiently hot cosmic transitions. However, the hypothesis raises a different question: Could helium undergo a physical transformation during previous cosmic cycles that fundamentally changes its interaction with ordinary matter and radiation? For that possibility to become scientifically viable, the following requirements must be demonstrated: A physical mechanism capable of transforming helium-4. How the altered material survives cosmic transitions. Why it behaves gravitationally like cold dark matter. How it remains consistent with Planck’s measurements of baryonic and dark matter densities. Reference: Planck Collaboration (2020). Planck 2018 Results. VI. Cosmological Parameters. https://authors.library.caltech.edu/records/74pef-jas67 ChatGPT’s assessment is that ordinary helium-4 is strongly disfavored as a major dark matter component. Hypothetically altered helium-4 remains speculative because no such stable transformation has yet been demonstrated. The next step should be investigating the physical mechanism of helium alteration, rather than simply its accumulation across cosmic cycles. Keywords: primordial helium; tired helium; helium-4; cyclic cosmology; resistance to freezing; absolute zero; dark matter; Theory of Universal Motion; superfluidity; Bose–Einstein condensation; collective quantum states.",
 "arxiv": "",
 "journal_version": false,
-"created": "2026-12-20",
-"fit": 0.071,
-"gate": 0.71,
+"created": "2026-12-22",
+"fit": 0.055,
+"gate": 0.55,
 "citR": [],
 "citE": [
-"W2061044423",
-"W2102639000"
+"W2111396801",
+"W4288079944"
 ],
 "topR": [
 [
-0.01975946194340854,
-"W2629818931"
+0.02683790413983316,
+"W2951068726"
 ],
 [
-0.014997913633410355,
-"W2011047112"
+0.024532532563152513,
+"W2964516972"
 ],
 [
-0.00999857938837556,
-"W2049677811"
+0.006140997143800253,
+"W2886932741"
 ]
 ],
 "topE": [
 [
-0.074152568290331,
-"W4412900192"
+0.062264744433888894,
+"W4408755749"
 ],
 [
-0.030959109531776212,
-"W2161977626"
+0.03569888301895121,
+"W4391642809"
 ],
 [
-0.029284792970636252,
-"W2088868667"
+0.03541076456547101,
+"W4408054159"
 ]
 ],
 "isme": false,
 "coauthors": [],
 "your_topics": [
-"Particle physics theoretical and experimental studies"
+"Dark Matter and Cosmic Phenomena"
 ],
 "parts": [
 0.11,
-0.06,
-0.21,
+0.08,
+0.18,
 0.0,
-0.56
+0.97
 ],
 "score": 10.3,
-"nrefs": 17
+"nrefs": 16
 },
 {
 "id": "W7253869700",
@@ -10133,7 +10219,7 @@
 ],
 "topE": [
 [
-0.09847660724194196,
+0.098476607241942,
 "W4223919837"
 ],
 [
@@ -11251,62 +11337,6 @@
 "nrefs": 52
 },
 {
-"id": "W7253894835",
-"doi": "10.5281/zenodo.25497725",
-"title": "Primordial Helium Across Cosmic Cycles: Exploring the Physical Viability of Dark Matter in the Theory of Universal Motion",
-"date": "2026-12-21",
-"type": "other",
-"venue": "Zenodo (CERN European Organization for Nuclear Research)",
-"url": "https://doi.org/10.5281/zenodo.25497725",
-"authors": [
-"Daniel Robert Izzo"
-],
-"author_ids": [
-"A5147272819"
-],
-"topics": [
-[
-"T11090",
-"Dark Matter and Cosmic Phenomena",
-0.9003999829292297
-],
-[
-"T10095",
-"Cosmology and Gravitation Theories",
-0.09099999815225601
-],
-[
-"T10026",
-"Galaxies: Formation, Evolution, Phenomena",
-0.0010000000474974513
-]
-],
-"abstract": "Helium-4 possesses an extraordinary physical property: it cannot freeze into a solid through cooling alone at ordinary atmospheric pressure, remaining liquid as its temperature approaches absolute zero. This property forms the foundation of Daniel Robert Izzo’s Tired Helium Hypothesis within the Theory of Universal Motion, which proposes that ancient helium inherited from successive cosmic cycles may contribute to the universe’s missing dark matter. This study investigates whether a hypothetical 111-billion-year-old helium population could develop and retain distinct collective physical properties through repeated cosmic compression, expansion, and cooling. The analysis explores nuclear survival, superfluidity, Bose–Einstein condensation, collective-state persistence, electromagnetic interactions, gravitational clustering, and cosmological abundance constraints. Mathematical models establish conditional requirements for the long-term preservation of inherited helium reservoirs. A controlled laboratory experiment involving repeated helium compression and cooling is also proposed to investigate potential history-dependent physical properties. The study distinguishes established helium physics from the speculative mechanisms of the Tired Helium Hypothesis, providing a framework for further theoretical and experimental investigation without categorically dismissing the possibility of relic helium contributing to dark matter. Keywords: primordial helium; tired helium; helium-4; cyclic cosmology; resistance to freezing; absolute zero; dark matter; Theory of Universal Motion; superfluidity; Bose–Einstein condensation; collective quantum states.",
-"arxiv": "",
-"journal_version": false,
-"created": "2026-12-22",
-"fit": 0.0,
-"gate": 1.0,
-"citR": [],
-"citE": [],
-"topR": [],
-"topE": [],
-"isme": false,
-"coauthors": [],
-"your_topics": [
-"Dark Matter and Cosmic Phenomena"
-],
-"parts": [
-0.0,
-0.0,
-0.0,
-0.0,
-0.91
-],
-"score": 9.1,
-"nrefs": 0
-},
-{
 "id": "W7253957885",
 "doi": "10.48550/arxiv.2612.34796",
 "title": "ARTS: Autoregressive Reconstruction of Hidden Trees in Particle Physics and Beyond",
@@ -11715,7 +11745,7 @@
 "W2100146052"
 ],
 [
-0.026593418678309947,
+0.02659341867830994,
 "W4409414315"
 ],
 [
@@ -11852,6 +11882,95 @@
 "nrefs": 1
 },
 {
+"id": "W7254002633",
+"doi": "10.48550/arxiv.2612.34662",
+"title": "Global analysis of neutrino oscillations and mass ordering in the light of JUNO",
+"date": "2026-12-21",
+"type": "preprint",
+"venue": "arXiv",
+"url": "https://arxiv.org/abs/2612.34662",
+"authors": [
+"Francesco Capozzi",
+"Eligio Lisi",
+"Francesco Marcone",
+"A. Marrone"
+],
+"author_ids": [
+"A5028588220",
+"A5074320395",
+"A5120570014",
+"A5001408699"
+],
+"topics": [
+[
+"T10921",
+"Neutrino Physics Research",
+1.0
+],
+[
+"T10048",
+"Particle physics theoretical and experimental studies",
+0
+],
+[
+"T10093",
+"Nuclear physics research studies",
+0
+]
+],
+"abstract": "We present a global analysis of solar, atmospheric, accelerator and reactor neutrino oscillation data, including new results released in 2026. We assume the standard three-neutrino ($3ν$) framework, parametrized by three mixing angles $(θ_{12},θ_{13},\\,θ_{23})$, a Dirac phase $δ$, and two squared mass differences, $δm^2>0$ and $Δm^2 \\gtrless 0 $, where the discrete parameter $α= \\mathrm{sign}(Δm^2)$ distinguishes normal ordering (NO, $α=+1$) from inverted ordering (IO, $α=-1$) for the neutrino masses. First, we combine solar, short-baseline and long-baseline reactor data, that constrain $(θ_{12},δm^2,\\,θ_{13},\\,|Δm^2|)$ but not $(θ_{23},\\,δ,\\,α)$. Next, we introduce in sequence the constraints from the medium-baseline reactor JUNO, from accelerator searches in flavor disappearance and appearance mode, and from atmospheric neutrino experiments, whose combinations can probe the whole parameter space. Including all data, we find that: NO is preferred over IO at $3.9σ$; all the oscillation parameters are constrained at $\\pm 3σ$ level (at least); there are slight hints for $\\sinδ<0$ (at $1.4σ$) and $θ_{23}<π/4$ (at $0.3σ$). The global $3.9σ$ preference for NO is dominated by the combination of atmospheric and JUNO datasets: if JUNO (atmospheric) data are excluded from the fit, the preference is lowered to $2.7σ$ ($2.0σ$), and to $1.0σ$ if both are excluded. We discuss the interplay of different experiments (separately and in combination) in constraining the current $3ν$ scenario. We also highlight a few issues in the oscillation data analysis, that require progress in understanding various neutrino interaction processes and experimental systematics.",
+"arxiv": "2612.34662",
+"journal_version": false,
+"created": "2026-12-23",
+"fit": 0.126,
+"gate": 1.0,
+"citR": [],
+"citE": [],
+"topR": [
+[
+0.03508904339564693,
+"W2943814470"
+],
+[
+0.01567131101765676,
+"W1982179944"
+],
+[
+0.0050761147759312425,
+"W3151647418"
+]
+],
+"topE": [
+[
+0.07683570184741167,
+"W2148306653"
+],
+[
+0.05752887792984108,
+"W1993731285"
+],
+[
+0.054249296834553706,
+"W2148747844"
+]
+],
+"isme": false,
+"coauthors": [],
+"your_topics": [
+"Neutrino Physics Research",
+"Particle physics theoretical and experimental studies"
+],
+"parts": [
+0.0,
+0.09,
+0.22,
+0.0,
+0.25
+],
+"score": 8.6,
+"nrefs": 59
+},
+{
 "id": "W7253920397",
 "doi": "10.5281/zenodo.25486535",
 "title": "Order-2 S_-^2 H_u H_d Schur Complement, Full-Rank 5/5 Quadratic Form Q_ab, and Exact Exponential Gauge Completion on S1 (Benchmark B182)",
@@ -11962,95 +12081,6 @@
 ],
 "score": 8.6,
 "nrefs": 0
-},
-{
-"id": "W7254002633",
-"doi": "10.48550/arxiv.2612.34662",
-"title": "Global analysis of neutrino oscillations and mass ordering in the light of JUNO",
-"date": "2026-12-21",
-"type": "preprint",
-"venue": "arXiv",
-"url": "https://arxiv.org/abs/2612.34662",
-"authors": [
-"Francesco Capozzi",
-"Eligio Lisi",
-"Francesco Marcone",
-"A. Marrone"
-],
-"author_ids": [
-"A5028588220",
-"A5074320395",
-"A5120570014",
-"A5001408699"
-],
-"topics": [
-[
-"T10921",
-"Neutrino Physics Research",
-1.0
-],
-[
-"T10048",
-"Particle physics theoretical and experimental studies",
-0
-],
-[
-"T10093",
-"Nuclear physics research studies",
-0
-]
-],
-"abstract": "We present a global analysis of solar, atmospheric, accelerator and reactor neutrino oscillation data, including new results released in 2026. We assume the standard three-neutrino ($3ν$) framework, parametrized by three mixing angles $(θ_{12},θ_{13},\\,θ_{23})$, a Dirac phase $δ$, and two squared mass differences, $δm^2>0$ and $Δm^2 \\gtrless 0 $, where the discrete parameter $α= \\mathrm{sign}(Δm^2)$ distinguishes normal ordering (NO, $α=+1$) from inverted ordering (IO, $α=-1$) for the neutrino masses. First, we combine solar, short-baseline and long-baseline reactor data, that constrain $(θ_{12},δm^2,\\,θ_{13},\\,|Δm^2|)$ but not $(θ_{23},\\,δ,\\,α)$. Next, we introduce in sequence the constraints from the medium-baseline reactor JUNO, from accelerator searches in flavor disappearance and appearance mode, and from atmospheric neutrino experiments, whose combinations can probe the whole parameter space. Including all data, we find that: NO is preferred over IO at $3.9σ$; all the oscillation parameters are constrained at $\\pm 3σ$ level (at least); there are slight hints for $\\sinδ<0$ (at $1.4σ$) and $θ_{23}<π/4$ (at $0.3σ$). The global $3.9σ$ preference for NO is dominated by the combination of atmospheric and JUNO datasets: if JUNO (atmospheric) data are excluded from the fit, the preference is lowered to $2.7σ$ ($2.0σ$), and to $1.0σ$ if both are excluded. We discuss the interplay of different experiments (separately and in combination) in constraining the current $3ν$ scenario. We also highlight a few issues in the oscillation data analysis, that require progress in understanding various neutrino interaction processes and experimental systematics.",
-"arxiv": "2612.34662",
-"journal_version": false,
-"created": "2026-12-23",
-"fit": 0.126,
-"gate": 1.0,
-"citR": [],
-"citE": [],
-"topR": [
-[
-0.03508904339564693,
-"W2943814470"
-],
-[
-0.01567131101765676,
-"W1982179944"
-],
-[
-0.0050761147759312425,
-"W3151647418"
-]
-],
-"topE": [
-[
-0.07683570184741167,
-"W2148306653"
-],
-[
-0.05752887792984108,
-"W1993731285"
-],
-[
-0.054249296834553706,
-"W2148747844"
-]
-],
-"isme": false,
-"coauthors": [],
-"your_topics": [
-"Neutrino Physics Research",
-"Particle physics theoretical and experimental studies"
-],
-"parts": [
-0.0,
-0.09,
-0.22,
-0.0,
-0.25
-],
-"score": 8.6,
-"nrefs": 59
 },
 {
 "id": "W7254207514",
@@ -12356,86 +12386,6 @@
 ],
 "score": 8.4,
 "nrefs": 7
-},
-{
-"id": "W7253092821",
-"doi": "10.5281/zenodo.25437795",
-"title": "中子电偶极矩的拓扑预言:从域数九到 cot¹⁰(π/10)",
-"date": "2026-12-20",
-"type": "preprint",
-"venue": "Zenodo (CERN European Organization for Nuclear Research)",
-"url": "https://doi.org/10.5281/zenodo.25437795",
-"authors": [
-"裕哲 陈"
-],
-"author_ids": [
-"A5170000456"
-],
-"topics": [
-[
-"T10048",
-"Particle physics theoretical and experimental studies",
-0.9599999785423279
-],
-[
-"T12516",
-"Advanced Mathematical Theories and Applications",
-0.012900000438094139
-],
-[
-"T11993",
-"Atomic and Subatomic Physics Research",
-0.00839999970048666
-]
-],
-"abstract": "摘要 本文提出中子电偶极矩(nEDM)的一个拓扑推导路径。从\"手性是时空本身的拓扑属性\"这一核心假设出发,以不可定向流形 RP⁹ 的维数给出域数九,构造 cot¹⁰(π/10) 的拓扑手性参数,直接推导出中子电偶极矩预言 |d_n| ≈ 1.2376×10⁻²⁶ e·cm,与当前实验上限偏差约 1%。本推导不经过中间的 CP 破坏相位 θ̄,直接从拓扑不变量到可观测量。推导的自由度被结构唯一锁定,无需拟合参数。该预言可由 n2EDM 实验(约 2027–2028 年)检验。 关键词: 中子电偶极矩;拓扑手性;不可定向流形;域数九;CP 破坏;n2EDM",
-"arxiv": "",
-"journal_version": false,
-"created": "2026-12-21",
-"fit": 0.037,
-"gate": 0.37,
-"citR": [],
-"citE": [
-"W2061044423"
-],
-"topR": [
-[
-0.039199163702062195,
-"W2629818931"
-],
-[
-0.029753121486263925,
-"W2011047112"
-]
-],
-"topE": [
-[
-0.1664089958700103,
-"W2037540720"
-],
-[
-0.1395083321323469,
-"W2061044423"
-],
-[
-0.057404137624786425,
-"W2056878789"
-]
-],
-"isme": false,
-"coauthors": [],
-"your_topics": [
-"Particle physics theoretical and experimental studies"
-],
-"parts": [
-0.06,
-0.11,
-0.48,
-0.0,
-0.98
-],
-"score": 8.2,
-"nrefs": 5
 },
 {
 "id": "W7253907707",
@@ -12746,7 +12696,7 @@
 "topR": [],
 "topE": [
 [
-0.026490042334042774,
+0.02649004233404278,
 "W7221537607"
 ],
 [
@@ -12848,11 +12798,11 @@
 "W2137478082"
 ],
 [
-0.026974727583516538,
+0.026974727583516534,
 "W2113808159"
 ],
 [
-0.026379847707854107,
+0.02637984770785411,
 "W2461309091"
 ]
 ],
@@ -13134,6 +13084,86 @@
 ],
 "score": 7.6,
 "nrefs": 34
+},
+{
+"id": "W7253092821",
+"doi": "10.5281/zenodo.25437795",
+"title": "中子电偶极矩的拓扑预言:从域数九到 cot¹⁰(π/10)",
+"date": "2026-12-20",
+"type": "preprint",
+"venue": "Zenodo (CERN European Organization for Nuclear Research)",
+"url": "https://doi.org/10.5281/zenodo.25437795",
+"authors": [
+"裕哲 陈"
+],
+"author_ids": [
+"A5170000456"
+],
+"topics": [
+[
+"T10048",
+"Particle physics theoretical and experimental studies",
+0.9599999785423279
+],
+[
+"T12516",
+"Advanced Mathematical Theories and Applications",
+0.012900000438094139
+],
+[
+"T11993",
+"Atomic and Subatomic Physics Research",
+0.00839999970048666
+]
+],
+"abstract": "摘要 本文提出中子电偶极矩(nEDM)的一个拓扑推导路径。从\"手性是时空本身的拓扑属性\"这一核心假设出发,以不可定向流形 RP⁹ 的维数给出域数九,构造 cot¹⁰(π/10) 的拓扑手性参数,直接推导出中子电偶极矩预言 |d_n| ≈ 1.2376×10⁻²⁶ e·cm,与当前实验上限偏差约 1%。本推导不经过中间的 CP 破坏相位 θ̄,直接从拓扑不变量到可观测量。推导的自由度被结构唯一锁定,无需拟合参数。该预言可由 n2EDM 实验(约 2027–2028 年)检验。 关键词: 中子电偶极矩;拓扑手性;不可定向流形;域数九;CP 破坏;n2EDM",
+"arxiv": "",
+"journal_version": false,
+"created": "2026-12-21",
+"fit": 0.037,
+"gate": 0.37,
+"citR": [],
+"citE": [
+"W2061044423"
+],
+"topR": [
+[
+0.031015804728409077,
+"W2629818931"
+],
+[
+0.023541752397897374,
+"W2011047112"
+]
+],
+"topE": [
+[
+0.13166885294247602,
+"W2037540720"
+],
+[
+0.11038406891255374,
+"W2061044423"
+],
+[
+0.04542024255174176,
+"W2056878789"
+]
+],
+"isme": false,
+"coauthors": [],
+"your_topics": [
+"Particle physics theoretical and experimental studies"
+],
+"parts": [
+0.06,
+0.09,
+0.38,
+0.0,
+0.98
+],
+"score": 7.4,
+"nrefs": 7
 },
 {
 "id": "W7253052347",
@@ -13734,15 +13764,15 @@
 ],
 "topE": [
 [
-0.06973512343378112,
+0.06973512343378113,
 "W3186509996"
 ],
 [
-0.06943484639884871,
+0.06943484639884873,
 "W4394996760"
 ],
 [
-0.04975701829697169,
+0.0497570182969717,
 "W3121089064"
 ]
 ],
@@ -13874,7 +13904,7 @@
 ],
 "topE": [
 [
-0.04631244372669682,
+0.04631244372669683,
 "W4414627430"
 ],
 [
@@ -13962,7 +13992,7 @@
 ],
 "topE": [
 [
-0.05948714775628524,
+0.05948714775628523,
 "W4399152026"
 ],
 [
@@ -14312,7 +14342,7 @@
 "W2083182815"
 ],
 [
-0.02834282326376359,
+0.028342823263763594,
 "W7221537607"
 ]
 ],
@@ -14930,11 +14960,11 @@
 "X. Y. Jin",
 "N. Matsumoto",
 "A. S. Meyer",
-"E. T. Neil",
+"Ethan T. Neil",
 "J. C. Osborn",
 "S. Park",
 "C. T. Peterson",
-"D. Schaich",
+"David Schaich",
 "Pavlos M. Vranas",
 "Oliver Witzel"
 ],
@@ -14946,11 +14976,11 @@
 "A5127316849",
 "A5127241812",
 "A5127116937",
-"A5064392751",
+"A5037935573",
 "A5127250976",
 "A5127243830",
 "A5048951686",
-"A5127064823",
+"A5028069782",
 "A5010555416",
 "A5031593760"
 ],
@@ -15877,7 +15907,7 @@
 ],
 "topE": [
 [
-0.04873316066830039,
+0.0487331606683004,
 "W3194505134"
 ],
 [
@@ -15885,7 +15915,7 @@
 "W3205977211"
 ],
 [
-0.04121553131320375,
+0.041215531313203754,
 "W4388481611"
 ]
 ],
@@ -15965,7 +15995,7 @@
 ],
 "topE": [
 [
-0.022605895957847042,
+0.022605895957847046,
 "W4220770340"
 ],
 [
@@ -15991,62 +16021,6 @@
 ],
 "score": 4.4,
 "nrefs": 30
-},
-{
-"id": "W7253032662",
-"doi": "10.5281/zenodo.25430005",
-"title": "Reactive Universe: Object Model",
-"date": "2026-12-19",
-"type": "article",
-"venue": "Zenodo (CERN European Organization for Nuclear Research)",
-"url": "https://doi.org/10.5281/zenodo.25430005",
-"authors": [
-"Jan Levin"
-],
-"author_ids": [
-"A5165215091"
-],
-"topics": [
-[
-"T10048",
-"Particle physics theoretical and experimental studies",
-0.35989999771118164
-],
-[
-"T11960",
-"Relativity and Gravitational Theory",
-0.3061999976634979
-],
-[
-"T12516",
-"Advanced Mathematical Theories and Applications",
-0.18870000541210175
-]
-],
-"abstract": "This is a quick diagram of the object-oriented relationships between some of the lower level entities in the cosmos. It begins with electromagnetic fields, and branches to Higgs and Black Holes as instances with specific additional properties. Fields are also the foundation for helices that are the foundation for named particles such wuarks and electrions. The object properties continue to inherit up the object tree. Those unique as well as inherited properties are intended to be used to derive models and proofs in the Reactive Universe series of papers. For formatting , Google Gemini, December 2026 was used as an AI assistant. V2.2 was the first useful update. See additional notes for additional revisions.",
-"arxiv": "",
-"journal_version": false,
-"created": "2026-12-20",
-"fit": 0.0,
-"gate": 1.0,
-"citR": [],
-"citE": [],
-"topR": [],
-"topE": [],
-"isme": false,
-"coauthors": [],
-"your_topics": [
-"Particle physics theoretical and experimental studies"
-],
-"parts": [
-0.0,
-0.0,
-0.0,
-0.0,
-0.43
-],
-"score": 4.3,
-"nrefs": 0
 },
 {
 "id": "W7254032914",
@@ -16217,6 +16191,75 @@
 "nrefs": 7
 },
 {
+"id": "W7253889580",
+"doi": "10.5281/zenodo.25485855",
+"title": "Conditional Sensitivity Shortfall, Exposure-Budget Reconciliation, and Detector-Requirement Surface for Terahertz Antiferromagnetic Axion-Magnon Haloscopes",
+"date": "2026-12-21",
+"type": "preprint",
+"venue": "Zenodo (CERN European Organization for Nuclear Research)",
+"url": "https://doi.org/10.5281/zenodo.25485855",
+"authors": [
+"Robert Kadlec"
+],
+"author_ids": [
+"A5164455646"
+],
+"topics": [
+[
+"T11090",
+"Dark Matter and Cosmic Phenomena",
+0.9535999894142151
+],
+[
+"T11993",
+"Atomic and Subatomic Physics Research",
+0.00279999990016222
+],
+[
+"T12450",
+"Radio Astronomy Observations and Technology",
+0.002099999925121665
+]
+],
+"abstract": "Conditional sensitivity shortfall, exact exposure-budget reconciliation, and rate-level detector-requirement surface for terahertz antiferromagnetic axion-magnon haloscopes: deriving the compensated two-sublattice AFMR absorbed-power law directly from χ_⊥ = μ_0 M_tot / (2 B_E) (exact 1/4 prefactor verified against direct 4×4 linearized LLG inversion to 5.18e-5) yields a compensated-AFMR 95% CL_s benchmark of 7.03e-12 (43.9× aligned / 53.8× isotropic above NGC 4258; isotropic shortfall range 43.6-407.4×), while 55-digit mpmath exact positive-series Poisson right-tail inversion certifies minimal global-5σ per-step dwell t_55 = 4,167,080.595 days/step (k_th = 36,042,889, p = 2.8665150e-11 ≤ α_glb, matching F^4 scaling to 0.0002%). Version 5.0.0 (Post-6B Gold-Master BIG3 Release) supersedes v4.0.0 (10.5281/zenodo.25595214) under Concept DOI 10.5281/zenodo.25485855 following complete closure of Layer-1 (Codex CLI + Claude CLI) and Layer-2 Web Frontier Phase 6B (ChatGPT 6.3 Astra Pro + Claude Opus 5.5 High) blind adversarial audits and unanimous 2-family post-6B Delta CLI sign-off (PASS_GO_ZENODO, Codex CLI + Claude CLI, 0 open P0, 0 blocking P1). Physics, LLG & Detector-Surface Closures: Fixed Eq. (4) factor-of-2 prefactor (1/4 vs. 1/2) and added a 4×4 canted-AFM LLG counterexample (Q = 138.76 vs. bare Q_m = 16,667) re-scoping Eq. (2) as a single-macrospin proxy; replaced SciPy's extreme-tail Poisson overshoot (>11%) with 55-digit mpmath minimality-certified inversion; corrected Φ SI units to s^{3/2} and centered the requirement surface on Ψ (s, R_dc-independent in the exact zero-median regime b_step ≤ ln 2 ≈ 0.693); updated the QUAX 2020 radiometer cross-check to measured T_sys = 0.99 K and physical YIG spin density (S_eff = 1/2, 3.80e-11, band 3.06-5.59e-11). Pure POSIX LF & Deterministic BIG3 Verification: Enforced 100% pure POSIX LF across all non-binary release files (verified via full git init -> commit -> clone -> verify_big3_offline.py round-trip), non-mutating --isolated-temp regeneration, 2× consecutive zero-mutation cold-extract offline replays (NO_NETWORK=1 python -B -O verify_big3_offline.py --outer-pdf ...), exact 40/40 Table 1 rounding bindings, 15/15 verified citations (0 retracted), 0 bare asserts, 0 privacy hits, 0 Overfull hboxes, byte-identical 6-page outer/inner PDFs, and a 45/45 Class I-III adversarial mutation matrix. Bundle Contents: Study_25595214_THz_AFM_AxionMagnon_v5_BIG3.zip (18 deterministic pure-LF entries), Study_25595214_THz_AFM_AxionMagnon_v5_BIG3.pdf (6 pages, byte-identical to inner PDF), and SHA256SUMS.txt.",
+"arxiv": "",
+"journal_version": false,
+"created": "2026-12-22",
+"fit": 0.037,
+"gate": 0.37,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [
+[
+0.031673522125277076,
+"W7133312413"
+],
+[
+0.02462386114331695,
+"W4297252790"
+],
+[
+0.021221606952636675,
+"W7125705324"
+]
+],
+"isme": false,
+"coauthors": [],
+"your_topics": [
+"Dark Matter and Cosmic Phenomena"
+],
+"parts": [
+0.0,
+0.0,
+0.09,
+0.0,
+0.99
+],
+"score": 4.2,
+"nrefs": 7
+},
+{
 "id": "W7252991073",
 "doi": "10.5281/zenodo.25422193",
 "title": "CONFUTAZIONE MATEMATICA DELLA TEORIA DEI FAKEONS DI ANSELMI",
@@ -16327,75 +16370,6 @@
 ],
 "score": 4.1,
 "nrefs": 9
-},
-{
-"id": "W7253889580",
-"doi": "10.5281/zenodo.25485855",
-"title": "Projected Sensitivity Shortfall and Conditional Scaling Bounds for Terahertz Antiferromagnetic Axion-Magnon Haloscopes (v4.0.0)",
-"date": "2026-12-21",
-"type": "preprint",
-"venue": "Zenodo (CERN European Organization for Nuclear Research)",
-"url": "https://doi.org/10.5281/zenodo.25485855",
-"authors": [
-"Robert Kadlec"
-],
-"author_ids": [
-"A5164455646"
-],
-"topics": [
-[
-"T11090",
-"Dark Matter and Cosmic Phenomena",
-0.9140999913215637
-],
-[
-"T11993",
-"Atomic and Subatomic Physics Research",
-0.008799999952316284
-],
-[
-"T11682",
-"Advanced Condensed Matter Physics",
-0.00430000014603138
-]
-],
-"abstract": "Version 4.0.0 (supersedes v3.0.0 record 25581539; Concept DOI 10.5281/zenodo.25485855): Gold-master standalone haloscope audit closing all P0/P1 findings from a three-model frontier audit (ChatGPT 6.3 Astra Pro, Claude Opus, Gemini Carbon). Exposure-Budget Reconciliation (Modes A, B, C): Explicitly separates 1-day fixed-frequency search (Mode A: k=28, S90=26.319), 1 day/step × 104 steps = 27.38 yr (Mode B: k=35, S90=34.124), and 1-day total sequential scan across 104 steps (Mode C: k=4, S90=6.680, yielding a 44.244× coupling degradation vs. Mode B), plus classical (5.795) vs. CLs (7.110) 95% CL and exact Poisson inversion t55 = 4.167×106 d. Physics & Material Realities: Discloses the 10.96× normalized-LLG Qr vs. Qr2 ambiguity on compensated hematite AFMR, drops the retracted Rh Morin-suppression recommendation (citing Nature Communications 2021), labels rows transparently as parametric scenarios (Q=1/(2αG)), and validates against QUAX 2020 (42.4–43.1 μeV, 1.29× consistency). Archive Hygiene & Bibliography: Permanently removes broken cross-repository FRB script 08, unrelated AltermagGrandSynthesisTheorems.lean (0 .lean files), and multi-paper figure (replaced with clean 2-panel haloscope diagnostic); corrects authorship of arXiv:2611.25284 to Dannegger et al. and cites Catinari et al. (PRD 2025), MOSAIC (2025), and 2026 stellar limits. Substantive Offline Verification: Sealed against 12/12 hostile mutations; verify_release_v4.py rejects empty JSON, NaN, and negative coupling bad builds offline.",
-"arxiv": "",
-"journal_version": false,
-"created": "2026-12-22",
-"fit": 0.037,
-"gate": 0.37,
-"citR": [],
-"citE": [],
-"topR": [],
-"topE": [
-[
-0.031673522125277076,
-"W7133312413"
-],
-[
-0.02462386114331695,
-"W4297252790"
-],
-[
-0.021221606952636682,
-"W7125705324"
-]
-],
-"isme": false,
-"coauthors": [],
-"your_topics": [
-"Dark Matter and Cosmic Phenomena"
-],
-"parts": [
-0.0,
-0.0,
-0.09,
-0.0,
-0.99
-],
-"score": 4.1,
-"nrefs": 7
 },
 {
 "id": "W7254015211",
@@ -19531,7 +19505,7 @@
 "W2081194465"
 ],
 [
-0.034041076672837116,
+0.03404107667283711,
 "W7221980379"
 ]
 ],
@@ -20447,7 +20421,7 @@
 ],
 "topE": [
 [
-0.030062908652273693,
+0.03006290865227369,
 "W4306908689"
 ],
 [
@@ -20455,7 +20429,7 @@
 "W3115169313"
 ],
 [
-0.01608026284673488,
+0.016080262846734878,
 "W3127784318"
 ]
 ],
@@ -21044,7 +21018,7 @@
 "W2045120204"
 ],
 [
-0.0251359317321678,
+0.025135931732167792,
 "W7221537607"
 ]
 ],
@@ -21170,7 +21144,7 @@
 "topR": [],
 "topE": [
 [
-0.03894229274522288,
+0.03894229274522287,
 "W3127784318"
 ],
 [
@@ -21730,62 +21704,6 @@
 "nrefs": 1
 },
 {
-"id": "W7253020529",
-"doi": "10.13140/rg.2.2.28869.49127",
-"title": "CONSOLIDATED AUDIT-CLOSED EDITION (v7) | FROZEN PRIMORDIAL TURBULENCE, FINITE-CORE QUAN- TUM GAP & CLAY OBSTRUCTIONS Yang-Mills Frozen Primordial Turbulence Vacuum: Clas- sical Kolmogorov Core, Finite-Core Quantum Mass Gap, Z 3 Borromean Confinement, and the Exact Clay Con- tinuum Obstructions (v7)",
-"date": "2026-12-19",
-"type": "article",
-"venue": "",
-"url": "https://doi.org/10.13140/rg.2.2.28869.49127",
-"authors": [
-"Mikhail I Aksman"
-],
-"author_ids": [
-"A5152110733"
-],
-"topics": [
-[
-"T10224",
-"Quantum Chromodynamics and Particle Interactions",
-0.4625999927520752
-],
-[
-"T10527",
-"High-Energy Particle Collisions Research",
-0.1453000009059906
-],
-[
-"T10048",
-"Particle physics theoretical and experimental studies",
-0.09910000115633011
-]
-],
-"abstract": "",
-"arxiv": "",
-"journal_version": false,
-"created": "2026-12-20",
-"fit": 0.0,
-"gate": 1.0,
-"citR": [],
-"citE": [],
-"topR": [],
-"topE": [],
-"isme": false,
-"coauthors": [],
-"your_topics": [
-"Particle physics theoretical and experimental studies"
-],
-"parts": [
-0.0,
-0.0,
-0.0,
-0.0,
-0.14
-],
-"score": 1.4,
-"nrefs": 0
-},
-{
 "id": "W7253833516",
 "doi": "10.5281/zenodo.25485879",
 "title": "Quantized Spacetime Curvature and Singularity Suppression via an Intrinsic Force and a Four-Volume Areal Vector Field",
@@ -21866,6 +21784,62 @@
 ],
 "score": 1.4,
 "nrefs": 13
+},
+{
+"id": "W7253020529",
+"doi": "10.13140/rg.2.2.28869.49127",
+"title": "CONSOLIDATED AUDIT-CLOSED EDITION (v7) | FROZEN PRIMORDIAL TURBULENCE, FINITE-CORE QUAN- TUM GAP & CLAY OBSTRUCTIONS Yang-Mills Frozen Primordial Turbulence Vacuum: Clas- sical Kolmogorov Core, Finite-Core Quantum Mass Gap, Z 3 Borromean Confinement, and the Exact Clay Con- tinuum Obstructions (v7)",
+"date": "2026-12-19",
+"type": "article",
+"venue": "",
+"url": "https://doi.org/10.13140/rg.2.2.28869.49127",
+"authors": [
+"Mikhail I Aksman"
+],
+"author_ids": [
+"A5152110733"
+],
+"topics": [
+[
+"T10224",
+"Quantum Chromodynamics and Particle Interactions",
+0.4625999927520752
+],
+[
+"T10527",
+"High-Energy Particle Collisions Research",
+0.1453000009059906
+],
+[
+"T10048",
+"Particle physics theoretical and experimental studies",
+0.09910000115633011
+]
+],
+"abstract": "",
+"arxiv": "",
+"journal_version": false,
+"created": "2026-12-20",
+"fit": 0.0,
+"gate": 1.0,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [],
+"isme": false,
+"coauthors": [],
+"your_topics": [
+"Particle physics theoretical and experimental studies"
+],
+"parts": [
+0.0,
+0.0,
+0.0,
+0.0,
+0.14
+],
+"score": 1.4,
+"nrefs": 0
 },
 {
 "id": "W7253112150",
@@ -22231,6 +22205,90 @@
 0.0
 ],
 "score": 1.3,
+"nrefs": 4
+},
+{
+"id": "W7253870137",
+"doi": "10.5281/zenodo.25495953",
+"title": "The S/Q/N Models Nothing and non-countinous Vacuum togheter gives the constants of vacuum for 5 Standard Models and GR's dark energy.",
+"date": "2026-12-21",
+"type": "preprint",
+"venue": "Zenodo (CERN European Organization for Nuclear Research)",
+"url": "https://doi.org/10.5281/zenodo.25495953",
+"authors": [
+"Philip Gyllander"
+],
+"author_ids": [
+"A5161338041"
+],
+"topics": [
+[
+"T10048",
+"Particle physics theoretical and experimental studies",
+0.8119999766349792
+],
+[
+"T12516",
+"Advanced Mathematical Theories and Applications",
+0.08810000121593475
+],
+[
+"T10095",
+"Cosmology and Gravitation Theories",
+0.05559999868273735
+]
+],
+"abstract": "The Standard Model's five constants of the vacuum are g_s (colour), g (weak), g′ (hypercharge), v (the Higgs vacuum expectation value), and λ (the Higgs self-coupling), with the mixing angle θ_W derived. The five constants are the Standard Model's, measured; the framework's own additions are the interpretation — that they are the local response coefficients of the vacuum S and the nothing N at Earth's N:S level — and the reason for Λ: rule 4, the spreading of S into N. The main claim: the five are not universal constants. They are the response coefficients of the medium at Earth's N:S level, caused by both N and S together, and possibly by the kind of vacuum (the 124/728 kinds of the full model could each carry their own values). The paper states what that means, the bounds on it, and what is open. Dark energy: the cosmological constant is not a coupling constant of the vacuum. It is rule 4 — the spreading of S into N, a process involving both the vacuum and the nothing. As S spreads into the endless N, the share of S per cubic meter falls and the share of N rises over time. With H_Λ = r/t_P and Λ = 3H_Λ²/c² the 120-orders problem does not arise, because the vacuum has no energy density in this model. The paper also gives: the equations for the five constants and their running; the table of which particle needs which of the five (λ only the Higgs; v the unifier; the photon the only mixture; antiparticles the same signature); and the answer to what can travel in N without making vacuum — in the model at present, only the vacuum itself (rule 4); matter Q is held (rule 2); the graditon is a wave of the medium and needs the medium. Written by Max Philip Gyllander with Claude (Anthropic) as writing, computing and checking partner. Appendix A quotes the author's words verbatim from the development record; Appendix B summarises the AI partner's answers. Part of the S/Q/N series: The S/Q/N Model: Nothing, Vacuums and Matter, version 2.0 (11 December 2026) — the full model The N:S Framework: One Vacuum, One Nothing, version 1.0 (December 2026) — the reduced model The Graditon: Nothing and Vacuum as Particles Responsible for Gravitation, version 1.1 (December 2026) — the heuristic comparison with the graviton The Standard Model's Five Constants Are Local: A Reason for Dark Energy, version 1.0 (December 2026) — this paper",
+"arxiv": "",
+"journal_version": false,
+"created": "2026-12-22",
+"fit": 0.01,
+"gate": 0.1,
+"citR": [],
+"citE": [
+"W4288079944"
+],
+"topR": [
+[
+0.01207020207145932,
+"W2886932741"
+],
+[
+0.01156911220608368,
+"W4409501049"
+],
+[
+0.011472017088246102,
+"W2951068726"
+]
+],
+"topE": [
+[
+0.029325962186275794,
+"W4400674884"
+],
+[
+0.024151559026104698,
+"W4226207105"
+],
+[
+0.022299253897430458,
+"W3109995216"
+]
+],
+"isme": false,
+"coauthors": [],
+"your_topics": [
+"Particle physics theoretical and experimental studies"
+],
+"parts": [
+0.06,
+0.04,
+0.08,
+0.0,
+0.85
+],
+"score": 1.2,
 "nrefs": 4
 },
 {
@@ -23234,6 +23292,67 @@
 "nrefs": 43
 },
 {
+"id": "W7203666584",
+"doi": "10.1016/j.jspc.2026.100619",
+"title": "Strange hadron production in different collision systems at sNN=200 GeV with STAR",
+"date": "2026-12-19",
+"type": "article",
+"venue": "Journal of Subatomic Particles and Cosmology",
+"url": "https://doi.org/10.1016/j.jspc.2026.100619",
+"authors": [
+"Iris Daniela Ponce Pinto"
+],
+"author_ids": [
+"A5147400853"
+],
+"topics": [
+[
+"T10527",
+"High-Energy Particle Collisions Research",
+0.9990000128746033
+],
+[
+"T10224",
+"Quantum Chromodynamics and Particle Interactions",
+0.0003000000142492354
+],
+[
+"T10048",
+"Particle physics theoretical and experimental studies",
+9.999999747378752e-05
+]
+],
+"abstract": "",
+"arxiv": "",
+"journal_version": false,
+"created": "2026-08-19",
+"fit": 0.0,
+"gate": 1.0,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [
+[
+0.02050576844760897,
+"W4407073277"
+]
+],
+"isme": false,
+"coauthors": [],
+"your_topics": [
+"Particle physics theoretical and experimental studies"
+],
+"parts": [
+0.0,
+0.0,
+0.06,
+0.0,
+0.0
+],
+"score": 0.9,
+"nrefs": 11
+},
+{
 "id": "W7253921284",
 "doi": "10.5445/ir/1000200904",
 "title": "Generative Neural Networks for Simulating Radio Emission from Extensive Air Showers",
@@ -23275,7 +23394,7 @@
 "topR": [],
 "topE": [
 [
-0.021522308400408998,
+0.021522308400409,
 "W7221980379"
 ],
 [
@@ -23351,7 +23470,7 @@
 "W1962172028"
 ],
 [
-0.018579610734799544,
+0.01857961073479954,
 "W3127784318"
 ],
 [
@@ -23507,90 +23626,6 @@
 ],
 "score": 0.9,
 "nrefs": 26
-},
-{
-"id": "W7253870137",
-"doi": "10.5281/zenodo.25495953",
-"title": "The Standard Model's Five Constants Are Local and A Reason for Dark Energy",
-"date": "2026-12-21",
-"type": "preprint",
-"venue": "Zenodo (CERN European Organization for Nuclear Research)",
-"url": "https://doi.org/10.5281/zenodo.25495953",
-"authors": [
-"Philip Gyllander"
-],
-"author_ids": [
-"A5161338041"
-],
-"topics": [
-[
-"T10048",
-"Particle physics theoretical and experimental studies",
-0.33889999985694885
-],
-[
-"T12516",
-"Advanced Mathematical Theories and Applications",
-0.2930000126361847
-],
-[
-"T10095",
-"Cosmology and Gravitation Theories",
-0.2515000104904175
-]
-],
-"abstract": "The Standard Model's five constants are local: a reason for dark energy. The reworked vacuum math of the N:S framework. This paper reworks the vacuum of the N:S framework. The four rules are kept — energy empties places; a thing whose next place has no vacuum is held one tick; a held thing makes vacuum of its kind; the vacuum spreads into the nothing at r = 9.74 × 10⁻⁶² per tick — and what is reworked is the kind structure and the constants. The Standard Model's five constants of the vacuum are g_s (colour), g (weak), g′ (hypercharge), v (the Higgs vacuum expectation value), and λ (the Higgs self-coupling), with the mixing angle θ_W derived. The five constants are the Standard Model's, measured; the framework's own additions are the interpretation — that they are the local response coefficients of the vacuum S and the nothing N at Earth's N:S level — and the reason for Λ: rule 4, the spreading of S into N. The main claim: the five are not universal constants. They are the response coefficients of the medium at Earth's N:S level, caused by both N and S together, and possibly by the kind of vacuum (the 124/728 kinds of the full model could each carry their own values). The paper states what that means, the bounds on it, and what is open. Dark energy: the cosmological constant is not a coupling constant of the vacuum. It is rule 4 — the spreading of S into N, a process involving both the vacuum and the nothing. As S spreads into the endless N, the share of S per cubic meter falls and the share of N rises over time. With H_Λ = r/t_P and Λ = 3H_Λ²/c² the 120-orders problem does not arise, because the vacuum has no energy density in this model. The paper also gives: the equations for the five constants and their running; the table of which particle needs which of the five (λ only the Higgs; v the unifier; the photon the only mixture; antiparticles the same signature); and the answer to what can travel in N without making vacuum — in the model at present, only the vacuum itself (rule 4); matter Q is held (rule 2); the graditon is a wave of the medium and needs the medium. Written by Max Philip Gyllander with Claude (Anthropic) as writing, computing and checking partner. Appendix A quotes the author's words verbatim from the development record; Appendix B summarises the AI partner's answers. Part of the S/Q/N series: The S/Q/N Model: Nothing, Vacuums and Matter, version 2.0 (11 December 2026) — the full model The N:S Framework: One Vacuum, One Nothing, version 1.0 (December 2026) — the reduced model The Graditon: Nothing and Vacuum as Particles Responsible for Gravitation, version 1.1 (December 2026) — the heuristic comparison with the graviton The Standard Model's Five Constants Are Local: A Reason for Dark Energy, version 1.0 (December 2026) — this paper",
-"arxiv": "",
-"journal_version": false,
-"created": "2026-12-22",
-"fit": 0.01,
-"gate": 0.1,
-"citR": [],
-"citE": [
-"W4288079944"
-],
-"topR": [
-[
-0.01207020207145932,
-"W2886932741"
-],
-[
-0.01156911220608368,
-"W4409501049"
-],
-[
-0.011472017088246102,
-"W2951068726"
-]
-],
-"topE": [
-[
-0.029325962186275794,
-"W4400674884"
-],
-[
-0.024151559026104698,
-"W4226207105"
-],
-[
-0.022299253897430458,
-"W3109995216"
-]
-],
-"isme": false,
-"coauthors": [],
-"your_topics": [
-"Particle physics theoretical and experimental studies"
-],
-"parts": [
-0.06,
-0.04,
-0.08,
-0.0,
-0.39
-],
-"score": 0.8,
-"nrefs": 4
 },
 {
 "id": "W7253732337",
@@ -24613,6 +24648,65 @@
 "nrefs": 96
 },
 {
+"id": "W7253126512",
+"doi": "10.5281/zenodo.25435285",
+"title": "Compactification vs. Phase-Coherence Filtering: A Structural Comparison Between String Theory and G-MaTT",
+"date": "2026-12-20",
+"type": "preprint",
+"venue": "Zenodo (CERN European Organization for Nuclear Research)",
+"url": "https://doi.org/10.5281/zenodo.25435285",
+"authors": [
+"Soon Hee@Bungsuh Yeo"
+],
+"author_ids": [
+"A5120933375"
+],
+"topics": [
+[
+"T10025",
+"Black Holes and Theoretical Physics",
+0.5199999809265137
+],
+[
+"T11960",
+"Relativity and Gravitational Theory",
+0.3359000086784363
+],
+[
+"T12516",
+"Advanced Mathematical Theories and Applications",
+0.07720000296831131
+]
+],
+"abstract": "Both string theory and the Generalized Mass as Twisted Time (G-MaTT) framework address a shared puzzle: why observable physics appears four-dimensional while their underlying formulations invoke higher-dimensional structures. String theory addresses this primarily through geometric compactification of spatial dimensions into small internal manifolds. G-MaTT explores a complementary organizing picture in which higher-dimensional structures correspond to internal topological and phase degrees of freedom of the primordial Mass Torsional Field M̂_μ, filtered through a Twist–Untwist Threshold (TUT) coherence bound 𝒲_TUT = √α and a cut-and-project mapping into an effective 4D description. This note compares these two organizing languages and clarifies how unprojected or boundary-filtered long-root modes map qualitatively onto the dark sector. Crucially, the same long-root sector splits into two distinct fates: boundary-sheared residue forms dark matter (Regime III), while unknotted extreme spillover dissolves into the smooth scalar-level background of dark energy (Regime I). These dark-sector mappings are developed in companion ontology notes. This is a structural comparison, not a claim that G-MaTT replaces or surpasses string theory. All statements remain Level 2–3 structural mappings with explicit open problems",
+"arxiv": "",
+"journal_version": false,
+"created": "2026-12-21",
+"fit": 0.0,
+"gate": 1.0,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [
+[
+0.01580812566572857,
+"W4406861820"
+]
+],
+"isme": false,
+"coauthors": [],
+"your_topics": [],
+"parts": [
+0.0,
+0.0,
+0.05,
+0.0,
+0.0
+],
+"score": 0.7,
+"nrefs": 8
+},
+{
 "id": "W7253716902",
 "doi": "10.5281/zenodo.25446501",
 "title": "Light rays in static black holes: achronality, image ordering and merger horizons",
@@ -24699,65 +24793,6 @@
 ],
 "score": 0.7,
 "nrefs": 45
-},
-{
-"id": "W7253126512",
-"doi": "10.5281/zenodo.25435285",
-"title": "Compactification vs. Phase-Coherence Filtering: A Structural Comparison Between String Theory and G-MaTT",
-"date": "2026-12-20",
-"type": "preprint",
-"venue": "Zenodo (CERN European Organization for Nuclear Research)",
-"url": "https://doi.org/10.5281/zenodo.25435285",
-"authors": [
-"Soon Hee@Bungsuh Yeo"
-],
-"author_ids": [
-"A5120933375"
-],
-"topics": [
-[
-"T10025",
-"Black Holes and Theoretical Physics",
-0.5199999809265137
-],
-[
-"T11960",
-"Relativity and Gravitational Theory",
-0.3359000086784363
-],
-[
-"T12516",
-"Advanced Mathematical Theories and Applications",
-0.07720000296831131
-]
-],
-"abstract": "Both string theory and the Generalized Mass as Twisted Time (G-MaTT) framework address a shared puzzle: why observable physics appears four-dimensional while their underlying formulations invoke higher-dimensional structures. String theory addresses this primarily through geometric compactification of spatial dimensions into small internal manifolds. G-MaTT explores a complementary organizing picture in which higher-dimensional structures correspond to internal topological and phase degrees of freedom of the primordial Mass Torsional Field M̂_μ, filtered through a Twist–Untwist Threshold (TUT) coherence bound 𝒲_TUT = √α and a cut-and-project mapping into an effective 4D description. This note compares these two organizing languages and clarifies how unprojected or boundary-filtered long-root modes map qualitatively onto the dark sector. Crucially, the same long-root sector splits into two distinct fates: boundary-sheared residue forms dark matter (Regime III), while unknotted extreme spillover dissolves into the smooth scalar-level background of dark energy (Regime I). These dark-sector mappings are developed in companion ontology notes. This is a structural comparison, not a claim that G-MaTT replaces or surpasses string theory. All statements remain Level 2–3 structural mappings with explicit open problems",
-"arxiv": "",
-"journal_version": false,
-"created": "2026-12-21",
-"fit": 0.0,
-"gate": 1.0,
-"citR": [],
-"citE": [],
-"topR": [],
-"topE": [
-[
-0.01580812566572857,
-"W4406861820"
-]
-],
-"isme": false,
-"coauthors": [],
-"your_topics": [],
-"parts": [
-0.0,
-0.0,
-0.05,
-0.0,
-0.0
-],
-"score": 0.7,
-"nrefs": 8
 },
 {
 "id": "W7253972525",
@@ -26295,20 +26330,20 @@
 [
 "T10025",
 "Black Holes and Theoretical Physics",
-0.7074999809265137
+0.48410001397132874
+],
+[
+"T14299",
+"Complex Systems and Dynamics",
+0.0892999991774559
 ],
 [
 "T10095",
 "Cosmology and Gravitation Theories",
-0.14059999585151672
-],
-[
-"T11415",
-"Noncommutative and Quantum Gravity Theories",
-0.03590000048279762
+0.08560000360012054
 ]
 ],
-"abstract": "A central tension in natural philosophy lies in reconciling time-symmetric, strictly conserved physical laws with the emergence of directional, structured complexity. This paper traces a causal chain from fundamental conservation invariants to macroscopic teleological directionality without invoking internal causal violations, backward-in-time finalism, or category errors between energy and information. First, we establish an explicit epistemic demarcation separating empirical thresholds, mathematical dualities, and philosophical synthesis, distinguishing energy (the local thermodynamic budget required to instantiate states) from entropy (the dimensionless count of distinguishable microstates). Second, we demonstrate how coupling quasi-local energy limits and quantum unitarity within a finite radius enforces a gravitational cutoff, collapsing the Bekenstein bound into the two-dimensional area limit (I_max = S_max / (k_B ln 2) proportional to A) and capping our observer-dependent de Sitter cosmic event horizon (~16.5 billion light-years) at approximately 10^122 bits. Third, we resolve the apparent paradox between global unitary purity (fine-grained Von Neumann entropy S_vN = 0) and the Second Law of Thermodynamics by showing how the partial trace across causal horizons generates monotonically increasing coarse-grained entanglement entropy, with classical pointer bases selected objectively via environmental decoherence. Fourth, extending holographic bulk-to-boundary principles to observer-dependent cosmological horizons and algorithmic information theory, we show how a compact, low-Kolmogorov-complexity set of dynamical laws and initial boundary conditions unpacks through thermodynamic logical depth into smooth three-dimensional geometry and boundary entanglement. Finally, we synthesize both sides of the cosmic horizon: internally, conservation invariants carve phase-space channels where free-energy gradients drive self-organizing dissipative complexity and internal predictive agency along the transitive descent toward equilibrium; externally, the universe functions structurally as a finitely bounded seed whose unitarily preserved microphysical record coalesces beyond sequential horizons into a timeless, rational ground of order (intentional Logos).",
+"abstract": "A central tension in natural philosophy lies in reconciling time-symmetric, strictly conserved physical laws with the emergence of directional, structured complexity. This paper traces a causal chain from fundamental conservation invariants to macroscopic teleological directionality without invoking internal causal violations, backward-in-time finalism, or category errors between energy and information. First, we establish an explicit epistemic demarcation separating empirical thresholds, mathematical dualities, and philosophical synthesis, distinguishing energy (the local thermodynamic budget required to instantiate states) from entropy (the dimensionless count of distinguishable microstates). Second, we demonstrate how coupling quasi-local energy limits and quantum unitarity within a finite radius enforces a gravitational cutoff, collapsing the Bekenstein bound into the two-dimensional area limit (I_max = S_max / (k_B ln 2) proportional to A) and capping our observer-dependent de Sitter cosmic event horizon (~16.5 billion light-years) at approximately 10^122 bits. Third, we examine how finite Hilbert-space dimensionality, Laplace-Beltrami mode truncation, and partial-trace entanglement entropy connect holographic bounds to algorithmic compression, logical depth, and environmental decoherence, producing constrained phase-space channeling and internal predictive modeling in biological agents. Finally, through the Principle of Architectural Realism, Inference to the Best Explanation, and a modest Principle of Sufficient Reason contrasting inclining versus necessitating reasons, we show how syntax without semantics points toward an analytical observer and transcendent ontological ground.",
 "arxiv": "",
 "journal_version": false,
 "created": "2026-12-20",
@@ -27054,6 +27089,92 @@
 "nrefs": 6
 },
 {
+"id": "W7254006228",
+"doi": "10.48550/arxiv.2612.35453",
+"title": "Duality shapes Regge trajectories: Convexity and Nevanlinna-Pick positivity",
+"date": "2026-12-21",
+"type": "preprint",
+"venue": "arXiv",
+"url": "https://arxiv.org/abs/2612.35453",
+"authors": [
+"Avik Banerjee",
+"Debsubhra Chakraborty",
+"Rick S. Gupta",
+"Tejaswini Majumdar"
+],
+"author_ids": [
+"A5089833934",
+"A5170457798",
+"A5170557543",
+"A5170443809"
+],
+"topics": [
+[
+"T10025",
+"Black Holes and Theoretical Physics",
+0.8535000085830688
+],
+[
+"T10048",
+"Particle physics theoretical and experimental studies",
+0.10130000114440918
+],
+[
+"T10224",
+"Quantum Chromodynamics and Particle Interactions",
+0.026000000536441803
+]
+],
+"abstract": "We use the principle of duality to constrain the spectrum of higher-spin theories with meromorphic, crossing-symmetric amplitudes. In such theories, this principle states that an infinite sum over resonances exchanged in one channel must reproduce the poles of the crossed channel. We give duality a precise mathematical formulation by observing that taking multiple derivatives of the amplitude with respect to a Mandelstam variable yields a general Dirichlet series. We show that the boundary of convergence of this series traces the leading Regge trajectory. Together with unitarity, duality puts strong constraints on the shape of the leading Regge trajectory requiring it to be monotonic and convex; these properties imply the following bound for the masses of three successive spins: $M_J",
+"arxiv": "2612.35453",
+"journal_version": false,
+"created": "2026-12-23",
+"fit": 0.01,
+"gate": 0.1,
+"citR": [],
+"citE": [
+"W4401211033"
+],
+"topR": [
+[
+0.003883933622386904,
+"W4404120433"
+],
+[
+0.0036717981014120537,
+"W4410303288"
+]
+],
+"topE": [
+[
+0.015333576983088864,
+"W3210687855"
+],
+[
+0.006928116345637823,
+"W7204769363"
+],
+[
+0.005556999743955725,
+"W4417459817"
+]
+],
+"isme": false,
+"coauthors": [],
+"your_topics": [
+"Particle physics theoretical and experimental studies"
+],
+"parts": [
+0.06,
+0.01,
+0.04,
+0.0,
+0.1
+],
+"score": 0.4,
+"nrefs": 81
+},
+{
 "id": "W7224097121",
 "doi": "10.1103/sdyw-vq2h",
 "title": "Search for e + e − → π 0 K + K − J / ψ at s = 4.26 − 4.95 GeV",
@@ -27583,92 +27704,6 @@
 ],
 "score": 0.4,
 "nrefs": 42
-},
-{
-"id": "W7254006228",
-"doi": "10.48550/arxiv.2612.35453",
-"title": "Duality shapes Regge trajectories: Convexity and Nevanlinna-Pick positivity",
-"date": "2026-12-21",
-"type": "preprint",
-"venue": "arXiv",
-"url": "https://arxiv.org/abs/2612.35453",
-"authors": [
-"Avik Banerjee",
-"Debsubhra Chakraborty",
-"Rick S. Gupta",
-"Tejaswini Majumdar"
-],
-"author_ids": [
-"A5089833934",
-"A5170457798",
-"A5170557543",
-"A5170443809"
-],
-"topics": [
-[
-"T10025",
-"Black Holes and Theoretical Physics",
-0.8535000085830688
-],
-[
-"T10048",
-"Particle physics theoretical and experimental studies",
-0.10130000114440918
-],
-[
-"T10224",
-"Quantum Chromodynamics and Particle Interactions",
-0.026000000536441803
-]
-],
-"abstract": "We use the principle of duality to constrain the spectrum of higher-spin theories with meromorphic, crossing-symmetric amplitudes. In such theories, this principle states that an infinite sum over resonances exchanged in one channel must reproduce the poles of the crossed channel. We give duality a precise mathematical formulation by observing that taking multiple derivatives of the amplitude with respect to a Mandelstam variable yields a general Dirichlet series. We show that the boundary of convergence of this series traces the leading Regge trajectory. Together with unitarity, duality puts strong constraints on the shape of the leading Regge trajectory requiring it to be monotonic and convex; these properties imply the following bound for the masses of three successive spins: $M_J",
-"arxiv": "2612.35453",
-"journal_version": false,
-"created": "2026-12-23",
-"fit": 0.01,
-"gate": 0.1,
-"citR": [],
-"citE": [
-"W4401211033"
-],
-"topR": [
-[
-0.003883933622386904,
-"W4404120433"
-],
-[
-0.0036717981014120537,
-"W4410303288"
-]
-],
-"topE": [
-[
-0.015333576983088864,
-"W3210687855"
-],
-[
-0.006928116345637823,
-"W7204769363"
-],
-[
-0.005556999743955725,
-"W4417459817"
-]
-],
-"isme": false,
-"coauthors": [],
-"your_topics": [
-"Particle physics theoretical and experimental studies"
-],
-"parts": [
-0.06,
-0.01,
-0.04,
-0.0,
-0.1
-],
-"score": 0.4,
-"nrefs": 81
 },
 {
 "id": "W7254014011",
@@ -31515,6 +31550,62 @@
 "nrefs": 78
 },
 {
+"id": "W7253851861",
+"doi": "10.5281/zenodo.25503119",
+"title": "Periodic SU(2) Wilson pressure through β = 0.8123 and a zero-free domain for complex plaquette couplings",
+"date": "2026-12-21",
+"type": "preprint",
+"venue": "Zenodo (CERN European Organization for Nuclear Research)",
+"url": "https://doi.org/10.5281/zenodo.25503119",
+"authors": [
+"Hassan Tino Rajabu"
+],
+"author_ids": [
+"A5143660852"
+],
+"topics": [
+[
+"T10224",
+"Quantum Chromodynamics and Particle Interactions",
+0.9613999724388123
+],
+[
+"T10048",
+"Particle physics theoretical and experimental studies",
+0.006000000052154064
+],
+[
+"T13234",
+"p-Adic Analysis and Mathematical Physics",
+0.0032999999821186066
+]
+],
+"abstract": "We give a computer-assisted bound for the thermal doubling defect in four-dimensional SU(2) Wilson lattice gauge theory. For the ordinary real half-trace convention on untwisted periodic tori with all four periods even and at least 1012, the common-spatial-volume defect satisfies 0 ≤ 2 log ZΛ(T) − log ZΛ(2T) ≤ 0.004045 |Λ| exp(−0.000236 T) throughout 0 ≤ β ≤ 0.8123. The physical transfer energy gap is at least 0.000236 in lattice units throughout this range and at least 0.029768 through β = 0.806. We also prove nonvanishing of the partition function for independently varying complex plaquette coefficients in the product of closed ellipses with real and imaginary semiaxes 0.8123 and 0.771. A finite-memory estimate for repeated visits in nonbacktracking walks controls the long returns. The paper includes ten fixed-spacing benchmarks and a connected plaquette correlation bound. The archive contains LaTeX source, finite enumerations, exact arithmetic replays, verification transcripts and 64 Lean 4 theorem declarations. Lean checks finite statements with supplied inputs. The analytic arguments remain subject to independent mathematical review. AI assistance was used in the analysis, implementation, internal checks and manuscript preparation. The results concern fixed lattice spacing. They do not establish a uniform matched continuum estimate or the continuum Yang–Mills mass gap.",
+"arxiv": "",
+"journal_version": false,
+"created": "2026-12-22",
+"fit": 0.0,
+"gate": 1.0,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [],
+"isme": false,
+"coauthors": [],
+"your_topics": [
+"Particle physics theoretical and experimental studies"
+],
+"parts": [
+0.0,
+0.0,
+0.0,
+0.0,
+0.01
+],
+"score": 0.1,
+"nrefs": 4
+},
+{
 "id": "W7163067690",
 "doi": "10.1142/s0217751x27500084",
 "title": "Dirac-field black hole entropy in f(Q) gravity from the RVB residue method",
@@ -31651,6 +31742,73 @@
 "nrefs": 32
 },
 {
+"id": "W7252906212",
+"doi": "10.5281/zenodo.25391557",
+"title": "Allowable complex metrics detect ghosts: Kontsevich–Segal–Witten allowability of nonlocal quadratic actions is Källén–Lehmann positivity",
+"date": "2026-12-19",
+"type": "preprint",
+"venue": "Zenodo (CERN European Organization for Nuclear Research)",
+"url": "https://doi.org/10.5281/zenodo.25391557",
+"authors": [
+"Yoshifumi Natsume"
+],
+"author_ids": [
+"A5135057140"
+],
+"topics": [
+[
+"T10025",
+"Black Holes and Theoretical Physics",
+0.6640999913215637
+],
+[
+"T11960",
+"Relativity and Gravitational Theory",
+0.1387999951839447
+],
+[
+"T11415",
+"Noncommutative and Quantum Gravity Theories",
+0.05079999938607216
+]
+],
+"abstract": "Kontsevich and Segal, and Witten, proposed that quantum field theory, and saddles of the gravitational path integral, be restricted to complex metrics on which the Euclidean action of every real p-form field has positive real part. This paper asks which nonlocal or higher-derivative quadratic actions S = ½∫√g φ K(−Δ_g) φ remain convergent on such allowable metrics. For quadratic actions on constant complex metrics, four conditions are equivalent: convergence on the metrics obtained by rotating the time component of the Lorentzian metric by a small angle ε (complex lapse e^{−iε/2}), for all sufficiently small ε; convergence on every allowable metric; K is a complete Bernstein function; and 1/K is a Stieltjes function, i.e. the propagator has an unsubtracted Källén–Lehmann representation with non-negative spectral measure and non-negative constant term. The Lorentzian boundary is extremal: convergence along any sequence ε_n → 0⁺ already forces convergence on the whole allowable domain, whereas a single fixed ε does not. Every admissible kernel is obtained by integrating out healthy two-derivative fields. Through Hirsch's functional calculus, sufficiency extends to curved complex metrics, for scalars and for abelian p-form gauge fields, with two-sided bounds relative to the flat Euclidean action. Admissible kernels grow at most linearly, and the only admissible entire kernels are a + bz. This excludes Lee–Wick theories and entire form factors, and admits degravitation filters exactly in the window 0 ≤ α ≤ 1. Near the Lorentzian boundary, allowability measures the sign of the residue on the mass shell. The criterion therefore detects the massive spin-2 ghost of quadratic gravity although its Euclidean spin-2 action is positive; quadratic gravity is allowable on the rotated metrics only for ε > 2π/3. The mathematics is classical (Nevanlinna–Pick functions, complete Bernstein functions, Hirsch's calculus), and the direction from Källén–Lehmann positivity to convergence is anticipated by Kontsevich and Segal; the contributions are the converse, the extremality statement, the curved-space lift and the mass-shell analysis. The results concern quadratic (Gaussian) actions only. The gravitational statements rest on an explicit postulate on spatially transverse-traceless modes on the rotated flat metrics; the spin-0 sector is not covered, and the complex Gaussian measure itself is not constructed. It has not been peer reviewed. AI assistants (Claude, Anthropic; Gemini, Google) were used substantially for derivations, writing and review; see the Acknowledgments. Files: English version (main) and Japanese version. ----------- Kontsevich–Segal と Witten は、すべての実 p-形式場のユークリッド作用の実部が正になる複素計量(許容計量)に、場の量子論と重力の経路積分の鞍点を制限することを提案した。本稿は、非局所あるいは高階微分を含む 2 次作用のうちどれが許容計量上で収束を保つかを問う。定数計量上では、ローレンツ計量の時間成分を小さな角だけ回転した計量での収束、すべての許容計量での収束、K が完全バーンスタイン関数であること、伝播関数が非負の測度と定数項をもつ引き算のない Källén–Lehmann 表現をもつことの 4 つが同値である。ローレンツ境界は極値的であり、0 に近づく角の列で十分だが、1 つの角では足りない。十分性は曲がった複素計量へ、スカラー場と可換 p-形式ゲージ場について拡張される。帰結として、Lee–Wick 理論と整関数の形状因子は除外され、デグラビテーション型フィルターは 0 ≤ α ≤ 1 でちょうど許容される。ローレンツ境界の近くでは許容性は質量殻での留数の符号を測り、2 次重力のスピン 2 ゴーストを検出する。数学そのものは古典的で、結果は 2 次作用に限られ、重力についての主張は空間的な横波トレースレス・モードについての明示的な公理に基づく。査読前の原稿である。",
+"arxiv": "",
+"journal_version": false,
+"created": "2026-12-19",
+"fit": 0.017,
+"gate": 0.17,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [
+[
+0.00892572292968373,
+"W7206169807"
+],
+[
+0.006230043429951131,
+"W2124075924"
+],
+[
+0.0020409767930254863,
+"W4399404957"
+]
+],
+"isme": false,
+"coauthors": [],
+"your_topics": [],
+"parts": [
+0.0,
+0.0,
+0.03,
+0.0,
+0.0
+],
+"score": 0.1,
+"nrefs": 51
+},
+{
 "id": "W7252996294",
 "doi": "10.5281/zenodo.25404307",
 "title": "Two Hawking Quanta Can Veto a Soft Purifier",
@@ -31668,20 +31826,20 @@
 [
 "T10025",
 "Black Holes and Theoretical Physics",
-0.989300012588501
+0.9775000214576721
 ],
 [
-"T12220",
-"Quantum Electrodynamics and Casimir Effect",
-0.0008999999845400453
+"T10622",
+"Quantum Mechanics and Applications",
+0.0012000000569969416
 ],
 [
 "T11415",
 "Noncommutative and Quantum Gravity Theories",
-0.000699999975040555
+0.0010000000474974513
 ]
 ],
-"abstract": "Result. Rigid common-origin recoil of an evaporating black hole (Planck-unit mass M ≫ 1) leaves every joint law of completed angular energy flux strictly invariant, while a single angular octave M ≤ l < 2M carries ≥ (3/19 + o(1)) M² nats at recoil-scale single-ray width ⟨J²⟩^(1/2) = √((5M²−1)/2). Rotating two outgoing rays in disjoint O(1/M) frequency bands about their fixed total momentum with an arrival-time coincidence gate Λ = M² cancels common translations identically and bounds the Holevo information of any independent coherent electric-memory purifier with O(1) pair cost by χ = O(M^(4/3)) ≪ 4π M². Any area-order covariant purifier (χ ≥ c M²) forces four-point visibility lim sup V(a/M) < 1 (e.g., V_∞(1) = 0.3504), whereas moving-source Hawking packets and quantum center-of-mass recoil both yield 1 − V(a/M) = O(M^(−2)). Method. Divergence-free momentum-preserving two-ray flow, shifted-annihilator commutator bounds, dyadic Bernstein dictionaries, and deterministic Legendre/multipole sums. Scope. Bounds apply to an independent coherent universal-response electric-memory register in a regulated hard–soft–remainder split; nonadditive infrared couplings, spin memory, and dressed non-commuting splits remain distinct. Files. Preprint PDF, LaTeX source, anc/Figure_1.pdf, README.md, and scripts/data (anc/shell.py, anc/spectrum.py). Part of Torchbearer (https://github.com/jiaxu-wen/Torchbearer). Produced with AI assistance (ChatGPT); no external peer review; the author takes full responsibility for all results.",
+"abstract": "Result. A rigid translation leaves the statistics of completed angular energy flux invariant. Yet one flat angular octave can carry at least (3/19 + o(1)) M² nats at recoil-scale one-ray width. For a black hole of mass M, a relative rotation of two rays at fixed total momentum cancels the common translation phase. At gate width M², a bounded all-angle rotation cost limits the entropy of an independent leading coherent record to O(M^(4/3)) for hard energy O(M), controlled angular flux and nonzero gated intensity at almost every angular pair. Visibility. An area-order rotation-covariant record forces lim sup V(a/M) < 1 for fixed a > 0 under passive selection with logarithmic bandwidth O(M⁴), or under ungated rms cost O(M) with pair density bounded below by a fixed multiple of its positive mean. The moving-source and quantum recoil models give a deficit O(M^(−2)). In a separate example with equal energies and orthogonal marked rays, the flat octave gives V_∞(1) ≈ 0.3504. Method. Divergence-free momentum-preserving two-ray flow, shifted-annihilator commutator bounds, dyadic Bernstein dictionaries, and deterministic Legendre/multipole sums. Scope. Bounds apply to an independent coherent universal-response electric-memory register in a regulated hard–soft–remainder split; nonadditive infrared couplings, spin memory, and dressed non-commuting splits remain distinct. Version 1.1.0. The paper separates the entropy ceiling from the visibility alternative and states their distinct coverage assumptions. Four indexed proofs include the finite-aperture and stochastic recoil calculations. Files. Preprint.pdf (7 pages, 1 figure, Appendices A–D); Supplement.pdf (25 pages, indexed proofs SP1–SP4); Source.zip (LaTeX sources, build instructions, figure sources, supplement PDF and chapter sources, shell and spectrum data and scripts). Project: Torchbearer. AI disclosure. ChatGPT assisted in developing and checking the arguments and preparing the manuscript. No external peer review. The author takes responsibility for the results and their interpretation.",
 "arxiv": "",
 "journal_version": false,
 "created": "2026-12-20",
@@ -31735,20 +31893,20 @@
 [
 "T10025",
 "Black Holes and Theoretical Physics",
-0.9940999746322632
+0.9887999892234802
 ],
 [
 "T10020",
 "Quantum Information and Cryptography",
-0.0006000000284984708
+0.00139999995008111
 ],
 [
-"T10527",
-"High-Energy Particle Collisions Research",
-0.0005000000237487257
+"T11520",
+"Advanced Thermodynamics and Statistical Mechanics",
+0.0008999999845400453
 ]
 ],
-"abstract": "Result. In the large-central-charge operator Gaussian fluctuation limit of a normal conformal fluid in d spatial dimensions, right-moving sound launched on (0, L) and captured on (D, D+L) at t = D/c (ρ = D/L > 1) reduces to independent unit-gain additive Gaussian channels with noise n_m = m n_*, n_* = 4π(d−1)(Tη/w)ρ, and slab capacity lim_{x↓0} x Q_slab(x) = K ∈ [1/(e ln 2), 1]. Across two-derivative holographic plasmas with η/s = 1/(4π): (i) 5D Einstein–Maxwell black branes transmit a Fock qubit with entanglement fidelity > 0.9485 outside the butterfly cone (5.30 v_B); (ii) 4D N = 4 three-charge STU thermodynamic stability forces v_B > c and n_* > ρ/2 > 1/2 (zero unassisted capacity); (iii) on the M2 normal branch (ρ = 1.03), an integer-certified Fock code achieves I_c ≥ 4.105 × 10^(−4) bits/mode above T_c/μ = 0.17391 where every multimode Gaussian input fails. Method. Periodic Poincaré lower bound, distributed two-pulse transducer, charge-Hessian minor bounds, integer-quantized spectral certification, and one-loop long-time-tail integrals. Scope. Results hold in the stated large-rank/long-flight order of limits; global dominance over all Kaluza–Klein phases of AdS_4 × S^7 is not claimed. Files. Preprint PDF, LaTeX source, anc/Figure_1.pdf, README.md, and scripts/data (anc/physics.py, anc/finite_code.py). Part of Torchbearer (https://github.com/jiaxu-wen/Torchbearer). Produced with AI assistance (ChatGPT); no external peer review; the author takes full responsibility for all results.",
+"abstract": "Result. In the large-central-charge operator Gaussian fluctuation limit of a normal conformal fluid in d spatial dimensions, right-moving sound launched on (0, L) and captured on (D, D+L) at t = D/c (ρ = D/L > 1) reduces to independent unit-gain additive Gaussian channels with noise n_m = m n_*, n_* = 4π(d−1)(Tη/w)ρ, and slab capacity lim_{x↓0} x Q_slab(x) = K ∈ [1/(e ln 2), 1]. Across two-derivative holographic plasmas with η/s = 1/(4π): (i) 5D Einstein–Maxwell black branes transmit a Fock qubit with entanglement fidelity > 0.9485 outside the butterfly cone (5.30 v_B); (ii) 4D N = 4 three-charge STU thermodynamic stability forces v_B > c and n_* > ρ/2 > 1/2 (zero unassisted capacity); (iii) on the M2 normal branch (ρ = 1.03), an integer-certified Fock code achieves I_c ≥ 4.105 × 10^(−4) bits/mode at T/μ ≈ 0.176152, above the numerically located onset T_c/μ ≈ 0.173910. At this point every multimode Gaussian input has nonpositive coherent information. Method. Periodic Poincaré lower bound, distributed two-pulse transducer, charge-Hessian minor bounds, integer-quantized spectral certification, and one-loop long-time-tail integrals. Scope. Results hold in the stated large-rank/long-flight order of limits; global dominance over all Kaluza–Klein phases of AdS_4 × S^7 is not claimed. Version 1.1.0. The figure compares the sound and butterfly cones and distinguishes ideal and smooth envelopes. The text locates the finite-code certificate relative to the numerical instability onset. Files. Preprint.pdf (11 pages, 1 figure, Appendices A–B); Source.zip (LaTeX sources, build instructions, figure sources, physics and finite-code calculations). Project: Torchbearer. AI disclosure. ChatGPT assisted in developing and checking the arguments and preparing the manuscript. No external peer review. The author takes responsibility for the results and their interpretation.",
 "arxiv": "",
 "journal_version": false,
 "created": "2026-12-20",
@@ -31968,62 +32126,6 @@
 ],
 "score": 0.1,
 "nrefs": 37
-},
-{
-"id": "W7253851861",
-"doi": "10.5281/zenodo.25503119",
-"title": "Periodic SU(2) Wilson pressure through β = 0.8123 and a zero-free domain for complex plaquette couplings",
-"date": "2026-12-21",
-"type": "preprint",
-"venue": "Zenodo (CERN European Organization for Nuclear Research)",
-"url": "https://doi.org/10.5281/zenodo.25503119",
-"authors": [
-"Hassan Tino Rajabu"
-],
-"author_ids": [
-"A5143660852"
-],
-"topics": [
-[
-"T10224",
-"Quantum Chromodynamics and Particle Interactions",
-0.9613999724388123
-],
-[
-"T10048",
-"Particle physics theoretical and experimental studies",
-0.006000000052154064
-],
-[
-"T13234",
-"p-Adic Analysis and Mathematical Physics",
-0.0032999999821186066
-]
-],
-"abstract": "We give a computer-assisted bound for the thermal doubling defect in four-dimensional SU(2) Wilson lattice gauge theory. For the ordinary real half-trace convention on untwisted periodic tori with all four periods even and at least 1012, the common-spatial-volume defect satisfies 0 ≤ 2 log ZΛ(T) − log ZΛ(2T) ≤ 0.004045 |Λ| exp(−0.000236 T) throughout 0 ≤ β ≤ 0.8123. The physical transfer energy gap is at least 0.000236 in lattice units throughout this range and at least 0.029768 through β = 0.806. We also prove nonvanishing of the partition function for independently varying complex plaquette coefficients in the product of closed ellipses with real and imaginary semiaxes 0.8123 and 0.771. A finite-memory estimate for repeated visits in nonbacktracking walks controls the long returns. The paper includes ten fixed-spacing benchmarks and a connected plaquette correlation bound. The archive contains LaTeX source, finite enumerations, exact arithmetic replays, verification transcripts and 64 Lean 4 theorem declarations. Lean checks finite statements with supplied inputs. The analytic arguments remain subject to independent mathematical review. AI assistance was used in the analysis, implementation, internal checks and manuscript preparation. The results concern fixed lattice spacing. They do not establish a uniform matched continuum estimate or the continuum Yang–Mills mass gap.",
-"arxiv": "",
-"journal_version": false,
-"created": "2026-12-22",
-"fit": 0.0,
-"gate": 1.0,
-"citR": [],
-"citE": [],
-"topR": [],
-"topE": [],
-"isme": false,
-"coauthors": [],
-"your_topics": [
-"Particle physics theoretical and experimental studies"
-],
-"parts": [
-0.0,
-0.0,
-0.0,
-0.0,
-0.01
-],
-"score": 0.1,
-"nrefs": 4
 },
 {
 "id": "W7253901879",
@@ -32453,73 +32555,6 @@
 "nrefs": 0
 },
 {
-"id": "W7252906212",
-"doi": "10.5281/zenodo.25391557",
-"title": "Allowable complex metrics detect ghosts: Kontsevich–Segal–Witten allowability of nonlocal quadratic actions is Källén–Lehmann positivity",
-"date": "2026-12-19",
-"type": "preprint",
-"venue": "Zenodo (CERN European Organization for Nuclear Research)",
-"url": "https://doi.org/10.5281/zenodo.25391557",
-"authors": [
-"Yoshifumi Natsume"
-],
-"author_ids": [
-"A5135057140"
-],
-"topics": [
-[
-"T10025",
-"Black Holes and Theoretical Physics",
-0.6640999913215637
-],
-[
-"T11960",
-"Relativity and Gravitational Theory",
-0.1387999951839447
-],
-[
-"T11415",
-"Noncommutative and Quantum Gravity Theories",
-0.05079999938607216
-]
-],
-"abstract": "Kontsevich and Segal, and Witten, proposed that quantum field theory, and saddles of the gravitational path integral, be restricted to complex metrics on which the Euclidean action of every real p-form field has positive real part. This paper asks which nonlocal or higher-derivative quadratic actions S = ½∫√g φ K(−Δ_g) φ remain convergent on such allowable metrics. For quadratic actions on constant complex metrics, four conditions are equivalent: convergence on the metrics obtained by rotating the time component of the Lorentzian metric by a small angle ε (complex lapse e^{−iε/2}), for all sufficiently small ε; convergence on every allowable metric; K is a complete Bernstein function; and 1/K is a Stieltjes function, i.e. the propagator has an unsubtracted Källén–Lehmann representation with non-negative spectral measure and non-negative constant term. The Lorentzian boundary is extremal: convergence along any sequence ε_n → 0⁺ already forces convergence on the whole allowable domain, whereas a single fixed ε does not. Every admissible kernel is obtained by integrating out healthy two-derivative fields. Through Hirsch's functional calculus, sufficiency extends to curved complex metrics, for scalars and for abelian p-form gauge fields, with two-sided bounds relative to the flat Euclidean action. Admissible kernels grow at most linearly, and the only admissible entire kernels are a + bz. This excludes Lee–Wick theories and entire form factors, and admits degravitation filters exactly in the window 0 ≤ α ≤ 1. Near the Lorentzian boundary, allowability measures the sign of the residue on the mass shell. The criterion therefore detects the massive spin-2 ghost of quadratic gravity although its Euclidean spin-2 action is positive; quadratic gravity is allowable on the rotated metrics only for ε > 2π/3. The mathematics is classical (Nevanlinna–Pick functions, complete Bernstein functions, Hirsch's calculus), and the direction from Källén–Lehmann positivity to convergence is anticipated by Kontsevich and Segal; the contributions are the converse, the extremality statement, the curved-space lift and the mass-shell analysis. The results concern quadratic (Gaussian) actions only. The gravitational statements rest on an explicit postulate on spatially transverse-traceless modes on the rotated flat metrics; the spin-0 sector is not covered, and the complex Gaussian measure itself is not constructed. It has not been peer reviewed. AI assistants (Claude, Anthropic; Gemini, Google) were used substantially for derivations, writing and review; see the Acknowledgments. Files: English version (main) and Japanese version. ----------- Kontsevich–Segal と Witten は、すべての実 p-形式場のユークリッド作用の実部が正になる複素計量(許容計量)に、場の量子論と重力の経路積分の鞍点を制限することを提案した。本稿は、非局所あるいは高階微分を含む 2 次作用のうちどれが許容計量上で収束を保つかを問う。定数計量上では、ローレンツ計量の時間成分を小さな角だけ回転した計量での収束、すべての許容計量での収束、K が完全バーンスタイン関数であること、伝播関数が非負の測度と定数項をもつ引き算のない Källén–Lehmann 表現をもつことの 4 つが同値である。ローレンツ境界は極値的であり、0 に近づく角の列で十分だが、1 つの角では足りない。十分性は曲がった複素計量へ、スカラー場と可換 p-形式ゲージ場について拡張される。帰結として、Lee–Wick 理論と整関数の形状因子は除外され、デグラビテーション型フィルターは 0 ≤ α ≤ 1 でちょうど許容される。ローレンツ境界の近くでは許容性は質量殻での留数の符号を測り、2 次重力のスピン 2 ゴーストを検出する。数学そのものは古典的で、結果は 2 次作用に限られ、重力についての主張は空間的な横波トレースレス・モードについての明示的な公理に基づく。査読前の原稿である。",
-"arxiv": "",
-"journal_version": false,
-"created": "2026-12-19",
-"fit": 0.017,
-"gate": 0.17,
-"citR": [],
-"citE": [],
-"topR": [],
-"topE": [
-[
-0.00892572292968373,
-"W7206169807"
-],
-[
-0.006230043429951131,
-"W2124075924"
-],
-[
-0.0020409767930254863,
-"W4399404957"
-]
-],
-"isme": false,
-"coauthors": [],
-"your_topics": [],
-"parts": [
-0.0,
-0.0,
-0.03,
-0.0,
-0.0
-],
-"score": 0.1,
-"nrefs": 51
-},
-{
 "id": "W7252984408",
 "doi": "10.5281/zenodo.25403047",
 "title": "Cybernetic Quantum Gauge Spacetime: A Systems-Theoretic Approach to Emergent Gravity and Micro–Macro Unification",
@@ -32805,6 +32840,60 @@
 ],
 "score": 0.1,
 "nrefs": 0
+},
+{
+"id": "W7253084834",
+"doi": "10.5281/zenodo.25435780",
+"title": "From the Indeterminate Form 0 · ∞ to a Scale-Invariant Fractal Multiverse: Conformal Scaling, Hausdorff Measure, and a Synthesis of the SSMH / String-SSMH Framework",
+"date": "2026-12-20",
+"type": "preprint",
+"venue": "Zenodo (CERN European Organization for Nuclear Research)",
+"url": "https://doi.org/10.5281/zenodo.25435780",
+"authors": [
+"Xylia z Aerthalis"
+],
+"author_ids": [
+"A5161287104"
+],
+"topics": [
+[
+"T10025",
+"Black Holes and Theoretical Physics",
+0.3801000118255615
+],
+[
+"T12516",
+"Advanced Mathematical Theories and Applications",
+0.23970000445842743
+],
+[
+"T10095",
+"Cosmology and Gravitation Theories",
+0.18700000643730164
+]
+],
+"abstract": "This deposit traces a progressive mathematical formalization starting from the elementary prohibition of division by zero (a/0) and its inversion into the indeterminate form 0 · ∞, showing how finite physical observables consistently emerge from a balanced interplay between vanishing and diverging scales. The first part reviews five established pillars of mathematics and theoretical physics in which 0 · ∞ moves from an algebraic obstruction to a structural principle: asymptotic limit balancing in real analysis, compactification and inversion symmetry (z ↦ 1/z) on the Riemann sphere, critical scaling in Hausdorff fractal measure, Wilsonian renormalization group (RG) flow and scale-dependent effective couplings in quantum field theory, and target-space T-duality (R ↔ α'/R) in string theory. Crossing an explicit methodological demarcation boundary, the second part serves as an updated, consolidated English synthesis of the Scale-Shifted Multiverse Hypothesis (SSMH) and its string-theoretic embedding (String-SSMH / S-SSMH) — originally published only in Polish in August 2026 (DOI: 10.5281/zenodo.24153950). It presents the symmetric 4D conformal scaling metric (SEC) with derivations of conformal curvature invariants and coordinate-time cosmological drag, the phase-shifted hierarchy of nested scale domains (Δt ≈ 72–86 T_H ⇒ Λ ≈ 10³¹–10³⁷), rolling dilaton dynamics, D3-brane sector separation, and Fuzzball / T-dual bounce nucleation. The synthesis also integrates subsequent developments in the SSMH program covering baryonic hydrogen regeneration (10.5281/zenodo.24325900), cyclical entropy dynamics (10.5281/zenodo.24439471), and 5D warped scale-axis geometry (10.5281/zenodo.25234452), alongside an explicit discussion of open theoretical tensions and observational falsification tests. What's new in Version 2 (2026-12-26):- Corrected the nesting inclusion direction in the fractal domain hierarchy (⋯ ⊃ M_{N-1} ⊃ M_N ⊃ M_{N+1} ⊃ ⋯).- Refined mathematical caveats in Sections 4–5 (critical Hausdorff measure for self-similar vs. general random fractals; explicit scale-invariance breaking for β(g) ≠ 0 in RG flow; bosonic vs. superstring zero-point offset and self-dual length l_s in T-duality).- Added explicit open-constraint analyses for SEC (atomic-ruler scaling vs. redshift tension; q_0 = 0 luminosity distance diverging by ~10–11% / Δμ ≈ 0.23 mag from flat ΛCDM at z = 1) and for S-SSMH (DBI gauge-coupling drift d(ln α_EM)/dt = -H_0 requiring dilaton stabilization on the brane; removed g_s double-counting in the DBI tension).- Corrected the Type IIB Hagedorn temperature formula, sub-brane rescaling factor (Λ_sub = r_s / l_s ≫ 1), stationary Parker hydrogen-creation rate (1 H atom / (m³ · 18–23 Gyr) for n_H ≈ 0.2–0.25 m⁻³), and restricted the 5D warped metric to the signature-preserving subluminal drift regime.- Added a verified mathematical appendix with symbolic and numerical derivations appended to the Polish PDF edition. This record contains two complementary papers under a single DOI, each provided in three formats (PDF for reading, Markdown for plain-text/machine parsing, and LaTeX source — 7 files in total):1. From the Indeterminate Form 0 inf to a Scale-Invariant Fractal Multiverse v2.pdf — Concise technical synthesis in English (Version 2, intended for physicists at MSc+ level), covering the mathematical ladder and a self-contained overview of SSMH and String-SSMH.2. from_the_indeterminate_form_0_inf_to_a_scale_invariant_fractal_multiverse_v2_markdown.md — Plain-text Markdown version of the English paper (Version 2).3. from_the_indeterminate_form_0_inf_to_a_scale_invariant_fractal_multiverse_v2.tex — LaTeX source of the English paper (Version 2).4. Od zakazu dzielenia przez zero do nieskończonego fraktalnego Wszechświata v2 z Dodatkiem.pdf — Extended conceptual and descriptive guide in Polish (Version 2), including the appended Mathematical Appendix with derivations and numerical checks of key equations.5. od_zakazu_dzielenia_przez_zero_do_nieskonczonego_fraktalnego_wszechswiata_v2_markdown.md — Plain-text Markdown version of the Polish paper (Version 2).6. od_zakazu_dzielenia_przez_zero_do_nieskonczonego_fraktalnego_wszechswiata_v2.tex — LaTeX source of the Polish paper (Version 2).7. dodatek_matematyczny_wyprowadzenia_wzorow_i_weryfikacja_obliczen.tex",
+"arxiv": "",
+"journal_version": false,
+"created": "2026-12-21",
+"fit": 0.0,
+"gate": 1.0,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [],
+"isme": false,
+"coauthors": [],
+"your_topics": [],
+"parts": [
+0.0,
+0.0,
+0.0,
+0.0,
+0.01
+],
+"score": 0.1,
+"nrefs": 3
 },
 {
 "id": "W7253141873",
@@ -33136,7 +33225,7 @@
 0.01
 ],
 "score": 0.1,
-"nrefs": 18
+"nrefs": 20
 },
 {
 "id": "W7253773776",
@@ -37906,6 +37995,60 @@
 "nrefs": 8
 },
 {
+"id": "W7253856075",
+"doi": "10.5281/zenodo.25484240",
+"title": "Black Hole Interiors as Projection Breakdown — A Structural Complement via the TUT Coherence Bound",
+"date": "2026-12-21",
+"type": "preprint",
+"venue": "Zenodo (CERN European Organization for Nuclear Research)",
+"url": "https://doi.org/10.5281/zenodo.25484240",
+"authors": [
+"Soon Hee@Bungsuh Yeo"
+],
+"author_ids": [
+"A5120933375"
+],
+"topics": [
+[
+"T10025",
+"Black Holes and Theoretical Physics",
+0.9369999766349792
+],
+[
+"T11960",
+"Relativity and Gravitational Theory",
+0.044599998742341995
+],
+[
+"T10744",
+"Astrophysical Phenomena and Observations",
+0.004600000102072954
+]
+],
+"abstract": "Within the Generalized Mass as Twisted Time (G-MaTT) framework, this exploratory note examines black-hole interiors through a coherence-filtering lens rather than claiming a replacement for general relativity or a solution to classical singularity theorems [1, 2, 5]. Building on the companion note on distance as an inverse phase-gradient and topological immunity to zero-distance singularities [4], we frame extreme compression as a regime where local torsional strain exceeds an effective projection-coherence bound—internally tagged by the Twist–Untwist Threshold (TUT) convention 𝒲_TUT = √α—into a bounded, high-density topological phase-locked core, while treating exterior emission qualitatively as decoherent edge-mode release. We also sketch a cautious, Level 3 structural comparison with the string-theoretic Fuzzball picture [3], without claiming microstate entropy counting, unitary evaporation proofs, or field-equation closure. All claims remain Level 2–3 exploratory mappings with explicit open problems.",
+"arxiv": "",
+"journal_version": false,
+"created": "2026-12-22",
+"fit": 0.0,
+"gate": 1.0,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [],
+"isme": false,
+"coauthors": [],
+"your_topics": [],
+"parts": [
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+],
+"score": 0.0,
+"nrefs": 3
+},
+{
 "id": "W7253856329",
 "doi": "10.5281/zenodo.25497263",
 "title": "The Δ T Registration Clock and the Obstacles of Canonical Quantum Gravity: A Reply to the Open Problems Raised on arXiv:2611.34924",
@@ -38257,6 +38400,62 @@
 ],
 "score": 0.0,
 "nrefs": 61
+},
+{
+"id": "W7254015922",
+"doi": "10.48550/arxiv.2612.35686",
+"title": "Light-ray charge operator algebra",
+"date": "2026-12-21",
+"type": "preprint",
+"venue": "arXiv",
+"url": "https://arxiv.org/abs/2612.35686",
+"authors": [
+"Eduardo Casali",
+"Riccardo Giordana Pozzi"
+],
+"author_ids": [
+"A5006413619",
+"A5099381096"
+],
+"topics": [
+[
+"T10025",
+"Black Holes and Theoretical Physics",
+0.9932000041007996
+],
+[
+"T10287",
+"Algebraic structures and combinatorial models",
+0.0027000000700354576
+],
+[
+"T11683",
+"Quantum and Classical Electrodynamics",
+0.0006000000284984708
+]
+],
+"abstract": "We compute the commutation relations of light-ray operators associated with global symmetry charges, which we call light-ray charge operators. By leveraging the fact that these operators are local densities of global charges, we show that their commutators are fixed by symmetry and locality, up to additional terms that we constrain with unitarity. We also extend this framework to a class of light-ray operators that are not densities of global charges. On a null plane, we find that the local $\\mathfrak{sl}(2,\\mathbb{R})$ light-ray algebra of the ANEC operator and its first two moments. At null infinity, we reproduce the generalized BMS light-ray algebra and find extensions obtained by adding further light-ray operators. In particular, we find an extension obtained by including the light-ray operators associated with dilatations and a $\\mathfrak{sl}(2,\\mathbb{R})$ extension. Upon smearing, these give the $d$-dimensional generalized BMS algebra and its conformal extensions.",
+"arxiv": "2612.35686",
+"journal_version": false,
+"created": "2026-12-23",
+"fit": 0.0,
+"gate": 1.0,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [],
+"isme": false,
+"coauthors": [],
+"your_topics": [],
+"parts": [
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+],
+"score": 0.0,
+"nrefs": 42
 },
 {
 "id": "W7165762457",
@@ -41167,20 +41366,20 @@
 [
 "T10025",
 "Black Holes and Theoretical Physics",
-0.5429999828338623
+0.49239999055862427
 ],
 [
 "T11960",
 "Relativity and Gravitational Theory",
-0.3246999979019165
+0.3917999863624573
 ],
 [
-"T12516",
-"Advanced Mathematical Theories and Applications",
-0.04699999839067459
+"T11415",
+"Noncommutative and Quantum Gravity Theories",
+0.05090000107884407
 ]
 ],
-"abstract": "Hello readers, I understand that I am looking at all of this with a math background at the level of Algebra 1B, so I know I could be completely wrong about all of what I am proposing here. That is why I have framed this as a theoretical framework and am sharing it in hopes of learning more from the people I cannot physically reach to ask questions about these subjects. I also want to add that I was hesitant to use AI at all for this project, yet when I ran out of people to ask, I felt like I had hit a dead stop. I did not want to abandon my train of thought or stop trying simply because of my dislike for AI, so I began asking questions about the ideas I was wondering about. Gemini provided me with more answers and counter-arguments than I could have ever asked for, at unimaginable speeds—it took my brain a full day just to figure out how to build the models for this paper. Please understand that, at this point in time, I had no one else available to check whether my writing was coherent or to edit my grammar and punctuation, so I relied on Gemini to help me structure and format it as well. I know some people will frown upon that, which is why I used as little assistance as possible while still learning how to write this paper—for the sole reason of never stealing a voice that was not genuinely my own. I also admit I did not write the formal credits section above and do not yet know enough to verify every detail myself; Gemini credited its role and credited mine, so I have included it in good faith. Please correct me, send feedback and send counterarguments–I want to hear you. p.s for better representation for the bold math, use a italic j, and im not saying space time is a mobius strip, thats our visual representation of it take down a dimension or 2. and im not saying its proof of anything, its laying out the symbols and new math rules to predict these things. we can observe a whole by using its equal and opposite (us) to indirectly see the other 3 parts of the whole. As my mentor would say ¨Boundrys keep you in, but also keep you out.¨ - Xavier L.M.",
+"abstract": "Description in the file.",
 "arxiv": "",
 "journal_version": false,
 "created": "2026-12-20",
@@ -41448,7 +41647,7 @@
 "A5046011267",
 "A5104136110",
 "A5169694333",
-"A5169743997",
+"A5001354303",
 "A5169784471"
 ],
 "topics": [
@@ -43013,7 +43212,7 @@
 0.0
 ],
 "score": 0.0,
-"nrefs": 10
+"nrefs": 18
 },
 {
 "id": "W7253369957",
@@ -47067,60 +47266,6 @@
 "nrefs": 0
 },
 {
-"id": "W7253856075",
-"doi": "10.5281/zenodo.25484240",
-"title": "Black Hole Interiors as Projection Breakdown — A Structural Complement via the TUT Coherence Bound",
-"date": "2026-12-21",
-"type": "preprint",
-"venue": "Zenodo (CERN European Organization for Nuclear Research)",
-"url": "https://doi.org/10.5281/zenodo.25484240",
-"authors": [
-"Soon Hee@Bungsuh Yeo"
-],
-"author_ids": [
-"A5120933375"
-],
-"topics": [
-[
-"T10025",
-"Black Holes and Theoretical Physics",
-0.9369999766349792
-],
-[
-"T11960",
-"Relativity and Gravitational Theory",
-0.044599998742341995
-],
-[
-"T10744",
-"Astrophysical Phenomena and Observations",
-0.004600000102072954
-]
-],
-"abstract": "Within the Generalized Mass as Twisted Time (G-MaTT) framework, this exploratory note examines black-hole interiors through a coherence-filtering lens rather than claiming a replacement for general relativity or a solution to classical singularity theorems [1, 2, 5]. Building on the companion note on distance as an inverse phase-gradient and topological immunity to zero-distance singularities [4], we frame extreme compression as a regime where local torsional strain exceeds an effective projection-coherence bound—internally tagged by the Twist–Untwist Threshold (TUT) convention 𝒲_TUT = √α—into a bounded, high-density topological phase-locked core, while treating exterior emission qualitatively as decoherent edge-mode release. We also sketch a cautious, Level 3 structural comparison with the string-theoretic Fuzzball picture [3], without claiming microstate entropy counting, unitary evaporation proofs, or field-equation closure. All claims remain Level 2–3 exploratory mappings with explicit open problems.",
-"arxiv": "",
-"journal_version": false,
-"created": "2026-12-22",
-"fit": 0.0,
-"gate": 1.0,
-"citR": [],
-"citE": [],
-"topR": [],
-"topE": [],
-"isme": false,
-"coauthors": [],
-"your_topics": [],
-"parts": [
-0.0,
-0.0,
-0.0,
-0.0,
-0.0
-],
-"score": 0.0,
-"nrefs": 3
-},
-{
 "id": "W7253861199",
 "doi": "10.5281/zenodo.25487903",
 "title": "Code, data and results for \"Interacting boson model description of excited bands and E2 strengths in 238–244Pu with a quadratic d-boson term\"",
@@ -48152,7 +48297,7 @@
 0.0
 ],
 "score": 0.0,
-"nrefs": 31
+"nrefs": 32
 },
 {
 "id": "W7253894671",
@@ -52183,62 +52328,6 @@
 "nrefs": 58
 },
 {
-"id": "W7254015922",
-"doi": "10.48550/arxiv.2612.35686",
-"title": "Light-ray charge operator algebra",
-"date": "2026-12-21",
-"type": "preprint",
-"venue": "arXiv",
-"url": "https://arxiv.org/abs/2612.35686",
-"authors": [
-"Eduardo Casali",
-"Riccardo Giordana Pozzi"
-],
-"author_ids": [
-"A5006413619",
-"A5099381096"
-],
-"topics": [
-[
-"T10025",
-"Black Holes and Theoretical Physics",
-0.9932000041007996
-],
-[
-"T10287",
-"Algebraic structures and combinatorial models",
-0.0027000000700354576
-],
-[
-"T11683",
-"Quantum and Classical Electrodynamics",
-0.0006000000284984708
-]
-],
-"abstract": "We compute the commutation relations of light-ray operators associated with global symmetry charges, which we call light-ray charge operators. By leveraging the fact that these operators are local densities of global charges, we show that their commutators are fixed by symmetry and locality, up to additional terms that we constrain with unitarity. We also extend this framework to a class of light-ray operators that are not densities of global charges. On a null plane, we find that the local $\\mathfrak{sl}(2,\\mathbb{R})$ light-ray algebra of the ANEC operator and its first two moments. At null infinity, we reproduce the generalized BMS light-ray algebra and find extensions obtained by adding further light-ray operators. In particular, we find an extension obtained by including the light-ray operators associated with dilatations and a $\\mathfrak{sl}(2,\\mathbb{R})$ extension. Upon smearing, these give the $d$-dimensional generalized BMS algebra and its conformal extensions.",
-"arxiv": "2612.35686",
-"journal_version": false,
-"created": "2026-12-23",
-"fit": 0.0,
-"gate": 1.0,
-"citR": [],
-"citE": [],
-"topR": [],
-"topE": [],
-"isme": false,
-"coauthors": [],
-"your_topics": [],
-"parts": [
-0.0,
-0.0,
-0.0,
-0.0,
-0.0
-],
-"score": 0.0,
-"nrefs": 42
-},
-{
 "id": "W7254016068",
 "doi": "10.48550/arxiv.2612.35670",
 "title": "Continues representation in coupled wave theory of structured waveguides",
@@ -53462,7 +53551,7 @@
 ],
 "topE": [
 [
-0.06462601656120619,
+0.0646260165612062,
 "W7167840846"
 ],
 [
@@ -53619,7 +53708,7 @@
 "id": "W7254267358",
 "doi": "10.1016/j.jspc.2026.100635",
 "title": "Renormalon-motivated scale-invariant resummation for QCD observables",
-"date": "2026-12-01",
+"date": "2026-12-24",
 "type": "article",
 "venue": "Journal of Subatomic Particles and Cosmology",
 "url": "https://doi.org/10.1016/j.jspc.2026.100635",
@@ -54240,7 +54329,7 @@
 "Fabio Federici",
 "K. A. Siever",
 "Glen Anthony Wurden",
-"B. J. Peterson",
+"Byron J. Peterson",
 "Jack J. Lovell",
 "Gabriele Partesotti",
 "Felix Reimold",
