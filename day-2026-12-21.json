@@ -50,7 +50,7 @@
 ],
 "topR": [
 [
-0.24929944183686323,
+0.2492994418368632,
 "W2801044354"
 ],
 [
@@ -64,11 +64,11 @@
 ],
 "topE": [
 [
-0.41228846316417195,
+0.41228846316417217,
 "W4324109795"
 ],
 [
-0.25318129719194,
+0.2531812971919401,
 "W4403247932"
 ],
 [
@@ -140,10 +140,10 @@
 "W4312044829",
 "W3191078250",
 "W2111396801",
-"W2085101728",
 "W1598066046",
-"W2133746488",
+"W2085101728",
 "W2010410835",
+"W2133746488",
 "W3124317300",
 "W1801815847",
 "W2131642595",
@@ -165,7 +165,7 @@
 "W3151647418"
 ],
 [
-0.04353835453054421,
+0.0435383545305442,
 "W2964516972"
 ]
 ],
@@ -179,7 +179,7 @@
 "W4414627430"
 ],
 [
-0.1346420266613451,
+0.13464202666134506,
 "W4415240867"
 ]
 ],
@@ -258,7 +258,7 @@
 "W3151647418"
 ],
 [
-0.02279787395948682,
+0.022797873959486823,
 "W1967455469"
 ],
 [
@@ -350,25 +350,25 @@
 ],
 "topR": [
 [
-0.1182583570092894,
+0.11825835700928941,
 "W4409501049"
 ],
 [
-0.0720814797044716,
+0.07208147970447161,
 "W2964516972"
 ],
 [
-0.06892053173615062,
+0.06892053173615063,
 "W4410303288"
 ]
 ],
 "topE": [
 [
-0.11328852835201011,
+0.11328852835201013,
 "W4200631028"
 ],
 [
-0.08449744990628215,
+0.08449744990628213,
 "W2032859797"
 ],
 [
@@ -469,7 +469,7 @@
 "W4226251765"
 ],
 [
-0.11304943726899863,
+0.1130494372689986,
 "W7221539182"
 ],
 [
@@ -555,7 +555,7 @@
 "W1571169636"
 ],
 [
-0.03873240489196324,
+0.038732404891963244,
 "W2974772295"
 ]
 ],
@@ -646,7 +646,7 @@
 ],
 "topR": [
 [
-0.1084451233881324,
+0.10844512338813242,
 "W2036321523"
 ],
 [
@@ -746,7 +746,7 @@
 "W4409501049"
 ],
 [
-0.041364906254544115,
+0.04136490625454411,
 "W2345517140"
 ],
 [
@@ -845,11 +845,11 @@
 ],
 "topE": [
 [
-0.1169650587019648,
+0.11696505870196482,
 "W7242542452"
 ],
 [
-0.11235269235678566,
+0.11235269235678569,
 "W4309582568"
 ],
 [
@@ -1126,21 +1126,21 @@
 "W2742667923"
 ],
 [
-0.025267289456015078,
+0.02526728945601508,
 "W2758844066"
 ]
 ],
 "topE": [
 [
-0.2164039663525117,
+0.21640396635251172,
 "W4411717731"
 ],
 [
-0.16685277300382945,
+0.16685277300382947,
 "W3194505134"
 ],
 [
-0.1373754345548238,
+0.13737543455482382,
 "W4388481611"
 ]
 ],
@@ -1225,7 +1225,7 @@
 "W4200631028"
 ],
 [
-0.0604078538778924,
+0.060407853877892416,
 "W2788308032"
 ],
 [
@@ -1312,7 +1312,7 @@
 ],
 "topR": [
 [
-0.02786158763588847,
+0.027861587635888477,
 "W4289526938"
 ],
 [
@@ -1326,7 +1326,7 @@
 ],
 "topE": [
 [
-0.24271120271969165,
+0.24271120271969168,
 "W2045878225"
 ],
 [
@@ -1511,7 +1511,7 @@
 "W4415067475"
 ],
 [
-0.05021617278361902,
+0.05021617278361903,
 "W7225196636"
 ],
 [
@@ -1599,7 +1599,7 @@
 ],
 "topE": [
 [
-0.060100514886079696,
+0.06010051488607968,
 "W4391450537"
 ],
 [
@@ -1671,7 +1671,7 @@
 ],
 "topR": [
 [
-0.04620964992326606,
+0.04620964992326605,
 "W2284270222"
 ],
 [
@@ -1969,7 +1969,7 @@
 ],
 "topE": [
 [
-0.13517250733652283,
+0.1351725073365228,
 "W2131642595"
 ],
 [
@@ -2061,15 +2061,15 @@
 ],
 "topE": [
 [
-0.09939286527620675,
+0.09939286527620673,
 "W4226276855"
 ],
 [
-0.09788908100841398,
+0.09788908100841397,
 "W7224711693"
 ],
 [
-0.06332537546453174,
+0.06332537546453172,
 "W4415078217"
 ]
 ],
@@ -2345,7 +2345,7 @@
 ],
 "topE": [
 [
-0.4297890494986451,
+0.42978904949864516,
 "W4411717731"
 ],
 [
@@ -2427,7 +2427,7 @@
 ],
 "topR": [
 [
-0.03658871127194414,
+0.03658871127194413,
 "W2036321523"
 ],
 [
@@ -2705,7 +2705,7 @@
 "W2047997675"
 ],
 [
-0.04183481672936289,
+0.0418348167293629,
 "W2100199192"
 ],
 [
@@ -2986,7 +2986,7 @@
 ],
 "topR": [
 [
-0.04649616075389711,
+0.04649616075389712,
 "W2345517140"
 ],
 [
@@ -3000,15 +3000,15 @@
 ],
 "topE": [
 [
-0.28048258070780857,
+0.2804825807078085,
 "W4411717731"
 ],
 [
-0.20691385133261372,
+0.20691385133261367,
 "W3194505134"
 ],
 [
-0.15776122399046535,
+0.15776122399046533,
 "W4388481611"
 ]
 ],
@@ -3292,7 +3292,7 @@
 "W1964733056"
 ],
 [
-0.030172224862091233,
+0.03017222486209123,
 "W4394709467"
 ]
 ],
@@ -3364,11 +3364,11 @@
 ],
 "topR": [
 [
-0.04913844365424224,
+0.04913844365424225,
 "W2742667923"
 ],
 [
-0.028627243333396585,
+0.02862724333339659,
 "W2801044354"
 ],
 [
@@ -3378,7 +3378,7 @@
 ],
 "topE": [
 [
-0.08701184904776871,
+0.0870118490477687,
 "W4297252790"
 ],
 [
@@ -3459,7 +3459,7 @@
 ],
 "topR": [
 [
-0.04053310887035836,
+0.04053310887035835,
 "W2742667923"
 ],
 [
@@ -3477,11 +3477,11 @@
 "W4414597616"
 ],
 [
-0.056959994676950024,
+0.05695999467695004,
 "W2791667475"
 ],
 [
-0.052601333481642684,
+0.05260133348164268,
 "W4391385920"
 ]
 ],
@@ -3727,7 +3727,7 @@
 ],
 "topE": [
 [
-0.053918670302984466,
+0.05391867030298445,
 "W7161026324"
 ],
 [
@@ -3812,11 +3812,11 @@
 ],
 "topE": [
 [
-0.24052422662797607,
+0.24052422662797604,
 "W2990410656"
 ],
 [
-0.12178924202888897,
+0.12178924202888894,
 "W4242130214"
 ],
 [
@@ -4207,11 +4207,11 @@
 ],
 "topE": [
 [
-0.08806423080736453,
+0.08806423080736452,
 "W4402984395"
 ],
 [
-0.08449926073607542,
+0.08449926073607539,
 "W4391450537"
 ],
 [
@@ -4299,7 +4299,7 @@
 "W4410303288"
 ],
 [
-0.007576254852936173,
+0.007576254852936174,
 "W2974772295"
 ]
 ],
@@ -4380,7 +4380,7 @@
 ],
 "topR": [
 [
-0.02601788987065085,
+0.026017889870650845,
 "W4409501049"
 ],
 [
@@ -4398,7 +4398,7 @@
 "W1859677373"
 ],
 [
-0.027630780509232913,
+0.02763078050923291,
 "W2170693860"
 ],
 [
@@ -4478,11 +4478,11 @@
 ],
 "topE": [
 [
-0.0744246515618395,
+0.07442465156183951,
 "W4401432105"
 ],
 [
-0.05766145229141574,
+0.057661452291415755,
 "W4414344378"
 ],
 [
@@ -4576,7 +4576,7 @@
 "W3201280339"
 ],
 [
-0.047660835195087986,
+0.04766083519508799,
 "W7166065346"
 ]
 ],
@@ -4650,7 +4650,7 @@
 "W4409501049"
 ],
 [
-0.010403804657486925,
+0.010403804657486927,
 "W2964516972"
 ]
 ],
@@ -4752,11 +4752,11 @@
 ],
 "topE": [
 [
-0.16015449069609908,
+0.16015449069609905,
 "W1887781950"
 ],
 [
-0.15821917490313078,
+0.1582191749031308,
 "W2040746152"
 ],
 [
@@ -4840,11 +4840,11 @@
 ],
 "topE": [
 [
-0.07239244633820222,
+0.07239244633820223,
 "W7214213815"
 ],
 [
-0.06587710633794025,
+0.06587710633794024,
 "W4220770340"
 ],
 [
@@ -4929,11 +4929,11 @@
 "W2925978588"
 ],
 [
-0.13148096725575825,
+0.13148096725575828,
 "W2734484308"
 ],
 [
-0.11196493746965169,
+0.1119649374696517,
 "W2132952280"
 ]
 ],
@@ -5018,7 +5018,7 @@
 "W4362736477"
 ],
 [
-0.07260826960032533,
+0.07260826960032535,
 "W4407073277"
 ]
 ],
@@ -5100,7 +5100,7 @@
 "W4412900192"
 ],
 [
-0.023129615163405615,
+0.023129615163405618,
 "W7208459470"
 ],
 [
@@ -5286,7 +5286,7 @@
 "W4391450537"
 ],
 [
-0.07217664663058145,
+0.07217664663058143,
 "W4402984395"
 ]
 ],
@@ -5372,7 +5372,7 @@
 ],
 "topE": [
 [
-0.10496713717636887,
+0.10496713717636884,
 "W7110665118"
 ],
 [
@@ -5473,7 +5473,7 @@
 "W2159449603"
 ],
 [
-0.09200489309496408,
+0.09200489309496405,
 "W2110999179"
 ],
 [
@@ -5726,11 +5726,11 @@
 ],
 "topE": [
 [
-0.08410207621496384,
+0.08410207621496382,
 "W1975709204"
 ],
 [
-0.07547572863826603,
+0.07547572863826606,
 "W2089723933"
 ],
 [
@@ -5812,7 +5812,7 @@
 ],
 "topE": [
 [
-0.08724298110781606,
+0.08724298110781607,
 "W4416512631"
 ],
 [
@@ -5890,7 +5890,7 @@
 ],
 "topR": [
 [
-0.02969716095465056,
+0.029697160954650553,
 "W4410303288"
 ],
 [
@@ -5904,15 +5904,15 @@
 ],
 "topE": [
 [
-0.03212070313604194,
+0.032120703136041935,
 "W7112488221"
 ],
 [
-0.02951574713796095,
+0.029515747137960954,
 "W4382196088"
 ],
 [
-0.028988127232233256,
+0.028988127232233252,
 "W4309582568"
 ]
 ],
@@ -5999,7 +5999,7 @@
 ],
 "topE": [
 [
-0.06149036453477417,
+0.061490364534774175,
 "W2125102738"
 ],
 [
@@ -6007,7 +6007,7 @@
 "W2110999179"
 ],
 [
-0.0398190547675932,
+0.03981905476759319,
 "W7221980379"
 ]
 ],
@@ -6177,11 +6177,11 @@
 ],
 "topE": [
 [
-0.054527059679689835,
+0.05452705967968983,
 "W4401432105"
 ],
 [
-0.03219395545736902,
+0.032193955457369014,
 "W4414627430"
 ],
 [
@@ -6244,8 +6244,8 @@
 "citR": [],
 "citE": [
 "W2061044423",
-"W2102639000",
-"W2951685917"
+"W2951685917",
+"W2102639000"
 ],
 "topR": [
 [
@@ -6752,7 +6752,7 @@
 "A5107878238",
 "A5106458499",
 "A5170453253",
-"A5170441682",
+"A5110203314",
 "A5170540397",
 "A5076241967",
 "A5052865296",
@@ -6974,7 +6974,7 @@
 ],
 "topR": [
 [
-0.015223135092313376,
+0.015223135092313373,
 "W2801044354"
 ],
 [
@@ -6988,7 +6988,7 @@
 ],
 "topE": [
 [
-0.05474785622263404,
+0.054747856222634034,
 "W7214213815"
 ],
 [
@@ -6996,7 +6996,7 @@
 "W2110999179"
 ],
 [
-0.0347654689829547,
+0.03476546898295471,
 "W2159449603"
 ]
 ],
@@ -7064,7 +7064,7 @@
 ],
 "topR": [
 [
-0.02421001750380078,
+0.024210017503800786,
 "W2758844066"
 ],
 [
@@ -7078,7 +7078,7 @@
 ],
 "topE": [
 [
-0.045572891408275654,
+0.04557289140827566,
 "W4407989238"
 ],
 [
@@ -7086,7 +7086,7 @@
 "W7151038682"
 ],
 [
-0.03757893760858533,
+0.03757893760858532,
 "W3194505134"
 ]
 ],
@@ -7154,7 +7154,7 @@
 ],
 "topE": [
 [
-0.08146686492519646,
+0.08146686492519647,
 "W4200631028"
 ],
 [
@@ -7162,7 +7162,7 @@
 "W2788308032"
 ],
 [
-0.04894413206089115,
+0.04894413206089116,
 "W4302303870"
 ]
 ],
@@ -7326,7 +7326,7 @@
 "W2629818931"
 ],
 [
-0.021724605272263747,
+0.02172460527226374,
 "W4410303288"
 ],
 [
@@ -7964,7 +7964,7 @@
 ],
 "topE": [
 [
-0.10311610884846154,
+0.10311610884846155,
 "W4417292547"
 ],
 [
@@ -8037,7 +8037,7 @@
 "topR": [],
 "topE": [
 [
-0.060382701252809354,
+0.06038270125280934,
 "W2132803409"
 ],
 [
@@ -8045,7 +8045,7 @@
 "W4399404957"
 ],
 [
-0.04871056138052894,
+0.04871056138052895,
 "W7125705324"
 ]
 ],
@@ -8537,7 +8537,7 @@
 "W2791667475"
 ],
 [
-0.059311989963330605,
+0.05931198996333062,
 "W2125102738"
 ],
 [
@@ -8614,7 +8614,7 @@
 "W4309582568"
 ],
 [
-0.02816083477675732,
+0.028160834776757317,
 "W4401844074"
 ],
 [
@@ -9190,62 +9190,6 @@
 "nrefs": 9
 },
 {
-"id": "W7253015061",
-"doi": "10.5281/zenodo.25429855",
-"title": "The Bosonic Remainder of the W Mass from Sirlin's Standard Kernel, Strong-Lock Tube Axial Coupling, Three-Loop Radiative STF Matching, and Embedding-Free Four-Dimensional Booking Lattice Dynamics in Drift Theory",
-"date": "2026-12-19",
-"type": "preprint",
-"venue": "Zenodo (CERN European Organization for Nuclear Research)",
-"url": "https://doi.org/10.5281/zenodo.25429855",
-"authors": [
-"Ronald Fowler"
-],
-"author_ids": [
-"A5074286291"
-],
-"topics": [
-[
-"T10048",
-"Particle physics theoretical and experimental studies",
-0.9976000189781189
-],
-[
-"T10224",
-"Quantum Chromodynamics and Particle Interactions",
-0.0012000000569969416
-],
-[
-"T12516",
-"Advanced Mathematical Theories and Applications",
-0.0006000000284984708
-]
-],
-"abstract": "Version 1.2, December 23, 2026. This preprint reports four verified studies from the ninth wave of the open-problems sprint of December 19, 2026, taking up the four derivations left open in the Open Discussion of the eighth wave. The studies are organized around the two-way Master Equation, and public measurements enter afterward as checks. Where a standard formula is carried in place of a native derivation, it is disclosed at the point of use. First, the borrowed numerical constant Delta r_rem = 0.00643 is replaced by Sirlin's standard one-cycle vertex and box kernel, Delta r_vb^(1) = (alpha(0)/(4 pi s_W^2))[6 + ((7 - 4 s_W^2)/(2 s_W^2)) ln c_W^2] = 0.006615; this is a standard electroweak formula, not a derivation of the bosonic remainder from the Master Equation. With it, M_W = 80.3609 +/- 0.0037 GeV. When compared to CMS (2026), we are +0.65 MeV (+0.07 sigma), and against the five-experiment consistent average the difference is -2.70 MeV (-0.36 sigma) (Developing, standard-kernel translation with measured inputs and dropped higher-order terms; native remainder Open), while CDF II (2022) stays at -7.20 sigma (Open Tension). Second, a Strong-Lock tube hierarchy is computed for the axial coupling g_A: static SU(6) gives 5/3 (Proved Negative), the bare relativistic cavity (x_0 = 2.042787) gives 1.088316 (Miss), exact position-space Peierls-Yoccoz projection gives 1.131570 (Developing), and the Donoghue-Johnson recoil bracket spans [1.224355, 1.305979] with midpoint 1.265167, -0.80% and -7.87 sigma from PDG 1.2754 +/- 0.0013 (Developing). An independent hadronic comparison using the standard Goldberger-Treiman relation g_A = f_pi g_piNN / m_N with measured pion-nucleon inputs gives 1.2895 +/- 0.0113; when compared to PDG 2024, we are +0.0141 (+1.24 sigma). This comparison uses measured inputs and is not a native Drift derivation. Third, exact rational evaluation of d = 3 + epsilon symmetric trace-free (STF) angular averages up to tensor rank 2k = 12 verifies theta = (7/3) lambda_harm + theta_hat = xi + 2 kappa + zeta with theta_hat = 1039/4620, shows that primes 7 and 11 enter at ranks 2k = 6 and 2k = 10, and falsifies four partial truncations against LIGO-Virgo-KAGRA phasing while keeping theta_hat Open. Fourth, three embedding-free random-graph annealing models on N = 256 (k = 8) are Proved Negative by three distinct obstructions (clique collapse, expander trapping, and cycle-length incommensurability). A separate algebraic construction that imposes commuting Master-Equation generators, e_mu e_nu = e_nu e_mu, and a uniform closure period yields the booking lattice, which the standard account lists as four-dimensional (the lattice is the standard way of listing the entries, not a claim that Drift Theory has dimensions); those imposed relations already define the Abelian Cayley lattice, so the construction assumes the lattice structure and is not graded as emergence. Dynamical emergence of the booking lattice listed as four-dimensional from an arbitrary random graph remains Open. The native W mass, read at the W grain through its lepton legs from the muon lifetime, the mass ratio and the recorded Z mass, is 80.4120 GeV: a MISS at +0.0428 GeV (+3.2 sigma) against the PDG evaluation 80.3692 +/- 0.0133 GeV. The values 80.3642 GeV and 80.3609 GeV printed in this paper and its companion papers evaluate the standard on-shell electroweak relation (Sirlin) with measured inputs and a borrowed bosonic remainder; they are comparisons, graded Developing, and the native bosonic remainder is Open. The verification scripts and JSON outputs are included in Fowler_Wave9_Verification_Scripts_2026.zip. Changes in version 1.2: the difference from the five-experiment average is corrected from -2.76 MeV (-0.37 sigma) to -2.70 MeV (-0.36 sigma), and the CMS measurement is cited by its publication year, 2026. The W mass values of this paper are named as comparisons that use Sirlin's standard on-shell relation and a borrowed bosonic remainder, and the native W-grain route, 80.4120 GeV, is stated beside them; the W mass grade against the five consistent experiments is Developing, as in the preprint. Wording that wrote a dimension count as Drift Theory's own now names the standard account; the title keeps its published form, and the Introduction says once that \"four-dimensional\" in it is the standard account's count, not one Drift Theory holds. The book: Drift Theory: I Am We. Paperback https://www.amazon.com/dp/B0HWYGW14Q, Kindle https://www.amazon.com/dp/B0HWPPPZJJ.",
-"arxiv": "",
-"journal_version": false,
-"created": "2026-12-20",
-"fit": 0.0,
-"gate": 1.0,
-"citR": [],
-"citE": [],
-"topR": [],
-"topE": [],
-"isme": false,
-"coauthors": [],
-"your_topics": [
-"Particle physics theoretical and experimental studies"
-],
-"parts": [
-0.0,
-0.0,
-0.0,
-0.0,
-1.0
-],
-"score": 10.0,
-"nrefs": 10
-},
-{
 "id": "W7253878433",
 "doi": "10.5281/zenodo.25487784",
 "title": "Why the Higgs Hierarchy Problem Starts at Zero: Radiative Corrections, Heavy Thresholds, and the Higgs Mass Zone Under delta>0",
@@ -9300,6 +9244,62 @@
 ],
 "score": 10.0,
 "nrefs": 7
+},
+{
+"id": "W7253015061",
+"doi": "10.5281/zenodo.25429855",
+"title": "The Bosonic Remainder of the W Mass from Sirlin's Standard Kernel, Strong-Lock Tube Axial Coupling, Three-Loop Radiative STF Matching, and Embedding-Free Four-Dimensional Booking Lattice Dynamics in Drift Theory",
+"date": "2026-12-19",
+"type": "preprint",
+"venue": "Zenodo (CERN European Organization for Nuclear Research)",
+"url": "https://doi.org/10.5281/zenodo.25429855",
+"authors": [
+"Ronald Fowler"
+],
+"author_ids": [
+"A5074286291"
+],
+"topics": [
+[
+"T10048",
+"Particle physics theoretical and experimental studies",
+0.9976000189781189
+],
+[
+"T10224",
+"Quantum Chromodynamics and Particle Interactions",
+0.0012000000569969416
+],
+[
+"T12516",
+"Advanced Mathematical Theories and Applications",
+0.0006000000284984708
+]
+],
+"abstract": "Version 1.2, December 23, 2026. This preprint reports four verified studies from the ninth wave of the open-problems sprint of December 19, 2026, taking up the four derivations left open in the Open Discussion of the eighth wave. The studies are organized around the two-way Master Equation, and public measurements enter afterward as checks. Where a standard formula is carried in place of a native derivation, it is disclosed at the point of use. First, the borrowed numerical constant Delta r_rem = 0.00643 is replaced by Sirlin's standard one-cycle vertex and box kernel, Delta r_vb^(1) = (alpha(0)/(4 pi s_W^2))[6 + ((7 - 4 s_W^2)/(2 s_W^2)) ln c_W^2] = 0.006615; this is a standard electroweak formula, not a derivation of the bosonic remainder from the Master Equation. With it, M_W = 80.3609 +/- 0.0037 GeV. When compared to CMS (2026), we are +0.65 MeV (+0.07 sigma), and against the five-experiment consistent average the difference is -2.70 MeV (-0.36 sigma) (Developing, standard-kernel translation with measured inputs and dropped higher-order terms; native remainder Open), while CDF II (2022) stays at -7.20 sigma (Open Tension). Second, a Strong-Lock tube hierarchy is computed for the axial coupling g_A: static SU(6) gives 5/3 (Proved Negative), the bare relativistic cavity (x_0 = 2.042787) gives 1.088316 (Miss), exact position-space Peierls-Yoccoz projection gives 1.131570 (Developing), and the Donoghue-Johnson recoil bracket spans [1.224355, 1.305979] with midpoint 1.265167, -0.80% and -7.87 sigma from PDG 1.2754 +/- 0.0013 (Developing). An independent hadronic comparison using the standard Goldberger-Treiman relation g_A = f_pi g_piNN / m_N with measured pion-nucleon inputs gives 1.2895 +/- 0.0113; when compared to PDG 2024, we are +0.0141 (+1.24 sigma). This comparison uses measured inputs and is not a native Drift derivation. Third, exact rational evaluation of d = 3 + epsilon symmetric trace-free (STF) angular averages up to tensor rank 2k = 12 verifies theta = (7/3) lambda_harm + theta_hat = xi + 2 kappa + zeta with theta_hat = 1039/4620, shows that primes 7 and 11 enter at ranks 2k = 6 and 2k = 10, and falsifies four partial truncations against LIGO-Virgo-KAGRA phasing while keeping theta_hat Open. Fourth, three embedding-free random-graph annealing models on N = 256 (k = 8) are Proved Negative by three distinct obstructions (clique collapse, expander trapping, and cycle-length incommensurability). A separate algebraic construction that imposes commuting Master-Equation generators, e_mu e_nu = e_nu e_mu, and a uniform closure period yields the booking lattice, which the standard account lists as four-dimensional (the lattice is the standard way of listing the entries, not a claim that Drift Theory has dimensions); those imposed relations already define the Abelian Cayley lattice, so the construction assumes the lattice structure and is not graded as emergence. Dynamical emergence of the booking lattice listed as four-dimensional from an arbitrary random graph remains Open. The native W mass, read at the W grain through its lepton legs from the muon lifetime, the mass ratio and the recorded Z mass, is 80.4120 GeV: a MISS at +0.0428 GeV (+3.2 sigma) against the PDG evaluation 80.3692 +/- 0.0133 GeV. The values 80.3642 GeV and 80.3609 GeV printed in this paper and its companion papers evaluate the standard on-shell electroweak relation (Sirlin) with measured inputs and a borrowed bosonic remainder; they are comparisons, graded Developing, and the native bosonic remainder is Open. The verification scripts and JSON outputs are included in Fowler_Wave9_Verification_Scripts_2026.zip. Changes in version 1.2: the difference from the five-experiment average is corrected from -2.76 MeV (-0.37 sigma) to -2.70 MeV (-0.36 sigma), and the CMS measurement is cited by its publication year, 2026. The W mass values of this paper are named as comparisons that use Sirlin's standard on-shell relation and a borrowed bosonic remainder, and the native W-grain route, 80.4120 GeV, is stated beside them; the W mass grade against the five consistent experiments is Developing, as in the preprint. Wording that wrote a dimension count as Drift Theory's own now names the standard account; the title keeps its published form, and the Introduction says once that \"four-dimensional\" in it is the standard account's count, not one Drift Theory holds. The book: Drift Theory: I Am We. Paperback https://www.amazon.com/dp/B0HWYGW14Q, Kindle https://www.amazon.com/dp/B0HWPPPZJJ.",
+"arxiv": "",
+"journal_version": false,
+"created": "2026-12-20",
+"fit": 0.0,
+"gate": 1.0,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [],
+"isme": false,
+"coauthors": [],
+"your_topics": [
+"Particle physics theoretical and experimental studies"
+],
+"parts": [
+0.0,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"score": 10.0,
+"nrefs": 10
 },
 {
 "id": "W7252994835",
@@ -10219,11 +10219,11 @@
 ],
 "topE": [
 [
-0.098476607241942,
+0.09847660724194199,
 "W4223919837"
 ],
 [
-0.047670958459442615,
+0.04767095845944262,
 "W4416512631"
 ],
 [
@@ -12696,7 +12696,7 @@
 "topR": [],
 "topE": [
 [
-0.026490042334042774,
+0.02649004233404278,
 "W7221537607"
 ],
 [
@@ -12802,7 +12802,7 @@
 "W2113808159"
 ],
 [
-0.026379847707854107,
+0.02637984770785411,
 "W2461309091"
 ]
 ],
@@ -13222,7 +13222,7 @@
 ],
 "topE": [
 [
-0.03473642263681671,
+0.034736422636816706,
 "W4394996760"
 ],
 [
@@ -13546,11 +13546,11 @@
 "W3169363963"
 ],
 [
-0.03265623019733112,
+0.03265623019733111,
 "W4399404957"
 ],
 [
-0.03117677632732749,
+0.031176776327327488,
 "W7125705324"
 ]
 ],
@@ -13764,11 +13764,11 @@
 ],
 "topE": [
 [
-0.06973512343378115,
+0.06973512343378113,
 "W3186509996"
 ],
 [
-0.06943484639884873,
+0.06943484639884871,
 "W4394996760"
 ],
 [
@@ -13992,7 +13992,7 @@
 ],
 "topE": [
 [
-0.05948714775628524,
+0.05948714775628523,
 "W4399152026"
 ],
 [
@@ -14342,7 +14342,7 @@
 "W2083182815"
 ],
 [
-0.028342823263763594,
+0.02834282326376359,
 "W7221537607"
 ]
 ],
@@ -15017,15 +15017,15 @@
 ],
 "topE": [
 [
-0.07419256366500879,
+0.0741925636650088,
 "W4410367357"
 ],
 [
-0.06716057026179417,
+0.06716057026179419,
 "W4405494428"
 ],
 [
-0.06400601415463786,
+0.06400601415463787,
 "W7223984553"
 ]
 ],
@@ -15449,6 +15449,75 @@
 ],
 "score": 4.9,
 "nrefs": 0
+},
+{
+"id": "W7253889580",
+"doi": "10.5281/zenodo.25485855",
+"title": "Conditional Sensitivity Shortfall, Exposure-Budget Reconciliation, and Detector-Requirement Surface for Terahertz Antiferromagnetic Axion-Magnon Haloscopes",
+"date": "2026-12-21",
+"type": "preprint",
+"venue": "Zenodo (CERN European Organization for Nuclear Research)",
+"url": "https://doi.org/10.5281/zenodo.25485855",
+"authors": [
+"Robert Kadlec"
+],
+"author_ids": [
+"A5164455646"
+],
+"topics": [
+[
+"T11090",
+"Dark Matter and Cosmic Phenomena",
+0.9437999725341797
+],
+[
+"T11993",
+"Atomic and Subatomic Physics Research",
+0.0034000000450760126
+],
+[
+"T10463",
+"Pulsars and Gravitational Waves Research",
+0.002300000051036477
+]
+],
+"abstract": "Conditional sensitivity shortfall, exact exposure-budget reconciliation, and rate-level detector-requirement surface for terahertz antiferromagnetic axion-magnon haloscopes: deriving the compensated two-sublattice AFMR absorbed-power law directly from χ_⊥ = μ_0 M_tot / (2 B_E) (exact 1/4 prefactor verified against direct 4×4 linearized LLG inversion to 5.18e-5) yields a compensated-AFMR 95% CL_s benchmark of 7.03e-12 (43.9× aligned / 53.8× isotropic above NGC 4258; isotropic shortfall range 43.6-407.4×), while 55-digit mpmath exact positive-series Poisson right-tail inversion certifies minimal global-5σ per-step dwell t_55 = 4,167,080.595 days/step (k_th = 36,042,889, p = 2.8665150e-11 ≤ α_glb, matching F^4 scaling to 0.0002%). Version 5.0.0 supersedes v4.0.0 (10.5281/zenodo.25595214) under Concept DOI 10.5281/zenodo.25485855, incorporating updated numerical, bibliographic, and offline reproducibility verification. Physics, LLG & Detector-Surface Closures: Fixed Eq. (4) factor-of-2 prefactor (1/4 vs. 1/2) and added a 4×4 canted-AFM LLG counterexample (Q = 138.76 vs. bare Q_m = 16,667) re-scoping Eq. (2) as a single-macrospin proxy; replaced SciPy's extreme-tail Poisson overshoot (>11%) with 55-digit mpmath minimality-certified inversion; corrected Φ SI units to s^{3/2} and centered the requirement surface on Ψ (s, R_dc-independent in the exact zero-median regime b_step ≤ ln 2 ≈ 0.693); updated the QUAX 2020 radiometer cross-check to measured T_sys = 0.99 K and physical YIG spin density (S_eff = 1/2, 3.80e-11, band 3.06-5.59e-11). Pure POSIX LF & Deterministic Offline Verification: Enforced 100% pure POSIX LF across all non-binary release files (verified via full git init -> commit -> clone -> verify_big3_offline.py round-trip), non-mutating --isolated-temp regeneration, 2× consecutive zero-mutation cold-extract offline replays (NO_NETWORK=1 python -B -O verify_big3_offline.py --outer-pdf...), exact 40/40 Table 1 rounding bindings, 15/15 verified citations (0 retracted), 0 bare asserts, 0 privacy hits, 0 Overfull hboxes, byte-identical 6-page outer/inner PDFs, and a 45/45 automated integrity test matrix. Bundle Contents: Study_25595214_THz_AFM_AxionMagnon_v5_BIG3.zip (18 deterministic pure-LF entries), Study_25595214_THz_AFM_AxionMagnon_v5_BIG3.pdf (6 pages, byte-identical to inner PDF), and SHA256SUMS.txt.",
+"arxiv": "",
+"journal_version": false,
+"created": "2026-12-22",
+"fit": 0.045,
+"gate": 0.45,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [
+[
+0.020816479728928892,
+"W7133312413"
+],
+[
+0.017497567524611634,
+"W4389333415"
+],
+[
+0.017108489216275974,
+"W7125705324"
+]
+],
+"isme": false,
+"coauthors": [],
+"your_topics": [
+"Dark Matter and Cosmic Phenomena"
+],
+"parts": [
+0.0,
+0.0,
+0.06,
+0.0,
+0.99
+],
+"score": 4.9,
+"nrefs": 15
 },
 {
 "id": "W7253993042",
@@ -15907,7 +15976,7 @@
 ],
 "topE": [
 [
-0.04873316066830039,
+0.0487331606683004,
 "W3194505134"
 ],
 [
@@ -15915,7 +15984,7 @@
 "W3205977211"
 ],
 [
-0.04121553131320375,
+0.041215531313203754,
 "W4388481611"
 ]
 ],
@@ -16186,75 +16255,6 @@
 0.0,
 0.0,
 0.42
-],
-"score": 4.2,
-"nrefs": 7
-},
-{
-"id": "W7253889580",
-"doi": "10.5281/zenodo.25485855",
-"title": "Conditional Sensitivity Shortfall, Exposure-Budget Reconciliation, and Detector-Requirement Surface for Terahertz Antiferromagnetic Axion-Magnon Haloscopes",
-"date": "2026-12-21",
-"type": "preprint",
-"venue": "Zenodo (CERN European Organization for Nuclear Research)",
-"url": "https://doi.org/10.5281/zenodo.25485855",
-"authors": [
-"Robert Kadlec"
-],
-"author_ids": [
-"A5164455646"
-],
-"topics": [
-[
-"T11090",
-"Dark Matter and Cosmic Phenomena",
-0.9535999894142151
-],
-[
-"T11993",
-"Atomic and Subatomic Physics Research",
-0.00279999990016222
-],
-[
-"T12450",
-"Radio Astronomy Observations and Technology",
-0.002099999925121665
-]
-],
-"abstract": "Conditional sensitivity shortfall, exact exposure-budget reconciliation, and rate-level detector-requirement surface for terahertz antiferromagnetic axion-magnon haloscopes: deriving the compensated two-sublattice AFMR absorbed-power law directly from χ_⊥ = μ_0 M_tot / (2 B_E) (exact 1/4 prefactor verified against direct 4×4 linearized LLG inversion to 5.18e-5) yields a compensated-AFMR 95% CL_s benchmark of 7.03e-12 (43.9× aligned / 53.8× isotropic above NGC 4258; isotropic shortfall range 43.6-407.4×), while 55-digit mpmath exact positive-series Poisson right-tail inversion certifies minimal global-5σ per-step dwell t_55 = 4,167,080.595 days/step (k_th = 36,042,889, p = 2.8665150e-11 ≤ α_glb, matching F^4 scaling to 0.0002%). Version 5.0.0 (Post-6B Gold-Master BIG3 Release) supersedes v4.0.0 (10.5281/zenodo.25595214) under Concept DOI 10.5281/zenodo.25485855 following complete closure of Layer-1 (Codex CLI + Claude CLI) and Layer-2 Web Frontier Phase 6B (ChatGPT 6.3 Astra Pro + Claude Opus 5.5 High) blind adversarial audits and unanimous 2-family post-6B Delta CLI sign-off (PASS_GO_ZENODO, Codex CLI + Claude CLI, 0 open P0, 0 blocking P1). Physics, LLG & Detector-Surface Closures: Fixed Eq. (4) factor-of-2 prefactor (1/4 vs. 1/2) and added a 4×4 canted-AFM LLG counterexample (Q = 138.76 vs. bare Q_m = 16,667) re-scoping Eq. (2) as a single-macrospin proxy; replaced SciPy's extreme-tail Poisson overshoot (>11%) with 55-digit mpmath minimality-certified inversion; corrected Φ SI units to s^{3/2} and centered the requirement surface on Ψ (s, R_dc-independent in the exact zero-median regime b_step ≤ ln 2 ≈ 0.693); updated the QUAX 2020 radiometer cross-check to measured T_sys = 0.99 K and physical YIG spin density (S_eff = 1/2, 3.80e-11, band 3.06-5.59e-11). Pure POSIX LF & Deterministic BIG3 Verification: Enforced 100% pure POSIX LF across all non-binary release files (verified via full git init -> commit -> clone -> verify_big3_offline.py round-trip), non-mutating --isolated-temp regeneration, 2× consecutive zero-mutation cold-extract offline replays (NO_NETWORK=1 python -B -O verify_big3_offline.py --outer-pdf ...), exact 40/40 Table 1 rounding bindings, 15/15 verified citations (0 retracted), 0 bare asserts, 0 privacy hits, 0 Overfull hboxes, byte-identical 6-page outer/inner PDFs, and a 45/45 Class I-III adversarial mutation matrix. Bundle Contents: Study_25595214_THz_AFM_AxionMagnon_v5_BIG3.zip (18 deterministic pure-LF entries), Study_25595214_THz_AFM_AxionMagnon_v5_BIG3.pdf (6 pages, byte-identical to inner PDF), and SHA256SUMS.txt.",
-"arxiv": "",
-"journal_version": false,
-"created": "2026-12-22",
-"fit": 0.037,
-"gate": 0.37,
-"citR": [],
-"citE": [],
-"topR": [],
-"topE": [
-[
-0.031673522125277076,
-"W7133312413"
-],
-[
-0.02462386114331695,
-"W4297252790"
-],
-[
-0.021221606952636682,
-"W7125705324"
-]
-],
-"isme": false,
-"coauthors": [],
-"your_topics": [
-"Dark Matter and Cosmic Phenomena"
-],
-"parts": [
-0.0,
-0.0,
-0.09,
-0.0,
-0.99
 ],
 "score": 4.2,
 "nrefs": 7
@@ -17457,7 +17457,7 @@
 ],
 "topE": [
 [
-0.041622903395356244,
+0.04162290339535624,
 "W4407073277"
 ],
 [
@@ -17754,7 +17754,7 @@
 "W3121089064"
 ],
 [
-0.033888833237981045,
+0.03388883323798104,
 "W7125705324"
 ]
 ],
@@ -20421,15 +20421,15 @@
 ],
 "topE": [
 [
-0.030062908652273693,
+0.03006290865227369,
 "W4306908689"
 ],
 [
-0.017007899899457123,
+0.01700789989945712,
 "W3115169313"
 ],
 [
-0.016080262846734878,
+0.01608026284673488,
 "W3127784318"
 ]
 ],
@@ -21018,7 +21018,7 @@
 "W2045120204"
 ],
 [
-0.025135931732167792,
+0.0251359317321678,
 "W7221537607"
 ]
 ],
@@ -21559,151 +21559,6 @@
 "nrefs": 35
 },
 {
-"id": "W7240101160",
-"doi": "10.1017/aog.2026.10066",
-"title": "Drilling for the Radio Neutrino Observatory in Greenland (RNO-G): field performance of BigRAID",
-"date": "2026-12-21",
-"type": "article",
-"venue": "Annals of Glaciology",
-"url": "https://doi.org/10.1017/aog.2026.10066",
-"authors": [
-"D. Tosi",
-"Jason Chan",
-"Mirko Kugelmeier",
-"Emma Fisher",
-"Chris Kerr",
-"Scott Polfrey",
-"Julius Rix",
-"James Veale"
-],
-"author_ids": [
-"A5054806056",
-"A5164113803",
-"A5119706629",
-"A5164402627",
-"A5164470242",
-"A5020143968",
-"A5026665059",
-"A5116620641"
-],
-"topics": [
-[
-"T10818",
-"Astrophysics and Cosmic Phenomena",
-0.24770000576972961
-],
-[
-"T10921",
-"Neutrino Physics Research",
-0.17190000414848328
-],
-[
-"T11044",
-"Particle Detector Development and Performance",
-0.12229999899864197
-]
-],
-"abstract": "The Radio Neutrino Observatory in Greenland (RNO-G) is designed to detect ultra-high-energy neutrinos by capturing the radio signals generated when these rare particles interact with glacial ice. Located near Summit Station on the Greenland ice sheet, RNO-G will ultimately consist of 35 autonomous stations, each spaced 1.25 km apart and equipped with arrays of in-ice antennas. A key component of each station is a set of three subsurface strings of antennas, which require boreholes that are approximately 100 meters deep and more than 285 mm wide in diameter. Construction of the observatory began in 2021, and eight stations have been deployed to date. To meet the drilling requirements, the project utilizes the BigRAID system. Developed through a collaboration between the University of Wisconsin-Madison, the British Antarctic Survey (BAS), and the RNO-G Collaboration, BigRAID is being continually refined to improve its reliability, enhance drilling speed, and incorporate advanced automation and control software. This paper will review recent upgrades to the drill and assess its performance in the field through the four seasons of drilling.",
-"arxiv": "2611.34772",
-"journal_version": true,
-"created": "2026-11-27",
-"fit": 0.0,
-"gate": 1.0,
-"citR": [],
-"citE": [],
-"topR": [],
-"topE": [
-[
-0.014410067066436716,
-"W4311771933"
-]
-],
-"isme": false,
-"coauthors": [],
-"your_topics": [
-"Neutrino Physics Research"
-],
-"parts": [
-0.0,
-0.0,
-0.04,
-0.0,
-0.08
-],
-"score": 1.4,
-"nrefs": 6
-},
-{
-"id": "W7253143264",
-"doi": "10.5281/zenodo.25457555",
-"title": "The First-Mover Advantage in the Creation of Matter",
-"date": "2026-12-20",
-"type": "article",
-"venue": "Zenodo (CERN European Organization for Nuclear Research)",
-"url": "https://doi.org/10.5281/zenodo.25457555",
-"authors": [
-"James E Beecham"
-],
-"author_ids": [
-"A5003597313"
-],
-"topics": [
-[
-"T10048",
-"Particle physics theoretical and experimental studies",
-0.7588000297546387
-],
-[
-"T10095",
-"Cosmology and Gravitation Theories",
-0.13950000703334808
-],
-[
-"T11090",
-"Dark Matter and Cosmic Phenomena",
-0.017999999225139618
-]
-],
-"abstract": "Why does ordinary matter dominate the observable universe when electrons and positrons havecorresponding charge magnitudes, masses and mobilities? This paper proposes that thedistinction may lie not in an intrinsic superiority of the electron but in the circumstances createdby the first successful matter-generating configurations. Under Space-Phase (SP3) theory, elasticresponses may spread influence, while inelastic reorganizations may leave persistent mediumconditioning. If the initial electron-conditioned pathway facilitates complementary protonformation, and subsequent formations reinforce that conditioning while disadvantaging thecharge-conjugate pathway, a small fluctuation could develop into a sustained preference. The proposal is informed by the roles of mobile electrons and less mobile ions in plasmas, thelocally induced handedness of spiral galaxies, and amplification of chirality in competingchemical systems. These analogies motivate a mechanism; they do not establish a sharedmicroscopic law. A phenomenological model illustrates competing outcomes, identifies the needfor net baryon-number generation and proposes controlled charge-conjugate experiments. Theobserved scarcity of cosmic antimatter is compatible with preferential formation, but cannot byitself establish that a comparable primordial population never existed.",
-"arxiv": "",
-"journal_version": false,
-"created": "2026-12-21",
-"fit": 0.009,
-"gate": 0.09,
-"citR": [],
-"citE": [],
-"topR": [],
-"topE": [
-[
-0.14688161403284733,
-"W4404288111"
-],
-[
-0.1325966642790035,
-"W4409455290"
-],
-[
-0.04368145897779338,
-"W4417010022"
-]
-],
-"isme": false,
-"coauthors": [],
-"your_topics": [
-"Particle physics theoretical and experimental studies",
-"Dark Matter and Cosmic Phenomena"
-],
-"parts": [
-0.0,
-0.0,
-0.42,
-0.0,
-0.85
-],
-"score": 1.4,
-"nrefs": 1
-},
-{
 "id": "W7253833516",
 "doi": "10.5281/zenodo.25485879",
 "title": "Quantized Spacetime Curvature and Singularity Suppression via an Intrinsic Force and a Four-Volume Areal Vector Field",
@@ -21784,6 +21639,151 @@
 ],
 "score": 1.4,
 "nrefs": 13
+},
+{
+"id": "W7240101160",
+"doi": "10.1017/aog.2026.10066",
+"title": "Drilling for the Radio Neutrino Observatory in Greenland (RNO-G): field performance of BigRAID",
+"date": "2026-12-21",
+"type": "article",
+"venue": "Annals of Glaciology",
+"url": "https://doi.org/10.1017/aog.2026.10066",
+"authors": [
+"D. Tosi",
+"Jason Chan",
+"Mirko Kugelmeier",
+"Emma Fisher",
+"Chris Kerr",
+"Scott Polfrey",
+"Julius Rix",
+"James Veale"
+],
+"author_ids": [
+"A5054806056",
+"A5164113803",
+"A5119706629",
+"A5164402627",
+"A5164470242",
+"A5020143968",
+"A5026665059",
+"A5116620641"
+],
+"topics": [
+[
+"T10818",
+"Astrophysics and Cosmic Phenomena",
+0.24770000576972961
+],
+[
+"T10921",
+"Neutrino Physics Research",
+0.17190000414848328
+],
+[
+"T11044",
+"Particle Detector Development and Performance",
+0.12229999899864197
+]
+],
+"abstract": "The Radio Neutrino Observatory in Greenland (RNO-G) is designed to detect ultra-high-energy neutrinos by capturing the radio signals generated when these rare particles interact with glacial ice. Located near Summit Station on the Greenland ice sheet, RNO-G will ultimately consist of 35 autonomous stations, each spaced 1.25 km apart and equipped with arrays of in-ice antennas. A key component of each station is a set of three subsurface strings of antennas, which require boreholes that are approximately 100 meters deep and more than 285 mm wide in diameter. Construction of the observatory began in 2021, and eight stations have been deployed to date. To meet the drilling requirements, the project utilizes the BigRAID system. Developed through a collaboration between the University of Wisconsin-Madison, the British Antarctic Survey (BAS), and the RNO-G Collaboration, BigRAID is being continually refined to improve its reliability, enhance drilling speed, and incorporate advanced automation and control software. This paper will review recent upgrades to the drill and assess its performance in the field through the four seasons of drilling.",
+"arxiv": "2611.34772",
+"journal_version": true,
+"created": "2026-11-27",
+"fit": 0.0,
+"gate": 1.0,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [
+[
+0.01331396424401737,
+"W4311771933"
+]
+],
+"isme": false,
+"coauthors": [],
+"your_topics": [
+"Neutrino Physics Research"
+],
+"parts": [
+0.0,
+0.0,
+0.04,
+0.0,
+0.08
+],
+"score": 1.4,
+"nrefs": 7
+},
+{
+"id": "W7253143264",
+"doi": "10.5281/zenodo.25457555",
+"title": "The First-Mover Advantage in the Creation of Matter",
+"date": "2026-12-20",
+"type": "article",
+"venue": "Zenodo (CERN European Organization for Nuclear Research)",
+"url": "https://doi.org/10.5281/zenodo.25457555",
+"authors": [
+"James E Beecham"
+],
+"author_ids": [
+"A5003597313"
+],
+"topics": [
+[
+"T10048",
+"Particle physics theoretical and experimental studies",
+0.7588000297546387
+],
+[
+"T10095",
+"Cosmology and Gravitation Theories",
+0.13950000703334808
+],
+[
+"T11090",
+"Dark Matter and Cosmic Phenomena",
+0.017999999225139618
+]
+],
+"abstract": "Why does ordinary matter dominate the observable universe when electrons and positrons havecorresponding charge magnitudes, masses and mobilities? This paper proposes that thedistinction may lie not in an intrinsic superiority of the electron but in the circumstances createdby the first successful matter-generating configurations. Under Space-Phase (SP3) theory, elasticresponses may spread influence, while inelastic reorganizations may leave persistent mediumconditioning. If the initial electron-conditioned pathway facilitates complementary protonformation, and subsequent formations reinforce that conditioning while disadvantaging thecharge-conjugate pathway, a small fluctuation could develop into a sustained preference. The proposal is informed by the roles of mobile electrons and less mobile ions in plasmas, thelocally induced handedness of spiral galaxies, and amplification of chirality in competingchemical systems. These analogies motivate a mechanism; they do not establish a sharedmicroscopic law. A phenomenological model illustrates competing outcomes, identifies the needfor net baryon-number generation and proposes controlled charge-conjugate experiments. Theobserved scarcity of cosmic antimatter is compatible with preferential formation, but cannot byitself establish that a comparable primordial population never existed.",
+"arxiv": "",
+"journal_version": false,
+"created": "2026-12-21",
+"fit": 0.009,
+"gate": 0.09,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [
+[
+0.14688161403284733,
+"W4404288111"
+],
+[
+0.1325966642790035,
+"W4409455290"
+],
+[
+0.04368145897779338,
+"W4417010022"
+]
+],
+"isme": false,
+"coauthors": [],
+"your_topics": [
+"Particle physics theoretical and experimental studies",
+"Dark Matter and Cosmic Phenomena"
+],
+"parts": [
+0.0,
+0.0,
+0.42,
+0.0,
+0.85
+],
+"score": 1.4,
+"nrefs": 1
 },
 {
 "id": "W7253020529",
@@ -23470,7 +23470,7 @@
 "W1962172028"
 ],
 [
-0.018579610734799544,
+0.01857961073479954,
 "W3127784318"
 ],
 [
@@ -23628,65 +23628,6 @@
 "nrefs": 26
 },
 {
-"id": "W7253732337",
-"doi": "10.5281/zenodo.25467164",
-"title": "Sharp corner decay and signed low-energy response in an open SU(3) Wilson vacuum - Boundary energies, local moments and weak commutators",
-"date": "2026-12-21",
-"type": "preprint",
-"venue": "Zenodo (CERN European Organization for Nuclear Research)",
-"url": "https://doi.org/10.5281/zenodo.25467164",
-"authors": [
-"Ken Umeno"
-],
-"author_ids": [
-"A5001619132"
-],
-"topics": [
-[
-"T10224",
-"Quantum Chromodynamics and Particle Interactions",
-0.8378999829292297
-],
-[
-"T11022",
-"Spectral Theory in Mathematical Physics",
-0.07680000364780426
-],
-[
-"T10899",
-"Advanced Operator Algebra Research",
-0.008999999612569809
-]
-],
-"abstract": "A trial field transported across a growing lattice can acquire a large kinetic cost even when the physical observable is local. We stop the trial at an artificial wall and retain its boundary error. On a complete cubic complex with three free low faces we prove a sharp 7/2 exponent for the local norm of a minimizing curl. We compare boundary energies with and without a fixed defect and use a three-face filling to propagate local fourth moments. A weak commutator estimate then bounds the spectral measure of four residuals in a single Wilson vacuum, including the cross terms between source and force. Under the stated local inputs and a deletion bound on one outer box, the low-frequency correction is below .188K at every size for 0 < δ ≤ 2^−532, and below .005970K for 0 < δ ≤ 2^−568. Here K is a fixed four-column reference form. We give a separate finite-size result through δ = 2^−416. The full response comparison uses three additional shifted estimates. The bounds allow low-energy spectral weight and leave the physical mass gap open.",
-"arxiv": "",
-"journal_version": false,
-"created": "2026-12-21",
-"fit": 0.0,
-"gate": 1.0,
-"citR": [],
-"citE": [],
-"topR": [],
-"topE": [
-[
-0.018422419517700756,
-"W7206169807"
-]
-],
-"isme": false,
-"coauthors": [],
-"your_topics": [],
-"parts": [
-0.0,
-0.0,
-0.05,
-0.0,
-0.0
-],
-"score": 0.8,
-"nrefs": 12
-},
-{
 "id": "W7163200666",
 "doi": "10.3390/sym18122162",
 "title": "Emergent Lorentz Invariance in the Selection–Stitch Model: Alternating Checks, the D4 History Lattice, and Reflection Positivity",
@@ -23748,6 +23689,65 @@
 ],
 "score": 0.8,
 "nrefs": 37
+},
+{
+"id": "W7253732337",
+"doi": "10.5281/zenodo.25467164",
+"title": "Sharp corner decay and signed low-energy response in an open SU(3) Wilson vacuum - Boundary energies, local moments and weak commutators",
+"date": "2026-12-21",
+"type": "preprint",
+"venue": "Zenodo (CERN European Organization for Nuclear Research)",
+"url": "https://doi.org/10.5281/zenodo.25467164",
+"authors": [
+"Ken Umeno"
+],
+"author_ids": [
+"A5001619132"
+],
+"topics": [
+[
+"T10224",
+"Quantum Chromodynamics and Particle Interactions",
+0.8378999829292297
+],
+[
+"T11022",
+"Spectral Theory in Mathematical Physics",
+0.07680000364780426
+],
+[
+"T10899",
+"Advanced Operator Algebra Research",
+0.008999999612569809
+]
+],
+"abstract": "A trial field transported across a growing lattice can acquire a large kinetic cost even when the physical observable is local. We stop the trial at an artificial wall and retain its boundary error. On a complete cubic complex with three free low faces we prove a sharp 7/2 exponent for the local norm of a minimizing curl. We compare boundary energies with and without a fixed defect and use a three-face filling to propagate local fourth moments. A weak commutator estimate then bounds the spectral measure of four residuals in a single Wilson vacuum, including the cross terms between source and force. Under the stated local inputs and a deletion bound on one outer box, the low-frequency correction is below .188K at every size for 0 < δ ≤ 2^−532, and below .005970K for 0 < δ ≤ 2^−568. Here K is a fixed four-column reference form. We give a separate finite-size result through δ = 2^−416. The full response comparison uses three additional shifted estimates. The bounds allow low-energy spectral weight and leave the physical mass gap open.",
+"arxiv": "",
+"journal_version": false,
+"created": "2026-12-21",
+"fit": 0.0,
+"gate": 1.0,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [
+[
+0.018422419517700756,
+"W7206169807"
+]
+],
+"isme": false,
+"coauthors": [],
+"your_topics": [],
+"parts": [
+0.0,
+0.0,
+0.05,
+0.0,
+0.0
+],
+"score": 0.8,
+"nrefs": 12
 },
 {
 "id": "W7253423016",
@@ -25802,6 +25802,73 @@
 "nrefs": 31
 },
 {
+"id": "W7253057547",
+"doi": "10.5281/zenodo.25410042",
+"title": "From Conservation to Teleology: Holographic Area Bounds, Hilbert Geometry, and Emergent Directionality in a Unitary Cosmos",
+"date": "2026-12-19",
+"type": "preprint",
+"venue": "Zenodo (CERN European Organization for Nuclear Research)",
+"url": "https://doi.org/10.5281/zenodo.25410042",
+"authors": [
+"Robert Pitterman Pitterman"
+],
+"author_ids": [
+"A5169718103"
+],
+"topics": [
+[
+"T10025",
+"Black Holes and Theoretical Physics",
+0.48410001397132874
+],
+[
+"T14299",
+"Complex Systems and Dynamics",
+0.0892999991774559
+],
+[
+"T10095",
+"Cosmology and Gravitation Theories",
+0.08560000360012054
+]
+],
+"abstract": "A central tension in natural philosophy lies in reconciling time-symmetric, strictly conserved physical laws with the emergence of directional, structured complexity. This paper traces a causal chain from fundamental conservation invariants to macroscopic teleological directionality without invoking internal causal violations, backward-in-time finalism, or category errors between energy and information. First, we establish an explicit epistemic demarcation separating empirical thresholds, mathematical dualities, and philosophical synthesis, distinguishing energy (the local thermodynamic budget required to instantiate states) from entropy (the dimensionless count of distinguishable microstates). Second, we demonstrate how coupling quasi-local energy limits and quantum unitarity within a finite radius enforces a gravitational cutoff, collapsing the Bekenstein bound into the two-dimensional area limit (I_max = S_max / (k_B ln 2) proportional to A) and capping our observer-dependent de Sitter cosmic event horizon (~16.5 billion light-years) at approximately 10^122 bits. Third, we examine how finite Hilbert-space dimensionality, Laplace-Beltrami mode truncation, and partial-trace entanglement entropy connect holographic bounds to algorithmic compression, logical depth, and environmental decoherence, producing constrained phase-space channeling and internal predictive modeling in biological agents. Finally, through the Principle of Architectural Realism, Inference to the Best Explanation, and a modest Principle of Sufficient Reason contrasting inclining versus necessitating reasons, we show how syntax without semantics points toward an analytical observer and transcendent ontological ground.",
+"arxiv": "",
+"journal_version": false,
+"created": "2026-12-20",
+"fit": 0.012,
+"gate": 0.12,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [
+[
+0.10864030936652537,
+"W4412900192"
+],
+[
+0.0487833948731518,
+"W2099822476"
+],
+[
+0.017053186872727458,
+"W3186509996"
+]
+],
+"isme": false,
+"coauthors": [],
+"your_topics": [],
+"parts": [
+0.0,
+0.0,
+0.31,
+0.0,
+0.0
+],
+"score": 0.6,
+"nrefs": 18
+},
+{
 "id": "W7253868620",
 "doi": "10.5281/zenodo.25505974",
 "title": "SHARP BOUNDARY COERCIVITY AND EXACT SPECTRAL REDUCTION IN LATTICE YANG–MILLS THEORY",
@@ -26311,73 +26378,6 @@
 ],
 "score": 0.5,
 "nrefs": 26
-},
-{
-"id": "W7253057547",
-"doi": "10.5281/zenodo.25410042",
-"title": "From Conservation to Teleology: Holographic Area Bounds, Hilbert Geometry, and Emergent Directionality in a Unitary Cosmos",
-"date": "2026-12-19",
-"type": "preprint",
-"venue": "Zenodo (CERN European Organization for Nuclear Research)",
-"url": "https://doi.org/10.5281/zenodo.25410042",
-"authors": [
-"Robert Pitterman Pitterman"
-],
-"author_ids": [
-"A5169718103"
-],
-"topics": [
-[
-"T10025",
-"Black Holes and Theoretical Physics",
-0.48410001397132874
-],
-[
-"T14299",
-"Complex Systems and Dynamics",
-0.0892999991774559
-],
-[
-"T10095",
-"Cosmology and Gravitation Theories",
-0.08560000360012054
-]
-],
-"abstract": "A central tension in natural philosophy lies in reconciling time-symmetric, strictly conserved physical laws with the emergence of directional, structured complexity. This paper traces a causal chain from fundamental conservation invariants to macroscopic teleological directionality without invoking internal causal violations, backward-in-time finalism, or category errors between energy and information. First, we establish an explicit epistemic demarcation separating empirical thresholds, mathematical dualities, and philosophical synthesis, distinguishing energy (the local thermodynamic budget required to instantiate states) from entropy (the dimensionless count of distinguishable microstates). Second, we demonstrate how coupling quasi-local energy limits and quantum unitarity within a finite radius enforces a gravitational cutoff, collapsing the Bekenstein bound into the two-dimensional area limit (I_max = S_max / (k_B ln 2) proportional to A) and capping our observer-dependent de Sitter cosmic event horizon (~16.5 billion light-years) at approximately 10^122 bits. Third, we examine how finite Hilbert-space dimensionality, Laplace-Beltrami mode truncation, and partial-trace entanglement entropy connect holographic bounds to algorithmic compression, logical depth, and environmental decoherence, producing constrained phase-space channeling and internal predictive modeling in biological agents. Finally, through the Principle of Architectural Realism, Inference to the Best Explanation, and a modest Principle of Sufficient Reason contrasting inclining versus necessitating reasons, we show how syntax without semantics points toward an analytical observer and transcendent ontological ground.",
-"arxiv": "",
-"journal_version": false,
-"created": "2026-12-20",
-"fit": 0.009,
-"gate": 0.09,
-"citR": [],
-"citE": [],
-"topR": [],
-"topE": [
-[
-0.1282349493346638,
-"W4412900192"
-],
-[
-0.027556582110861264,
-"W2099822476"
-],
-[
-0.020128942630685927,
-"W3186509996"
-]
-],
-"isme": false,
-"coauthors": [],
-"your_topics": [],
-"parts": [
-0.0,
-0.0,
-0.37,
-0.0,
-0.0
-],
-"score": 0.5,
-"nrefs": 13
 },
 {
 "id": "W7253603028",
@@ -28640,6 +28640,69 @@
 "nrefs": 83
 },
 {
+"id": "W7253784669",
+"doi": "10.5281/zenodo.25461778",
+"title": "Proposed Constraints on Closed Tension Manifold Geometry Using Nuclear Giant Dipole Resonance",
+"date": "2026-12-20",
+"type": "preprint",
+"venue": "Zenodo (CERN European Organization for Nuclear Research)",
+"url": "https://doi.org/10.5281/zenodo.25461778",
+"authors": [
+"David Patterson"
+],
+"author_ids": [
+"A5170066786"
+],
+"topics": [
+[
+"T10093",
+"Nuclear physics research studies",
+0.9688000082969666
+],
+[
+"T10224",
+"Quantum Chromodynamics and Particle Interactions",
+0.010099999606609344
+],
+[
+"T12516",
+"Advanced Mathematical Theories and Applications",
+0.006399999838322401
+]
+],
+"abstract": "This independent exploratory research proposal investigates the potential use of nuclear Giant Dipole Resonance (GDR) measurements to constrain the hypothetical geometry and dynamic properties of the Closed Tension Manifold (CTM) within the Resonant Cavity Mutation Architecture (RCMA) framework. Using lead-208 as an experimental reference, the paper examines established nuclear resonance characteristics, photon energy and wavelength relationships, and published ALICE measurements of impact-parameter-dependent quantum interference in ultraperipheral lead-ion collisions. A phenomenological finite-range interaction model is introduced to investigate whether an additional separation-dependent coupling could produce measurable changes in nuclear resonance behavior. Electron scattering is proposed as a complementary means of constraining the spatial properties of such an interaction. Comparative isotope studies, mathematical requirements, experimental controls and falsification criteria are presented as part of a proposed validation program. The existing experimental observations remain consistent with established nuclear and electromagnetic physics. No experimental confirmation of CTM is claimed. This work is offered as an invitation to qualified physicists, mathematicians and experimental researchers to critically evaluate, refine, test or falsify the proposed framework. As an amateur I acknowledge the large contributions made by ChatGPT to formulate the mathematics and the manuscript.",
+"arxiv": "",
+"journal_version": false,
+"created": "2026-12-21",
+"fit": 0.018,
+"gate": 0.18,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [
+[
+0.03371701795325525,
+"W2036836787"
+],
+[
+0.011946916371590234,
+"W4311771933"
+]
+],
+"isme": false,
+"coauthors": [],
+"your_topics": [],
+"parts": [
+0.0,
+0.0,
+0.1,
+0.0,
+0.0
+],
+"score": 0.3,
+"nrefs": 7
+},
+{
 "id": "W7204176793",
 "doi": "10.1088/0256-307x/44/1/010202",
 "title": "Phase-Constrained Σ * Spectroscopy in the Pure- I = 1 Reactions K L p → π + Σ 0 and K L p → π + Λ",
@@ -29197,69 +29260,6 @@
 ],
 "score": 0.3,
 "nrefs": 11
-},
-{
-"id": "W7253784669",
-"doi": "10.5281/zenodo.25461778",
-"title": "Proposed Constraints on Closed Tension Manifold Geometry Using Nuclear Giant Dipole Resonance",
-"date": "2026-12-20",
-"type": "preprint",
-"venue": "Zenodo (CERN European Organization for Nuclear Research)",
-"url": "https://doi.org/10.5281/zenodo.25461778",
-"authors": [
-"David Patterson"
-],
-"author_ids": [
-"A5170066786"
-],
-"topics": [
-[
-"T10093",
-"Nuclear physics research studies",
-0.9688000082969666
-],
-[
-"T10224",
-"Quantum Chromodynamics and Particle Interactions",
-0.010099999606609344
-],
-[
-"T12516",
-"Advanced Mathematical Theories and Applications",
-0.006399999838322401
-]
-],
-"abstract": "This independent exploratory research proposal investigates the potential use of nuclear Giant Dipole Resonance (GDR) measurements to constrain the hypothetical geometry and dynamic properties of the Closed Tension Manifold (CTM) within the Resonant Cavity Mutation Architecture (RCMA) framework. Using lead-208 as an experimental reference, the paper examines established nuclear resonance characteristics, photon energy and wavelength relationships, and published ALICE measurements of impact-parameter-dependent quantum interference in ultraperipheral lead-ion collisions. A phenomenological finite-range interaction model is introduced to investigate whether an additional separation-dependent coupling could produce measurable changes in nuclear resonance behavior. Electron scattering is proposed as a complementary means of constraining the spatial properties of such an interaction. Comparative isotope studies, mathematical requirements, experimental controls and falsification criteria are presented as part of a proposed validation program. The existing experimental observations remain consistent with established nuclear and electromagnetic physics. No experimental confirmation of CTM is claimed. This work is offered as an invitation to qualified physicists, mathematicians and experimental researchers to critically evaluate, refine, test or falsify the proposed framework. As an amateur I acknowledge the large contributions made by ChatGPT to formulate the mathematics and the manuscript.",
-"arxiv": "",
-"journal_version": false,
-"created": "2026-12-21",
-"fit": 0.018,
-"gate": 0.18,
-"citR": [],
-"citE": [],
-"topR": [],
-"topE": [
-[
-0.03371701795325525,
-"W2036836787"
-],
-[
-0.011946916371590234,
-"W4311771933"
-]
-],
-"isme": false,
-"coauthors": [],
-"your_topics": [],
-"parts": [
-0.0,
-0.0,
-0.1,
-0.0,
-0.0
-],
-"score": 0.3,
-"nrefs": 7
 },
 {
 "id": "W7253816633",
@@ -31223,7 +31223,7 @@
 "Yu-Qi Liu"
 ],
 "author_ids": [
-"A5153510933",
+"A5091188586",
 "A5139403565"
 ],
 "topics": [
@@ -31550,6 +31550,73 @@
 "nrefs": 78
 },
 {
+"id": "W7252906212",
+"doi": "10.5281/zenodo.25391557",
+"title": "Allowable complex metrics detect ghosts: Kontsevich–Segal–Witten allowability of nonlocal quadratic actions is Källén–Lehmann positivity",
+"date": "2026-12-19",
+"type": "preprint",
+"venue": "Zenodo (CERN European Organization for Nuclear Research)",
+"url": "https://doi.org/10.5281/zenodo.25391557",
+"authors": [
+"Yoshifumi Natsume"
+],
+"author_ids": [
+"A5135057140"
+],
+"topics": [
+[
+"T10025",
+"Black Holes and Theoretical Physics",
+0.6640999913215637
+],
+[
+"T11960",
+"Relativity and Gravitational Theory",
+0.1387999951839447
+],
+[
+"T11415",
+"Noncommutative and Quantum Gravity Theories",
+0.05079999938607216
+]
+],
+"abstract": "Kontsevich and Segal, and Witten, proposed that quantum field theory, and saddles of the gravitational path integral, be restricted to complex metrics on which the Euclidean action of every real p-form field has positive real part. This paper asks which nonlocal or higher-derivative quadratic actions S = ½∫√g φ K(−Δ_g) φ remain convergent on such allowable metrics. For quadratic actions on constant complex metrics, four conditions are equivalent: convergence on the metrics obtained by rotating the time component of the Lorentzian metric by a small angle ε (complex lapse e^{−iε/2}), for all sufficiently small ε; convergence on every allowable metric; K is a complete Bernstein function; and 1/K is a Stieltjes function, i.e. the propagator has an unsubtracted Källén–Lehmann representation with non-negative spectral measure and non-negative constant term. The Lorentzian boundary is extremal: convergence along any sequence ε_n → 0⁺ already forces convergence on the whole allowable domain, whereas a single fixed ε does not. Every admissible kernel is obtained by integrating out healthy two-derivative fields. Through Hirsch's functional calculus, sufficiency extends to curved complex metrics, for scalars and for abelian p-form gauge fields, with two-sided bounds relative to the flat Euclidean action. Admissible kernels grow at most linearly, and the only admissible entire kernels are a + bz. This excludes Lee–Wick theories and entire form factors, and admits degravitation filters exactly in the window 0 ≤ α ≤ 1. Near the Lorentzian boundary, allowability measures the sign of the residue on the mass shell. The criterion therefore detects the massive spin-2 ghost of quadratic gravity although its Euclidean spin-2 action is positive; quadratic gravity is allowable on the rotated metrics only for ε > 2π/3. The mathematics is classical (Nevanlinna–Pick functions, complete Bernstein functions, Hirsch's calculus), and the direction from Källén–Lehmann positivity to convergence is anticipated by Kontsevich and Segal; the contributions are the converse, the extremality statement, the curved-space lift and the mass-shell analysis. The results concern quadratic (Gaussian) actions only. The gravitational statements rest on an explicit postulate on spatially transverse-traceless modes on the rotated flat metrics; the spin-0 sector is not covered, and the complex Gaussian measure itself is not constructed. It has not been peer reviewed. AI assistants (Claude, Anthropic; Gemini, Google) were used substantially for derivations, writing and review; see the Acknowledgments. Files: English version (main) and Japanese version. ----------- Kontsevich–Segal と Witten は、すべての実 p-形式場のユークリッド作用の実部が正になる複素計量(許容計量)に、場の量子論と重力の経路積分の鞍点を制限することを提案した。本稿は、非局所あるいは高階微分を含む 2 次作用のうちどれが許容計量上で収束を保つかを問う。定数計量上では、ローレンツ計量の時間成分を小さな角だけ回転した計量での収束、すべての許容計量での収束、K が完全バーンスタイン関数であること、伝播関数が非負の測度と定数項をもつ引き算のない Källén–Lehmann 表現をもつことの 4 つが同値である。ローレンツ境界は極値的であり、0 に近づく角の列で十分だが、1 つの角では足りない。十分性は曲がった複素計量へ、スカラー場と可換 p-形式ゲージ場について拡張される。帰結として、Lee–Wick 理論と整関数の形状因子は除外され、デグラビテーション型フィルターは 0 ≤ α ≤ 1 でちょうど許容される。ローレンツ境界の近くでは許容性は質量殻での留数の符号を測り、2 次重力のスピン 2 ゴーストを検出する。数学そのものは古典的で、結果は 2 次作用に限られ、重力についての主張は空間的な横波トレースレス・モードについての明示的な公理に基づく。査読前の原稿である。",
+"arxiv": "",
+"journal_version": false,
+"created": "2026-12-19",
+"fit": 0.017,
+"gate": 0.17,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [
+[
+0.00892572292968373,
+"W7206169807"
+],
+[
+0.006230043429951131,
+"W2124075924"
+],
+[
+0.0020409767930254863,
+"W4399404957"
+]
+],
+"isme": false,
+"coauthors": [],
+"your_topics": [],
+"parts": [
+0.0,
+0.0,
+0.03,
+0.0,
+0.0
+],
+"score": 0.1,
+"nrefs": 51
+},
+{
 "id": "W7253851861",
 "doi": "10.5281/zenodo.25503119",
 "title": "Periodic SU(2) Wilson pressure through β = 0.8123 and a zero-free domain for complex plaquette couplings",
@@ -31740,73 +31807,6 @@
 ],
 "score": 0.1,
 "nrefs": 32
-},
-{
-"id": "W7252906212",
-"doi": "10.5281/zenodo.25391557",
-"title": "Allowable complex metrics detect ghosts: Kontsevich–Segal–Witten allowability of nonlocal quadratic actions is Källén–Lehmann positivity",
-"date": "2026-12-19",
-"type": "preprint",
-"venue": "Zenodo (CERN European Organization for Nuclear Research)",
-"url": "https://doi.org/10.5281/zenodo.25391557",
-"authors": [
-"Yoshifumi Natsume"
-],
-"author_ids": [
-"A5135057140"
-],
-"topics": [
-[
-"T10025",
-"Black Holes and Theoretical Physics",
-0.6640999913215637
-],
-[
-"T11960",
-"Relativity and Gravitational Theory",
-0.1387999951839447
-],
-[
-"T11415",
-"Noncommutative and Quantum Gravity Theories",
-0.05079999938607216
-]
-],
-"abstract": "Kontsevich and Segal, and Witten, proposed that quantum field theory, and saddles of the gravitational path integral, be restricted to complex metrics on which the Euclidean action of every real p-form field has positive real part. This paper asks which nonlocal or higher-derivative quadratic actions S = ½∫√g φ K(−Δ_g) φ remain convergent on such allowable metrics. For quadratic actions on constant complex metrics, four conditions are equivalent: convergence on the metrics obtained by rotating the time component of the Lorentzian metric by a small angle ε (complex lapse e^{−iε/2}), for all sufficiently small ε; convergence on every allowable metric; K is a complete Bernstein function; and 1/K is a Stieltjes function, i.e. the propagator has an unsubtracted Källén–Lehmann representation with non-negative spectral measure and non-negative constant term. The Lorentzian boundary is extremal: convergence along any sequence ε_n → 0⁺ already forces convergence on the whole allowable domain, whereas a single fixed ε does not. Every admissible kernel is obtained by integrating out healthy two-derivative fields. Through Hirsch's functional calculus, sufficiency extends to curved complex metrics, for scalars and for abelian p-form gauge fields, with two-sided bounds relative to the flat Euclidean action. Admissible kernels grow at most linearly, and the only admissible entire kernels are a + bz. This excludes Lee–Wick theories and entire form factors, and admits degravitation filters exactly in the window 0 ≤ α ≤ 1. Near the Lorentzian boundary, allowability measures the sign of the residue on the mass shell. The criterion therefore detects the massive spin-2 ghost of quadratic gravity although its Euclidean spin-2 action is positive; quadratic gravity is allowable on the rotated metrics only for ε > 2π/3. The mathematics is classical (Nevanlinna–Pick functions, complete Bernstein functions, Hirsch's calculus), and the direction from Källén–Lehmann positivity to convergence is anticipated by Kontsevich and Segal; the contributions are the converse, the extremality statement, the curved-space lift and the mass-shell analysis. The results concern quadratic (Gaussian) actions only. The gravitational statements rest on an explicit postulate on spatially transverse-traceless modes on the rotated flat metrics; the spin-0 sector is not covered, and the complex Gaussian measure itself is not constructed. It has not been peer reviewed. AI assistants (Claude, Anthropic; Gemini, Google) were used substantially for derivations, writing and review; see the Acknowledgments. Files: English version (main) and Japanese version. ----------- Kontsevich–Segal と Witten は、すべての実 p-形式場のユークリッド作用の実部が正になる複素計量(許容計量)に、場の量子論と重力の経路積分の鞍点を制限することを提案した。本稿は、非局所あるいは高階微分を含む 2 次作用のうちどれが許容計量上で収束を保つかを問う。定数計量上では、ローレンツ計量の時間成分を小さな角だけ回転した計量での収束、すべての許容計量での収束、K が完全バーンスタイン関数であること、伝播関数が非負の測度と定数項をもつ引き算のない Källén–Lehmann 表現をもつことの 4 つが同値である。ローレンツ境界は極値的であり、0 に近づく角の列で十分だが、1 つの角では足りない。十分性は曲がった複素計量へ、スカラー場と可換 p-形式ゲージ場について拡張される。帰結として、Lee–Wick 理論と整関数の形状因子は除外され、デグラビテーション型フィルターは 0 ≤ α ≤ 1 でちょうど許容される。ローレンツ境界の近くでは許容性は質量殻での留数の符号を測り、2 次重力のスピン 2 ゴーストを検出する。数学そのものは古典的で、結果は 2 次作用に限られ、重力についての主張は空間的な横波トレースレス・モードについての明示的な公理に基づく。査読前の原稿である。",
-"arxiv": "",
-"journal_version": false,
-"created": "2026-12-19",
-"fit": 0.017,
-"gate": 0.17,
-"citR": [],
-"citE": [],
-"topR": [],
-"topE": [
-[
-0.00892572292968373,
-"W7206169807"
-],
-[
-0.006230043429951131,
-"W2124075924"
-],
-[
-0.0020409767930254863,
-"W4399404957"
-]
-],
-"isme": false,
-"coauthors": [],
-"your_topics": [],
-"parts": [
-0.0,
-0.0,
-0.03,
-0.0,
-0.0
-],
-"score": 0.1,
-"nrefs": 51
 },
 {
 "id": "W7252996294",
@@ -32218,6 +32218,62 @@
 "arxiv": "",
 "journal_version": false,
 "created": "2026-12-22",
+"fit": 0.0,
+"gate": 1.0,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [],
+"isme": false,
+"coauthors": [],
+"your_topics": [
+"Particle physics theoretical and experimental studies"
+],
+"parts": [
+0.0,
+0.0,
+0.0,
+0.0,
+0.01
+],
+"score": 0.1,
+"nrefs": 0
+},
+{
+"id": "W7254139439",
+"doi": "",
+"title": "Weak-Coupling Axial Real-Trace Plaquette Decay-Rate Vanishing and Extended-Real Correlation-Length Divergence in Periodic 4D SU(N) Lattice Gauge Theory",
+"date": "2026-12-21",
+"type": "preprint",
+"venue": "Hexagon",
+"url": "https://hexagonmath.org/2612.05597",
+"authors": [
+"Toru Tanaka"
+],
+"author_ids": [
+"A5166526083"
+],
+"topics": [
+[
+"T10224",
+"Quantum Chromodynamics and Particle Interactions",
+0.9326000213623047
+],
+[
+"T10591",
+"Theoretical and Computational Physics",
+0.009999999776482582
+],
+[
+"T10048",
+"Particle physics theoretical and experimental studies",
+0.008299999870359898
+]
+],
+"abstract": "With the normalized Wilson action S_W(beta, U) = beta * sum_p (1 - (1/N) Re Tr U_p) on periodic four-dimensional tori Lambda_L = prod_{nu=0}^3 (Z / L_nu Z), let mu be any subsequential weak infinite-volume limit along periodic tori with even temporal extent L_{k,0} = 2 M_k and L_{k,nu} -> infinity (with arbitrary spatial side parities), and let C_mu(r) = Cov_mu(B_0, B_{r e_0}) be the connected axial correlator of the real-trace (1,2)-plaquette defect B_x(omega) = beta * (1 - (1/N) Re Tr U_{x,12}(omega)). We prove that for every N >= 2 there exist constants beta_1(N) > 1 and K_N > 0 such that for every beta >= beta_1(N) and every such infinite-volume limit mu: (i) C_mu(r) > 0 for all r in N and C_mu(r)^2 <= C_mu(r-1) C_mu(r+1) for all r >= 1; (ii) the adjacent-lag ratio C_mu(r+1) / C_mu(r) is monotone non-decreasing with limit r_edge(mu) in (0, 1]; (iii) the asymptotic axial exponential decay rate exists and equals M_mu := lim_{r -> infinity} (-log C_mu(r)) / r = -log r_edge(mu); and (iv) 0 <= 1 - r_edge(mu) <= M_mu <= K_N * beta^(-1/384) * (log beta)^(35/32). Consequently, sup_mu M_mu -> 0 as beta -> infinity and the extended-nonnegative-real axial correlation length xi_axis(mu) := (ofReal(-log r_edge(mu)))^(-1) in [0, infinity] diverges uniformly to infinity as beta -> infinity, advancing a periodic, real-trace, coordinate-axis SU(N) variant of Problem 5.1(ii) of Chatterjee (Yang-Mills for probabilists, 2019). The proof combines site- and link-hyperplane Osterwalder-Seiler reflection positivity with a mesoscopic weak-coupling covariance lower bound C_mu(r) >= c_cov r^(-8) - C_err beta^(-1/48) (log beta)^(3/4) (valid for 1 <= r <= (1/4) floor(beta^(1/24)), yielding a strictly positive signal for r <= O_N(beta^(1/384) (log beta)^(-3/32))) obtained via mesoscopic tile spanning-forest gauge fixing, multi-tile relative-entropy subadditivity, a self-contained Knothe-Rosenblatt relaxed Gaussian T_2 transport coupling, four-exponential plaquette linearization, and a finite-box free lattice Maxwell projection comparison. All numbered results are formally verified inside the Lean 4 kernel without sorry or external certificates.",
+"arxiv": "",
+"journal_version": false,
+"created": "2026-12-23",
 "fit": 0.0,
 "gate": 1.0,
 "citR": [],
@@ -35477,62 +35533,6 @@
 "nrefs": 0
 },
 {
-"id": "W7254139439",
-"doi": "",
-"title": "Weak-Coupling Axial Real-Trace Plaquette Decay-Rate Vanishing and Extended-Real Correlation-Length Divergence in Periodic 4D SU(N) Lattice Gauge Theory",
-"date": "2026-12-21",
-"type": "preprint",
-"venue": "Hexagon",
-"url": "https://hexagonmath.org/2612.05597",
-"authors": [
-"Toru Tanaka"
-],
-"author_ids": [
-"A5166526083"
-],
-"topics": [
-[
-"T10224",
-"Quantum Chromodynamics and Particle Interactions",
-0.9326000213623047
-],
-[
-"T10591",
-"Theoretical and Computational Physics",
-0.009999999776482582
-],
-[
-"T10048",
-"Particle physics theoretical and experimental studies",
-0.008299999870359898
-]
-],
-"abstract": "With the normalized Wilson action S_W(beta, U) = beta * sum_p (1 - (1/N) Re Tr U_p) on periodic four-dimensional tori Lambda_L = prod_{nu=0}^3 (Z / L_nu Z), let mu be any subsequential weak infinite-volume limit along periodic tori with even temporal extent L_{k,0} = 2 M_k and L_{k,nu} -> infinity (with arbitrary spatial side parities), and let C_mu(r) = Cov_mu(B_0, B_{r e_0}) be the connected axial correlator of the real-trace (1,2)-plaquette defect B_x(omega) = beta * (1 - (1/N) Re Tr U_{x,12}(omega)). We prove that for every N >= 2 there exist constants beta_1(N) > 1 and K_N > 0 such that for every beta >= beta_1(N) and every such infinite-volume limit mu: (i) C_mu(r) > 0 for all r in N and C_mu(r)^2 <= C_mu(r-1) C_mu(r+1) for all r >= 1; (ii) the adjacent-lag ratio C_mu(r+1) / C_mu(r) is monotone non-decreasing with limit r_edge(mu) in (0, 1]; (iii) the asymptotic axial exponential decay rate exists and equals M_mu := lim_{r -> infinity} (-log C_mu(r)) / r = -log r_edge(mu); and (iv) 0 <= 1 - r_edge(mu) <= M_mu <= K_N * beta^(-1/384) * (log beta)^(35/32). Consequently, sup_mu M_mu -> 0 as beta -> infinity and the extended-nonnegative-real axial correlation length xi_axis(mu) := (ofReal(-log r_edge(mu)))^(-1) in [0, infinity] diverges uniformly to infinity as beta -> infinity, advancing a periodic, real-trace, coordinate-axis SU(N) variant of Problem 5.1(ii) of Chatterjee (Yang-Mills for probabilists, 2019). The proof combines site- and link-hyperplane Osterwalder-Seiler reflection positivity with a mesoscopic weak-coupling covariance lower bound C_mu(r) >= c_cov r^(-8) - C_err beta^(-1/48) (log beta)^(3/4) (valid for 1 <= r <= (1/4) floor(beta^(1/24)), yielding a strictly positive signal for r <= O_N(beta^(1/384) (log beta)^(-3/32))) obtained via mesoscopic tile spanning-forest gauge fixing, multi-tile relative-entropy subadditivity, a self-contained Knothe-Rosenblatt relaxed Gaussian T_2 transport coupling, four-exponential plaquette linearization, and a finite-box free lattice Maxwell projection comparison. All numbered results are formally verified inside the Lean 4 kernel without sorry or external certificates.",
-"arxiv": "",
-"journal_version": false,
-"created": "2026-12-23",
-"fit": 0.0,
-"gate": 1.0,
-"citR": [],
-"citE": [],
-"topR": [],
-"topE": [],
-"isme": false,
-"coauthors": [],
-"your_topics": [
-"Particle physics theoretical and experimental studies"
-],
-"parts": [
-0.0,
-0.0,
-0.0,
-0.0,
-0.01
-],
-"score": 0.1,
-"nrefs": 0
-},
-{
 "id": "W7254286424",
 "doi": "10.5281/zenodo.25495577",
 "title": "preprint_v12_razdel19_yadro.md",
@@ -35647,6 +35647,60 @@
 "nrefs": 66
 },
 {
+"id": "W7253035360",
+"doi": "10.5281/zenodo.25430875",
+"title": "Why the Black Hole Information Paradox Starts at Zero: Exact Horizons, Hawking Radiation, and Unitary Closure Under delta>0",
+"date": "2026-12-19",
+"type": "article",
+"venue": "Zenodo (CERN European Organization for Nuclear Research)",
+"url": "https://doi.org/10.5281/zenodo.25430875",
+"authors": [
+"Anderson leveille"
+],
+"author_ids": [
+"A5143449523"
+],
+"topics": [
+[
+"T10025",
+"Black Holes and Theoretical Physics",
+0.9897000193595886
+],
+[
+"T10622",
+"Quantum Mechanics and Applications",
+0.000699999975040555
+],
+[
+"T11960",
+"Relativity and Gravitational Theory",
+0.0006000000284984708
+]
+],
+"abstract": "Version 3.0 of Why the Black Hole Information Paradox Starts at Zero: Exact Horizons, Hawking Radiation, and Unitary Closure Under delta>0 (Paper 4 of the Leveille Framework series; revises Version 2.0, DOI: 10.5281/zenodo.25476664, and Version 1.0, DOI: 10.5281/zenodo.25430876, both archived intact; Concept DOI: 10.5281/zenodo.25430875), revised after three independent cold stress tests (Cold Gemini audit, Cold Formal Logician on Claude, and Cold Hostile Journal Referee on Claude). Key updates in Version 3.0 (21 December 2026): Lean 4 companion (BlackHoleInfoDatumV3_0.lean): Fixes injective_linear_map_can_shrink_below_any_bound for arbitrary distinct real inputs and any positive bound; adds injective_depolarizing_map_reduces_purity (1D Bloch-vector contraction demonstrating formally that injectivity is strictly weaker than unitarity); renames no_fixed_zero_required to shift_to_any_origin; records Lean 4.36.0 / Mathlib toolchain; and verifies all 19 theorem declarations with 0 sorry and clean standard axioms. Conceptual and physics clarifications (whitepaper_bhip_v3_0.md): Reconciles exact unitary closure versus exact zero-difference closure across the paper; explicitly separates injectivity from unitarity, citing the depolarizing channel and stating plainly that delta>0 alone does not select Page over Hawking; treats exact purity (S = 0) and exact closed-system isolation uniformly as print-side zero-difference ideals; clarifies that 1/r3 and M2/r6 remain unbounded on r > 0 and that the Page-time conflict opens on r > 0 without needing r = 0; notes the semiclassical saddle-point character of the 2019-2020 island/replica-wormhole derivations; and uses permanent Concept DOIs for companion Leveille Framework papers. Companion files: whitepaper_bhip_v3_0.pdf (11 pages), whitepaper_bhip_v3_0.md, BlackHoleInfoDatumV3_0.lean, and CHANGELOG_v2_0_to_v3_0.md.",
+"arxiv": "",
+"journal_version": false,
+"created": "2026-12-20",
+"fit": 0.0,
+"gate": 1.0,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [],
+"isme": false,
+"coauthors": [],
+"your_topics": [],
+"parts": [
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+],
+"score": 0.0,
+"nrefs": 3
+},
+{
 "id": "W7165632855",
 "doi": "10.1140/epjc/s10052-026-16702-z",
 "title": "Event-by-event fluctuations of elliptic flow in ultrarelativistic O+O collisions",
@@ -35703,60 +35757,6 @@
 ],
 "score": 0.0,
 "nrefs": 62
-},
-{
-"id": "W7253035360",
-"doi": "10.5281/zenodo.25430875",
-"title": "Why the Black Hole Information Paradox Starts at Zero: Exact Horizons, Hawking Radiation, and Unitary Closure Under delta>0",
-"date": "2026-12-19",
-"type": "article",
-"venue": "Zenodo (CERN European Organization for Nuclear Research)",
-"url": "https://doi.org/10.5281/zenodo.25430875",
-"authors": [
-"Anderson leveille"
-],
-"author_ids": [
-"A5143449523"
-],
-"topics": [
-[
-"T10025",
-"Black Holes and Theoretical Physics",
-0.9897000193595886
-],
-[
-"T10622",
-"Quantum Mechanics and Applications",
-0.000699999975040555
-],
-[
-"T11960",
-"Relativity and Gravitational Theory",
-0.0006000000284984708
-]
-],
-"abstract": "Version 3.0 of Why the Black Hole Information Paradox Starts at Zero: Exact Horizons, Hawking Radiation, and Unitary Closure Under delta>0 (Paper 4 of the Leveille Framework series; revises Version 2.0, DOI: 10.5281/zenodo.25476664, and Version 1.0, DOI: 10.5281/zenodo.25430876, both archived intact; Concept DOI: 10.5281/zenodo.25430875), revised after three independent cold stress tests (Cold Gemini audit, Cold Formal Logician on Claude, and Cold Hostile Journal Referee on Claude). Key updates in Version 3.0 (21 December 2026): Lean 4 companion (BlackHoleInfoDatumV3_0.lean): Fixes injective_linear_map_can_shrink_below_any_bound for arbitrary distinct real inputs and any positive bound; adds injective_depolarizing_map_reduces_purity (1D Bloch-vector contraction demonstrating formally that injectivity is strictly weaker than unitarity); renames no_fixed_zero_required to shift_to_any_origin; records Lean 4.36.0 / Mathlib toolchain; and verifies all 19 theorem declarations with 0 sorry and clean standard axioms. Conceptual and physics clarifications (whitepaper_bhip_v3_0.md): Reconciles exact unitary closure versus exact zero-difference closure across the paper; explicitly separates injectivity from unitarity, citing the depolarizing channel and stating plainly that delta>0 alone does not select Page over Hawking; treats exact purity (S = 0) and exact closed-system isolation uniformly as print-side zero-difference ideals; clarifies that 1/r3 and M2/r6 remain unbounded on r > 0 and that the Page-time conflict opens on r > 0 without needing r = 0; notes the semiclassical saddle-point character of the 2019-2020 island/replica-wormhole derivations; and uses permanent Concept DOIs for companion Leveille Framework papers. Companion files: whitepaper_bhip_v3_0.pdf (11 pages), whitepaper_bhip_v3_0.md, BlackHoleInfoDatumV3_0.lean, and CHANGELOG_v2_0_to_v3_0.md.",
-"arxiv": "",
-"journal_version": false,
-"created": "2026-12-20",
-"fit": 0.0,
-"gate": 1.0,
-"citR": [],
-"citE": [],
-"topR": [],
-"topE": [],
-"isme": false,
-"coauthors": [],
-"your_topics": [],
-"parts": [
-0.0,
-0.0,
-0.0,
-0.0,
-0.0
-],
-"score": 0.0,
-"nrefs": 3
 },
 {
 "id": "W4387427721",
@@ -36173,6 +36173,114 @@
 "arxiv": "",
 "journal_version": false,
 "created": "2026-12-22",
+"fit": 0.0,
+"gate": 1.0,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [],
+"isme": false,
+"coauthors": [],
+"your_topics": [],
+"parts": [
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+],
+"score": 0.0,
+"nrefs": 0
+},
+{
+"id": "W7253962166",
+"doi": "10.48550/arxiv.2612.35037",
+"title": "Accelerating Kerr-Newman-NUT Black Holes in the Bertotti-Robinson Universe",
+"date": "2026-12-21",
+"type": "preprint",
+"venue": "arXiv",
+"url": "https://arxiv.org/abs/2612.35037",
+"authors": [
+"Kenneth Hong"
+],
+"author_ids": [
+"A5073935816"
+],
+"topics": [
+[
+"T10025",
+"Black Holes and Theoretical Physics",
+0.9839000105857849
+],
+[
+"T11960",
+"Relativity and Gravitational Theory",
+0.006500000134110451
+],
+[
+"T10744",
+"Astrophysical Phenomena and Observations",
+0.004600000102072954
+]
+],
+"abstract": "We present a new form of the nonaligned type-D Einstein--Maxwell solutions of Ovcharenko and Podolský, describing accelerating Kerr--Newman--NUT black holes in a Bertotti--Robinson electromagnetic background. In the absence of the background field, the metric reduces to the aligned Plebański--Demiański solution in the $A^+$ form. We examine the horizon and rod structures and show that the axial conformal ends are locally described by the Bertotti--Robinson geometry. In the NUT-free sector, electromagnetic equilibrium requires $Am=Be$, with balanced rotating black holes lying in the subcritical acceleration regime. Neutral extremal horizons exhibit electromagnetic flux expulsion, while balanced charged extremal black holes have the near-horizon geometry and electromagnetic field of extremal Kerr--Newman black holes with effective parameters.",
+"arxiv": "2612.35037",
+"journal_version": false,
+"created": "2026-12-23",
+"fit": 0.0,
+"gate": 1.0,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [],
+"isme": false,
+"coauthors": [],
+"your_topics": [],
+"parts": [
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+],
+"score": 0.0,
+"nrefs": 14
+},
+{
+"id": "W7254095512",
+"doi": "",
+"title": "Disproof of Non-Abelian Griffiths' First and Second Inequalities in 4D SU(3) Lattice Yang-Mills Theory",
+"date": "2026-12-19",
+"type": "preprint",
+"venue": "Hexagon",
+"url": "https://hexagonmath.org/2612.04204",
+"authors": [
+"Toru Tanaka"
+],
+"author_ids": [
+"A5166526083"
+],
+"topics": [
+[
+"T10224",
+"Quantum Chromodynamics and Particle Interactions",
+0.8125
+],
+[
+"T10591",
+"Theoretical and Computational Physics",
+0.06960000097751617
+],
+[
+"T11152",
+"Stochastic processes and statistical mechanics",
+0.01269999984651804
+]
+],
+"abstract": "We disprove non-Abelian analogues of Griffiths' first and second correlation inequalities for pure four-dimensional $\\mathrm{SU}(3)$ Wilson lattice Yang-Mills theory on every finite periodic torus $\\Lambda_M = (\\mathbb{Z}/M\\mathbb{Z})^4$ with $M \\ge 63$. We construct an explicit 62-link simple closed lattice loop $\\gamma = C_4^{(3)} \\subset B_{4,4} = [0,4] \\times [0,6] \\times [0,2] \\times [0,2] \\subset \\Lambda_M$ and prove that for each $M \\ge 63$ there exists $\\beta_0(M) > 0$ such that for all $\\beta \\in (0, \\beta_0(M))$, the normalized fundamental Wilson loop $u(U_\\gamma) = \\frac{1}{3}\\operatorname{Re}\\operatorname{Tr}(U_\\gamma)$ satisfies: (i) $\\langle u(U_\\gamma) \\rangle_{3,M,\\beta} < 0$ (disproving Griffiths' first inequality); (ii) $\\frac{d}{d\\beta}\\langle u(U_\\gamma) \\rangle_{3,M,\\beta} < 0$ (disproving coupling monotonicity); and (iii) $\\operatorname{Cov}_{3,M,\\beta}(u(U_\\gamma), u(U_Q)) < 0$ for some plaquette $Q$ of $\\Lambda_M$ (disproving Griffiths' second inequality). The threshold $\\beta_0(M)$ depends on $M$; we establish a finite-volume counterexample on every $\\Lambda_M$ ($M \\ge 63$) and do not claim a volume-uniform or infinite-volume threshold. Prior disproofs for $\\mathrm{SU}(2)$ and $\\mathrm{Sp}(N)$ use embedded Möbius bands and the quaternionic indicator $\\nu_2(\\mathbf{2N}) = -1$, which fails for $\\mathrm{SU}(3)$ because $\\nu_2(\\mathbf{3}) = 0$ and $\\mathbb{Z}_3$ center symmetry forbids two-sheeted non-orientable boundaries. We instead construct a three-sheeted geometry whose unique minimal $\\mathbb{Z}_3$ spanning 2-chain $\\Sigma_4^{(3)}$ has area 56 and a 16-link triple-junction seam $w_0$. Combining a representation-theory-free proof of $\\int_{\\mathrm{SU}(3)} \\operatorname{Tr}(g)\\operatorname{Tr}(g^2)\\,d\\mu(g) = -1$, a certified $\\mathbb{Z}_3$ dual packing and $\\mathbb{F}_3$ rank-98 elimination lifted to $\\Lambda_M$ ($M \\ge 63$), and a 119-step multi-trace sewing reduction, we prove exact vanishing of all moments $0 \\le n < 56$ and evaluate $\\int_{\\mathcal{U}_M} u(U_\\gamma) H(U)^{56}\\,d\\mu_M = -56!/(9 \\cdot 18^{56})$. The finite-volume disproof (Theorem 1.1) and these exact moment identities (Theorem 1.2) are formally verified end to end inside the Lean 4 kernel using only the three standard Lean axioms; the resulting leading strong-coupling expansion (Corollary 1.3) is recorded in Section 6.",
+"arxiv": "",
+"journal_version": false,
+"created": "2026-12-23",
 "fit": 0.0,
 "gate": 1.0,
 "citR": [],
@@ -36763,6 +36871,60 @@
 "nrefs": 0
 },
 {
+"id": "W7253856075",
+"doi": "10.5281/zenodo.25484240",
+"title": "Black Hole Interiors as Projection Breakdown — A Structural Complement via the TUT Coherence Bound",
+"date": "2026-12-21",
+"type": "preprint",
+"venue": "Zenodo (CERN European Organization for Nuclear Research)",
+"url": "https://doi.org/10.5281/zenodo.25484240",
+"authors": [
+"Soon Hee@Bungsuh Yeo"
+],
+"author_ids": [
+"A5120933375"
+],
+"topics": [
+[
+"T10025",
+"Black Holes and Theoretical Physics",
+0.9369999766349792
+],
+[
+"T11960",
+"Relativity and Gravitational Theory",
+0.044599998742341995
+],
+[
+"T10744",
+"Astrophysical Phenomena and Observations",
+0.004600000102072954
+]
+],
+"abstract": "Within the Generalized Mass as Twisted Time (G-MaTT) framework, this exploratory note examines black-hole interiors through a coherence-filtering lens rather than claiming a replacement for general relativity or a solution to classical singularity theorems [1, 2, 5]. Building on the companion note on distance as an inverse phase-gradient and topological immunity to zero-distance singularities [4], we frame extreme compression as a regime where local torsional strain exceeds an effective projection-coherence bound—internally tagged by the Twist–Untwist Threshold (TUT) convention 𝒲_TUT = √α—into a bounded, high-density topological phase-locked core, while treating exterior emission qualitatively as decoherent edge-mode release. We also sketch a cautious, Level 3 structural comparison with the string-theoretic Fuzzball picture [3], without claiming microstate entropy counting, unitary evaporation proofs, or field-equation closure. All claims remain Level 2–3 exploratory mappings with explicit open problems.",
+"arxiv": "",
+"journal_version": false,
+"created": "2026-12-22",
+"fit": 0.0,
+"gate": 1.0,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [],
+"isme": false,
+"coauthors": [],
+"your_topics": [],
+"parts": [
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+],
+"score": 0.0,
+"nrefs": 3
+},
+{
 "id": "W7253970227",
 "doi": "10.48550/arxiv.2612.33142",
 "title": "Flipped modular flow and AdS$_3$ swing surfaces",
@@ -36877,60 +37039,6 @@
 ],
 "score": 0.0,
 "nrefs": 34
-},
-{
-"id": "W7254095512",
-"doi": "",
-"title": "Disproof of Non-Abelian Griffiths' First and Second Inequalities in 4D SU(3) Lattice Yang-Mills Theory",
-"date": "2026-12-19",
-"type": "preprint",
-"venue": "Hexagon",
-"url": "https://hexagonmath.org/2612.04204",
-"authors": [
-"Toru Tanaka"
-],
-"author_ids": [
-"A5166526083"
-],
-"topics": [
-[
-"T10224",
-"Quantum Chromodynamics and Particle Interactions",
-0.8125
-],
-[
-"T10591",
-"Theoretical and Computational Physics",
-0.06960000097751617
-],
-[
-"T11152",
-"Stochastic processes and statistical mechanics",
-0.01269999984651804
-]
-],
-"abstract": "We disprove non-Abelian analogues of Griffiths' first and second correlation inequalities for pure four-dimensional $\\mathrm{SU}(3)$ Wilson lattice Yang-Mills theory on every finite periodic torus $\\Lambda_M = (\\mathbb{Z}/M\\mathbb{Z})^4$ with $M \\ge 63$. We construct an explicit 62-link simple closed lattice loop $\\gamma = C_4^{(3)} \\subset B_{4,4} = [0,4] \\times [0,6] \\times [0,2] \\times [0,2] \\subset \\Lambda_M$ and prove that for each $M \\ge 63$ there exists $\\beta_0(M) > 0$ such that for all $\\beta \\in (0, \\beta_0(M))$, the normalized fundamental Wilson loop $u(U_\\gamma) = \\frac{1}{3}\\operatorname{Re}\\operatorname{Tr}(U_\\gamma)$ satisfies: (i) $\\langle u(U_\\gamma) \\rangle_{3,M,\\beta} < 0$ (disproving Griffiths' first inequality); (ii) $\\frac{d}{d\\beta}\\langle u(U_\\gamma) \\rangle_{3,M,\\beta} < 0$ (disproving coupling monotonicity); and (iii) $\\operatorname{Cov}_{3,M,\\beta}(u(U_\\gamma), u(U_Q)) < 0$ for some plaquette $Q$ of $\\Lambda_M$ (disproving Griffiths' second inequality). The threshold $\\beta_0(M)$ depends on $M$; we establish a finite-volume counterexample on every $\\Lambda_M$ ($M \\ge 63$) and do not claim a volume-uniform or infinite-volume threshold. Prior disproofs for $\\mathrm{SU}(2)$ and $\\mathrm{Sp}(N)$ use embedded Möbius bands and the quaternionic indicator $\\nu_2(\\mathbf{2N}) = -1$, which fails for $\\mathrm{SU}(3)$ because $\\nu_2(\\mathbf{3}) = 0$ and $\\mathbb{Z}_3$ center symmetry forbids two-sheeted non-orientable boundaries. We instead construct a three-sheeted geometry whose unique minimal $\\mathbb{Z}_3$ spanning 2-chain $\\Sigma_4^{(3)}$ has area 56 and a 16-link triple-junction seam $w_0$. Combining a representation-theory-free proof of $\\int_{\\mathrm{SU}(3)} \\operatorname{Tr}(g)\\operatorname{Tr}(g^2)\\,d\\mu(g) = -1$, a certified $\\mathbb{Z}_3$ dual packing and $\\mathbb{F}_3$ rank-98 elimination lifted to $\\Lambda_M$ ($M \\ge 63$), and a 119-step multi-trace sewing reduction, we prove exact vanishing of all moments $0 \\le n < 56$ and evaluate $\\int_{\\mathcal{U}_M} u(U_\\gamma) H(U)^{56}\\,d\\mu_M = -56!/(9 \\cdot 18^{56})$. The finite-volume disproof (Theorem 1.1) and these exact moment identities (Theorem 1.2) are formally verified end to end inside the Lean 4 kernel using only the three standard Lean axioms; the resulting leading strong-coupling expansion (Corollary 1.3) is recorded in Section 6.",
-"arxiv": "",
-"journal_version": false,
-"created": "2026-12-23",
-"fit": 0.0,
-"gate": 1.0,
-"citR": [],
-"citE": [],
-"topR": [],
-"topE": [],
-"isme": false,
-"coauthors": [],
-"your_topics": [],
-"parts": [
-0.0,
-0.0,
-0.0,
-0.0,
-0.0
-],
-"score": 0.0,
-"nrefs": 0
 },
 {
 "id": "W7125578031",
@@ -37381,6 +37489,78 @@
 "nrefs": 35
 },
 {
+"id": "W7250141744",
+"doi": "10.1093/mnras/stag2454",
+"title": "Dusty filamentary structures and the millimeter excess emission at the Crab Nebula",
+"date": "2026-12-21",
+"type": "article",
+"venue": "Monthly Notices of the Royal Astronomical Society",
+"url": "https://doi.org/10.1093/mnras/stag2454",
+"authors": [
+"Alejandro García-Pérez",
+"Abraham Luna",
+"Sergio Martínez-González",
+"Raúl Naranjo-Romero",
+"Manuel Zamora-Avilés",
+"Luis Andrés Hernández-Cruz",
+"Alessia Ritacco",
+"Juan Macías-Pérez",
+"Enrique Omar Serrano-Bernal",
+"Marcial Tapia"
+],
+"author_ids": [
+"A5145940111",
+"A5087334109",
+"A5083323995",
+"A5046293343",
+"A5003726749",
+"A5145986661",
+"A5049383412",
+"A5167877534",
+"A5167874204",
+"A5104082805"
+],
+"topics": [
+[
+"T10818",
+"Astrophysics and Cosmic Phenomena",
+0.9009000062942505
+],
+[
+"T10477",
+"Astrophysics and Star Formation Studies",
+0.07959999889135361
+],
+[
+"T11323",
+"Gamma-ray bursts and supernovae",
+0.00839999970048666
+]
+],
+"abstract": "We present a multi-wavelength polarimetric analysis of the Crab Nebula, focusing on the central dusty filamentary structures, the millimeter excess emission, and the Pulsar Wind Nebula (PWN), using polarimetric observational data from near-infrared to millimeter wavelengths, from the Guillermo Haro Astrophysical Observatory (OAGH) at 1.633 μm, the Stratospheric Observatory for Infrared Astronomy (SOFIA) at 89 and 154 μm, and the IRAM 30-meter radiotelescope at 2.0 mm. The James Webb Space Telescope (JWST) data at 1.62 and 4.8 μm were useful for performing an analysis of the PWN, and we used the Chandra X-ray maps to compare the X-ray and the millimeter excess. We analyzed the observational data, estimated the synchrotron emission and subtracted it from the observational maps, and analyzed the polarization related to the dust and the millimeter excess at 2.0 mm. The polarimetric results at near-infrared wavelengths reveal the hourglass-like structure of the PWN and the synchrotron bay structure. The dust analysis shows that the carbon-based grain mass is $\\sim \\mathrm{0.0094 {\\rm M}_{\\odot }}$. The silica-based grain mass is $\\sim \\mathrm{0.0036 {\\rm M}_{\\odot }}$, and the dust temperatures rise from ∼37.08 to ∼120 K, with a total dust mass of $\\mathrm{0.0130 {\\rm M}_{\\odot }}$. The millimeter excess emission and its polarization extension support the hypothesis of two synchrotron emission components, and the spatial distribution of the dust is consistent with the PWN exerting pressure.",
+"arxiv": "2612.13885",
+"journal_version": true,
+"created": "2026-12-10",
+"fit": 0.0,
+"gate": 1.0,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [],
+"isme": false,
+"coauthors": [],
+"your_topics": [],
+"parts": [
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+],
+"score": 0.0,
+"nrefs": 34
+},
+{
 "id": "W7252985531",
 "doi": "10.5281/zenodo.25429410",
 "title": "GeoEnclosure Experimental Mathematics 6-3: Counting Horizons, Light Rings and Circular Orbits of Regular Black Holes (Charged Hayward and Bardeen) Cell by Cell with the Same Six Numbers as 6-1 — Two Independent Bundles Agree in Every Cell Both Counted, and Neither Counted a Value Different from the Sealed Answers for the Check Model and the Two Lines",
@@ -37541,6 +37721,60 @@
 ],
 "score": 0.0,
 "nrefs": 3
+},
+{
+"id": "W7253085517",
+"doi": "10.5281/zenodo.25453388",
+"title": "Defining a Testable CTM–Coulomb Model: An Open Call for Continued RCMA Research",
+"date": "2026-12-20",
+"type": "preprint",
+"venue": "Zenodo (CERN European Organization for Nuclear Research)",
+"url": "https://doi.org/10.5281/zenodo.25453388",
+"authors": [
+"David Patterson"
+],
+"author_ids": [
+"A5170066786"
+],
+"topics": [
+[
+"T10093",
+"Nuclear physics research studies",
+0.43140000104904175
+],
+[
+"T10523",
+"Atomic and Molecular Physics",
+0.16200000047683716
+],
+[
+"T12516",
+"Advanced Mathematical Theories and Applications",
+0.1387999951839447
+]
+],
+"abstract": "This paper represents a continuation of the Resonant Cavity Mutation Architecture (RCMA) investigation and its proposed Closed Tension Manifold (CTM) hypothesis. It addresses the fundamental problem of establishing a mathematical relationship between the hypothetical CTM, the conventional Coulomb interaction and nuclear charge distribution. Historical electron-scattering measurements from Mainz provide a potential starting point for progressive experimental evaluation. As an independent amateur researcher, I offer this work freely to the scientific community. Researchers are invited to develop the mathematical framework, examine existing experimental data, challenge its assumptions and propose independent validation or falsification methods. The CTM remains a speculative hypothesis. Both positive and negative experimental findings are welcomed as valuable contributions toward understanding its scientific viability. As an amateur researcher I acknowledge the large contributions and reliance on ChatGPT to establish the mathematics and the manuscript.",
+"arxiv": "",
+"journal_version": false,
+"created": "2026-12-21",
+"fit": 0.0,
+"gate": 1.0,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [],
+"isme": false,
+"coauthors": [],
+"your_topics": [],
+"parts": [
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+],
+"score": 0.0,
+"nrefs": 0
 },
 {
 "id": "W7253144956",
@@ -37995,60 +38229,6 @@
 "nrefs": 8
 },
 {
-"id": "W7253856075",
-"doi": "10.5281/zenodo.25484240",
-"title": "Black Hole Interiors as Projection Breakdown — A Structural Complement via the TUT Coherence Bound",
-"date": "2026-12-21",
-"type": "preprint",
-"venue": "Zenodo (CERN European Organization for Nuclear Research)",
-"url": "https://doi.org/10.5281/zenodo.25484240",
-"authors": [
-"Soon Hee@Bungsuh Yeo"
-],
-"author_ids": [
-"A5120933375"
-],
-"topics": [
-[
-"T10025",
-"Black Holes and Theoretical Physics",
-0.9369999766349792
-],
-[
-"T11960",
-"Relativity and Gravitational Theory",
-0.044599998742341995
-],
-[
-"T10744",
-"Astrophysical Phenomena and Observations",
-0.004600000102072954
-]
-],
-"abstract": "Within the Generalized Mass as Twisted Time (G-MaTT) framework, this exploratory note examines black-hole interiors through a coherence-filtering lens rather than claiming a replacement for general relativity or a solution to classical singularity theorems [1, 2, 5]. Building on the companion note on distance as an inverse phase-gradient and topological immunity to zero-distance singularities [4], we frame extreme compression as a regime where local torsional strain exceeds an effective projection-coherence bound—internally tagged by the Twist–Untwist Threshold (TUT) convention 𝒲_TUT = √α—into a bounded, high-density topological phase-locked core, while treating exterior emission qualitatively as decoherent edge-mode release. We also sketch a cautious, Level 3 structural comparison with the string-theoretic Fuzzball picture [3], without claiming microstate entropy counting, unitary evaporation proofs, or field-equation closure. All claims remain Level 2–3 exploratory mappings with explicit open problems.",
-"arxiv": "",
-"journal_version": false,
-"created": "2026-12-22",
-"fit": 0.0,
-"gate": 1.0,
-"citR": [],
-"citE": [],
-"topR": [],
-"topE": [],
-"isme": false,
-"coauthors": [],
-"your_topics": [],
-"parts": [
-0.0,
-0.0,
-0.0,
-0.0,
-0.0
-],
-"score": 0.0,
-"nrefs": 3
-},
-{
 "id": "W7253856329",
 "doi": "10.5281/zenodo.25497263",
 "title": "The Δ T Registration Clock and the Obstacles of Canonical Quantum Gravity: A Reply to the Open Problems Raised on arXiv:2611.34924",
@@ -38101,6 +38281,60 @@
 ],
 "score": 0.0,
 "nrefs": 14
+},
+{
+"id": "W7253890914",
+"doi": "10.83249/7h03-mh93",
+"title": "Entanglement Temporal Cost and the Holographic Least-Gradient Principle",
+"date": "2026-12-21",
+"type": "preprint",
+"venue": "alphaXiv",
+"url": "https://doi.org/10.83249/7h03-mh93",
+"authors": [
+"Feiyu Deng"
+],
+"author_ids": [
+"A5061460624"
+],
+"topics": [
+[
+"T10025",
+"Black Holes and Theoretical Physics",
+0.948199987411499
+],
+[
+"T10020",
+"Quantum Information and Cryptography",
+0.03280000016093254
+],
+[
+"T11804",
+"Quantum many-body systems",
+0.0020000000949949026
+]
+],
+"abstract": "An entangled state delivered in parts at different times can require the source to retain quantum memory between deliveries. We define the entanglement temporal cost as the least reserved coherent capacity integrated over the prescribed waiting times. For a known pure state with inaccessible outputs, its asymptotic value per copy is the integral of the entanglement entropy across the delivery cut. The same sequence of isometries remains optimal to first order for any bounded retiming that preserves the order, including early stopping. The cost is the Lovász extension of entropy: conditional entropy prices a delay, while exchanges of order contribute conditional mutual information to the loss from using one signed price for two schedules. Assuming a common static Ryu–Takayanagi dictionary at a finite cutoff, the leading classical bill in area units is the infimum of the bulk total variation with the schedule as trace. A dual bit-thread packing maximizes the integrated time span between endpoints and remains optimal if the schedule is stopped early. Binary schedules recover the assumed area rule. A separate counterexample shows why the positive pair interpretation need not extend to general quantum states.",
+"arxiv": "",
+"journal_version": false,
+"created": "2026-12-22",
+"fit": 0.0,
+"gate": 1.0,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [],
+"isme": false,
+"coauthors": [],
+"your_topics": [],
+"parts": [
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+],
+"score": 0.0,
+"nrefs": 24
 },
 {
 "id": "W7253898623",
@@ -38219,60 +38453,6 @@
 ],
 "score": 0.0,
 "nrefs": 43
-},
-{
-"id": "W7253962166",
-"doi": "10.48550/arxiv.2612.35037",
-"title": "Accelerating Kerr-Newman-NUT Black Holes in the Bertotti-Robinson Universe",
-"date": "2026-12-21",
-"type": "preprint",
-"venue": "arXiv",
-"url": "https://arxiv.org/abs/2612.35037",
-"authors": [
-"Kenneth Hong"
-],
-"author_ids": [
-"A5073935816"
-],
-"topics": [
-[
-"T10025",
-"Black Holes and Theoretical Physics",
-0.9839000105857849
-],
-[
-"T11960",
-"Relativity and Gravitational Theory",
-0.006500000134110451
-],
-[
-"T10744",
-"Astrophysical Phenomena and Observations",
-0.004600000102072954
-]
-],
-"abstract": "We present a new form of the nonaligned type-D Einstein--Maxwell solutions of Ovcharenko and Podolský, describing accelerating Kerr--Newman--NUT black holes in a Bertotti--Robinson electromagnetic background. In the absence of the background field, the metric reduces to the aligned Plebański--Demiański solution in the $A^+$ form. We examine the horizon and rod structures and show that the axial conformal ends are locally described by the Bertotti--Robinson geometry. In the NUT-free sector, electromagnetic equilibrium requires $Am=Be$, with balanced rotating black holes lying in the subcritical acceleration regime. Neutral extremal horizons exhibit electromagnetic flux expulsion, while balanced charged extremal black holes have the near-horizon geometry and electromagnetic field of extremal Kerr--Newman black holes with effective parameters.",
-"arxiv": "2612.35037",
-"journal_version": false,
-"created": "2026-12-23",
-"fit": 0.0,
-"gate": 1.0,
-"citR": [],
-"citE": [],
-"topR": [],
-"topE": [],
-"isme": false,
-"coauthors": [],
-"your_topics": [],
-"parts": [
-0.0,
-0.0,
-0.0,
-0.0,
-0.0
-],
-"score": 0.0,
-"nrefs": 14
 },
 {
 "id": "W7253977041",
@@ -38943,78 +39123,6 @@
 ],
 "score": 0.0,
 "nrefs": 32
-},
-{
-"id": "W7250141744",
-"doi": "10.1093/mnras/stag2454",
-"title": "Dusty filamentary structures and the millimeter excess emission at the Crab Nebula",
-"date": "2026-12-21",
-"type": "article",
-"venue": "Monthly Notices of the Royal Astronomical Society",
-"url": "https://doi.org/10.1093/mnras/stag2454",
-"authors": [
-"Alejandro García-Pérez",
-"Abraham Luna",
-"Sergio Martínez-González",
-"Raúl Naranjo-Romero",
-"Manuel Zamora-Avilés",
-"Luis Andrés Hernández-Cruz",
-"Alessia Ritacco",
-"Juan Macías-Pérez",
-"Enrique Omar Serrano-Bernal",
-"Marcial Tapia"
-],
-"author_ids": [
-"A5145940111",
-"A5087334109",
-"A5083323995",
-"A5046293343",
-"A5003726749",
-"A5145986661",
-"A5049383412",
-"A5167877534",
-"A5167874204",
-"A5104082805"
-],
-"topics": [
-[
-"T10818",
-"Astrophysics and Cosmic Phenomena",
-0.9009000062942505
-],
-[
-"T10477",
-"Astrophysics and Star Formation Studies",
-0.07959999889135361
-],
-[
-"T11323",
-"Gamma-ray bursts and supernovae",
-0.00839999970048666
-]
-],
-"abstract": "We present a multi-wavelength polarimetric analysis of the Crab Nebula, focusing on the central dusty filamentary structures, the millimeter excess emission, and the Pulsar Wind Nebula (PWN), using polarimetric observational data from near-infrared to millimeter wavelengths, from the Guillermo Haro Astrophysical Observatory (OAGH) at 1.633 μm, the Stratospheric Observatory for Infrared Astronomy (SOFIA) at 89 and 154 μm, and the IRAM 30-meter radiotelescope at 2.0 mm. The James Webb Space Telescope (JWST) data at 1.62 and 4.8 μm were useful for performing an analysis of the PWN, and we used the Chandra X-ray maps to compare the X-ray and the millimeter excess. We analyzed the observational data, estimated the synchrotron emission and subtracted it from the observational maps, and analyzed the polarization related to the dust and the millimeter excess at 2.0 mm. The polarimetric results at near-infrared wavelengths reveal the hourglass-like structure of the PWN and the synchrotron bay structure. The dust analysis shows that the carbon-based grain mass is $\\sim \\mathrm{0.0094 {\\rm M}_{\\odot }}$. The silica-based grain mass is $\\sim \\mathrm{0.0036 {\\rm M}_{\\odot }}$, and the dust temperatures rise from ∼37.08 to ∼120 K, with a total dust mass of $\\mathrm{0.0130 {\\rm M}_{\\odot }}$. The millimeter excess emission and its polarization extension support the hypothesis of two synchrotron emission components, and the spatial distribution of the dust is consistent with the PWN exerting pressure.",
-"arxiv": "2612.13885",
-"journal_version": true,
-"created": "2026-12-10",
-"fit": 0.0,
-"gate": 1.0,
-"citR": [],
-"citE": [],
-"topR": [],
-"topE": [],
-"isme": false,
-"coauthors": [],
-"your_topics": [],
-"parts": [
-0.0,
-0.0,
-0.0,
-0.0,
-0.0
-],
-"score": 0.0,
-"nrefs": 34
 },
 {
 "id": "W7252835713",
@@ -41776,60 +41884,6 @@
 ]
 ],
 "abstract": "",
-"arxiv": "",
-"journal_version": false,
-"created": "2026-12-21",
-"fit": 0.0,
-"gate": 1.0,
-"citR": [],
-"citE": [],
-"topR": [],
-"topE": [],
-"isme": false,
-"coauthors": [],
-"your_topics": [],
-"parts": [
-0.0,
-0.0,
-0.0,
-0.0,
-0.0
-],
-"score": 0.0,
-"nrefs": 0
-},
-{
-"id": "W7253085517",
-"doi": "10.5281/zenodo.25453388",
-"title": "Defining a Testable CTM–Coulomb Model: An Open Call for Continued RCMA Research",
-"date": "2026-12-20",
-"type": "preprint",
-"venue": "Zenodo (CERN European Organization for Nuclear Research)",
-"url": "https://doi.org/10.5281/zenodo.25453388",
-"authors": [
-"David Patterson"
-],
-"author_ids": [
-"A5170066786"
-],
-"topics": [
-[
-"T10093",
-"Nuclear physics research studies",
-0.43140000104904175
-],
-[
-"T10523",
-"Atomic and Molecular Physics",
-0.16200000047683716
-],
-[
-"T12516",
-"Advanced Mathematical Theories and Applications",
-0.1387999951839447
-]
-],
-"abstract": "This paper represents a continuation of the Resonant Cavity Mutation Architecture (RCMA) investigation and its proposed Closed Tension Manifold (CTM) hypothesis. It addresses the fundamental problem of establishing a mathematical relationship between the hypothetical CTM, the conventional Coulomb interaction and nuclear charge distribution. Historical electron-scattering measurements from Mainz provide a potential starting point for progressive experimental evaluation. As an independent amateur researcher, I offer this work freely to the scientific community. Researchers are invited to develop the mathematical framework, examine existing experimental data, challenge its assumptions and propose independent validation or falsification methods. The CTM remains a speculative hypothesis. Both positive and negative experimental findings are welcomed as valuable contributions toward understanding its scientific viability. As an amateur researcher I acknowledge the large contributions and reliance on ChatGPT to establish the mathematics and the manuscript.",
 "arxiv": "",
 "journal_version": false,
 "created": "2026-12-21",
@@ -48192,60 +48246,6 @@
 "nrefs": 36
 },
 {
-"id": "W7253890914",
-"doi": "10.83249/7h03-mh93",
-"title": "Entanglement Temporal Cost and the Holographic Least-Gradient Principle",
-"date": "2026-12-21",
-"type": "preprint",
-"venue": "alphaXiv",
-"url": "https://doi.org/10.83249/7h03-mh93",
-"authors": [
-"Feiyu Deng"
-],
-"author_ids": [
-"A5061460624"
-],
-"topics": [
-[
-"T10025",
-"Black Holes and Theoretical Physics",
-0.948199987411499
-],
-[
-"T10020",
-"Quantum Information and Cryptography",
-0.03280000016093254
-],
-[
-"T11804",
-"Quantum many-body systems",
-0.0020000000949949026
-]
-],
-"abstract": "An entangled state delivered in parts at different times can require the source to retain quantum memory between deliveries. We define the entanglement temporal cost as the least reserved coherent capacity integrated over the prescribed waiting times. For a known pure state with inaccessible outputs, its asymptotic value per copy is the integral of the entanglement entropy across the delivery cut. The same sequence of isometries remains optimal to first order for any bounded retiming that preserves the order, including early stopping. The cost is the Lovász extension of entropy: conditional entropy prices a delay, while exchanges of order contribute conditional mutual information to the loss from using one signed price for two schedules. Assuming a common static Ryu–Takayanagi dictionary at a finite cutoff, the leading classical bill in area units is the infimum of the bulk total variation with the schedule as trace. A dual bit-thread packing maximizes the integrated time span between endpoints and remains optimal if the schedule is stopped early. Binary schedules recover the assumed area rule. A separate counterexample shows why the positive pair interpretation need not extend to general quantum states.",
-"arxiv": "",
-"journal_version": false,
-"created": "2026-12-22",
-"fit": 0.0,
-"gate": 1.0,
-"citR": [],
-"citE": [],
-"topR": [],
-"topE": [],
-"isme": false,
-"coauthors": [],
-"your_topics": [],
-"parts": [
-0.0,
-0.0,
-0.0,
-0.0,
-0.0
-],
-"score": 0.0,
-"nrefs": 24
-},
-{
 "id": "W7253893881",
 "doi": "10.66977/xsci.2612.001l",
 "title": "Iteration of the Triangle-Loop Product Tri and Tensor Models: Tri in the Denominator of the Wavefunction of the Canonical Tensor Model, the Crystal U* and the 2005 Ansatz",
@@ -53225,10 +53225,10 @@
 "venue": "CERN Document Server (European Organization for Nuclear Research)",
 "url": "http://cds.cern.ch/record/2977965",
 "authors": [
-"Soumya Mohapatra"
+"S. Mohapatra"
 ],
 "author_ids": [
-"A5147264943"
+"A5076898906"
 ],
 "topics": [
 [
