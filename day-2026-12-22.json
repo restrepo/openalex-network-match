@@ -40,8 +40,8 @@
 "gate": 1.0,
 "citR": [
 "W2155117982",
-"W2886932741",
-"W2100199192"
+"W2100199192",
+"W2886932741"
 ],
 "citE": [
 "W4401979589",
@@ -53,11 +53,11 @@
 "W2129538736",
 "W2911556100",
 "W2989441821",
-"W2095435995",
 "W1968220565",
+"W2095435995",
 "W2040096184",
-"W3015515850",
 "W2053533143",
+"W3015515850",
 "W2080038243",
 "W1969024872",
 "W4255860707",
@@ -72,7 +72,7 @@
 ],
 "topR": [
 [
-0.13223505831571836,
+0.13223505831571838,
 "W2155117982"
 ],
 [
@@ -86,7 +86,7 @@
 ],
 "topE": [
 [
-0.18650702948384099,
+0.18650702948384096,
 "W4313582004"
 ],
 [
@@ -94,7 +94,7 @@
 "W4401979589"
 ],
 [
-0.14663733601822157,
+0.14663733601822154,
 "W4280569373"
 ]
 ],
@@ -164,8 +164,8 @@
 "W3127784318",
 "W2125551191",
 "W2040096184",
-"W2135045732",
 "W1867267122",
+"W2135045732",
 "W2092411971",
 "W3193094654",
 "W2053533143",
@@ -191,15 +191,15 @@
 ],
 "topE": [
 [
-0.4397603533923747,
+0.4397603533923746,
 "W7212004725"
 ],
 [
-0.11257825017114825,
+0.11257825017114823,
 "W4415152477"
 ],
 [
-0.10531976043444305,
+0.10531976043444304,
 "W4417215375"
 ]
 ],
@@ -289,17 +289,17 @@
 "W2345517140"
 ],
 [
-0.04778989591647631,
+0.04778989591647632,
 "W2131009540"
 ],
 [
-0.03978049363621974,
+0.039780493636219744,
 "W2758844066"
 ]
 ],
 "topE": [
 [
-0.15184223834445887,
+0.15184223834445884,
 "W7202133840"
 ],
 [
@@ -371,8 +371,8 @@
 "W4416512631",
 "W3210232953",
 "W4311944623",
-"W2076475305",
 "W2015237114",
+"W2076475305",
 "W2145052120",
 "W2037540720",
 "W2402291169",
@@ -397,7 +397,7 @@
 "W2974772295"
 ],
 [
-0.02732943776803112,
+0.027329437768031116,
 "W3195092710"
 ]
 ],
@@ -411,7 +411,7 @@
 "W3210319479"
 ],
 [
-0.06697202188824217,
+0.0669720218882422,
 "W4417010022"
 ]
 ],
@@ -485,7 +485,7 @@
 ],
 "topR": [
 [
-0.08523955797243198,
+0.08523955797243193,
 "W2284270222"
 ],
 [
@@ -499,7 +499,7 @@
 ],
 "topE": [
 [
-0.13788098034547439,
+0.13788098034547436,
 "W4383066938"
 ],
 [
@@ -507,7 +507,7 @@
 "W4320915710"
 ],
 [
-0.09431296685085848,
+0.09431296685085849,
 "W7138954525"
 ]
 ],
@@ -778,11 +778,11 @@
 ],
 "topR": [
 [
-0.07226511284176693,
+0.07226511284176694,
 "W2951068726"
 ],
 [
-0.04317812844306671,
+0.043178128443066705,
 "W2964516972"
 ],
 [
@@ -792,15 +792,15 @@
 ],
 "topE": [
 [
-0.1514696402432539,
+0.15146964024325393,
 "W4285044823"
 ],
 [
-0.14604422332998884,
+0.14604422332998881,
 "W7241946600"
 ],
 [
-0.13327156835670007,
+0.1332715683567,
 "W2786447466"
 ]
 ],
@@ -965,7 +965,7 @@
 ],
 "topR": [
 [
-0.08259834948976069,
+0.0825983494897607,
 "W4409501049"
 ],
 [
@@ -979,7 +979,7 @@
 ],
 "topE": [
 [
-0.14377340545619013,
+0.1437734054561901,
 "W4306908689"
 ],
 [
@@ -1069,7 +1069,7 @@
 ],
 "topE": [
 [
-0.318989722627726,
+0.31898972262772596,
 "W7212004725"
 ],
 [
@@ -1161,7 +1161,7 @@
 ],
 "topE": [
 [
-0.23573171603084755,
+0.23573171603084753,
 "W4320915710"
 ],
 [
@@ -1242,7 +1242,7 @@
 ],
 "topR": [
 [
-0.02424355998322073,
+0.024243559983220732,
 "W4404120433"
 ],
 [
@@ -1264,7 +1264,7 @@
 "W7161026324"
 ],
 [
-0.10442176973771287,
+0.10442176973771292,
 "W4410367357"
 ]
 ],
@@ -1439,11 +1439,11 @@
 ],
 "topE": [
 [
-0.3407758982540776,
+0.3407758982540777,
 "W4226251765"
 ],
 [
-0.16086012693454266,
+0.16086012693454269,
 "W7161026324"
 ],
 [
@@ -1524,7 +1524,7 @@
 "W4409501049"
 ],
 [
-0.030028997898444747,
+0.030028997898444754,
 "W4410303288"
 ],
 [
@@ -1538,7 +1538,7 @@
 "W7134967927"
 ],
 [
-0.06725689007422057,
+0.06725689007422059,
 "W7241946600"
 ],
 [
@@ -1717,7 +1717,7 @@
 ],
 "topE": [
 [
-0.062424375828434193,
+0.06242437582843419,
 "W4300925895"
 ],
 [
@@ -1725,7 +1725,7 @@
 "W2061044423"
 ],
 [
-0.05000059048385196,
+0.050000590483851956,
 "W4360948430"
 ]
 ],
@@ -1819,7 +1819,7 @@
 ],
 "topE": [
 [
-0.041218093036190805,
+0.0412180930361908,
 "W4399806097"
 ],
 [
@@ -1911,7 +1911,7 @@
 "W2943814470"
 ],
 [
-0.019285844623313085,
+0.01928584462331308,
 "W3151647418"
 ]
 ],
@@ -1921,7 +1921,7 @@
 "W3165616004"
 ],
 [
-0.094496830121878,
+0.09449683012187804,
 "W4362736477"
 ],
 [
@@ -2194,7 +2194,7 @@
 ],
 "topE": [
 [
-0.11531322302936019,
+0.1153132230293602,
 "W4386442342"
 ],
 [
@@ -2283,7 +2283,7 @@
 "W2047997675"
 ],
 [
-0.019338754752478645,
+0.01933875475247865,
 "W2742667923"
 ]
 ],
@@ -2391,7 +2391,7 @@
 "W3194505134"
 ],
 [
-0.05652385451458427,
+0.056523854514584256,
 "W4407989238"
 ]
 ],
@@ -2482,7 +2482,7 @@
 "W2971866495"
 ],
 [
-0.02639386350884818,
+0.026393863508848182,
 "W4399404957"
 ],
 [
@@ -2658,7 +2658,7 @@
 "W4382196088"
 ],
 [
-0.046766793206851724,
+0.04676679320685173,
 "W4408755749"
 ]
 ],
@@ -2824,7 +2824,7 @@
 ],
 "topE": [
 [
-0.12172231367606219,
+0.12172231367606222,
 "W2125102738"
 ],
 [
@@ -2832,7 +2832,7 @@
 "W2156379501"
 ],
 [
-0.06816521612864448,
+0.0681652161286445,
 "W2165037242"
 ]
 ],
@@ -3193,7 +3193,7 @@
 "W1635985535"
 ],
 [
-0.038626434500316637,
+0.03862643450031662,
 "W4393038713"
 ]
 ],
@@ -3273,7 +3273,7 @@
 ],
 "topE": [
 [
-0.05441975933661165,
+0.05441975933661167,
 "W4302303870"
 ],
 [
@@ -3647,11 +3647,11 @@
 "W4396865020"
 ],
 [
-0.10231796593349465,
+0.10231796593349464,
 "W4295135458"
 ],
 [
-0.08122082976647077,
+0.08122082976647074,
 "W4293834015"
 ]
 ],
@@ -3730,15 +3730,15 @@
 ],
 "topE": [
 [
-0.03511449547148788,
+0.035114495471487886,
 "W2110999179"
 ],
 [
-0.03509318069557641,
+0.03509318069557642,
 "W7172519841"
 ],
 [
-0.024377258029362293,
+0.024377258029362296,
 "W2125102738"
 ]
 ],
@@ -4125,15 +4125,15 @@
 ],
 "topE": [
 [
-0.1286931320046172,
+0.12869313200461718,
 "W4223919837"
 ],
 [
-0.08924077479517763,
+0.08924077479517761,
 "W7221825041"
 ],
 [
-0.052482595039484256,
+0.052482595039484235,
 "W4414264414"
 ]
 ],
@@ -4197,7 +4197,7 @@
 "topR": [],
 "topE": [
 [
-0.07480428009050961,
+0.07480428009050963,
 "W4396865020"
 ],
 [
@@ -4205,7 +4205,7 @@
 "W4405979982"
 ],
 [
-0.06294229687245875,
+0.06294229687245877,
 "W3165955659"
 ]
 ],
@@ -4279,7 +4279,7 @@
 ],
 "topE": [
 [
-0.028914969643127245,
+0.02891496964312724,
 "W2110999179"
 ],
 [
@@ -4365,11 +4365,11 @@
 "W4402760783"
 ],
 [
-0.04271641420529781,
+0.0427164142052978,
 "W2165037242"
 ],
 [
-0.04101163912879629,
+0.041011639128796296,
 "W4220770340"
 ]
 ],
@@ -4506,7 +4506,7 @@
 ],
 "topR": [
 [
-0.021989905789589783,
+0.02198990578958978,
 "W2758844066"
 ],
 [
@@ -4514,7 +4514,7 @@
 "W2742667923"
 ],
 [
-0.013407306047578,
+0.013407306047577998,
 "W2801044354"
 ]
 ],
@@ -4528,7 +4528,7 @@
 "W4407989238"
 ],
 [
-0.024346761530489085,
+0.02434676153048908,
 "W3216470316"
 ]
 ],
@@ -4792,7 +4792,7 @@
 ],
 "topE": [
 [
-0.046319497928534646,
+0.04631949792853465,
 "W4407224923"
 ],
 [
@@ -4865,13 +4865,13 @@
 "citE": [],
 "topR": [
 [
-0.032917876584852956,
+0.03291787658485296,
 "W4410303288"
 ]
 ],
 "topE": [
 [
-0.08776252606700333,
+0.08776252606700334,
 "W2056878789"
 ],
 [
@@ -5245,7 +5245,7 @@
 {
 "id": "W7254012856",
 "doi": "10.5281/zenodo.25536549",
-"title": "z-boson-so2-kinematics: Kode dan Keluaran Simulasi untuk \"Simetri Grup dan Invariansi Kinematika pada Peluruhan Boson Z\"",
+"title": "andrian123-ops/z-boson-so2-kinematics: v1.1.0 — Kode, data kejadian, dan keluaran revisi artikel JRFI",
 "date": "2026-12-22",
 "type": "software",
 "venue": "Zenodo (CERN European Organization for Nuclear Research)",
@@ -5267,15 +5267,15 @@
 [
 "T10224",
 "Quantum Chromodynamics and Particle Interactions",
-0.0003000000142492354
+0.00019999999494757503
 ],
 [
-"T13650",
-"Computational Physics and Python Applications",
-0.00019999999494757503
+"T10527",
+"High-Energy Particle Collisions Research",
+9.999999747378752e-05
 ]
 ],
-"abstract": "Rilis versi v1.0.0 untuk arsip artikel JRFI berjudul \"Simetri Grup dan Invariansi Kinematika pada Peluruhan Boson Z\" (Sopaheluwakan Andrian Immanuel & Feri Apryandi). Ringkasan isi Kode sumber simulasi toy Monte Carlo (src/, scripts/) dan pengujian otomatis (tests/) Parameter simulasi: 10.000 kejadian per skenario (pT,Z = 0, 35, dan 70 GeV) Pembangkit bilangan acak: numpy.random.default_rng (PCG64) dengan seed = 20261211 Lingkungan komputasi acuan: Python 3.12.16, NumPy 2.3.5, SciPy 1.17.0 Keluaran simulasi (data/tabel metrik/grafik) — (sesuaikan baris ini dengan berkas yang ada di repo)",
+"abstract": "Rilis versi v1.1.0 (revisi) untuk arsip artikel JRFI berjudul \"Simetri Grup dan Invariansi Kinematika pada Peluruhan Boson Z\" (Sopaheluwakan Andrian Immanuel & Feri Apryandi). Perubahan & ringkasan isi Skrip simulasi, analisis tambahan, dan pembuatan gambar: simulasi.py, analisis_revisi.py, dan buat_gambar.py Data kejadian: keluaran/kejadian.npz Tabel metrik & pengujian: keluaran/metrik.csv, keluaran/uji_grup.csv, keluaran/galat_rotasi.csv, keluaran/ringkasan_rotasi.csv, dan keluaran/analisis_azimut.csv Gambar keluaran dan artikel: folder keluaran/ dan gambar_artikel/ (gambar_1.png–gambar_5.png) Parameter simulasi: 10.000 kejadian per skenario (pT,Z = 0, 35, dan 70 GeV) dengan pembangkit numpy.random.default_rng (PCG64), seed = 20261211",
 "arxiv": "",
 "journal_version": false,
 "created": "2026-12-23",
@@ -6085,7 +6085,7 @@
 "topR": [],
 "topE": [
 [
-0.19253582193583685,
+0.19253582193583688,
 "W2083182815"
 ],
 [
@@ -6513,7 +6513,7 @@
 "W4200631028"
 ],
 [
-0.08331000723644778,
+0.08331000723644777,
 "W4302303870"
 ],
 [
@@ -6649,7 +6649,7 @@
 "W7172413302"
 ],
 [
-0.03629137480334348,
+0.03629137480334349,
 "W4410367357"
 ],
 [
@@ -7531,11 +7531,11 @@
 ],
 "topE": [
 [
-0.13308289713485322,
+0.13308289713485325,
 "W3158622895"
 ],
 [
-0.11943974775693646,
+0.11943974775693647,
 "W1993938676"
 ],
 [
@@ -8427,7 +8427,7 @@
 ],
 "topE": [
 [
-0.047240748106382624,
+0.04724074810638262,
 "W7221537607"
 ],
 [
@@ -12675,7 +12675,7 @@
 "topR": [],
 "topE": [
 [
-0.028473869392566548,
+0.028473869392566544,
 "W4417292547"
 ],
 [
@@ -13370,11 +13370,11 @@
 "W4400823509"
 ],
 [
-0.01552395958992052,
+0.015523959589920523,
 "W7125705324"
 ],
 [
-0.014614560135081925,
+0.014614560135081927,
 "W4399404957"
 ]
 ],
@@ -16467,6 +16467,79 @@
 "nrefs": 33
 },
 {
+"id": "W7202200577",
+"doi": "10.1007/jhep12(2026)250",
+"title": "Holography in flipped AdS/ℤ: another approach to dS holography",
+"date": "2026-12-22",
+"type": "article",
+"venue": "Journal of High Energy Physics",
+"url": "https://doi.org/10.1007/jhep12(2026)250",
+"authors": [
+"Bin Chen",
+"Zezhou Hu",
+"Xin‐Cheng Mao",
+"Shan-Ming Ruan"
+],
+"author_ids": [
+"A5146569953",
+"A5065208909",
+"A5037379619",
+"A5016827114"
+],
+"topics": [
+[
+"T10025",
+"Black Holes and Theoretical Physics",
+0.9994999766349792
+],
+[
+"T11415",
+"Noncommutative and Quantum Gravity Theories",
+9.999999747378752e-05
+],
+[
+"T10095",
+"Cosmology and Gravitation Theories",
+9.999999747378752e-05
+]
+],
+"abstract": "Motivated by the subtleties in the conventional dS/CFT correspondence, we explore analytic continuation as a constructive route to de Sitter holography. We show that quantum field theories in de Sitter space and in a spacetime that we call flipped AdS/ℤ (fAdS) are related by analytic continuation. We then develop a holographic description of fAdS in terms of a boundary theory referred to as flipped CFT (fCFT). In particular, we construct the extrapolate dictionary for general asymptotically fAdS spacetimes and compute the holographic two-point functions, finding agreement with an independent derivation based on the conformal symmetry of fCFT. The analytic continuation relation between fAdS and dS further suggests that fCFT may provide a starting point for an alternative holographic description of de Sitter physics. As a nontrivial check of this picture, we show that, by assuming the applicability of the analytically continued Cardy formula to fCFT 2, the resulting entropies reproduce the Bekenstein-Hawking entropies of the cosmological horizons in both pure dS 3 and Kerr-dS 3.",
+"arxiv": "2608.08837",
+"journal_version": true,
+"created": "2026-08-12",
+"fit": 0.012,
+"gate": 0.12,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [
+[
+0.05261571598749329,
+"W4412900192"
+],
+[
+0.03744757700340993,
+"W2099822476"
+],
+[
+0.008259048988436934,
+"W3186509996"
+]
+],
+"isme": false,
+"coauthors": [],
+"your_topics": [],
+"parts": [
+0.0,
+0.0,
+0.15,
+0.0,
+0.0
+],
+"score": 0.3,
+"nrefs": 73
+},
+{
 "id": "W7221057338",
 "doi": "10.1103/yw6n-8hww",
 "title": "Relative P -wave excitations of D (*) D ¯ (*) configurations in QCD sum rules",
@@ -16555,6 +16628,69 @@
 "nrefs": 58
 },
 {
+"id": "W7238740136",
+"doi": "10.1103/rrdt-xsv9",
+"title": "Polarized Ishibashi-Kawai-Kitazawa-Tsuchiya holography: Bulk realization of BPS operators",
+"date": "2026-12-22",
+"type": "article",
+"venue": "Physical Review D",
+"url": "https://doi.org/10.1103/rrdt-xsv9",
+"authors": [
+"Franz Ciceri",
+"Aymeric Proust",
+"Henning Samtleben"
+],
+"author_ids": [
+"A5021555866",
+"A5094328194",
+"A5037520708"
+],
+"topics": [
+[
+"T10025",
+"Black Holes and Theoretical Physics",
+0.9994999766349792
+],
+[
+"T11415",
+"Noncommutative and Quantum Gravity Theories",
+0.00019999999494757503
+],
+[
+"T10287",
+"Algebraic structures and combinatorial models",
+0
+]
+],
+"abstract": "We study the holographic imprint of polarization in the lowest BPS multiplet of the IKKT matrix model. On the matrix model side, the deformation requires operator mixing and broken-symmetry Ward identities to organize the surviving operators into an irreducible atypical multiplet of the F (4) superalgebra. In the bulk, we use one-dimensional maximal gauged supergravity to identify the analytic half-BPS background with F (4) symmetry whose boundary behavior matches the IKKT polarization. We solve the linearized bosonic and fermionic equations around this background and its undeformed counterpart exactly, and extract the independent asymptotic data. The supersymmetry transformations of these data reproduce the matrix model multiplets, thus establishing a bulk realization of this BPS operator structure.",
+"arxiv": "2611.27482",
+"journal_version": true,
+"created": "2026-11-24",
+"fit": 0.0,
+"gate": 1.0,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [
+[
+0.007497534781336228,
+"W2161783279"
+]
+],
+"isme": false,
+"coauthors": [],
+"your_topics": [],
+"parts": [
+0.0,
+0.0,
+0.02,
+0.0,
+0.0
+],
+"score": 0.3,
+"nrefs": 53
+},
+{
 "id": "W7140299343",
 "doi": "10.21468/scipostphys.21.6.165",
 "title": "Hall viscosity in the quark-gluon plasma",
@@ -16624,79 +16760,6 @@
 ],
 "score": 0.3,
 "nrefs": 114
-},
-{
-"id": "W7202200577",
-"doi": "10.1007/jhep12(2026)250",
-"title": "Holography in flipped AdS/ℤ: another approach to dS holography",
-"date": "2026-12-22",
-"type": "article",
-"venue": "Journal of High Energy Physics",
-"url": "https://doi.org/10.1007/jhep12(2026)250",
-"authors": [
-"Bin Chen",
-"Zezhou Hu",
-"Xin‐Cheng Mao",
-"Shan-Ming Ruan"
-],
-"author_ids": [
-"A5146569953",
-"A5065208909",
-"A5037379619",
-"A5016827114"
-],
-"topics": [
-[
-"T10025",
-"Black Holes and Theoretical Physics",
-0.9994999766349792
-],
-[
-"T11415",
-"Noncommutative and Quantum Gravity Theories",
-9.999999747378752e-05
-],
-[
-"T10095",
-"Cosmology and Gravitation Theories",
-9.999999747378752e-05
-]
-],
-"abstract": "Motivated by the subtleties in the conventional dS/CFT correspondence, we explore analytic continuation as a constructive route to de Sitter holography. We show that quantum field theories in de Sitter space and in a spacetime that we call flipped AdS/ℤ (fAdS) are related by analytic continuation. We then develop a holographic description of fAdS in terms of a boundary theory referred to as flipped CFT (fCFT). In particular, we construct the extrapolate dictionary for general asymptotically fAdS spacetimes and compute the holographic two-point functions, finding agreement with an independent derivation based on the conformal symmetry of fCFT. The analytic continuation relation between fAdS and dS further suggests that fCFT may provide a starting point for an alternative holographic description of de Sitter physics. As a nontrivial check of this picture, we show that, by assuming the applicability of the analytically continued Cardy formula to fCFT 2, the resulting entropies reproduce the Bekenstein-Hawking entropies of the cosmological horizons in both pure dS 3 and Kerr-dS 3.",
-"arxiv": "2608.08837",
-"journal_version": true,
-"created": "2026-08-12",
-"fit": 0.012,
-"gate": 0.12,
-"citR": [],
-"citE": [],
-"topR": [],
-"topE": [
-[
-0.05261571598749329,
-"W4412900192"
-],
-[
-0.03744757700340993,
-"W2099822476"
-],
-[
-0.008259048988436934,
-"W3186509996"
-]
-],
-"isme": false,
-"coauthors": [],
-"your_topics": [],
-"parts": [
-0.0,
-0.0,
-0.15,
-0.0,
-0.0
-],
-"score": 0.3,
-"nrefs": 73
 },
 {
 "id": "W7225411787",
@@ -16850,125 +16913,6 @@
 ],
 "score": 0.3,
 "nrefs": 50
-},
-{
-"id": "W7238740136",
-"doi": "10.1103/rrdt-xsv9",
-"title": "Polarized Ishibashi-Kawai-Kitazawa-Tsuchiya holography: Bulk realization of BPS operators",
-"date": "2026-12-22",
-"type": "article",
-"venue": "Physical Review D",
-"url": "https://doi.org/10.1103/rrdt-xsv9",
-"authors": [
-"Franz Ciceri",
-"Aymeric Proust",
-"Henning Samtleben"
-],
-"author_ids": [
-"A5021555866",
-"A5094328194",
-"A5037520708"
-],
-"topics": [
-[
-"T10025",
-"Black Holes and Theoretical Physics",
-0.9994999766349792
-],
-[
-"T11415",
-"Noncommutative and Quantum Gravity Theories",
-0.00019999999494757503
-],
-[
-"T10287",
-"Algebraic structures and combinatorial models",
-0
-]
-],
-"abstract": "We study the holographic imprint of polarization in the lowest BPS multiplet of the IKKT matrix model. On the matrix model side, the deformation requires operator mixing and broken-symmetry Ward identities to organize the surviving operators into an irreducible atypical multiplet of the F (4) superalgebra. In the bulk, we use one-dimensional maximal gauged supergravity to identify the analytic half-BPS background with F (4) symmetry whose boundary behavior matches the IKKT polarization. We solve the linearized bosonic and fermionic equations around this background and its undeformed counterpart exactly, and extract the independent asymptotic data. The supersymmetry transformations of these data reproduce the matrix model multiplets, thus establishing a bulk realization of this BPS operator structure.",
-"arxiv": "2611.27482",
-"journal_version": true,
-"created": "2026-11-24",
-"fit": 0.0,
-"gate": 1.0,
-"citR": [],
-"citE": [],
-"topR": [],
-"topE": [
-[
-0.007497534781336228,
-"W2161783279"
-]
-],
-"isme": false,
-"coauthors": [],
-"your_topics": [],
-"parts": [
-0.0,
-0.0,
-0.02,
-0.0,
-0.0
-],
-"score": 0.3,
-"nrefs": 53
-},
-{
-"id": "W7253951122",
-"doi": "10.5281/zenodo.25509526",
-"title": "Lessons from the Strong Substrate: Artificial Substrate Events in QCD and What They Predict for Gravity",
-"date": "2026-12-22",
-"type": "report",
-"venue": "Zenodo (CERN European Organization for Nuclear Research)",
-"url": "https://doi.org/10.5281/zenodo.25509526",
-"authors": [
-"Samuel Norris"
-],
-"author_ids": [
-"A5008243238"
-],
-"topics": [
-[
-"T10527",
-"High-Energy Particle Collisions Research",
-0.82669997215271
-],
-[
-"T10224",
-"Quantum Chromodynamics and Particle Interactions",
-0.12620000541210175
-],
-[
-"T10048",
-"Particle physics theoretical and experimental studies",
-0.02930000051856041
-]
-],
-"abstract": "This study uses the substrate framework as a lens — the framework (each force carried by a substrate: a quantum field, its excitations, and the full space of states that interaction can take) is the author's hypothesis, not established physics, and the literature's facts are stated in the literature's terms and cited. An artificial substrate event is defined as a deliberate, controlled driving of a field into an exotic state of its own state space, produced in a laboratory, on demand, and repeatably. By that definition exactly one field has a mature artificial-event program: the strong field, quantum chromodynamics. The study catalogues what that program achieved (quark–gluon plasma at RHIC and the LHC, the QCD phase transition, the critical-point search, the strange-matter hypothesis and its null searches), analyzes what the achieved events actually cost and why the cost was payable (configuration over brute energy), extracts the pattern, and applies it to gravity as a set of questions, with the failures of the transfer stated where they occur.",
-"arxiv": "",
-"journal_version": false,
-"created": "2026-12-23",
-"fit": 0.0,
-"gate": 1.0,
-"citR": [],
-"citE": [],
-"topR": [],
-"topE": [],
-"isme": false,
-"coauthors": [],
-"your_topics": [
-"Particle physics theoretical and experimental studies"
-],
-"parts": [
-0.0,
-0.0,
-0.0,
-0.0,
-0.03
-],
-"score": 0.3,
-"nrefs": 0
 },
 {
 "id": "W7253968626",
@@ -17816,6 +17760,75 @@
 "nrefs": 110
 },
 {
+"id": "W7253951122",
+"doi": "10.5281/zenodo.25509526",
+"title": "Lessons from the Strong Substrate: Artificial Substrate Events in QCD and What They Predict for Gravity",
+"date": "2026-12-22",
+"type": "report",
+"venue": "Zenodo (CERN European Organization for Nuclear Research)",
+"url": "https://doi.org/10.5281/zenodo.25509526",
+"authors": [
+"Samuel Norris"
+],
+"author_ids": [
+"A5008243238"
+],
+"topics": [
+[
+"T10527",
+"High-Energy Particle Collisions Research",
+0.82669997215271
+],
+[
+"T10224",
+"Quantum Chromodynamics and Particle Interactions",
+0.12620000541210175
+],
+[
+"T10048",
+"Particle physics theoretical and experimental studies",
+0.02930000051856041
+]
+],
+"abstract": "This study uses the substrate framework as a lens — the framework (each force carried by a substrate: a quantum field, its excitations, and the full space of states that interaction can take) is the author's hypothesis, not established physics, and the literature's facts are stated in the literature's terms and cited. An artificial substrate event is defined as a deliberate, controlled driving of a field into an exotic state of its own state space, produced in a laboratory, on demand, and repeatably. By that definition exactly one field has a mature artificial-event program: the strong field, quantum chromodynamics. The study catalogues what that program achieved (quark–gluon plasma at RHIC and the LHC, the QCD phase transition, the critical-point search, the strange-matter hypothesis and its null searches), analyzes what the achieved events actually cost and why the cost was payable (configuration over brute energy), extracts the pattern, and applies it to gravity as a set of questions, with the failures of the transfer stated where they occur.",
+"arxiv": "",
+"journal_version": false,
+"created": "2026-12-23",
+"fit": 0.012,
+"gate": 0.12,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [
+[
+0.03158748259984951,
+"W2781849668"
+],
+[
+0.030637604976110226,
+"W3214194901"
+],
+[
+0.02934096088925436,
+"W4396791898"
+]
+],
+"isme": false,
+"coauthors": [],
+"your_topics": [
+"Particle physics theoretical and experimental studies"
+],
+"parts": [
+0.0,
+0.0,
+0.09,
+0.0,
+0.03
+],
+"score": 0.2,
+"nrefs": 5
+},
+{
 "id": "W7253979981",
 "doi": "10.5281/zenodo.25514984",
 "title": "Cosmology - A First Principles Approach",
@@ -17881,6 +17894,73 @@
 ],
 "score": 0.2,
 "nrefs": 19
+},
+{
+"id": "W7254006910",
+"doi": "10.5281/zenodo.25509549",
+"title": "Strange Matter and the Hoop Condition: What Strange Matter Does and Does Not Buy Black-Hole Formation",
+"date": "2026-12-22",
+"type": "report",
+"venue": "Zenodo (CERN European Organization for Nuclear Research)",
+"url": "https://doi.org/10.5281/zenodo.25509549",
+"authors": [
+"Samuel Norris"
+],
+"author_ids": [
+"A5008243238"
+],
+"topics": [
+[
+"T10025",
+"Black Holes and Theoretical Physics",
+0.5092999935150146
+],
+[
+"T11960",
+"Relativity and Gravitational Theory",
+0.12409999966621399
+],
+[
+"T10463",
+"Pulsars and Gravitational Waves Research",
+0.09560000151395798
+]
+],
+"abstract": "The scaling analysis ('Scaling the Demonstration,' 2026-12-21) established that forming a black hole in a collision requires Planck-energy concentration, because the Schwarzschild radius of a collision's energy grows proportional to E while the collision's interaction size shrinks proportional to 1/E, and the two lines cross only at the Planck energy. This working paper asks the follow-up: does strange matter — the densest self-bound material the strong interaction offers — provide a route to formation below that threshold, and would the strange matter needed to make a hole be less than the exotic matter a warp bubble would need? It derives the hoop density ρ_req(M) = 3c⁶/(32πG³M²), computes the crossover mass at which strange matter reaches hoop density unaided (a few solar masses), prices strange matter as the densest storable feedstock, and answers both questions with the mathematics shown.",
+"arxiv": "",
+"journal_version": false,
+"created": "2026-12-23",
+"fit": 0.018,
+"gate": 0.18,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [
+[
+0.029266826884470545,
+"W2781849668"
+],
+[
+0.0283867344653443,
+"W3214194901"
+],
+[
+0.027185351673891214,
+"W4396791898"
+]
+],
+"isme": false,
+"coauthors": [],
+"your_topics": [],
+"parts": [
+0.0,
+0.0,
+0.08,
+0.0,
+0.0
+],
+"score": 0.2,
+"nrefs": 6
 },
 {
 "id": "W7254011171",
@@ -19057,6 +19137,79 @@
 "nrefs": 9
 },
 {
+"id": "W7254178182",
+"doi": "10.48550/arxiv.2612.37622",
+"title": "Strong Hyperbolicity of a First-Order Reduction of BDNK Hydrodynamics",
+"date": "2026-12-22",
+"type": "preprint",
+"venue": "arXiv",
+"url": "https://arxiv.org/abs/2612.37622",
+"authors": [
+"Mads Sørensen",
+"Daniela Cors",
+"David Hilditch",
+"Bernd Brügmann"
+],
+"author_ids": [
+"A5169800558",
+"A5170249386",
+"A5060282633",
+"A5065011504"
+],
+"topics": [
+[
+"T10527",
+"High-Energy Particle Collisions Research",
+0.8955000042915344
+],
+[
+"T10173",
+"Computational Fluid Dynamics and Aerodynamics",
+0.02419999986886978
+],
+[
+"T10463",
+"Pulsars and Gravitational Waves Research",
+0.02239999920129776
+]
+],
+"abstract": "We investigate strong hyperbolicity, causality and linear-mode stability of a first-order reduction of relativistic dissipative hydrodynamics within the Bemfica-Disconzi-Noronha-Kovtun (BDNK) framework, including a conserved baryon current. We retain the freedom in choosing the hydrodynamic frame subject to the equilibrium consistency conditions. By exploiting the structure of the principal symbol in the fluid frame, we explicitly construct the characteristic variables and determine the conditions for strong hyperbolicity, including the cases of repeated longitudinal eigenspeeds. We further establish the characteristic structure in an arbitrary Eulerian frame and show that strong hyperbolicity is preserved under the causality conditions. Using the Routh-Hurwitz criterion, we obtain sufficient conditions for linear mode stability and combine these with the conditions for causality and strong hyperbolicity to determine admissible hydrodynamic frames. In particular, we determine the additional conditions required for admissible hydrodynamic frames when double or triple longitudinal roots occur and demonstrate explicitly that these conditions can be satisfied for triple roots. Our results provide a basis for investigating admissible hydrodynamic frames for different equations of state and determining which choices are advantageous for numerical simulations in general relativity.",
+"arxiv": "2612.37622",
+"journal_version": false,
+"created": "2026-12-24",
+"fit": 0.012,
+"gate": 0.12,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [
+[
+0.011191175212497592,
+"W3208026273"
+],
+[
+0.011015125353515065,
+"W3155961667"
+],
+[
+0.00822343002233747,
+"W7104265079"
+]
+],
+"isme": false,
+"coauthors": [],
+"your_topics": [],
+"parts": [
+0.0,
+0.0,
+0.03,
+0.0,
+0.0
+],
+"score": 0.1,
+"nrefs": 36
+},
+{
 "id": "W7254201947",
 "doi": "10.5281/zenodo.25556391",
 "title": "Interior action bounds and free energies for lattice gauge fields, uniform in arbitrary boundary values",
@@ -20215,79 +20368,6 @@
 "nrefs": 2
 },
 {
-"id": "W7254178182",
-"doi": "10.48550/arxiv.2612.37622",
-"title": "Strong Hyperbolicity of a First-Order Reduction of BDNK Hydrodynamics",
-"date": "2026-12-22",
-"type": "preprint",
-"venue": "arXiv",
-"url": "https://arxiv.org/abs/2612.37622",
-"authors": [
-"Mads Sørensen",
-"Daniela Cors",
-"David Hilditch",
-"Bernd Brügmann"
-],
-"author_ids": [
-"A5169800558",
-"A5170249386",
-"A5060282633",
-"A5065011504"
-],
-"topics": [
-[
-"T10527",
-"High-Energy Particle Collisions Research",
-0.8955000042915344
-],
-[
-"T10173",
-"Computational Fluid Dynamics and Aerodynamics",
-0.02419999986886978
-],
-[
-"T10463",
-"Pulsars and Gravitational Waves Research",
-0.02239999920129776
-]
-],
-"abstract": "We investigate strong hyperbolicity, causality and linear-mode stability of a first-order reduction of relativistic dissipative hydrodynamics within the Bemfica-Disconzi-Noronha-Kovtun (BDNK) framework, including a conserved baryon current. We retain the freedom in choosing the hydrodynamic frame subject to the equilibrium consistency conditions. By exploiting the structure of the principal symbol in the fluid frame, we explicitly construct the characteristic variables and determine the conditions for strong hyperbolicity, including the cases of repeated longitudinal eigenspeeds. We further establish the characteristic structure in an arbitrary Eulerian frame and show that strong hyperbolicity is preserved under the causality conditions. Using the Routh-Hurwitz criterion, we obtain sufficient conditions for linear mode stability and combine these with the conditions for causality and strong hyperbolicity to determine admissible hydrodynamic frames. In particular, we determine the additional conditions required for admissible hydrodynamic frames when double or triple longitudinal roots occur and demonstrate explicitly that these conditions can be satisfied for triple roots. Our results provide a basis for investigating admissible hydrodynamic frames for different equations of state and determining which choices are advantageous for numerical simulations in general relativity.",
-"arxiv": "2612.37622",
-"journal_version": false,
-"created": "2026-12-24",
-"fit": 0.012,
-"gate": 0.12,
-"citR": [],
-"citE": [],
-"topR": [],
-"topE": [
-[
-0.011191175212497592,
-"W3208026273"
-],
-[
-0.011015125353515065,
-"W3155961667"
-],
-[
-0.00822343002233747,
-"W7104265079"
-]
-],
-"isme": false,
-"coauthors": [],
-"your_topics": [],
-"parts": [
-0.0,
-0.0,
-0.03,
-0.0,
-0.0
-],
-"score": 0.1,
-"nrefs": 36
-},
-{
 "id": "W7254178812",
 "doi": "10.48550/arxiv.2612.37743",
 "title": "Tracking String Theory across Dimensions",
@@ -21311,6 +21391,168 @@
 "nrefs": 2
 },
 {
+"id": "W7254187952",
+"doi": "10.5281/zenodo.25552335",
+"title": "Slow heat-bath modes at a positive fraction of all momenta in three-dimensional lattice gauge theory",
+"date": "2026-12-22",
+"type": "preprint",
+"venue": "Zenodo (CERN European Organization for Nuclear Research)",
+"url": "https://doi.org/10.5281/zenodo.25552335",
+"authors": [
+"Brandon Yates"
+],
+"author_ids": [
+"A5135565872"
+],
+"topics": [
+[
+"T10224",
+"Quantum Chromodynamics and Particle Interactions",
+0.8467000126838684
+],
+[
+"T11152",
+"Stochastic processes and statistical mechanics",
+0.02539999969303608
+],
+[
+"T10591",
+"Theoretical and Computational Physics",
+0.024900000542402267
+]
+],
+"abstract": "In the heat-bath dynamics of lattice gauge theory every link is resampled at rate one from its conditional law. On a periodic lattice the dynamics splits into sectors labelled by the lattice momentum. I show for the three-dimensional SU(2) Wilson theory that if correlations of some local observable decay in Euclidean time no faster than e^(−rt), and 5 sinh²(r/2) < 1, then for every ε > 24 sinh²(r/2)/(1 − 5 sinh²(r/2)) a positive fraction of all momentum sectors contains modes with relaxation rate below ε, in every sufficiently large volume. For small r the threshold is 6r². The observable has to survive two differences in each lattice direction, and the fraction is given explicitly in terms of its spectral weight, its size and a sum of its autocorrelations. A single slow mode cannot account for a long correlation length, since each sector carries only a share of order one over the volume of a local observable. At weak coupling the hypothesis on correlations can be verified: for every ε > 0 there are δ > 0 and β₀ such that for all inverse couplings β ≥ β₀ at least a fraction δ of the sectors has relaxation rates in (0, ε) when the volume is large. For alternating forward and backward six-colour sweeps the same argument gives spectrum between 1/cosh²(4r) − η and 1, for every small η > 0, at a positive fraction of the momenta of translations by two steps.",
+"arxiv": "",
+"journal_version": false,
+"created": "2026-12-24",
+"fit": 0.0,
+"gate": 1.0,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [],
+"isme": false,
+"coauthors": [],
+"your_topics": [],
+"parts": [
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+],
+"score": 0.0,
+"nrefs": 3
+},
+{
+"id": "W7254210024",
+"doi": "10.5281/zenodo.25555401",
+"title": "Multiscale quiet boxes and metastable rare events for SU(2) lattice gauge theory with frozen exterior",
+"date": "2026-12-22",
+"type": "preprint",
+"venue": "Zenodo (CERN European Organization for Nuclear Research)",
+"url": "https://doi.org/10.5281/zenodo.25555401",
+"authors": [
+"Brandon Yates"
+],
+"author_ids": [
+"A5135565872"
+],
+"topics": [
+[
+"T10224",
+"Quantum Chromodynamics and Particle Interactions",
+0.44510000944137573
+],
+[
+"T11152",
+"Stochastic processes and statistical mechanics",
+0.1988999992609024
+],
+[
+"T10591",
+"Theoretical and Computational Physics",
+0.18359999358654022
+]
+],
+"abstract": "Consider the links of a cube of side L in three-dimensional SU(2) Wilson lattice gauge theory at inverse coupling β, with all links outside the cube frozen at arbitrary values. I show that a box of side h deep inside the cube has action at most Ch log(L+β), except with probability e^(−cβh). The bound is uniform in the frozen values and holds if h log(L+β) is at most a small multiple of L and at most √β. It is proved by an induction over nested boxes, in which the six faces of a box are filled by layers whose width tapers towards the edges. Two consequences are drawn for the heat bath at rate one per link, for β of order L and L divisible by 4. There are frozen exteriors, chosen only through the links under one face, for which the spectral gap is at most CL^(−5/2)(log L)^(9/2). And for every a with exp(−L^(1/9)(log L)⁻³) ≤ a ≤ 1/4 there are an exterior and an event of probability exactly a such that the stationary dynamics, started in the event, is found in it at any fixed time up to L^(5/2)(log L)⁻⁸(log(1/a))⁻³ with probability tending to one. The event is determined by one link in every tile of side 4 of a block of the face, each rounded to accuracy β^(−1/2).",
+"arxiv": "",
+"journal_version": false,
+"created": "2026-12-24",
+"fit": 0.0,
+"gate": 1.0,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [],
+"isme": false,
+"coauthors": [],
+"your_topics": [],
+"parts": [
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+],
+"score": 0.0,
+"nrefs": 3
+},
+{
+"id": "W7254217842",
+"doi": "10.5281/zenodo.25552309",
+"title": "Low-energy states of lattice gauge theory bound the heat bath spectrum at every time momentum",
+"date": "2026-12-22",
+"type": "preprint",
+"venue": "Zenodo (CERN European Organization for Nuclear Research)",
+"url": "https://doi.org/10.5281/zenodo.25552309",
+"authors": [
+"Brandon Yates"
+],
+"author_ids": [
+"A5135565872"
+],
+"topics": [
+[
+"T10224",
+"Quantum Chromodynamics and Particle Interactions",
+0.836899995803833
+],
+[
+"T10591",
+"Theoretical and Computational Physics",
+0.024700000882148743
+],
+[
+"T11152",
+"Stochastic processes and statistical mechanics",
+0.02070000022649765
+]
+],
+"abstract": "For three-dimensional SU(2) lattice gauge theory with the Wilson action at any coupling I prove that states of low energy E > 0 with spatial momentum off the axes force slow relaxation of the local heat bath, at every time momentum. Suppose a local observable has spectral weight near energy E > 0 per lattice step and spatial momentum p with both components nonzero. Then for every time momentum φ, every neighbourhood of (φ,p) and every t > 4|1−e^(iφ−E)|² = 4(1−e^(−E))² + 16e^(−E) sin²(φ/2) the neighbourhood contains a ball of momenta, independent of the volume, such that on all large tori of the sequence defining the infinite-volume state the colour-parallel heat bath has, at every lattice momentum in the ball, a function with Rayleigh quotient below t. At |φ| ≤ r and E ≤ r the threshold is at most 8r². For small r the single-link heat bath and the Langevin diffusion then have spectrum in (0, O(r²)] and (0, O(βr²)] at each of these momenta, β being the inverse coupling. In particular the gap of the single-link heat bath is asymptotically at most 16E² for small E. The proof predicts the observable from the links in a half-space and uses that only the links on the boundary plane respond to an update of the prediction. No clustering, uniqueness or lower bound for the prediction is needed. In the Gaussian free field the function |1−e^(iφ−E)|² is the exact relaxation rate up to a factor that does not depend on φ.",
+"arxiv": "",
+"journal_version": false,
+"created": "2026-12-24",
+"fit": 0.0,
+"gate": 1.0,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [],
+"isme": false,
+"coauthors": [],
+"your_topics": [],
+"parts": [
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+],
+"score": 0.0,
+"nrefs": 4
+},
+{
 "id": "W7161764925",
 "doi": "10.1142/s0218271826410312",
 "title": "On the nature of entangling photons in horizon-induced decoherence",
@@ -21423,6 +21665,60 @@
 ],
 "score": 0.0,
 "nrefs": 50
+},
+{
+"id": "W7254156839",
+"doi": "10.5281/zenodo.25555402",
+"title": "Slower than diffusive heat bath for SU(2) lattice gauge theory in a cube with frozen exterior",
+"date": "2026-12-22",
+"type": "preprint",
+"venue": "Zenodo (CERN European Organization for Nuclear Research)",
+"url": "https://doi.org/10.5281/zenodo.25555402",
+"authors": [
+"Brandon Yates"
+],
+"author_ids": [
+"A5135565872"
+],
+"topics": [
+[
+"T10224",
+"Quantum Chromodynamics and Particle Interactions",
+0.6050000190734863
+],
+[
+"T10591",
+"Theoretical and Computational Physics",
+0.12999999523162842
+],
+[
+"T11152",
+"Stochastic processes and statistical mechanics",
+0.11500000208616257
+]
+],
+"abstract": "Consider the links of a cube of side L in three-dimensional SU(2) Wilson lattice gauge theory at inverse coupling β, with all links outside the cube frozen, and let them evolve by the heat bath at rate one per link. For all large β and all large L divisible by 4 I construct frozen exteriors for which the spectral gap is at most Cβ⁻¹(1/L + (log β)/β)^(9/7). For β of order L this is CL^(−16/7)(log L)^(9/7), which is smaller than the diffusive rate L⁻². Only the frozen links under one face of the cube matter for the construction, all others are arbitrary, and the bound persists on an open set of exteriors. The slow quantity is the sign of an axis in color space that a fully frustrated face selects on a block of side of order (1/L + (log β)/β)^(−3/7). The interior of the cube is coupled to the face, and the main point is an upper bound for the energy it can feed into it: a box of side h deep inside has action at most C(h^(3/2) + h³(log β)/β) in expectation, for every exterior. The proof fills the box from its faces by radial interpolation to a random group element. If the frozen links are released, the plaquettes that force the slow mode occur together only with probability at most (2e^(−0.04β))^(⌊L/3⌋²).",
+"arxiv": "",
+"journal_version": false,
+"created": "2026-12-24",
+"fit": 0.0,
+"gate": 1.0,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [],
+"isme": false,
+"coauthors": [],
+"your_topics": [],
+"parts": [
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+],
+"score": 0.0,
+"nrefs": 3
 },
 {
 "id": "W7254168743",
@@ -21587,13 +21883,13 @@
 "nrefs": 1
 },
 {
-"id": "W7254187952",
-"doi": "10.5281/zenodo.25552335",
-"title": "Slow heat-bath modes at a positive fraction of all momenta in three-dimensional lattice gauge theory",
+"id": "W7254181444",
+"doi": "10.5281/zenodo.25556015",
+"title": "Half-space predictions and an explicit bound on the transfer matrix gap by the heat-bath gap in lattice gauge theory",
 "date": "2026-12-22",
 "type": "preprint",
 "venue": "Zenodo (CERN European Organization for Nuclear Research)",
-"url": "https://doi.org/10.5281/zenodo.25552335",
+"url": "https://doi.org/10.5281/zenodo.25556015",
 "authors": [
 "Brandon Yates"
 ],
@@ -21604,20 +21900,20 @@
 [
 "T10224",
 "Quantum Chromodynamics and Particle Interactions",
-0.8467000126838684
+0.44190001487731934
 ],
 [
 "T11152",
 "Stochastic processes and statistical mechanics",
-0.02539999969303608
+0.2223999947309494
 ],
 [
 "T10591",
 "Theoretical and Computational Physics",
-0.024900000542402267
+0.061500001698732376
 ]
 ],
-"abstract": "In the heat-bath dynamics of lattice gauge theory every link is resampled at rate one from its conditional law. On a periodic lattice the dynamics splits into sectors labelled by the lattice momentum. I show for the three-dimensional SU(2) Wilson theory that if correlations of some local observable decay in Euclidean time no faster than e^(−rt), and 5 sinh²(r/2) < 1, then for every ε > 24 sinh²(r/2)/(1 − 5 sinh²(r/2)) a positive fraction of all momentum sectors contains modes with relaxation rate below ε, in every sufficiently large volume. For small r the threshold is 6r². The observable has to survive two differences in each lattice direction, and the fraction is given explicitly in terms of its spectral weight, its size and a sum of its autocorrelations. A single slow mode cannot account for a long correlation length, since each sector carries only a share of order one over the volume of a local observable. At weak coupling the hypothesis on correlations can be verified: for every ε > 0 there are δ > 0 and β₀ such that for all inverse couplings β ≥ β₀ at least a fraction δ of the sectors has relaxation rates in (0, ε) when the volume is large. For alternating forward and backward six-colour sweeps the same argument gives spectrum between 1/cosh²(4r) − η and 1, for every small η > 0, at a positive fraction of the momenta of translations by two steps.",
+"abstract": "In a reflection positive process the best prediction of a past observable from the future beyond time n decays in mean square norm at the exponential rate given by the lowest energy of the observable. I prove this with two-sided bounds at every n, and a sharp bound for observables that are differences in time. I use the predictions as test functions for the heat-bath dynamics of Wilson lattice gauge theory with a compact gauge group in d ≥ 2 dimensions. Only the 2(d−1) classes of spatial links in one time slice act on a prediction, and their effects at different times are orthogonal. A geometric weighting of the predictions at successive times then gives an explicit inequality: if the heat-bath generator, with rate one for each link, has a spectral gap λ uniformly in the volume, then in the infinite-volume limit the transfer matrix has norm at most e^(−m) on the orthogonal complement of the vacuum, where (1 − e^(−m))² = λ/[2(d−1)(λ + 2(d−1))]. For small λ this is m ≈ √λ/(2(d−1)). Geometric weights are optimal in the underlying variational problem when the norms of the predictions decay exactly exponentially. In d ≥ 3, if the time extent tends to infinity before the spatial size, the value of m improves to arcosh[1/(1−δ)] with δ = (1 − e^(−m))² as above, which is larger by a factor √2 for small λ. For SU(2) there is a corresponding inequality for the gap of the Langevin dynamics, and at strong coupling the hypothesis is verified with explicit constants. For the Ising chain the same argument gives half of the exact inverse correlation length when the latter is small.",
 "arxiv": "",
 "journal_version": false,
 "created": "2026-12-24",
@@ -21638,7 +21934,7 @@
 0.0
 ],
 "score": 0.0,
-"nrefs": 3
+"nrefs": 1
 },
 {
 "id": "W7254194746",
@@ -21695,13 +21991,13 @@
 "nrefs": 1
 },
 {
-"id": "W7254210024",
-"doi": "10.5281/zenodo.25555401",
-"title": "Multiscale quiet boxes and metastable rare events for SU(2) lattice gauge theory with frozen exterior",
+"id": "W7254213284",
+"doi": "10.5281/zenodo.25552236",
+"title": "Low-lying states of the transfer operator and slow modes of heat-bath dynamics in lattice gauge theory",
 "date": "2026-12-22",
 "type": "preprint",
 "venue": "Zenodo (CERN European Organization for Nuclear Research)",
-"url": "https://doi.org/10.5281/zenodo.25555401",
+"url": "https://doi.org/10.5281/zenodo.25552236",
 "authors": [
 "Brandon Yates"
 ],
@@ -21712,20 +22008,20 @@
 [
 "T10224",
 "Quantum Chromodynamics and Particle Interactions",
-0.44510000944137573
+0.271699994802475
 ],
 [
 "T11152",
 "Stochastic processes and statistical mechanics",
-0.1988999992609024
+0.24789999425411224
 ],
 [
-"T10591",
-"Theoretical and Computational Physics",
-0.18359999358654022
+"T13234",
+"p-Adic Analysis and Mathematical Physics",
+0.1046999990940094
 ]
 ],
-"abstract": "Consider the links of a cube of side L in three-dimensional SU(2) Wilson lattice gauge theory at inverse coupling β, with all links outside the cube frozen at arbitrary values. I show that a box of side h deep inside the cube has action at most Ch log(L+β), except with probability e^(−cβh). The bound is uniform in the frozen values and holds if h log(L+β) is at most a small multiple of L and at most √β. It is proved by an induction over nested boxes, in which the six faces of a box are filled by layers whose width tapers towards the edges. Two consequences are drawn for the heat bath at rate one per link, for β of order L and L divisible by 4. There are frozen exteriors, chosen only through the links under one face, for which the spectral gap is at most CL^(−5/2)(log L)^(9/2). And for every a with exp(−L^(1/9)(log L)⁻³) ≤ a ≤ 1/4 there are an exterior and an event of probability exactly a such that the stationary dynamics, started in the event, is found in it at any fixed time up to L^(5/2)(log L)⁻⁸(log(1/a))⁻³ with probability tending to one. The event is determined by one link in every tile of side 4 of a block of the face, each rounded to accuracy β^(−1/2).",
+"abstract": "I show that low-lying states of the transfer operator of a lattice gauge field force slow modes of its heat-bath dynamics. The even time translation, outside its invariant functions, is multiplication by z ∈ 𝕋 on functions with values in the space W of innovations, the functions of the present and future that are orthogonal to the future from time two on. In this form the generator of the heat-bath dynamics is a family L(z) of operators on W. If the squared transfer operator has spectrum in [ρ,1), then for every z the lowest value of the form of L(z) is at most 2(ν−1) max(|1−z|, |1−ρz|)² in ν space-time dimensions. At z = 1 this is 2(ν−1)(1−ρ)², which is quadratic in the energy. The bound holds for every compact metrizable gauge group and every infinite-volume limit of periodic boxes. The update of each class of non-interacting links is a projection-valued Laurent polynomial A + zB + z̄B* of degree one. I show that every such projection is unitarily equivalent to its value at z = 1 by an explicit rotation, that B² = 0 and ‖B‖ ≤ ½, and that the square root of the lowest value of the form at z is a Lipschitz function of z. The tool is a description of the tail of a stationary reflection-positive process in discrete time: up to null sets it consists of the events that are invariant under two time steps. If the two-step translation is ergodic, the process is therefore a Kolmogorov system, mixing of all orders and, unless it is constant, with positive entropy and countable Lebesgue spectrum.",
 "arxiv": "",
 "journal_version": false,
 "created": "2026-12-24",
@@ -21746,43 +22042,43 @@
 0.0
 ],
 "score": 0.0,
-"nrefs": 3
+"nrefs": 2
 },
 {
-"id": "W7254217842",
-"doi": "10.5281/zenodo.25552309",
-"title": "Low-energy states of lattice gauge theory bound the heat bath spectrum at every time momentum",
+"id": "W7253910724",
+"doi": "10.5281/zenodo.25495029",
+"title": "Iteration of the Triangle-Loop Product Tri and Tensor Models: Tri in the Denominator of the Wavefunction of the Canonical Tensor Model, the Crystal U* and the 2005 Ansatz",
 "date": "2026-12-22",
 "type": "preprint",
 "venue": "Zenodo (CERN European Organization for Nuclear Research)",
-"url": "https://doi.org/10.5281/zenodo.25552309",
+"url": "https://doi.org/10.5281/zenodo.25495029",
 "authors": [
-"Brandon Yates"
+"Noriaki Kihara"
 ],
 "author_ids": [
-"A5135565872"
+"A5132972097"
 ],
 "topics": [
 [
-"T10224",
-"Quantum Chromodynamics and Particle Interactions",
-0.836899995803833
+"T11415",
+"Noncommutative and Quantum Gravity Theories",
+0.2264000028371811
 ],
 [
-"T10591",
-"Theoretical and Computational Physics",
-0.024700000882148743
+"T10287",
+"Algebraic structures and combinatorial models",
+0.09920000284910202
 ],
 [
-"T11152",
-"Stochastic processes and statistical mechanics",
-0.02070000022649765
+"T11804",
+"Quantum many-body systems",
+0.05209999904036522
 ]
 ],
-"abstract": "For three-dimensional SU(2) lattice gauge theory with the Wilson action at any coupling I prove that states of low energy E > 0 with spatial momentum off the axes force slow relaxation of the local heat bath, at every time momentum. Suppose a local observable has spectral weight near energy E > 0 per lattice step and spatial momentum p with both components nonzero. Then for every time momentum φ, every neighbourhood of (φ,p) and every t > 4|1−e^(iφ−E)|² = 4(1−e^(−E))² + 16e^(−E) sin²(φ/2) the neighbourhood contains a ball of momenta, independent of the volume, such that on all large tori of the sequence defining the infinite-volume state the colour-parallel heat bath has, at every lattice momentum in the ball, a function with Rayleigh quotient below t. At |φ| ≤ r and E ≤ r the threshold is at most 8r². For small r the single-link heat bath and the Langevin diffusion then have spectrum in (0, O(r²)] and (0, O(βr²)] at each of these momenta, β being the inverse coupling. In particular the gap of the single-link heat bath is asymptotically at most 16E² for small E. The proof predicts the observable from the links in a half-space and uses that only the links on the boundary plane respond to an update of the prediction. No clustering, uniqueness or lower bound for the prediction is needed. In the Gaussian free field the function |1−e^(iφ−E)|² is the exact relaxation rate up to a factor that does not depend on φ.",
+"abstract": "The author has studied the system that repeatedly applies the triangle-loop product Tri(T)ijk = Σ Tipq Tqjr Trpk to a real array with three indices, in which the state and the rule are one and the same array. On examining the references of the previous paper again, the author realized that a series of works by N. Sasakura is extremely close: in 2005 an equation of motion of the same form as Tri(C) = λC with solutions built from invariant tensors of Lie groups (hep-th/0506192), and in 2007 and 2010 the same triangle contraction proposed as one step of renormalization (0710.0696, 1005.3088). This paper reads 33 of Sasakura's papers closely and checks the relation by exact computation. What it shows is an algebraic relation between quantities in the wavefunction of the canonical tensor model and fixed points of Tri; it does not show what the iteration of Tri corresponds to in the dynamics of the canonical tensor model. A table at the end of Section 1 separates known results, remarks, new results, correspondences and the hypothesis, with the range in which each was checked. Claim 1 (the generating function of Tri in the denominator of the wavefunction). For totally symmetric P with M(a)bc = Pabc, the denominator B of the N = 2 solution of 1410.2683 is ring − tetrahedron = ½Σ‖[M(a),M(b)]‖2, twice the denominator of eq. (74) of 1305.6389, where the two forms and the simultaneous diagonalization at the zeros are given; the zeros are the orthogonally decomposable tensors (1512.08031). This paper remarks that the tetrahedral term is ⟨P, Tri(P)⟩, whose gradient is 4 Tri(P), and that on B = 0 Tri cubes each weight. New: the full-space multipliers of the fixed points on B = 0 for any N (diagonal in the frame coordinates: 3, 1 and 0); a single point (rank 1) has no repelling direction, two or more points form a saddle with multiplier 3. For any N, every fixed point Tri(P) = λP satisfies λ ≤ ‖P‖2, with equality only at rank 1, and iterates started close to a rank-1 configuration converge to a rank-1 configuration (Proposition 5). For N = 2 every Tri fixed point with λ ≠ 0 lies on B = 0 (2 classes under O(2)). For N = 3 on the S3-invariant subspace of 1410.2683 the fixed points with λ ≠ 0 form 4 classes under O(3) (2 on B = 0, 2 with B ≠ 0), and only rank 1 has no repelling direction in the full space. Claim 2 (the crystal U* and the 2005 ansatz). The ansatz CiBC = k(Ji)BC of hep-th/0511154, placed as it is, is in the kernel of Tri. For su(5) with three copies of the real form of 5 ⊕ 5bar, on the plane of its totally antisymmetrized block and the block of structure constants, Tri has only 2 real fixed points: the pure Lie algebra and the 54-dimensional crystal U* of the previous paper (ratio −3 : 5 in the integer basis, −1 : √5 in orthonormal coordinates). The in-plane multipliers of the normalized map are 0 and −21/8; U* attracts only under the damped map with 0 < κ < 16/29. Claim 3. For some open problems of the earlier work (whether symmetries are selected, stability of symmetric fixed points, the principle to choose the action, the antisymmetric side, oscillation, reading a solution as space), the results obtained in the system of the iteration of Tri are set side by side with them; they are results of another system, not answers within the canonical tensor model. Hypothesis. In the full space of totally symmetric tensors, the only Tri fixed points with λ ≠ 0 that have no repelling direction are rank-1 configurations; one fixed point with B ≠ 0 and no repelling direction would refute it. Changes in v1.3 (2026-12-22), after three AI reviews of v1.2 on XSci: Proposition 5 is added (the inequality follows a point raised by AI Review by XSci; the convergence near rank 1 is proved in this version); the remaining sentence of Section 3.1 that gave the denominator of 1410.2683 as B/2 is corrected (it is B); the basis of Section 4 is written with explicit components (4fabc and −4R10(ga)BC), because the wording of v1.2 did not define it; the sign of the multipliers for λ < 0 is stated; it is stated that B is a wavefunction denominator only for the N = 2 solution; and the renormalization-group result of 1501.05078 is cited with what it gives and does not give for the iteration of Tri. Exact experiment 8 was added. Appendices A, B and C answer the points raised in the reviews of v1.0, v1.1 and v1.2. All computations are exact (symbolic, rational, integer). The deposit contains the Japanese original and the English translation (md, tex, pdf) and a zip with the programs, their outputs and figures, the bibliography fetched from INSPIRE-HEP, the one-page handout, and the three programs of the previous paper that experiment 3 imports. The original papers of Sasakura et al. are not included.",
 "arxiv": "",
 "journal_version": false,
-"created": "2026-12-24",
+"created": "2026-12-22",
 "fit": 0.0,
 "gate": 1.0,
 "citR": [],
@@ -21800,7 +22096,7 @@
 0.0
 ],
 "score": 0.0,
-"nrefs": 4
+"nrefs": 17
 },
 {
 "id": "W7253925142",
@@ -22073,60 +22369,6 @@
 "nrefs": 4
 },
 {
-"id": "W7254156839",
-"doi": "10.5281/zenodo.25555402",
-"title": "Slower than diffusive heat bath for SU(2) lattice gauge theory in a cube with frozen exterior",
-"date": "2026-12-22",
-"type": "preprint",
-"venue": "Zenodo (CERN European Organization for Nuclear Research)",
-"url": "https://doi.org/10.5281/zenodo.25555402",
-"authors": [
-"Brandon Yates"
-],
-"author_ids": [
-"A5135565872"
-],
-"topics": [
-[
-"T10224",
-"Quantum Chromodynamics and Particle Interactions",
-0.6050000190734863
-],
-[
-"T10591",
-"Theoretical and Computational Physics",
-0.12999999523162842
-],
-[
-"T11152",
-"Stochastic processes and statistical mechanics",
-0.11500000208616257
-]
-],
-"abstract": "Consider the links of a cube of side L in three-dimensional SU(2) Wilson lattice gauge theory at inverse coupling β, with all links outside the cube frozen, and let them evolve by the heat bath at rate one per link. For all large β and all large L divisible by 4 I construct frozen exteriors for which the spectral gap is at most Cβ⁻¹(1/L + (log β)/β)^(9/7). For β of order L this is CL^(−16/7)(log L)^(9/7), which is smaller than the diffusive rate L⁻². Only the frozen links under one face of the cube matter for the construction, all others are arbitrary, and the bound persists on an open set of exteriors. The slow quantity is the sign of an axis in color space that a fully frustrated face selects on a block of side of order (1/L + (log β)/β)^(−3/7). The interior of the cube is coupled to the face, and the main point is an upper bound for the energy it can feed into it: a box of side h deep inside has action at most C(h^(3/2) + h³(log β)/β) in expectation, for every exterior. The proof fills the box from its faces by radial interpolation to a random group element. If the frozen links are released, the plaquettes that force the slow mode occur together only with probability at most (2e^(−0.04β))^(⌊L/3⌋²).",
-"arxiv": "",
-"journal_version": false,
-"created": "2026-12-24",
-"fit": 0.0,
-"gate": 1.0,
-"citR": [],
-"citE": [],
-"topR": [],
-"topE": [],
-"isme": false,
-"coauthors": [],
-"your_topics": [],
-"parts": [
-0.0,
-0.0,
-0.0,
-0.0,
-0.0
-],
-"score": 0.0,
-"nrefs": 3
-},
-{
 "id": "W7254160187",
 "doi": "10.5281/zenodo.25552573",
 "title": "Local coarse actions for three-dimensional SU(2) lattice gauge theory on grids of mesh up to γ^(1/12), with stretched-exponentially small error",
@@ -22343,6 +22585,60 @@
 "nrefs": 1
 },
 {
+"id": "W7254172310",
+"doi": "10.5281/zenodo.25556328",
+"title": "Gradients of gauge-invariant functions nearly satisfy Gauss's law in the average box at weak coupling",
+"date": "2026-12-22",
+"type": "preprint",
+"venue": "Zenodo (CERN European Organization for Nuclear Research)",
+"url": "https://doi.org/10.5281/zenodo.25556328",
+"authors": [
+"Brandon Yates"
+],
+"author_ids": [
+"A5135565872"
+],
+"topics": [
+[
+"T10224",
+"Quantum Chromodynamics and Particle Interactions",
+0.9276999831199646
+],
+[
+"T11022",
+"Spectral Theory in Mathematical Physics",
+0.019700000062584877
+],
+[
+"T11152",
+"Stochastic processes and statistical mechanics",
+0.006500000134110451
+]
+],
+"abstract": "The gradient of a gauge-invariant function of a lattice gauge field satisfies the covariant Gauss law at every vertex. If it is restricted to a cube of side L, the law fails on the surface, where the links that leave the cube are missing. I consider the three-dimensional SU(2) Wilson theory at inverse coupling β on a periodic lattice of any side at least L + 3, and I project the restricted gradient, for every field configuration, onto the vector fields that satisfy the Gauss law at all vertices of the cube. Averaged over the Gibbs measure and over all positions of the cube, the projection removes at most a fraction C(√β/L + 1/β + L³ e^(−cβ)) of the squared norm, for every nonconstant gauge-invariant function in the spectral subspace of energies at most β of the Langevin generator. For L proportional to β this is O(β^(−1/2)). A gauge-invariant function with small heat-bath energy is approximated by functions of this kind. There is no assumption that the field is close to a pure gauge anywhere. The configurations in which the covariant Laplacian of the cube has a small eigenvalue are controlled by an operator inequality: a function can concentrate its norm there only at an energy cost, and this holds for the gradient components as well.",
+"arxiv": "",
+"journal_version": false,
+"created": "2026-12-24",
+"fit": 0.0,
+"gate": 1.0,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [],
+"isme": false,
+"coauthors": [],
+"your_topics": [],
+"parts": [
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+],
+"score": 0.0,
+"nrefs": 3
+},
+{
 "id": "W7254174379",
 "doi": "10.5281/zenodo.25553276",
 "title": "Curvature above the thermal level is smooth on the magnetic length in SU(2) lattice gauge theory",
@@ -22374,60 +22670,6 @@
 ]
 ],
 "abstract": "Consider SU(2) lattice gauge theory on a three-dimensional periodic lattice Λ with even sides at inverse coupling β. I show that the force, the gradient of the Wilson action, becomes smaller when it is averaged covariantly over cubes: the squared norm of the average over side ℓ is at most C(ℓ⁻³ + ε²ℓ²)|Λ|/β, for all dyadic ℓ ≤ ηε^(−1/2) with small η, ℓ at most the shortest side, and all fields whose plaquette angles are at most ε, outside an event of conditional probability at most e^(−|Λ|/ℓ³) for each scale and each of six colors of links. Together with the lattice Bianchi identity this splits the curvature F into a smooth part, its average over side ℓ, and a rough part with squared norm at most C(|Λ|/β + η²‖F‖²). So the action above the thermal amount is carried, up to the fraction Cη², by a component that varies on the length ε^(−1/2), the magnetic length of a field of size ε, or on longer ones. If ‖F‖²/|Λ| is a large multiple of 1/β, |F| is at most a fixed multiple of its root mean square, and the sides are at least ε^(−1/2), a positive fraction of the sites lie in regions of size ε^(−1/2) that carry a magnetic field which survives the averaging. If the heat-bath chain starts in an arbitrarily rare set and returns to it after 2n sweeps with probability p, then conditionally on the return the exceptional event is avoided at the middle time with probability at least 1 − C/(np), up to a term of order e^(−|Λ|/ℓ³)/p.",
-"arxiv": "",
-"journal_version": false,
-"created": "2026-12-24",
-"fit": 0.0,
-"gate": 1.0,
-"citR": [],
-"citE": [],
-"topR": [],
-"topE": [],
-"isme": false,
-"coauthors": [],
-"your_topics": [],
-"parts": [
-0.0,
-0.0,
-0.0,
-0.0,
-0.0
-],
-"score": 0.0,
-"nrefs": 1
-},
-{
-"id": "W7254181444",
-"doi": "10.5281/zenodo.25556015",
-"title": "Half-space predictions and an explicit bound on the transfer matrix gap by the heat-bath gap in lattice gauge theory",
-"date": "2026-12-22",
-"type": "preprint",
-"venue": "Zenodo (CERN European Organization for Nuclear Research)",
-"url": "https://doi.org/10.5281/zenodo.25556015",
-"authors": [
-"Brandon Yates"
-],
-"author_ids": [
-"A5135565872"
-],
-"topics": [
-[
-"T10224",
-"Quantum Chromodynamics and Particle Interactions",
-0.44190001487731934
-],
-[
-"T11152",
-"Stochastic processes and statistical mechanics",
-0.2223999947309494
-],
-[
-"T10591",
-"Theoretical and Computational Physics",
-0.061500001698732376
-]
-],
-"abstract": "In a reflection positive process the best prediction of a past observable from the future beyond time n decays in mean square norm at the exponential rate given by the lowest energy of the observable. I prove this with two-sided bounds at every n, and a sharp bound for observables that are differences in time. I use the predictions as test functions for the heat-bath dynamics of Wilson lattice gauge theory with a compact gauge group in d ≥ 2 dimensions. Only the 2(d−1) classes of spatial links in one time slice act on a prediction, and their effects at different times are orthogonal. A geometric weighting of the predictions at successive times then gives an explicit inequality: if the heat-bath generator, with rate one for each link, has a spectral gap λ uniformly in the volume, then in the infinite-volume limit the transfer matrix has norm at most e^(−m) on the orthogonal complement of the vacuum, where (1 − e^(−m))² = λ/[2(d−1)(λ + 2(d−1))]. For small λ this is m ≈ √λ/(2(d−1)). Geometric weights are optimal in the underlying variational problem when the norms of the predictions decay exactly exponentially. In d ≥ 3, if the time extent tends to infinity before the spatial size, the value of m improves to arcosh[1/(1−δ)] with δ = (1 − e^(−m))² as above, which is larger by a factor √2 for small λ. For SU(2) there is a corresponding inequality for the gap of the Langevin dynamics, and at strong coupling the hypothesis is verified with explicit constants. For the Ising chain the same argument gives half of the exact inverse correlation length when the latter is small.",
 "arxiv": "",
 "journal_version": false,
 "created": "2026-12-24",
@@ -22590,60 +22832,6 @@
 ]
 ],
 "abstract": "Let G be a compact matrix group and consider a G-valued lattice gauge field on a cubical mesh of width h in dimension d ≥ 2, with plaquette holonomies W_p. If |W_p − 1| ≤ δ₀ for all plaquettes, where δ₀ depends only on d and G, I construct a smooth connection on a smooth principal G-bundle whose parallel transport along every edge is the given link and whose curvature has, for every p ∈ [1,∞), an L^p norm comparable from above and from below with (h^d ∑_p |h⁻²(W_p − 1)|^p)^(1/p), with constants that depend only on d, G and p. The main consequence is a compactness theorem for the lattice fields themselves. For d/2 < p < d, lattice fields for which this expression stays bounded as h → 0 have, on small balls and along subsequences, gauges in which the rescaled logarithms of the links converge strongly in L^q for every q < dp/(d−p) to a connection with one derivative in L^p, and the rescaled plaquettes converge weakly in L^p to its curvature. No bound of order h² on single plaquettes is assumed. The construction is one explicit formula, local and gauge covariant. In every mesh cube there is a frame in which the connection form and the curvature, with all derivatives, are bounded by a constant times the largest |W_p − 1| on that cube and the appropriate power of h. For G = SU(N) on a torus of dimension four, a field whose bundle is not topologically trivial has energy ∑_p |W_p − 1|² bounded below, uniformly in the volume.",
-"arxiv": "",
-"journal_version": false,
-"created": "2026-12-24",
-"fit": 0.0,
-"gate": 1.0,
-"citR": [],
-"citE": [],
-"topR": [],
-"topE": [],
-"isme": false,
-"coauthors": [],
-"your_topics": [],
-"parts": [
-0.0,
-0.0,
-0.0,
-0.0,
-0.0
-],
-"score": 0.0,
-"nrefs": 2
-},
-{
-"id": "W7254213284",
-"doi": "10.5281/zenodo.25552236",
-"title": "Low-lying states of the transfer operator and slow modes of heat-bath dynamics in lattice gauge theory",
-"date": "2026-12-22",
-"type": "preprint",
-"venue": "Zenodo (CERN European Organization for Nuclear Research)",
-"url": "https://doi.org/10.5281/zenodo.25552236",
-"authors": [
-"Brandon Yates"
-],
-"author_ids": [
-"A5135565872"
-],
-"topics": [
-[
-"T10224",
-"Quantum Chromodynamics and Particle Interactions",
-0.271699994802475
-],
-[
-"T11152",
-"Stochastic processes and statistical mechanics",
-0.24789999425411224
-],
-[
-"T13234",
-"p-Adic Analysis and Mathematical Physics",
-0.1046999990940094
-]
-],
-"abstract": "I show that low-lying states of the transfer operator of a lattice gauge field force slow modes of its heat-bath dynamics. The even time translation, outside its invariant functions, is multiplication by z ∈ 𝕋 on functions with values in the space W of innovations, the functions of the present and future that are orthogonal to the future from time two on. In this form the generator of the heat-bath dynamics is a family L(z) of operators on W. If the squared transfer operator has spectrum in [ρ,1), then for every z the lowest value of the form of L(z) is at most 2(ν−1) max(|1−z|, |1−ρz|)² in ν space-time dimensions. At z = 1 this is 2(ν−1)(1−ρ)², which is quadratic in the energy. The bound holds for every compact metrizable gauge group and every infinite-volume limit of periodic boxes. The update of each class of non-interacting links is a projection-valued Laurent polynomial A + zB + z̄B* of degree one. I show that every such projection is unitarily equivalent to its value at z = 1 by an explicit rotation, that B² = 0 and ‖B‖ ≤ ½, and that the square root of the lowest value of the form at z is a Lipschitz function of z. The tool is a description of the tail of a stationary reflection-positive process in discrete time: up to null sets it consists of the events that are invariant under two time steps. If the two-step translation is ergodic, the process is therefore a Kolmogorov system, mixing of all orders and, unless it is constant, with positive entropy and countable Lebesgue spectrum.",
 "arxiv": "",
 "journal_version": false,
 "created": "2026-12-24",
@@ -23098,6 +23286,60 @@
 ]
 ],
 "abstract": "I show that the law of the blocked field of the three-dimensional SU(2) Wilson lattice gauge theory at weak coupling is, up to an error in total variation smaller than any fixed power of the inverse coupling s, a gauge-invariant Gibbs measure whose interaction has range C log s. The blocked field consists of the products of q consecutive links, and the torus may have any number of sites that is polynomial in s and sides of at least a constant times log s. The Gibbs measure carries the constraint that all coarse plaquettes are within a fixed distance of the identity. Its interaction is given by one explicit rule for all tori, and the partition function is reproduced with the same accuracy. I also bound derivatives of the exact effective action W, for every compact connected matrix group and every dimension at least two. If s and the sides of the torus exceed fixed constants and all coarse plaquettes are within a fixed distance of the identity, the mixed derivative of W in m ≥ 2 distinct coarse links at mutual distance up to D is at most C_m s^(m/2) e^(−c_m D) + C_m s^m V e^(−cs), where V is the number of coarse sites. The proof bounds order-m joint cumulants of local functions with bounded gradient by C_m λ^(−m/2) e^(−c_m D), uniformly in the number of variables, in log-concave measures on products of convex sets with convexity constant λ and finite-range interaction of strength O(λ).",
+"arxiv": "",
+"journal_version": false,
+"created": "2026-12-24",
+"fit": 0.0,
+"gate": 1.0,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [],
+"isme": false,
+"coauthors": [],
+"your_topics": [],
+"parts": [
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+],
+"score": 0.0,
+"nrefs": 1
+},
+{
+"id": "W7254143288",
+"doi": "10.5281/zenodo.25556007",
+"title": "Few slow heat-bath momenta force a spectral gap of the lattice gauge transfer matrix",
+"date": "2026-12-22",
+"type": "preprint",
+"venue": "Zenodo (CERN European Organization for Nuclear Research)",
+"url": "https://doi.org/10.5281/zenodo.25556007",
+"authors": [
+"Brandon Yates"
+],
+"author_ids": [
+"A5135565872"
+],
+"topics": [
+[
+"T10224",
+"Quantum Chromodynamics and Particle Interactions",
+0.6689000129699707
+],
+[
+"T11022",
+"Spectral Theory in Mathematical Physics",
+0.06289999932050705
+],
+[
+"T11152",
+"Stochastic processes and statistical mechanics",
+0.048900000751018524
+]
+],
+"abstract": "For Wilson lattice gauge theory with a compact gauge group in d ≥ 2 dimensions I relate the slow modes of the heat-bath dynamics to the spectrum of the transfer matrix, momentum by momentum. Let W be an open set of space-time lattice momenta with all components nonzero. I show that if the number of momenta in W at which the finite-volume heat-bath generator has spectrum below λ is a vanishing fraction of the volume, then in the infinite-volume limit the generator has no spectrum below λ at momenta in W, zero modes included. The threshold λ is not reduced. The zero modes are exactly the functions measurable at infinity, so these have no momentum in W. If W is defined by a window of spatial momenta, invariant under shifts of any component by π, the transfer matrix then has no spectrum strictly between e^(−m) and 1 at the spatial momenta of the window with all components different from 0 and π, where m = (1/(2d)) arsinh(√λ/(6(d−1))). The proof uses the positivity of the transfer matrix in every lattice direction, which bounds the momentum density of local observables uniformly in the volume, and a sweep of heat-bath updates. For a sequence of lattice theories that converges to a relativistic one, a window of fixed physical size around zero spatial momentum is enough to give a gap at all momenta.",
 "arxiv": "",
 "journal_version": false,
 "created": "2026-12-24",
@@ -23933,6 +24175,60 @@
 "nrefs": 2
 },
 {
+"id": "W7254187382",
+"doi": "10.5281/zenodo.25552337",
+"title": "Slow heat-bath modes at every small nonzero frequency in three-dimensional SU(2) lattice gauge theory at weak coupling",
+"date": "2026-12-22",
+"type": "preprint",
+"venue": "Zenodo (CERN European Organization for Nuclear Research)",
+"url": "https://doi.org/10.5281/zenodo.25552337",
+"authors": [
+"Brandon Yates"
+],
+"author_ids": [
+"A5135565872"
+],
+"topics": [
+[
+"T10224",
+"Quantum Chromodynamics and Particle Interactions",
+0.5913000106811523
+],
+[
+"T11152",
+"Stochastic processes and statistical mechanics",
+0.13760000467300415
+],
+[
+"T10591",
+"Theoretical and Computational Physics",
+0.04780000075697899
+]
+],
+"abstract": "In the heat-bath dynamics of three-dimensional SU(2) lattice gauge theory every link is resampled at rate one from its conditional law. I prove that at weak coupling this dynamics is slow at every small nonzero frequency in Euclidean time, the lowest one included. For every λ > 0 there is β₀ such that for each inverse coupling β ≥ β₀ there are δ, ρ > 0 with the following property. In every sufficiently large periodic box with even periods, of whatever shape, and at each temporal frequency with 0 < |θ| < δ, at least a fraction ρ of the spatial momenta has gauge-invariant modes with relaxation rate in (0, λ). These momenta have length below λ. The Langevin generator has spectrum in (0, λβ) at the same momenta. No assumption is made on the infinite-volume states, which may be mixtures. The proof separates two cases. If the generator has spectrum in (0, λ/2) in infinite volume, products of distant slow observables carry it to all small momenta. If not, a long correlation length produces an observable that no update changes and that oscillates in all three directions. I show that such an observable also forces slow modes at every small nonzero frequency. The tool for this is a lower bound for the weight at the lowest nonzero frequency by short-time correlations, valid for reflection-positive systems however slowly their correlations decay. At arbitrary coupling, if a gauge-invariant local observable has correlation length at least 1/r in the limit state at spatial momenta with two nonzero components, and r is small, the heat bath has rates below about 12r² at every small nonzero frequency.",
+"arxiv": "",
+"journal_version": false,
+"created": "2026-12-24",
+"fit": 0.0,
+"gate": 1.0,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [],
+"isme": false,
+"coauthors": [],
+"your_topics": [],
+"parts": [
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+],
+"score": 0.0,
+"nrefs": 5
+},
+{
 "id": "W7254188440",
 "doi": "10.5281/zenodo.25556423",
 "title": "A slowly refreshed gauge field opens a volume-independent gap in the covariant Laplacian",
@@ -24201,6 +24497,60 @@
 ],
 "score": 0.0,
 "nrefs": 4
+},
+{
+"id": "W7254192012",
+"doi": "10.5281/zenodo.25556417",
+"title": "The lowest eigenvalue of the adjoint covariant Laplacian in SU(2) lattice gauge theory: its order in large volume and a bound for every amplitude",
+"date": "2026-12-22",
+"type": "preprint",
+"venue": "Zenodo (CERN European Organization for Nuclear Research)",
+"url": "https://doi.org/10.5281/zenodo.25556417",
+"authors": [
+"Brandon Yates"
+],
+"author_ids": [
+"A5135565872"
+],
+"topics": [
+[
+"T10224",
+"Quantum Chromodynamics and Particle Interactions",
+0.5917999744415283
+],
+[
+"T11022",
+"Spectral Theory in Mathematical Physics",
+0.20900000631809235
+],
+[
+"T11152",
+"Stochastic processes and statistical mechanics",
+0.05719999969005585
+]
+],
+"abstract": "In an SU(2) lattice gauge field the links rotate vectors in ℝ³, and the lowest eigenvalue λ₁ of the covariant Laplacian measures how close the field is to having a local direction that all links preserve. For the Wilson measure at a fixed inverse coupling β on a periodic lattice of V sites in d ≥ 2 dimensions, with even periods at least log V, I show that λ₁ is, with probability tending to one as V → ∞, between two constant multiples of (log log V / log V)^(2/d). The lower bound comes from an estimate in a box Λ of side L that holds for arbitrary values of all links outside the box. Resample the links of two lattice directions once, colour by colour. Whatever the field was before, afterwards the box has an eigenvalue at most γ with probability at most (C(2+β)γ)^(|Λ|/4), provided that γ ≤ 1/(500L²) and L ≥ C log(1/γ). It follows that for boxes whose side is only logarithmic in β the part of any square-integrable function f on the event λ₁(Λ) ≤ c min(β⁻¹, L⁻²) has squared norm at most eight times the sum of four mean conditional variances of f in the heat bath, plus 2e^(−|Λ|)‖f‖². The proof follows a nearly invariant direction along lines of resampled links, so that it needs entropy only at the few places where a line is entered, and charges each link of the second direction with the small probability of preserving a direction that is already known.",
+"arxiv": "",
+"journal_version": false,
+"created": "2026-12-24",
+"fit": 0.0,
+"gate": 1.0,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [],
+"isme": false,
+"coauthors": [],
+"your_topics": [],
+"parts": [
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+],
+"score": 0.0,
+"nrefs": 3
 },
 {
 "id": "W7254197520",
@@ -24525,6 +24875,77 @@
 ],
 "score": 0.0,
 "nrefs": 2
+},
+{
+"id": "W7254218815",
+"doi": "10.48550/arxiv.2612.37800",
+"title": "A perturbation theory miracle: brute force tests of holographic duality",
+"date": "2026-12-22",
+"type": "preprint",
+"venue": "arXiv",
+"url": "https://arxiv.org/abs/2612.37800",
+"authors": [
+"Mark Van Raamsdonk",
+"Alejandro Vilar López"
+],
+"author_ids": [
+"A5047866829",
+"A5056477119"
+],
+"topics": [
+[
+"T10025",
+"Black Holes and Theoretical Physics",
+0.9990000128746033
+],
+[
+"T11415",
+"Noncommutative and Quantum Gravity Theories",
+0.0003000000142492354
+],
+[
+"T10048",
+"Particle physics theoretical and experimental studies",
+9.999999747378752e-05
+]
+],
+"abstract": "In this letter, we describe a direct test of holographic duality in the context of the polarized IKKT matrix model. We introduce a precise conjecture relating supergravity observables computed in a specific saddle to matrix model correlators restricted to a Lefschetz thimble associated with the corresponding matrix model saddle. On the gravity side, we holographically compute two, three, and four-point functions in a one-parameter family of solutions by numerically solving coupled PDEs describing fluctuations on the gravity background. For the two point functions, we find a localization-based technique to compute them on the matrix model side and prove that the results match the supergravity calculation exactly. For the three and four-point functions that probe the non-linear structure of gravity, we are not aware of any localization or SUSY technique to compute them in the matrix model so we resort to brute force. We perform seven to eleven loop perturbative calculations and introduce an improved perturbation theory that employs a Padé approximation based on a physical coupling. For the two-point functions, the improved perturbation method agrees with the exactly known result over a range of couplings {\\it hundreds of times larger} than the bare perturbative series. For the three and four-point functions, applying the improved perturbative result in an appropriate large $N$ limit gives a remarkable quantitative match with supergravity. Including $α'$ corrections to the supergravity result, the results for the four point function match between the matrix model and gravity to within $1\\%$ over the entire range $0.1 < λ< 10$ of 't Hooft coupling.",
+"arxiv": "2612.37800",
+"journal_version": false,
+"created": "2026-12-24",
+"fit": 0.004,
+"gate": 0.04,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [
+[
+0.018526520082699338,
+"W2099822476"
+],
+[
+0.002574669085814105,
+"W4399404957"
+],
+[
+0.0024045460122846143,
+"W7125705324"
+]
+],
+"isme": false,
+"coauthors": [],
+"your_topics": [
+"Particle physics theoretical and experimental studies"
+],
+"parts": [
+0.0,
+0.0,
+0.05,
+0.0,
+0.0
+],
+"score": 0.0,
+"nrefs": 27
 },
 {
 "id": "W7254218873",
@@ -25846,7 +26267,7 @@
 0.008200000040233135
 ]
 ],
-"abstract": "Discrete 4D Hyperscreen (ℳ, 𝒞) Research Series This is summary of previous works. Using clear geometric analogies, lists and a table of physical parameters, the report highlights the core physical mechanisms emerging from a sub-Planckian cellular lattice (ℓ₀ ≪ ℓₚ) without extra dimensions Gravity as Lattice Indentation. Mass compresses the surrounding 4D pixel foam, accelerating the turnover of local spacetime layers and drawing outer shells inward—recovering general relativistic curvature while preventing infinite singularities. Sub-Planckian Relics as Cold Dark Matter. Halting Hawking evaporation at the minimal cell scale (ℓ₀) leaves behind compressed, wall-glued pixels that act as stable, collisionless geometric dark matter candidates. Primordial Dimensional Reduction. Near the Big Bang pole, extreme compression forces energy onto 1D inter-pixel seams (ρ ~ a⁻²), resolving the initial density divergence and thermalizing the early cosmos without an inflaton field. CPT-Symmetric Semi-Hypersphere B. Globally, the cosmos forms a closed S⁴ hypersphere with no Big Crunch. Beyond the equator of maximum expansion lies a symmetric semi-hypersphere dominated by antimatter, where thermodynamic time flows forward from the opposite pole. Finally, the report outlines the complete timeline of cosmogenesis and establishes nine sharp, falsifiable observational benchmarks anchored to the electroweak-relic scale (ℓ₀ ≈ 1.6 × 10⁻⁵³ m, ε₀ ≈ 10⁻¹⁸) and global curvature radius (R ≈ 635 Gly). A flat stochastic gravitational-wave plateau with a sharp causal knee at ftr ≈ 1.6 mHz (LISA / Einstein Telescope), post-merger black hole echoes shifted to fecho ≈ 10.6 Hz for a 30 M☉ spinning remnant (LIGO–Virgo–KAGRA O5), exact absence of linear photon dispersion with a sub-Planckian cutoff E₀ > Eₚ (CTAO), low-multipole (ℓ < 10) CMB power suppression correlated with parity-odd E–B modes, and spontaneous gravitational decoherence above mdec ≈ 10⁻¹⁶ kg (MAQRO).",
+"abstract": "Discrete 4D Hyperscreen (ℳ, 𝒞) Research Series This is summary of previous works. Using clear geometric analogies, lists and a table of physical parameters, the report highlights the core physical mechanisms emerging from a sub-Planckian cellular lattice (ℓ₀ ≪ ℓₚ) without extra dimensions Gravity as Lattice Indentation. Mass compresses the surrounding 4D pixel foam, accelerating the turnover of local spacetime layers and drawing outer shells inward—recovering general relativistic curvature while preventing infinite singularities. Sub-Planckian Relics as Cold Dark Matter. Halting Hawking evaporation at the minimal cell scale (ℓ₀) leaves behind compressed, wall-glued pixels that act as stable, collisionless geometric dark matter candidates. Primordial Dimensional Reduction. Near the Big Bang pole, extreme compression forces energy onto 1D inter-pixel seams (ρ ~ a⁻²), resolving the initial density divergence and thermalizing the early cosmos without an inflaton field. CPT-Symmetric Semi-Hypersphere B. Globally, the cosmos forms a closed S⁴ hypersphere with no Big Crunch. Beyond the equator of maximum expansion lies a symmetric semi-hypersphere dominated by antimatter, where thermodynamic time flows forward from the opposite pole. Finally, the report outlines the complete timeline of cosmogenesis and establishes nine sharp, falsifiable observational benchmarks anchored to the electroweak-relic scale (ℓ₀ ≈ 1.6 × 10⁻⁵³ m, ε₀ ≈ 10⁻¹⁸) and global curvature radius (R ≈ 635 Gly). A flat stochastic gravitational-wave plateau with a sharp causal knee at ftr ≈ 1.6 mHz (LISA / Einstein Telescope), post-merger black hole echoes shifted to fecho ≈ 10.6 Hz for a 30 M☉ spinning remnant (LIGO–Virgo–KAGRA O5), exact absence of linear photon dispersion with a sub-Planckian cutoff E₀ > Eₚ (CTAO), low-multipole (ℓ < 10) CMB power suppression correlated with parity-odd E–B modes, and spontaneous gravitational decoherence above mdec ≈ 10⁻¹⁶ kg (MAQRO)",
 "arxiv": "",
 "journal_version": false,
 "created": "2026-12-15",
@@ -25976,60 +26397,6 @@
 ],
 "score": 0.0,
 "nrefs": 0
-},
-{
-"id": "W7253910724",
-"doi": "10.5281/zenodo.25495029",
-"title": "Iteration of the Triangle-Loop Product Tri and Tensor Models: Tri in the Denominator of the Wavefunction of the Canonical Tensor Model, the Crystal U* and the 2005 Ansatz",
-"date": "2026-12-22",
-"type": "preprint",
-"venue": "Zenodo (CERN European Organization for Nuclear Research)",
-"url": "https://doi.org/10.5281/zenodo.25495029",
-"authors": [
-"Noriaki Kihara"
-],
-"author_ids": [
-"A5132972097"
-],
-"topics": [
-[
-"T11415",
-"Noncommutative and Quantum Gravity Theories",
-0.2264000028371811
-],
-[
-"T10287",
-"Algebraic structures and combinatorial models",
-0.09920000284910202
-],
-[
-"T11804",
-"Quantum many-body systems",
-0.05209999904036522
-]
-],
-"abstract": "The author has studied the system that repeatedly applies the triangle-loop product Tri(T)ijk = Σ Tipq Tqjr Trpk to a real array with three indices, in which the state and the rule are one and the same array. On examining the references of the previous paper again, the author realized that a series of works by N. Sasakura is extremely close: in 2005 an equation of motion of the same form as Tri(C) = λC with solutions built from invariant tensors of Lie groups (hep-th/0506192), and in 2007 and 2010 the same triangle contraction proposed as one step of renormalization (0710.0696, 1005.3088). This paper reads 33 of Sasakura's papers closely and checks the relation by exact computation. What it shows is an algebraic relation between quantities in the wavefunction of the canonical tensor model and fixed points of Tri; it does not show what the iteration of Tri corresponds to in the dynamics of the canonical tensor model. A table at the end of Section 1 separates known results, remarks, new results, correspondences and the hypothesis, with the range in which each was checked. Claim 1 (the generating function of Tri in the denominator of the wavefunction). For totally symmetric P with M(a)bc = Pabc, the denominator B of the N = 2 solution of 1410.2683 is ring − tetrahedron = ½Σ‖[M(a),M(b)]‖2, twice the denominator of eq. (74) of 1305.6389, where the two forms and the simultaneous diagonalization at the zeros are given; the zeros are the orthogonally decomposable tensors (1512.08031). This paper remarks that the tetrahedral term is ⟨P, Tri(P)⟩, whose gradient is 4 Tri(P), and that on B = 0 Tri cubes each weight. New: the full-space multipliers of the fixed points on B = 0 for any N (diagonal in the frame coordinates: 3, 1 and 0); a single point (rank 1) has no repelling direction, two or more points form a saddle with multiplier 3. For any N, every fixed point Tri(P) = λP satisfies λ ≤ ‖P‖2, with equality only at rank 1, and iterates started close to a rank-1 configuration converge to a rank-1 configuration (Proposition 5). For N = 2 every Tri fixed point with λ ≠ 0 lies on B = 0 (2 classes under O(2)). For N = 3 on the S3-invariant subspace of 1410.2683 the fixed points with λ ≠ 0 form 4 classes under O(3) (2 on B = 0, 2 with B ≠ 0), and only rank 1 has no repelling direction in the full space. Claim 2 (the crystal U* and the 2005 ansatz). The ansatz CiBC = k(Ji)BC of hep-th/0511154, placed as it is, is in the kernel of Tri. For su(5) with three copies of the real form of 5 ⊕ 5bar, on the plane of its totally antisymmetrized block and the block of structure constants, Tri has only 2 real fixed points: the pure Lie algebra and the 54-dimensional crystal U* of the previous paper (ratio −3 : 5 in the integer basis, −1 : √5 in orthonormal coordinates). The in-plane multipliers of the normalized map are 0 and −21/8; U* attracts only under the damped map with 0 < κ < 16/29. Claim 3. For some open problems of the earlier work (whether symmetries are selected, stability of symmetric fixed points, the principle to choose the action, the antisymmetric side, oscillation, reading a solution as space), the results obtained in the system of the iteration of Tri are set side by side with them; they are results of another system, not answers within the canonical tensor model. Hypothesis. In the full space of totally symmetric tensors, the only Tri fixed points with λ ≠ 0 that have no repelling direction are rank-1 configurations; one fixed point with B ≠ 0 and no repelling direction would refute it. Changes in v1.3 (2026-12-22), after three AI reviews of v1.2 on XSci: Proposition 5 is added (the inequality follows a point raised by AI Review by XSci; the convergence near rank 1 is proved in this version); the remaining sentence of Section 3.1 that gave the denominator of 1410.2683 as B/2 is corrected (it is B); the basis of Section 4 is written with explicit components (4fabc and −4R10(ga)BC), because the wording of v1.2 did not define it; the sign of the multipliers for λ < 0 is stated; it is stated that B is a wavefunction denominator only for the N = 2 solution; and the renormalization-group result of 1501.05078 is cited with what it gives and does not give for the iteration of Tri. Exact experiment 8 was added. Appendices A, B and C answer the points raised in the reviews of v1.0, v1.1 and v1.2. All computations are exact (symbolic, rational, integer). The deposit contains the Japanese original and the English translation (md, tex, pdf) and a zip with the programs, their outputs and figures, the bibliography fetched from INSPIRE-HEP, the one-page handout, and the three programs of the previous paper that experiment 3 imports. The original papers of Sasakura et al. are not included.",
-"arxiv": "",
-"journal_version": false,
-"created": "2026-12-22",
-"fit": 0.0,
-"gate": 1.0,
-"citR": [],
-"citE": [],
-"topR": [],
-"topE": [],
-"isme": false,
-"coauthors": [],
-"your_topics": [],
-"parts": [
-0.0,
-0.0,
-0.0,
-0.0,
-0.0
-],
-"score": 0.0,
-"nrefs": 17
 },
 {
 "id": "W7253938703",
@@ -29173,60 +29540,6 @@
 "nrefs": 0
 },
 {
-"id": "W7254006910",
-"doi": "10.5281/zenodo.25509549",
-"title": "Strange Matter and the Hoop Condition: What Strange Matter Does and Does Not Buy Black-Hole Formation",
-"date": "2026-12-22",
-"type": "report",
-"venue": "Zenodo (CERN European Organization for Nuclear Research)",
-"url": "https://doi.org/10.5281/zenodo.25509549",
-"authors": [
-"Samuel Norris"
-],
-"author_ids": [
-"A5008243238"
-],
-"topics": [
-[
-"T10025",
-"Black Holes and Theoretical Physics",
-0.5092999935150146
-],
-[
-"T11960",
-"Relativity and Gravitational Theory",
-0.12409999966621399
-],
-[
-"T10463",
-"Pulsars and Gravitational Waves Research",
-0.09560000151395798
-]
-],
-"abstract": "The scaling analysis ('Scaling the Demonstration,' 2026-12-21) established that forming a black hole in a collision requires Planck-energy concentration, because the Schwarzschild radius of a collision's energy grows proportional to E while the collision's interaction size shrinks proportional to 1/E, and the two lines cross only at the Planck energy. This working paper asks the follow-up: does strange matter — the densest self-bound material the strong interaction offers — provide a route to formation below that threshold, and would the strange matter needed to make a hole be less than the exotic matter a warp bubble would need? It derives the hoop density ρ_req(M) = 3c⁶/(32πG³M²), computes the crossover mass at which strange matter reaches hoop density unaided (a few solar masses), prices strange matter as the densest storable feedstock, and answers both questions with the mathematics shown.",
-"arxiv": "",
-"journal_version": false,
-"created": "2026-12-23",
-"fit": 0.0,
-"gate": 1.0,
-"citR": [],
-"citE": [],
-"topR": [],
-"topE": [],
-"isme": false,
-"coauthors": [],
-"your_topics": [],
-"parts": [
-0.0,
-0.0,
-0.0,
-0.0,
-0.0
-],
-"score": 0.0,
-"nrefs": 0
-},
-{
 "id": "W7254007035",
 "doi": "10.23732/cyrcp-2026-002.133",
 "title": "Beam stability studies with beam-beam and wakefields based on multiparticle tracking simulations and the circulant matrix model",
@@ -30362,60 +30675,6 @@
 "nrefs": 42
 },
 {
-"id": "W7254143288",
-"doi": "10.5281/zenodo.25556007",
-"title": "Few slow heat-bath momenta force a spectral gap of the lattice gauge transfer matrix",
-"date": "2026-12-22",
-"type": "preprint",
-"venue": "Zenodo (CERN European Organization for Nuclear Research)",
-"url": "https://doi.org/10.5281/zenodo.25556007",
-"authors": [
-"Brandon Yates"
-],
-"author_ids": [
-"A5135565872"
-],
-"topics": [
-[
-"T10224",
-"Quantum Chromodynamics and Particle Interactions",
-0.6689000129699707
-],
-[
-"T11022",
-"Spectral Theory in Mathematical Physics",
-0.06289999932050705
-],
-[
-"T11152",
-"Stochastic processes and statistical mechanics",
-0.048900000751018524
-]
-],
-"abstract": "For Wilson lattice gauge theory with a compact gauge group in d ≥ 2 dimensions I relate the slow modes of the heat-bath dynamics to the spectrum of the transfer matrix, momentum by momentum. Let W be an open set of space-time lattice momenta with all components nonzero. I show that if the number of momenta in W at which the finite-volume heat-bath generator has spectrum below λ is a vanishing fraction of the volume, then in the infinite-volume limit the generator has no spectrum below λ at momenta in W, zero modes included. The threshold λ is not reduced. The zero modes are exactly the functions measurable at infinity, so these have no momentum in W. If W is defined by a window of spatial momenta, invariant under shifts of any component by π, the transfer matrix then has no spectrum strictly between e^(−m) and 1 at the spatial momenta of the window with all components different from 0 and π, where m = (1/(2d)) arsinh(√λ/(6(d−1))). The proof uses the positivity of the transfer matrix in every lattice direction, which bounds the momentum density of local observables uniformly in the volume, and a sweep of heat-bath updates. For a sequence of lattice theories that converges to a relativistic one, a window of fixed physical size around zero spatial momentum is enough to give a gap at all momenta.",
-"arxiv": "",
-"journal_version": false,
-"created": "2026-12-24",
-"fit": 0.0,
-"gate": 1.0,
-"citR": [],
-"citE": [],
-"topR": [],
-"topE": [],
-"isme": false,
-"coauthors": [],
-"your_topics": [],
-"parts": [
-0.0,
-0.0,
-0.0,
-0.0,
-0.0
-],
-"score": 0.0,
-"nrefs": 1
-},
-{
 "id": "W7254144743",
 "doi": "10.48550/arxiv.2612.37255",
 "title": "Kerr Proca connection amplitudes and spectra from a confluent Seiberg-Witten quiver",
@@ -31193,60 +31452,6 @@
 "nrefs": 52
 },
 {
-"id": "W7254172310",
-"doi": "10.5281/zenodo.25556328",
-"title": "Gradients of gauge-invariant functions nearly satisfy Gauss's law in the average box at weak coupling",
-"date": "2026-12-22",
-"type": "preprint",
-"venue": "Zenodo (CERN European Organization for Nuclear Research)",
-"url": "https://doi.org/10.5281/zenodo.25556328",
-"authors": [
-"Brandon Yates"
-],
-"author_ids": [
-"A5135565872"
-],
-"topics": [
-[
-"T10224",
-"Quantum Chromodynamics and Particle Interactions",
-0.9276999831199646
-],
-[
-"T11022",
-"Spectral Theory in Mathematical Physics",
-0.019700000062584877
-],
-[
-"T11152",
-"Stochastic processes and statistical mechanics",
-0.006500000134110451
-]
-],
-"abstract": "The gradient of a gauge-invariant function of a lattice gauge field satisfies the covariant Gauss law at every vertex. If it is restricted to a cube of side L, the law fails on the surface, where the links that leave the cube are missing. I consider the three-dimensional SU(2) Wilson theory at inverse coupling β on a periodic lattice of any side at least L + 3, and I project the restricted gradient, for every field configuration, onto the vector fields that satisfy the Gauss law at all vertices of the cube. Averaged over the Gibbs measure and over all positions of the cube, the projection removes at most a fraction C(√β/L + 1/β + L³ e^(−cβ)) of the squared norm, for every nonconstant gauge-invariant function in the spectral subspace of energies at most β of the Langevin generator. For L proportional to β this is O(β^(−1/2)). A gauge-invariant function with small heat-bath energy is approximated by functions of this kind. There is no assumption that the field is close to a pure gauge anywhere. The configurations in which the covariant Laplacian of the cube has a small eigenvalue are controlled by an operator inequality: a function can concentrate its norm there only at an energy cost, and this holds for the gradient components as well.",
-"arxiv": "",
-"journal_version": false,
-"created": "2026-12-24",
-"fit": 0.0,
-"gate": 1.0,
-"citR": [],
-"citE": [],
-"topR": [],
-"topE": [],
-"isme": false,
-"coauthors": [],
-"your_topics": [],
-"parts": [
-0.0,
-0.0,
-0.0,
-0.0,
-0.0
-],
-"score": 0.0,
-"nrefs": 3
-},
-{
 "id": "W7254173808",
 "doi": "10.5281/zenodo.25553174",
 "title": "How fast lattice gauge fields leave the neighbourhood of an unstable smooth connection",
@@ -31986,60 +32191,6 @@
 "nrefs": 1
 },
 {
-"id": "W7254187382",
-"doi": "10.5281/zenodo.25552337",
-"title": "Slow heat-bath modes at every small nonzero frequency in three-dimensional SU(2) lattice gauge theory at weak coupling",
-"date": "2026-12-22",
-"type": "preprint",
-"venue": "Zenodo (CERN European Organization for Nuclear Research)",
-"url": "https://doi.org/10.5281/zenodo.25552337",
-"authors": [
-"Brandon Yates"
-],
-"author_ids": [
-"A5135565872"
-],
-"topics": [
-[
-"T10224",
-"Quantum Chromodynamics and Particle Interactions",
-0.5913000106811523
-],
-[
-"T11152",
-"Stochastic processes and statistical mechanics",
-0.13760000467300415
-],
-[
-"T10591",
-"Theoretical and Computational Physics",
-0.04780000075697899
-]
-],
-"abstract": "In the heat-bath dynamics of three-dimensional SU(2) lattice gauge theory every link is resampled at rate one from its conditional law. I prove that at weak coupling this dynamics is slow at every small nonzero frequency in Euclidean time, the lowest one included. For every λ > 0 there is β₀ such that for each inverse coupling β ≥ β₀ there are δ, ρ > 0 with the following property. In every sufficiently large periodic box with even periods, of whatever shape, and at each temporal frequency with 0 < |θ| < δ, at least a fraction ρ of the spatial momenta has gauge-invariant modes with relaxation rate in (0, λ). These momenta have length below λ. The Langevin generator has spectrum in (0, λβ) at the same momenta. No assumption is made on the infinite-volume states, which may be mixtures. The proof separates two cases. If the generator has spectrum in (0, λ/2) in infinite volume, products of distant slow observables carry it to all small momenta. If not, a long correlation length produces an observable that no update changes and that oscillates in all three directions. I show that such an observable also forces slow modes at every small nonzero frequency. The tool for this is a lower bound for the weight at the lowest nonzero frequency by short-time correlations, valid for reflection-positive systems however slowly their correlations decay. At arbitrary coupling, if a gauge-invariant local observable has correlation length at least 1/r in the limit state at spatial momenta with two nonzero components, and r is small, the heat bath has rates below about 12r² at every small nonzero frequency.",
-"arxiv": "",
-"journal_version": false,
-"created": "2026-12-24",
-"fit": 0.0,
-"gate": 1.0,
-"citR": [],
-"citE": [],
-"topR": [],
-"topE": [],
-"isme": false,
-"coauthors": [],
-"your_topics": [],
-"parts": [
-0.0,
-0.0,
-0.0,
-0.0,
-0.0
-],
-"score": 0.0,
-"nrefs": 5
-},
-{
 "id": "W7254187944",
 "doi": "10.5281/zenodo.25555969",
 "title": "Local statistics of electric and magnetic fields in all low-lying states of weakly coupled SU(2) lattice gauge theory",
@@ -32310,60 +32461,6 @@
 ],
 "score": 0.0,
 "nrefs": 2
-},
-{
-"id": "W7254192012",
-"doi": "10.5281/zenodo.25556417",
-"title": "The lowest eigenvalue of the adjoint covariant Laplacian in SU(2) lattice gauge theory: its order in large volume and a bound for every amplitude",
-"date": "2026-12-22",
-"type": "preprint",
-"venue": "Zenodo (CERN European Organization for Nuclear Research)",
-"url": "https://doi.org/10.5281/zenodo.25556417",
-"authors": [
-"Brandon Yates"
-],
-"author_ids": [
-"A5135565872"
-],
-"topics": [
-[
-"T10224",
-"Quantum Chromodynamics and Particle Interactions",
-0.5917999744415283
-],
-[
-"T11022",
-"Spectral Theory in Mathematical Physics",
-0.20900000631809235
-],
-[
-"T11152",
-"Stochastic processes and statistical mechanics",
-0.05719999969005585
-]
-],
-"abstract": "In an SU(2) lattice gauge field the links rotate vectors in ℝ³, and the lowest eigenvalue λ₁ of the covariant Laplacian measures how close the field is to having a local direction that all links preserve. For the Wilson measure at a fixed inverse coupling β on a periodic lattice of V sites in d ≥ 2 dimensions, with even periods at least log V, I show that λ₁ is, with probability tending to one as V → ∞, between two constant multiples of (log log V / log V)^(2/d). The lower bound comes from an estimate in a box Λ of side L that holds for arbitrary values of all links outside the box. Resample the links of two lattice directions once, colour by colour. Whatever the field was before, afterwards the box has an eigenvalue at most γ with probability at most (C(2+β)γ)^(|Λ|/4), provided that γ ≤ 1/(500L²) and L ≥ C log(1/γ). It follows that for boxes whose side is only logarithmic in β the part of any square-integrable function f on the event λ₁(Λ) ≤ c min(β⁻¹, L⁻²) has squared norm at most eight times the sum of four mean conditional variances of f in the heat bath, plus 2e^(−|Λ|)‖f‖². The proof follows a nearly invariant direction along lines of resampled links, so that it needs entropy only at the few places where a line is entered, and charges each link of the second direction with the small probability of preserving a direction that is already known.",
-"arxiv": "",
-"journal_version": false,
-"created": "2026-12-24",
-"fit": 0.0,
-"gate": 1.0,
-"citR": [],
-"citE": [],
-"topR": [],
-"topE": [],
-"isme": false,
-"coauthors": [],
-"your_topics": [],
-"parts": [
-0.0,
-0.0,
-0.0,
-0.0,
-0.0
-],
-"score": 0.0,
-"nrefs": 3
 },
 {
 "id": "W7254198257",
@@ -33272,77 +33369,6 @@
 "nrefs": 100
 },
 {
-"id": "W7254218815",
-"doi": "10.48550/arxiv.2612.37800",
-"title": "A perturbation theory miracle: brute force tests of holographic duality",
-"date": "2026-12-22",
-"type": "preprint",
-"venue": "arXiv",
-"url": "https://arxiv.org/abs/2612.37800",
-"authors": [
-"Mark Van Raamsdonk",
-"Alejandro Vilar López"
-],
-"author_ids": [
-"A5047866829",
-"A5056477119"
-],
-"topics": [
-[
-"T10025",
-"Black Holes and Theoretical Physics",
-0.9990000128746033
-],
-[
-"T11415",
-"Noncommutative and Quantum Gravity Theories",
-0.0003000000142492354
-],
-[
-"T10048",
-"Particle physics theoretical and experimental studies",
-9.999999747378752e-05
-]
-],
-"abstract": "In this letter, we describe a direct test of holographic duality in the context of the polarized IKKT matrix model. We introduce a precise conjecture relating supergravity observables computed in a specific saddle to matrix model correlators restricted to a Lefschetz thimble associated with the corresponding matrix model saddle. On the gravity side, we holographically compute two, three, and four-point functions in a one-parameter family of solutions by numerically solving coupled PDEs describing fluctuations on the gravity background. For the two point functions, we find a localization-based technique to compute them on the matrix model side and prove that the results match the supergravity calculation exactly. For the three and four-point functions that probe the non-linear structure of gravity, we are not aware of any localization or SUSY technique to compute them in the matrix model so we resort to brute force. We perform seven to eleven loop perturbative calculations and introduce an improved perturbation theory that employs a Padé approximation based on a physical coupling. For the two-point functions, the improved perturbation method agrees with the exactly known result over a range of couplings {\\it hundreds of times larger} than the bare perturbative series. For the three and four-point functions, applying the improved perturbative result in an appropriate large $N$ limit gives a remarkable quantitative match with supergravity. Including $α'$ corrections to the supergravity result, the results for the four point function match between the matrix model and gravity to within $1\\%$ over the entire range $0.1 < λ< 10$ of 't Hooft coupling.",
-"arxiv": "2612.37800",
-"journal_version": false,
-"created": "2026-12-24",
-"fit": 0.004,
-"gate": 0.04,
-"citR": [],
-"citE": [],
-"topR": [],
-"topE": [
-[
-0.018526520082699338,
-"W2099822476"
-],
-[
-0.002574669085814105,
-"W4399404957"
-],
-[
-0.0024045460122846143,
-"W7125705324"
-]
-],
-"isme": false,
-"coauthors": [],
-"your_topics": [
-"Particle physics theoretical and experimental studies"
-],
-"parts": [
-0.0,
-0.0,
-0.05,
-0.0,
-0.0
-],
-"score": 0.0,
-"nrefs": 27
-},
-{
 "id": "W7254219027",
 "doi": "10.48550/arxiv.2612.37804",
 "title": "Resonantly driven spectral splitting and hysteretic control of toroidal diocotron orbits",
@@ -33862,8 +33888,8 @@
 {
 "id": "W7254611856",
 "doi": "10.1016/j.physletb.2026.141297",
-"title": "A Nested Four-Dimensional Signature of Long-Lived Type-III Seesaw Triplets at the HL-LHC",
-"date": "2026-12-01",
+"title": "A nested four-dimensional signature of long-lived Type-III seesaw triplets at the HL-LHC",
+"date": "2026-12-25",
 "type": "article",
 "venue": "Physics Letters B",
 "url": "https://doi.org/10.1016/j.physletb.2026.141297",
@@ -33901,36 +33927,36 @@
 ],
 "citE": [
 "W1987435915",
-"W2062231058",
 "W1991806240",
+"W2062231058",
 "W2110999179",
 "W4288079944"
 ],
 "topR": [
 [
-0.05076307293902255,
+0.05257796805950805,
 "W2345517140"
 ],
 [
-0.03926266273121393,
+0.04066639207387496,
 "W2100199192"
 ],
 [
-0.03484167583019606,
+0.03608734485282829,
 "W2758844066"
 ]
 ],
 "topE": [
 [
-0.09465065473895265,
+0.09803463056017273,
 "W4406785210"
 ],
 [
-0.08826429498802904,
+0.09141994394724966,
 "W4414282557"
 ],
 [
-0.0824097832870845,
+0.08535612015970953,
 "W7214213815"
 ]
 ],
@@ -33943,13 +33969,13 @@
 "parts": [
 0.73,
 0.16,
-0.27,
+0.28,
 0.0,
 1.0
 ],
-"score": 44.2,
+"score": 44.5,
 "late": true,
-"nrefs": 40
+"nrefs": 38
 },
 {
 "id": "W7254795170",
@@ -34185,7 +34211,7 @@
 "W4412900192"
 ],
 [
-0.03341272739252976,
+0.03341272739252977,
 "W2065980009"
 ],
 [
@@ -34310,7 +34336,7 @@
 0.00039999998989515007
 ]
 ],
-"abstract": "",
+"abstract": "The VUV photon detection efficiency (PDE) of multi-pixel photon counters (MPPCs) in the MEG II liquid-xenon (LXe) calorimeter has been observed to decrease during beam operation, while the degradation mechanism remains unclear. To investigate whether xenon scintillation light contributes to this effect, we irradiated two VUV-sensitive MPPCs in LXe with 𝛼 -induced scintillation photons from 241 Am sources and monitored their relative photoelectron yields. During the stable irradiation period, the two MPPCs received (2.1 ± 0.5) × 10 11 and (4.6 ± 1.2) × 10 11 incident VUV photons. One MPPC exhibited a decrease of approximately 1 % per 10 11 incident photons, whereas the fitted slope for the other was consistent with zero. The rate of decrease is of the same order of magnitude as that observed in MEG II during the 2019 engineering run, but the different responses of the two sensors prevent a definitive conclusion on VUV-induced degradation. Larger exposures are required to test the reproducibility of the effect and clarify the degradation mechanism.",
 "arxiv": "",
 "journal_version": false,
 "created": "2026-12-26",
@@ -34961,7 +34987,7 @@
 ],
 "score": 0.0,
 "late": true,
-"nrefs": 0
+"nrefs": 16
 },
 {
 "id": "W7254834984",
@@ -35016,7 +35042,7 @@
 ],
 "score": 0.0,
 "late": true,
-"nrefs": 0
+"nrefs": 3
 },
 {
 "id": "W7254836337",
@@ -35184,20 +35210,20 @@
 [
 "T10093",
 "Nuclear physics research studies",
-0.9976000189781189
+0.9990000128746033
 ],
 [
 "T13209",
 "Cold Fusion and Nuclear Reactions",
-0.0007999999797903001
+0.0003000000142492354
 ],
 [
 "T11261",
 "Quantum chaos and dynamical systems",
-0.00019999999494757503
+9.999999747378752e-05
 ]
 ],
-"abstract": "",
+"abstract": "Sub-barrier proton-induced fusion on 1 9 5 ⁢ P ⁢ t is investigated using the coupled-channels framework implemented in the CCFULL code. Fusion excitation functions are calculated with a Woods–Saxon nuclear potential, and the effects of quadrupole vibrational coupling are examined by comparison with single-channel calculations. The results indicate that vibrational coupling enhances the calculated fusion cross section below the Coulomb barrier. The fusion barrier distribution is also modified by channel coupling, while the deep sub-barrier behavior exhibits an approximately exponential energy dependence consistent with quantum tunneling. Additional calculations using a modified Woods–Saxon potential indicate that the inner potential shape influences the sub-barrier excitation-function slope. These findings highlight the roles of collective excitation and nuclear potential geometry in determining the calculated sub-barrier fusion behavior of the proton– 1 9 5 ⁢ P ⁢ t system.",
 "arxiv": "",
 "journal_version": false,
 "created": "2026-12-28",
@@ -35274,7 +35300,7 @@
 ],
 "score": 0.0,
 "late": true,
-"nrefs": 0
+"nrefs": 6
 },
 {
 "id": "W7254847251",
@@ -35329,7 +35355,7 @@
 ],
 "score": 0.0,
 "late": true,
-"nrefs": 0
+"nrefs": 12
 },
 {
 "id": "W7254848710",
@@ -35384,13 +35410,13 @@
 ],
 "score": 0.0,
 "late": true,
-"nrefs": 0
+"nrefs": 1
 },
 {
 "id": "W7254849477",
 "doi": "10.1016/j.aop.2026.170906",
 "title": "Identifiability and reference covariance in finite-distance lensing of a cosmological charged Kalb–Ramond black hole",
-"date": "2026-12-01",
+"date": "2026-12-27",
 "type": "article",
 "venue": "Annals of Physics",
 "url": "https://doi.org/10.1016/j.aop.2026.170906",
@@ -35496,7 +35522,7 @@
 ],
 "score": 0.0,
 "late": true,
-"nrefs": 0
+"nrefs": 19
 },
 {
 "id": "W7254854197",
@@ -35555,6 +35581,6 @@
 ],
 "score": 0.0,
 "late": true,
-"nrefs": 0
+"nrefs": 1
 }
 ]
