@@ -1,9 +1,48 @@
 [
  {
+  "date": "2026-12-25",
+  "from": "2026-12-25",
+  "page": "day-2026-12-25.html",
+  "built": "2026-12-31",
+  "code": "9e2b90db464b",
+  "late": [
+   "W7255190747",
+   "W7255196144",
+   "W7255205046",
+   "W7255207157",
+   "W7255212555",
+   "W7255235318",
+   "W7255245823",
+   "W7255246992",
+   "W7255254878"
+  ],
+  "nlist": 203,
+  "nrel": 6,
+  "nlate": 9,
+  "nlate_rel": 0,
+  "top": [
+   {
+    "title": "A nested four-dimensional signature of long-lived Type-III seesaw triplets at the HL-LHC",
+    "score": 55.3,
+    "url": "https://doi.org/10.1016/j.physletb.2026.141297"
+   },
+   {
+    "title": "Exothermic LZ event, inelastic Majorana dark matter, and the spin-0 portal",
+    "score": 48.7,
+    "url": "https://doi.org/10.48550/arxiv.2612.42125"
+   },
+   {
+    "title": "Probing dark showers through the electroweak portal at the LHC and in far detectors",
+    "score": 31.6,
+    "url": "https://doi.org/10.48550/arxiv.2612.42145"
+   }
+  ]
+ },
+ {
   "date": "2026-12-24",
   "from": "2026-12-24",
   "page": "day-2026-12-24.html",
-  "built": "2026-12-30",
+  "built": "2026-12-31",
   "code": "9e2b90db464b",
   "late": [
    "W7255037864",
@@ -38,7 +77,7 @@
    "W7255099968",
    "W7255102363"
   ],
-  "nlist": 292,
+  "nlist": 295,
   "nrel": 13,
   "nlate": 31,
   "nlate_rel": 0,
@@ -336,43 +375,6 @@
     "title": "Large Neutrino Magnetic Moments from Inverse Seesaw with Novel Horizontal Symmetry",
     "score": 61.9,
     "url": "https://doi.org/10.48550/arxiv.2612.35055"
-   }
-  ]
- },
- {
-  "date": "2026-12-18",
-  "from": "2026-12-18",
-  "page": "day-2026-12-18.html",
-  "built": "2026-12-30",
-  "code": "9e2b90db464b",
-  "late": [
-   "W7254154396",
-   "W7254156491",
-   "W7254168630",
-   "W7254171962",
-   "W7254189301",
-   "W7254203419",
-   "W7254214410"
-  ],
-  "nlist": 383,
-  "nrel": 28,
-  "nlate": 7,
-  "nlate_rel": 0,
-  "top": [
-   {
-    "title": "HEPmate: your AI companion for high energy physics",
-    "score": 61.4,
-    "url": "https://doi.org/10.48550/arxiv.2612.31523"
-   },
-   {
-    "title": "Warped extra dimensional inelastic dark matter candidate for the LZ 248 keV event",
-    "score": 56.2,
-    "url": "https://doi.org/10.1103/ht19-gkdh"
-   },
-   {
-    "title": "DUNE and the Nature of Neutrinos",
-    "score": 54.5,
-    "url": "https://doi.org/10.48550/arxiv.2612.31721"
    }
   ]
  }

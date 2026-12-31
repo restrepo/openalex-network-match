@@ -56,7 +56,7 @@
 "W2601386398"
 ],
 [
-0.05159273588599767,
+0.05159273588599766,
 "W2068567247"
 ],
 [
@@ -70,7 +70,7 @@
 "W3157273522"
 ],
 [
-0.12828590255656375,
+0.12828590255656372,
 "W1529445764"
 ],
 [
@@ -164,21 +164,21 @@
 "W2155117982"
 ],
 [
-0.028473261141529756,
+0.028473261141529753,
 "W2742667923"
 ]
 ],
 "topE": [
 [
-0.12282406475139732,
+0.12282406475139734,
 "W4394568249"
 ],
 [
-0.11016710527337147,
+0.11016710527337148,
 "W7255055325"
 ],
 [
-0.10884138525371986,
+0.10884138525371989,
 "W4312044829"
 ]
 ],
@@ -343,7 +343,7 @@
 ],
 "topE": [
 [
-0.10168422256155753,
+0.10168422256155751,
 "W4324109795"
 ],
 [
@@ -422,7 +422,7 @@
 "W2951068726"
 ],
 [
-0.018411614327855232,
+0.018411614327855236,
 "W4409501049"
 ],
 [
@@ -436,7 +436,7 @@
 "W7212004725"
 ],
 [
-0.05834545669079852,
+0.05834545669079853,
 "W7241946600"
 ],
 [
@@ -524,11 +524,11 @@
 ],
 "topE": [
 [
-0.10782351515317098,
+0.10782351515317103,
 "W4409455290"
 ],
 [
-0.07734705933748999,
+0.07734705933749,
 "W4281728662"
 ],
 [
@@ -600,7 +600,7 @@
 ],
 "topR": [
 [
-0.019674885956538248,
+0.01967488595653825,
 "W2964516972"
 ],
 [
@@ -622,7 +622,7 @@
 "W4411717731"
 ],
 [
-0.038846819252356744,
+0.03884681925235673,
 "W7254611856"
 ]
 ],
@@ -703,11 +703,11 @@
 "W4302303870"
 ],
 [
-0.06597069342790057,
+0.06597069342790059,
 "W7239394136"
 ],
 [
-0.05171133724016176,
+0.051711337240161755,
 "W3163754904"
 ]
 ],
@@ -776,7 +776,7 @@
 "W4409501049"
 ],
 [
-0.026311377017552026,
+0.02631137701755203,
 "W4410303288"
 ],
 [
@@ -1223,7 +1223,7 @@
 ],
 "topR": [
 [
-0.01982691023159831,
+0.019826910231598313,
 "W2345517140"
 ],
 [
@@ -1233,7 +1233,7 @@
 ],
 "topE": [
 [
-0.06601796205082551,
+0.0660179620508255,
 "W2110999179"
 ],
 [
@@ -1241,7 +1241,7 @@
 "W2791667475"
 ],
 [
-0.04005373908273402,
+0.040053739082734026,
 "W7221980379"
 ]
 ],
@@ -1319,7 +1319,7 @@
 ],
 "topE": [
 [
-0.05831456009903784,
+0.058314560099037835,
 "W3096048424"
 ],
 [
@@ -1346,6 +1346,90 @@
 ],
 "score": 15.0,
 "nrefs": 39
+},
+{
+"id": "W7254267592",
+"doi": "10.1016/j.jspc.2026.100637",
+"title": "BABAR precision results on e+e−→π+π−(γ) for g-2 calculations",
+"date": "2026-12-24",
+"type": "article",
+"venue": "Journal of Subatomic Particles and Cosmology",
+"url": "https://doi.org/10.1016/j.jspc.2026.100637",
+"authors": [
+"Georges Vasseur"
+],
+"author_ids": [
+"A5042483299"
+],
+"topics": [
+[
+"T10048",
+"Particle physics theoretical and experimental studies",
+0.9887999892234802
+],
+[
+"T10224",
+"Quantum Chromodynamics and Particle Interactions",
+0.009200000204145908
+],
+[
+"T10523",
+"Atomic and Molecular Physics",
+0.0003000000142492354
+]
+],
+"abstract": "New BABAR results are presented on the processes e + e − → π + π − ( γ ) and μ + μ − ( γ ) using initial state radiation data. To reduce systematic uncertainties the measurement of the π + π − cross-section is obtained through the ratio with μ + μ − and the final state includes additional photons in order to be less sensitive to radiative corrections, a technique pioneered in the 2009 BABAR result. The new analysis does not rely on particle identification (PID) to separate the pion and muon channels, which was the source of the largest systematic uncertainty in the 2009 BABAR result. The data sample uses the full BABAR dataset, and together with releasing the requirements on PID, an overall factor of 6 is gained in statistics. The π + π − / μ + μ − separation is achieved by fitting the angular distribution in the 2-particle system with templates built from the individual distributions known from first principles. The analysis is performed with multiple blinding factors on the efficiency measurements and in the fits yielding the cross-sections. After unblinding, the muon results are compared to QED predictions and the pion cross-section is obtained. These BABAR results, which are essentially independent from those obtained in 2009, provide an important new precision input for computing the hadron vacuum polarisation contribution to the muon g − 2 anomalous magnetic moment. The BABAR results presented at the 29th International Conference in Quantum Chromodynamics and reported here were released in 2025 for presentation at several international conferences. They were still preliminary and have now been superseded by the final results sent for publication at the end of 2026 by the BABAR Collaboration.",
+"arxiv": "",
+"journal_version": false,
+"created": "2026-12-25",
+"fit": 0.086,
+"gate": 0.86,
+"citR": [],
+"citE": [
+"W2103189471"
+],
+"topR": [
+[
+0.028476405100312872,
+"W2105165973"
+],
+[
+0.019258365206565393,
+"W2011047112"
+],
+[
+0.018783099847354146,
+"W2006971137"
+]
+],
+"topE": [
+[
+0.06469271012011941,
+"W7167840846"
+],
+[
+0.06445107535665205,
+"W2131642595"
+],
+[
+0.03887778119816394,
+"W7166065346"
+]
+],
+"isme": false,
+"coauthors": [],
+"your_topics": [
+"Particle physics theoretical and experimental studies"
+],
+"parts": [
+0.06,
+0.09,
+0.18,
+0.0,
+0.99
+],
+"score": 14.8,
+"nrefs": 20
 },
 {
 "id": "W7164032422",
@@ -1410,7 +1494,7 @@
 "W4414627430"
 ],
 [
-0.057028219340552626,
+0.05702821934055262,
 "W7110711730"
 ]
 ],
@@ -1854,15 +1938,15 @@
 ],
 "topE": [
 [
-0.061543889084668194,
+0.06154388908466818,
 "W4299663954"
 ],
 [
-0.061543889084668194,
+0.06154388908466818,
 "W2783164003"
 ],
 [
-0.05381315568043884,
+0.05381315568043883,
 "W3083052161"
 ]
 ],
@@ -3396,15 +3480,15 @@
 ],
 "topE": [
 [
-0.07062096870880283,
+0.07062096870880281,
 "W2131642595"
 ],
 [
-0.051309777761784296,
+0.05130977776178429,
 "W2925978588"
 ],
 [
-0.04324751075521954,
+0.043247510755219536,
 "W3111539789"
 ]
 ],
@@ -5075,6 +5159,65 @@
 "nrefs": 2
 },
 {
+"id": "W7254366566",
+"doi": "10.48550/arxiv.2612.40437",
+"title": "Boundary-value clauses, integrability conventions, and the finite-mass condition in a formal statement of four-dimensional Yang-Mills theory",
+"date": "2026-12-24",
+"type": "preprint",
+"venue": "arXiv",
+"url": "https://arxiv.org/abs/2612.40437",
+"authors": [
+"Shigemi Ohta"
+],
+"author_ids": [
+"A5107306888"
+],
+"topics": [
+[
+"T10224",
+"Quantum Chromodynamics and Particle Interactions",
+0.4997999966144562
+],
+[
+"T13400",
+"Mathematical and Theoretical Analysis",
+0.0934000015258789
+],
+[
+"T11022",
+"Spectral Theory in Mathematical Physics",
+0.040800001472234726
+]
+],
+"abstract": "In November 2026 a working group of physicists and mathematicians published a machine-checked (Lean 4) specification of the existence half of the Jaffe-Witten Yang-Mills problem, together with a submission that satisfies it. The mass-gap half of the problem asks, besides a positive gap, that the theory have a finite mass, i.e. that its energy-momentum spectrum not be concentrated at the vacuum. On top of the public specification this finite-mass condition follows from the trace test it contains, provided the Euclidean correlation functions vanish when a zero field is inserted. The specification does not require this: correlations need not be linear in the inserted field. We study whether the property is nevertheless forced by the specification's analytic-continuation clauses, and reduce the question to a statement of pure analysis, a boundary-value uniqueness property (BU) for functions holomorphic in the ordered tube whose values at imaginary times are smooth. We prove that BU holds for one insertion and fails for two or more. The failure rests on the convention, standard in formal mathematics, that the integral of a non-integrable function is zero, together with the absence of any regularity of the continuation in the spatial variables: the boundary clause can then be satisfied vacuously. For the construction actually accepted by the working group the correlations are multilinear by construction, and we prove that it satisfies the finite-mass condition. All results are formally verified in Lean 4 with Mathlib, using only the standard axioms.",
+"arxiv": "2612.40437",
+"journal_version": false,
+"created": "2026-12-25",
+"fit": 0.0,
+"gate": 1.0,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [
+[
+0.05867315591166861,
+"W7206169807"
+]
+],
+"isme": false,
+"coauthors": [],
+"your_topics": [],
+"parts": [
+0.0,
+0.0,
+0.17,
+0.0,
+0.0
+],
+"score": 2.5,
+"nrefs": 5
+},
+{
 "id": "W7220985916",
 "doi": "10.1103/87zn-csfc",
 "title": "Observation of the electromagnetic Dalitz transition J / ψ → e + e − η c",
@@ -5472,7 +5615,7 @@
 "W2019308472"
 ],
 [
-0.024401453055876446,
+0.024401453055876442,
 "W4412013708"
 ],
 [
@@ -5492,65 +5635,6 @@
 ],
 "score": 2.5,
 "nrefs": 66
-},
-{
-"id": "W7254366566",
-"doi": "10.48550/arxiv.2612.40437",
-"title": "Boundary-value clauses, integrability conventions, and the finite-mass condition in a formal statement of four-dimensional Yang-Mills theory",
-"date": "2026-12-24",
-"type": "preprint",
-"venue": "arXiv",
-"url": "https://arxiv.org/abs/2612.40437",
-"authors": [
-"Shigemi Ohta"
-],
-"author_ids": [
-"A5107306888"
-],
-"topics": [
-[
-"T10224",
-"Quantum Chromodynamics and Particle Interactions",
-0.4997999966144562
-],
-[
-"T13400",
-"Mathematical and Theoretical Analysis",
-0.0934000015258789
-],
-[
-"T11022",
-"Spectral Theory in Mathematical Physics",
-0.040800001472234726
-]
-],
-"abstract": "In November 2026 a working group of physicists and mathematicians published a machine-checked (Lean 4) specification of the existence half of the Jaffe-Witten Yang-Mills problem, together with a submission that satisfies it. The mass-gap half of the problem asks, besides a positive gap, that the theory have a finite mass, i.e. that its energy-momentum spectrum not be concentrated at the vacuum. On top of the public specification this finite-mass condition follows from the trace test it contains, provided the Euclidean correlation functions vanish when a zero field is inserted. The specification does not require this: correlations need not be linear in the inserted field. We study whether the property is nevertheless forced by the specification's analytic-continuation clauses, and reduce the question to a statement of pure analysis, a boundary-value uniqueness property (BU) for functions holomorphic in the ordered tube whose values at imaginary times are smooth. We prove that BU holds for one insertion and fails for two or more. The failure rests on the convention, standard in formal mathematics, that the integral of a non-integrable function is zero, together with the absence of any regularity of the continuation in the spatial variables: the boundary clause can then be satisfied vacuously. For the construction actually accepted by the working group the correlations are multilinear by construction, and we prove that it satisfies the finite-mass condition. All results are formally verified in Lean 4 with Mathlib, using only the standard axioms.",
-"arxiv": "2612.40437",
-"journal_version": false,
-"created": "2026-12-25",
-"fit": 0.0,
-"gate": 1.0,
-"citR": [],
-"citE": [],
-"topR": [],
-"topE": [
-[
-0.05867315591166861,
-"W7206169807"
-]
-],
-"isme": false,
-"coauthors": [],
-"your_topics": [],
-"parts": [
-0.0,
-0.0,
-0.17,
-0.0,
-0.0
-],
-"score": 2.5,
-"nrefs": 5
 },
 {
 "id": "W7254366795",
@@ -5700,6 +5784,94 @@
 "nrefs": 22
 },
 {
+"id": "W7254691646",
+"doi": "10.48550/arxiv.2612.41221",
+"title": "Inclusive production of fully heavy $bc\\bar b\\bar c$ tetraquarks at the LHC",
+"date": "2026-12-24",
+"type": "preprint",
+"venue": "arXiv",
+"url": "https://arxiv.org/abs/2612.41221",
+"authors": [
+"Feng Feng",
+"Y. S. Huang",
+"Yu Jia",
+"Wen-Long Sang",
+"Jia-Yue Zhang"
+],
+"author_ids": [
+"A5026389877",
+"A5101484854",
+"A5170836776",
+"A5055501765",
+"A5058618415"
+],
+"topics": [
+[
+"T10224",
+"Quantum Chromodynamics and Particle Interactions",
+0.989300012588501
+],
+[
+"T10048",
+"Particle physics theoretical and experimental studies",
+0.004999999888241291
+],
+[
+"T10527",
+"High-Energy Particle Collisions Research",
+0.0026000000070780516
+]
+],
+"abstract": "We apply the nonrelativistic QCD (NRQCD) factorization approach to the inclusive hadroproduction of compact $S$-wave mixed-flavor fully-heavy tetraquarks $T_{bc\\bar b\\bar c}$ with $J^{PC}=0^{++},1^{++},1^{+-},2^{++}$. At lowest order in $α_s$ and in the heavy quark velocity expansion, we construct the complete basis of NRQCD production operators and compute the corresponding short-distance coefficients via a perturbative matching procedure. We find that production is strongly dominated by $\\mathbf{8}\\otimes\\mathbf{8}$ color-octet configurations in the singlet-octet basis, with each $J^{PC}$ channel largely governed by a single long-distance matrix element (LDME), despite the presence of multiple LDMEs. Using LDMEs estimated within two quark potential models, we predict the integrated production rates as well as the transverse-momentum and rapidity distributions at the LHC. The predicted rates are largest for the $0^{++}$ and $2^{++}$ states and imply substantial production yields, with the model dependence of the LDMEs primarily affecting the overall normalization rather than the kinematic shapes.",
+"arxiv": "2612.41221",
+"journal_version": false,
+"created": "2026-12-26",
+"fit": 0.062,
+"gate": 0.62,
+"citR": [],
+"citE": [
+"W2132653891"
+],
+"topR": [
+[
+0.007228290960596879,
+"W2964516972"
+],
+[
+0.005878951724177993,
+"W4410303288"
+]
+],
+"topE": [
+[
+0.01989879922440211,
+"W4414627430"
+],
+[
+0.014413668320353838,
+"W1991806240"
+],
+[
+0.01298534107812328,
+"W2113808159"
+]
+],
+"isme": false,
+"coauthors": [],
+"your_topics": [
+"Particle physics theoretical and experimental studies"
+],
+"parts": [
+0.06,
+0.02,
+0.06,
+0.0,
+0.01
+],
+"score": 2.2,
+"nrefs": 66
+},
+{
 "id": "W7254309695",
 "doi": "10.5281/zenodo.25589210",
 "title": "Two, Three, Four",
@@ -5827,94 +5999,6 @@
 "nrefs": 0
 },
 {
-"id": "W7254691646",
-"doi": "10.48550/arxiv.2612.41221",
-"title": "Inclusive production of fully heavy $bc\\bar b\\bar c$ tetraquarks at the LHC",
-"date": "2026-12-24",
-"type": "preprint",
-"venue": "arXiv",
-"url": "https://arxiv.org/abs/2612.41221",
-"authors": [
-"Feng Feng",
-"Y. S. Huang",
-"Yu Jia",
-"Wen-Long Sang",
-"Jia-Yue Zhang"
-],
-"author_ids": [
-"A5026389877",
-"A5101484854",
-"A5170836776",
-"A5055501765",
-"A5058618415"
-],
-"topics": [
-[
-"T10224",
-"Quantum Chromodynamics and Particle Interactions",
-0.989300012588501
-],
-[
-"T10048",
-"Particle physics theoretical and experimental studies",
-0.004999999888241291
-],
-[
-"T10527",
-"High-Energy Particle Collisions Research",
-0.0026000000070780516
-]
-],
-"abstract": "We apply the nonrelativistic QCD (NRQCD) factorization approach to the inclusive hadroproduction of compact $S$-wave mixed-flavor fully-heavy tetraquarks $T_{bc\\bar b\\bar c}$ with $J^{PC}=0^{++},1^{++},1^{+-},2^{++}$. At lowest order in $α_s$ and in the heavy quark velocity expansion, we construct the complete basis of NRQCD production operators and compute the corresponding short-distance coefficients via a perturbative matching procedure. We find that production is strongly dominated by $\\mathbf{8}\\otimes\\mathbf{8}$ color-octet configurations in the singlet-octet basis, with each $J^{PC}$ channel largely governed by a single long-distance matrix element (LDME), despite the presence of multiple LDMEs. Using LDMEs estimated within two quark potential models, we predict the integrated production rates as well as the transverse-momentum and rapidity distributions at the LHC. The predicted rates are largest for the $0^{++}$ and $2^{++}$ states and imply substantial production yields, with the model dependence of the LDMEs primarily affecting the overall normalization rather than the kinematic shapes.",
-"arxiv": "2612.41221",
-"journal_version": false,
-"created": "2026-12-26",
-"fit": 0.062,
-"gate": 0.62,
-"citR": [],
-"citE": [
-"W2132653891"
-],
-"topR": [
-[
-0.007228290960596879,
-"W2964516972"
-],
-[
-0.005878951724177993,
-"W4410303288"
-]
-],
-"topE": [
-[
-0.01989879922440211,
-"W4414627430"
-],
-[
-0.014413668320353838,
-"W1991806240"
-],
-[
-0.01298534107812328,
-"W2113808159"
-]
-],
-"isme": false,
-"coauthors": [],
-"your_topics": [
-"Particle physics theoretical and experimental studies"
-],
-"parts": [
-0.06,
-0.02,
-0.06,
-0.0,
-0.01
-],
-"score": 2.2,
-"nrefs": 66
-},
-{
 "id": "W7254422406",
 "doi": "10.5281/zenodo.25622759",
 "title": "Where Does the Four-Mass Cell Split in Two? An Explicit Wall Between the Two Roots",
@@ -6020,7 +6104,7 @@
 "W2118488783"
 ],
 [
-0.05699474922257205,
+0.05699474922257204,
 "W2148306653"
 ],
 [
@@ -6182,7 +6266,7 @@
 "W2147875900"
 ],
 [
-0.02674177154060985,
+0.026741771540609843,
 "W7166563198"
 ],
 [
@@ -7070,25 +7154,25 @@
 ],
 "topR": [
 [
-0.008516523106192846,
+0.0073039077656558956,
 "W4404120433"
 ],
 [
-0.00805157518286259,
+0.006905160917265609,
 "W4410303288"
 ]
 ],
 "topE": [
 [
-0.016612129259552338,
+0.014246830354360855,
 "W2167727518"
 ],
 [
-0.016181216848394953,
+0.013877272910915263,
 "W1858542512"
 ],
 [
-0.015451733974393938,
+0.013251656616343754,
 "W2132952280"
 ]
 ],
@@ -7098,12 +7182,12 @@
 "parts": [
 0.06,
 0.02,
-0.05,
+0.04,
 0.0,
 0.0
 ],
 "score": 1.2,
-"nrefs": 18
+"nrefs": 24
 },
 {
 "id": "W7254366959",
@@ -11187,66 +11271,6 @@
 "nrefs": 1
 },
 {
-"id": "W7254921769",
-"doi": "10.48550/arxiv.2612.41566",
-"title": "Report WG1: Structure Functions and Parton Densities",
-"date": "2026-12-24",
-"type": "preprint",
-"venue": "arXiv",
-"url": "https://arxiv.org/abs/2612.41566",
-"authors": [
-"Alberto Accardi",
-"Claire Gwenlan",
-"K H Rabbertz"
-],
-"author_ids": [
-"A5023912097",
-"A5171009745",
-"A5135081790"
-],
-"topics": [
-[
-"T10224",
-"Quantum Chromodynamics and Particle Interactions",
-0.9901999831199646
-],
-[
-"T10048",
-"Particle physics theoretical and experimental studies",
-0.005799999926239252
-],
-[
-"T10527",
-"High-Energy Particle Collisions Research",
-0.0015999999595806003
-]
-],
-"abstract": "The Working Group 1 session of DIS2026 covered a broad range of developments in structure functions, parton distribution functions, and their applications. Several common themes emerged across the presentations: the increasing precision of global QCD analyses and the corresponding need for a more complete treatment of experimental and theoretical uncertainties; renewed attention to nuclear dynamics and power corrections; progress toward higher perturbative orders and lattice determinations of parton distributions; the extension of global analyses to semi-inclusive observables and non-proton targets; and the development of new statistical and computational tools. We summarize these developments and emphasize their connections rather than attempting an exhaustive account of the individual contributions. Attention is given to the interplay between new JLab and LHC data, the treatment of correlations and model uncertainties, and the opportunities offered by the future Electron-Ion Collider.",
-"arxiv": "2612.41566",
-"journal_version": false,
-"created": "2026-12-29",
-"fit": 0.0,
-"gate": 1.0,
-"citR": [],
-"citE": [],
-"topR": [],
-"topE": [],
-"isme": false,
-"coauthors": [],
-"your_topics": [
-"Particle physics theoretical and experimental studies"
-],
-"parts": [
-0.0,
-0.0,
-0.0,
-0.0,
-0.01
-],
-"score": 0.1,
-"nrefs": 9
-},
-{
 "id": "W7254307120",
 "doi": "10.5281/zenodo.25600567",
 "title": "Volume-uniform gap bounds for the SU(2) Kogut–Susskind Hamiltonian in 2+1 dimensions up to intermediate coupling: a computer-assisted certificate",
@@ -11871,6 +11895,60 @@
 "nrefs": 2
 },
 {
+"id": "W7254295841",
+"doi": "10.5281/zenodo.25606172",
+"title": "Area as a link count: three of Jacobson's four conditions for the Einstein equation on causal sets",
+"date": "2026-12-24",
+"type": "article",
+"venue": "Zenodo (CERN European Organization for Nuclear Research)",
+"url": "https://doi.org/10.5281/zenodo.25606172",
+"authors": [
+"R. Erices"
+],
+"author_ids": [
+"A5169561103"
+],
+"topics": [
+[
+"T11415",
+"Noncommutative and Quantum Gravity Theories",
+0.9491999745368958
+],
+[
+"T10025",
+"Black Holes and Theoretical Physics",
+0.02500000037252903
+],
+[
+"T11960",
+"Relativity and Gravitational Theory",
+0.010499999858438969
+]
+],
+"abstract": "AbstractJacobson showed that the Einstein equation follows if four conditions hold: an area law forvacuum entanglement, a local modular Hamiltonian, entanglement equilibrium in every smallball, and the validity of all three for every local observer. In earlier work, entanglement fabricsin which area is the number of identical threads crossing a surface met the first three in a staticframe and gave the weak-field Schwarzschild metric. Here we show why such fabrics cannotmeet the fourth, and test the conditions on sprinkled causal sets instead. In a fabric of finitevalency, a light cone generated by local hops is a first-passage front: its speed grows with scale,the number of events in causal intervals depends on the boost by up to 23% at tens of latticespacings, and pruning a causal set into a local fabric in each observer’s frame makes matterentanglement depend on that frame, more strongly the more local the pruning (8% to 29%),whereas pruning by an invariant criterion, keeping the links of shortest proper time, preservesboth the form of the propagator and the boost independence of matter entanglement. This agreeswith the theorem that no finite-valency graph can be associated with a Poisson sprinkling in aLorentz-invariant way. On causal sets, with area counted by horizon molecules: (i) the count isproportional to the length of the waist of a causal diamond in 2+1 dimensions, with a coefficientthat converges as ℓ/l → 0 to its analytic value 0.2189 (to 1.0009 ± 0.0018 of it), and does notdepend on the boost; (ii) under a conformal curvature it follows the physical waist with its boostdependence, to 0.94 ± 0.03 of the prediction, which through the geometric identity carries thestructure −Gabuaub; the fixed volume can be taken as the number of elements of the diamond,which keeps this observer-dependent part exactly and adds only a term in R that is the samefor every observer, so that, as in the unimodular reading of Jacobson’s argument, the trace-freepart of the Einstein equation follows and the trace is fixed by energy conservation up to Λ; (iii)the spacetime entanglement entropy of a scalar field in a diamond grows with volume, but itsfirst-law variation under a change of state converges with density in 1+1 dimensions, approachesa finite value in 2+1, and is localised in the diamond. The fourth condition, equilibrium, isreduced to an action principle. Averaging the smeared Benincasa–Dowker–Glaser action exactlyover sprinklings, we find that the mean action of a causal diamond in 2+1 dimensions tends,to within 0.5%, to its waist length in discreteness units plus the Einstein–Hilbert term, thatis, to about 1/a3 = 4.57 times its number of horizon molecules plus the Einstein–Hilbert term;for diamonds of 672 discreteness lengths this is confirmed to 1–3% under two curvatures, onewith vanishing scalar curvature, and to 7% under a third in which the boundary and bulk termsnearly cancel, while sprinkled diamonds of about 10 lengths are far from this limit. If the fabric’sdynamics is the stationarity of this action with a stiffness κs, the Einstein equation follows withG = ℓ/(8πκs), and Jacobson’s equilibrium follows from it, given the local modular Hamiltonian,when the entropy per molecule is s = 2πκs/a3:",
+"arxiv": "",
+"journal_version": false,
+"created": "2026-12-25",
+"fit": 0.0,
+"gate": 1.0,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [],
+"isme": false,
+"coauthors": [],
+"your_topics": [],
+"parts": [
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+],
+"score": 0.0,
+"nrefs": 28
+},
+{
 "id": "W7254300500",
 "doi": "10.5281/zenodo.25585739",
 "title": "BIT-GCPS v1.0: Generative Theory of Causal and Possibility Structures — Exact Rational Poset Deformation, Arbitrary-Order Incompatibility Algebra, Unified-Protocol Interference Bounds, and Three-Axis Compression Bridges (BIT-GCPS-001 to 004)",
@@ -12201,130 +12279,44 @@
 "nrefs": 66
 },
 {
-"id": "W7160910846",
-"doi": "10.1016/j.nimb.2026.166419",
-"title": "Ion-optical tuning of the Large Acceptance Spectrometer for improved angular resolution and acceptance",
+"id": "W7254715976",
+"doi": "10.48550/arxiv.2612.41109",
+"title": "The Analytic Structure of Celestial Amplitudes: Conformal Partial Waves and Light-Ray Blocks",
 "date": "2026-12-24",
-"type": "article",
-"venue": "Nuclear Instruments and Methods in Physics Research Section B: Beam Interactions with Materials and Atoms",
-"url": "https://doi.org/10.1016/j.nimb.2026.166419",
+"type": "preprint",
+"venue": "arXiv",
+"url": "https://arxiv.org/abs/2612.41109",
 "authors": [
-"Taichi Miyagawa",
-"Junki Tanaka",
-"Shinsuke Ota",
-"Masanori Dozono",
-"Nobuyuki Kobayashi",
-"Lakmin Wickremasinghe",
-"Fumiya Furukawa",
-"Daichi Ishii",
-"Sho Nishioka",
-"Kota Takahashi",
-"鵜飼 英里佳"
+"Ugo Moschella",
+"Charlotte Sleight",
+"Massimo Taronna"
 ],
 "author_ids": [
-"A5126314684",
-"A5082412665",
-"A5007195677",
-"A5002187007",
-"A5137583274",
-"A5135951290",
-"A5011435157",
-"A5135990474",
-"A5135971266",
-"A5135915750",
-"A5133423102"
+"A5076851192",
+"A5014377942",
+"A5030425722"
 ],
 "topics": [
 [
-"T11367",
-"Particle accelerators and beam dynamics",
-0.4636000096797943
+"T10025",
+"Black Holes and Theoretical Physics",
+0.9961000084877014
 ],
 [
-"T11044",
-"Particle Detector Development and Performance",
-0.2766000032424927
+"T10287",
+"Algebraic structures and combinatorial models",
+0.000699999975040555
 ],
 [
-"T12166",
-"Ion-surface interactions and analysis",
-0.09470000118017197
+"T11960",
+"Relativity and Gravitational Theory",
+0.00019999999494757503
 ]
 ],
-"abstract": "The ion-optical settings of the Large Acceptance Spectrometer (LAS) are investigated to improve the reconstruction of vertical scattering angles by deliberately shifting the vertical focusing condition away from the nominal focal plane. The resulting changes in angular resolution and acceptance are quantified as functions of the quadrupole magnet field strength. Third-order transfer matrices were calculated with GICOSY, and particle transport was simulated with MOCADI. The vertical angular resolution was evaluated from the standard deviation of the difference between reconstructed and true target angles, including finite detector resolutions. The angular acceptance was evaluated from the transport efficiency within elliptical regions in target-angle space. The calculated vertical angular resolution improves from approximately 12 mrad at the standard setting to 5.53 ± 0.02 mrad at the setting labeled +20%, consistent with the experimental value of 5.43 ± 0.20 mrad. This improvement is accompanied by a reduction in vertical acceptance and solid angle. These results quantify the acceptance cost of improving angular resolution in LAS and provide a basis for selecting optical settings according to experimental requirements. The evaluation procedure can also be applied to other large-acceptance magnetic spectrometers using their respective field, aperture, and detector conditions.",
-"arxiv": "2605.08127",
-"journal_version": true,
-"created": "2026-05-13",
-"fit": 0.0,
-"gate": 1.0,
-"citR": [],
-"citE": [],
-"topR": [],
-"topE": [],
-"isme": false,
-"coauthors": [],
-"your_topics": [],
-"parts": [
-0.0,
-0.0,
-0.0,
-0.0,
-0.0
-],
-"score": 0.0,
-"nrefs": 3
-},
-{
-"id": "W7214763821",
-"doi": "10.1088/2058-6272/aeae09",
-"title": "Fusion gamma-ray diagnosis with a gas Cherenkov detector on the 100-kJ laser facility",
-"date": "2026-12-24",
-"type": "article",
-"venue": "Plasma Science and Technology",
-"url": "https://doi.org/10.1088/2058-6272/aeae09",
-"authors": [
-"Zifeng Song",
-"Bo Yu",
-"Yihan Wang",
-"BoLun Chen",
-"Qian Wang",
-"Qi Tang",
-"Liu Pinyang",
-"Xing Zhang",
-"Feng Wang"
-],
-"author_ids": [
-"A5112522920",
-"A5153406044",
-"A5035891788",
-"A5153412265",
-"A5100718843",
-"A5036456769",
-"A5092640393",
-"A5153435119",
-"A5063126142"
-],
-"topics": [
-[
-"T10384",
-"Laser-Plasma Interactions and Diagnostics",
-0.9990000128746033
-],
-[
-"T10346",
-"Magnetic confinement fusion research",
-9.999999747378752e-05
-],
-[
-"T11920",
-"Pulsed Power Technology Applications",
-9.999999747378752e-05
-]
-],
-"abstract": "Fusion yield and burn history are critical metrics for evaluating implosion performance in inertial confinement fusion (ICF) experiments. Fusion gamma-rays provide a more precise burn history than neutrons in high areal-density implosions, and they can be distinguished from substantial neutron-induced interference by a gas Cherenkov detector utilizing its intrinsic threshold effect. This study presents a Geant4 simulation of gamma-ray spectra from deuterium–tritium (DT) and proton–deuteron (pD) implosions on the 100-kJ laser facility. The forward predicted DT gamma profiles are presented and validated against experimental signals from a gas Cherenkov detector. The measured gamma and neutron bang times show agreement within a standard deviation of 20 ps in low areal-density direct-drive implosions, demonstrating the capability of the gas Cherenkov detector for precise gamma bang time measurements. For pD implosions, a bimodal fitting algorithm successfully extracts the pure gamma signal from the precursor background, achieving a signal-to-noise ratio (SNR) of ~ 4:1. These results are helpful for characterizing DT implosion performance and advancing the understanding of laser-driven pD reactions.",
-"arxiv": "",
+"abstract": "We study celestial amplitudes of massive and massless scalar fields in $(d+2)$-dimensional Minkowski space using the hyperbolic slicing. In this slicing the conformal change of basis admits a simple interpretation as a radial Mellin transform of the free Wightman function, whose two orderings fix the $iε$ prescriptions for incoming and outgoing particles. We derive the conformal partial wave expansion of four-point contact and exchange amplitudes and show how these prescriptions determine the sheets on which the partial waves are evaluated. Although the celestial sphere is Euclidean, we encounter the same monodromy of conformal blocks that governs the Regge limit of Lorentzian conformal correlators. This accounts for the appearance of light-ray contributions of complex spin and their dependence on the choice of OPE channel. We also study the discrete conformal block expansions obtained by deforming the spectral contour and analyse their domains of convergence. The poles contributing to the scalar block expansion are interpreted as analogues of quasi-normal frequencies for dilatations on the celestial sphere.",
+"arxiv": "2612.41109",
 "journal_version": false,
-"created": "2026-09-30",
+"created": "2026-12-26",
 "fit": 0.0,
 "gate": 1.0,
 "citR": [],
@@ -12342,7 +12334,7 @@
 0.0
 ],
 "score": 0.0,
-"nrefs": 27
+"nrefs": 49
 },
 {
 "id": "W7214765895",
@@ -12410,70 +12402,6 @@
 ],
 "score": 0.0,
 "nrefs": 65
-},
-{
-"id": "W7225318113",
-"doi": "10.1063/5.0353467",
-"title": "High-transformer-ratio plasma-based afterburner for extending X-ray free-electron laser photon energies to ≳50 keV",
-"date": "2026-12-24",
-"type": "article",
-"venue": "Matter and Radiation at Extremes",
-"url": "https://doi.org/10.1063/5.0353467",
-"authors": [
-"Songtang Han",
-"Letian Liu",
-"Zhiyan Yang",
-"Zhuo Pan",
-"Xueqing Yan",
-"Xinlu Xu"
-],
-"author_ids": [
-"A5160947778",
-"A5160968521",
-"A5100526340",
-"A5160967670",
-"A5086235306",
-"A5078223387"
-],
-"topics": [
-[
-"T10384",
-"Laser-Plasma Interactions and Diagnostics",
-0.7720000147819519
-],
-[
-"T10559",
-"Particle Accelerators and Free-Electron Lasers",
-0.1817999929189682
-],
-[
-"T11367",
-"Particle accelerators and beam dynamics",
-0.016899999231100082
-]
-],
-"abstract": "Bright coherent X rays in the ≳50 keV range are highly desirable for applications in materials science, high-energy-density physics, and nuclear physics, but are difficult to obtain from present X-ray free-electron laser (XFEL) facilities. Plasma-based afterburners offer a compact route to increasing the electron-beam energy, but high transformer ratio (TR) operation is vulnerable to hosing instability, which can severely degrade the witness beam quality. We propose using a transversely elliptical driver beam to excite an elliptical nonlinear plasma wake with an axially varying focusing gradient, thereby suppressing the witness beam hosing through betatron decoherence. Three-dimensional particle-in-cell simulations show that for a 3 kA driver and a 2.35 kA witness beam with a root-mean-square length of 4 μm and a beam separation of 94 μm (TR ≈ 3), this scheme can accelerate an 8 GeV witness beam to ∼30 GeV while nearly half of the electrons meet the XFEL requirements. Start-to-end simulations show that the resulting beam can drive ≳50 keV XFEL radiation with peak powers of ∼10 GW and durations of ∼10 fs, even when quantum diffusion is included, offering a compact route to extend existing XFEL facilities to higher photon energies.",
-"arxiv": "2611.05957",
-"journal_version": true,
-"created": "2026-11-06",
-"fit": 0.0,
-"gate": 1.0,
-"citR": [],
-"citE": [],
-"topR": [],
-"topE": [],
-"isme": false,
-"coauthors": [],
-"your_topics": [],
-"parts": [
-0.0,
-0.0,
-0.0,
-0.0,
-0.0
-],
-"score": 0.0,
-"nrefs": 75
 },
 {
 "id": "W7254155399",
@@ -12860,6 +12788,498 @@
 "nrefs": 16
 },
 {
+"id": "W7254655060",
+"doi": "10.5281/zenodo.25613322",
+"title": "Engineering Design and Spectral Detection Algorithms of a Resonant Metric Interferometer for Probing Quantized Spacetime Boundaries",
+"date": "2026-12-24",
+"type": "preprint",
+"venue": "Zenodo (CERN European Organization for Nuclear Research)",
+"url": "https://doi.org/10.5281/zenodo.25613322",
+"authors": [
+"Hassan Shteim"
+],
+"author_ids": [
+"A5130322941"
+],
+"topics": [
+[
+"T11415",
+"Noncommutative and Quantum Gravity Theories",
+0.9574999809265137
+],
+[
+"T11449",
+"Mechanical and Optical Resonators",
+0.021199999377131462
+],
+[
+"T11960",
+"Relativity and Gravitational Theory",
+0.004800000227987766
+]
+],
+"abstract": "Probing the discrete, quantized structure of spacetime near the Planck scale (lP ≈ 1.616 ×10−35 m) remains one of the foremost experimental challenges in modern physics. Building upon our previously established theoretical framework of quantized spacetime curvature and singularity suppression via an intrinsic Braking Wall, this paper presents a complete, manufacturable engineering blueprint for a tabletop Resonant Metric Interferometer (Metric Microscope). Because direct optical imaging at the Planck length triggers a localized geometric Braking Wall that prevents direct horizon penetration, the proposed instrument operates as an indirect resonant spectral amplifier. We detail the six core hardware subsystems—combining cryogenic ultra-high vacuum isolation, orthogonal optomechanical cavities with nanomechanical Si3N4 membranes, 15 dB squeezed quantum light, electro-optic frequency sweeping, balanced homodyne detection, and real-time FPGA signal processing—alongside the dual-arm cross-correlation and spectral cut- off algorithms designed to detect the ℏ4 quantization signature.",
+"arxiv": "",
+"journal_version": false,
+"created": "2026-12-26",
+"fit": 0.0,
+"gate": 1.0,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [],
+"isme": false,
+"coauthors": [],
+"your_topics": [],
+"parts": [
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+],
+"score": 0.0,
+"nrefs": 6
+},
+{
+"id": "W7254716391",
+"doi": "10.5281/zenodo.25615106",
+"title": "The spectral gap of two-dimensional SU(2) lattice Yang–Mills theory on tori",
+"date": "2026-12-24",
+"type": "preprint",
+"venue": "Zenodo (CERN European Organization for Nuclear Research)",
+"url": "https://doi.org/10.5281/zenodo.25615106",
+"authors": [
+"Alexander Ross Cohen"
+],
+"author_ids": [
+"A5163103925"
+],
+"topics": [
+[
+"T10224",
+"Quantum Chromodynamics and Particle Interactions",
+0.5131999850273132
+],
+[
+"T11152",
+"Stochastic processes and statistical mechanics",
+0.2175000011920929
+],
+[
+"T11022",
+"Spectral Theory in Mathematical Physics",
+0.05400000140070915
+]
+],
+"abstract": "We study the Langevin dynamics of the two-dimensional SU(2) lattice Yang–Mills measure with Wilson action on a torus of l × L plaquettes, l ≤ L, at inverse coupling b. The known results on tori are an upper bound for the spectral gap and log-Sobolev inequalities on square tori whose constants grow with the coupling (Piazza and Shen; Pei). We prove bounds with constants independent of the coupling: for b ≥ 1 the gap equals min{1, max{l/L, l^2/b}} up to absolute constants on every torus, and for b < 1 it is bounded below by an absolute constant. The lower bounds hold on all functions, not only gauge-invariant ones. Some constants are explicit, from weights certified in ball arithmetic: on every square torus, of any size and at any coupling, the gap is at least 6.1 × 10^(−6); on every torus with at most 30 max(b,1) plaquettes, at least l/L divided by 4.1 × 10^6; along the continuum scaling l^2 = 2b, l ≥ 2, at least 3.0 × 10^(−5). The general lower bound has no explicit constant: it rests on a Poincaré inequality for a rectangle with frozen boundary, proved by compactness. On thin tori L/l times the gap converges to t times the gap of a Brownian loop of length t conditioned to stay in (0, 2π) when the number of plaquettes divided by b tends to t, and to 1/8 when it tends to 0. The lattice Langevin dynamic of Chevyrev and Shen, a gauge-fixed form of which they proved to converge to the continuum one, has a gap of at least 1.2 × 10^(−4), uniformly in the lattice spacing; the continuum process inherits this bound under one convergence hypothesis, stated here and not proved. For U(1) at coupling β the law fails: on tori with between 30β + 1 and e^β plaquettes the gap is at most 9β e^(−β). The proofs were found and written by AI agents of one model family (Claude). A model of another family checked the results of version 1 and confirmed its explicit bounds; two gaps that it found are repaired here (Section 13). The parts new in this version (frozen rectangles, the flow, thin tori, b < 1) were each derived at least twice within that family; the other family has checked all of them and found three steps that did not hold as written; the repairs hold on its re-checks. No person has checked any of this. Nothing here concerns Yang–Mills theory in three or four dimensions.",
+"arxiv": "",
+"journal_version": false,
+"created": "2026-12-26",
+"fit": 0.0,
+"gate": 1.0,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [],
+"isme": false,
+"coauthors": [],
+"your_topics": [],
+"parts": [
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+],
+"score": 0.0,
+"nrefs": 28
+},
+{
+"id": "W7160910846",
+"doi": "10.1016/j.nimb.2026.166419",
+"title": "Ion-optical tuning of the Large Acceptance Spectrometer for improved angular resolution and acceptance",
+"date": "2026-12-24",
+"type": "article",
+"venue": "Nuclear Instruments and Methods in Physics Research Section B: Beam Interactions with Materials and Atoms",
+"url": "https://doi.org/10.1016/j.nimb.2026.166419",
+"authors": [
+"Taichi Miyagawa",
+"Junki Tanaka",
+"Shinsuke Ota",
+"Masanori Dozono",
+"Nobuyuki Kobayashi",
+"Lakmin Wickremasinghe",
+"Fumiya Furukawa",
+"Daichi Ishii",
+"Sho Nishioka",
+"Kota Takahashi",
+"鵜飼 英里佳"
+],
+"author_ids": [
+"A5126314684",
+"A5082412665",
+"A5007195677",
+"A5002187007",
+"A5137583274",
+"A5135951290",
+"A5011435157",
+"A5135990474",
+"A5135971266",
+"A5135915750",
+"A5133423102"
+],
+"topics": [
+[
+"T11367",
+"Particle accelerators and beam dynamics",
+0.4636000096797943
+],
+[
+"T11044",
+"Particle Detector Development and Performance",
+0.2766000032424927
+],
+[
+"T12166",
+"Ion-surface interactions and analysis",
+0.09470000118017197
+]
+],
+"abstract": "The ion-optical settings of the Large Acceptance Spectrometer (LAS) are investigated to improve the reconstruction of vertical scattering angles by deliberately shifting the vertical focusing condition away from the nominal focal plane. The resulting changes in angular resolution and acceptance are quantified as functions of the quadrupole magnet field strength. Third-order transfer matrices were calculated with GICOSY, and particle transport was simulated with MOCADI. The vertical angular resolution was evaluated from the standard deviation of the difference between reconstructed and true target angles, including finite detector resolutions. The angular acceptance was evaluated from the transport efficiency within elliptical regions in target-angle space. The calculated vertical angular resolution improves from approximately 12 mrad at the standard setting to 5.53 ± 0.02 mrad at the setting labeled +20%, consistent with the experimental value of 5.43 ± 0.20 mrad. This improvement is accompanied by a reduction in vertical acceptance and solid angle. These results quantify the acceptance cost of improving angular resolution in LAS and provide a basis for selecting optical settings according to experimental requirements. The evaluation procedure can also be applied to other large-acceptance magnetic spectrometers using their respective field, aperture, and detector conditions.",
+"arxiv": "2605.08127",
+"journal_version": true,
+"created": "2026-05-13",
+"fit": 0.0,
+"gate": 1.0,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [],
+"isme": false,
+"coauthors": [],
+"your_topics": [],
+"parts": [
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+],
+"score": 0.0,
+"nrefs": 3
+},
+{
+"id": "W7213595435",
+"doi": "10.1016/j.physletb.2026.141287",
+"title": "Line shapes of Ω(2012) production in the ΞK¯ and ΞπK¯ decay channels",
+"date": "2026-12-24",
+"type": "article",
+"venue": "Physics Letters B",
+"url": "https://doi.org/10.1016/j.physletb.2026.141287",
+"authors": [
+"Natsumi Ikeno",
+"Eulogio Oset"
+],
+"author_ids": [
+"A5001313112",
+"A5057100848"
+],
+"topics": [
+[
+"T10224",
+"Quantum Chromodynamics and Particle Interactions",
+0.9937000274658203
+],
+[
+"T10093",
+"Nuclear physics research studies",
+0.0008999999845400453
+],
+[
+"T10048",
+"Particle physics theoretical and experimental studies",
+0.0007999999797903001
+]
+],
+"abstract": "We theoretically study the line shape of the experiment for Ω(2012) production in the Ξ − π + K − and Ξ 0 K − decay modes, reflecting the Ξ * K ¯ and Ξ K ¯ decay modes, from the perspective that the Ω(2012) is a molecular state dynamically generated from the interaction of the Ξ * K ¯ and Ω η , coupled channels with Ξ K ¯ as a decay channel. We show the consistency of the picture with the experimental mass distributions, giving support to the molecular picture for the Ω(2012) state. We also call the attention to the sensitivity of the results to the cut imposed on the π Ξ invariant mass, and suggest a different method to obtain the ratio R Ξ K ¯ Ξ π K ¯ of the three-body to two-body decay widths used so far as a test of the molecular picture. We stress that the direct comparison with the experimental mass distributions done here is a more stringent test of the molecular nature of the Ω(2012) state than the comparison of the ratio R Ξ K ¯ Ξ π K ¯ which has been so far obtained using different criteria.",
+"arxiv": "2609.20654",
+"journal_version": true,
+"created": "2026-09-19",
+"fit": 0.0,
+"gate": 1.0,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [],
+"isme": false,
+"coauthors": [],
+"your_topics": [
+"Particle physics theoretical and experimental studies"
+],
+"parts": [
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+],
+"score": 0.0,
+"nrefs": 40
+},
+{
+"id": "W7214763821",
+"doi": "10.1088/2058-6272/aeae09",
+"title": "Fusion gamma-ray diagnosis with a gas Cherenkov detector on the 100-kJ laser facility",
+"date": "2026-12-24",
+"type": "article",
+"venue": "Plasma Science and Technology",
+"url": "https://doi.org/10.1088/2058-6272/aeae09",
+"authors": [
+"Zifeng Song",
+"Bo Yu",
+"Yihan Wang",
+"BoLun Chen",
+"Qian Wang",
+"Qi Tang",
+"Liu Pinyang",
+"Xing Zhang",
+"Feng Wang"
+],
+"author_ids": [
+"A5112522920",
+"A5153406044",
+"A5035891788",
+"A5153412265",
+"A5100718843",
+"A5036456769",
+"A5092640393",
+"A5153435119",
+"A5063126142"
+],
+"topics": [
+[
+"T10384",
+"Laser-Plasma Interactions and Diagnostics",
+0.9990000128746033
+],
+[
+"T10346",
+"Magnetic confinement fusion research",
+9.999999747378752e-05
+],
+[
+"T11920",
+"Pulsed Power Technology Applications",
+9.999999747378752e-05
+]
+],
+"abstract": "Fusion yield and burn history are critical metrics for evaluating implosion performance in inertial confinement fusion (ICF) experiments. Fusion gamma-rays provide a more precise burn history than neutrons in high areal-density implosions, and they can be distinguished from substantial neutron-induced interference by a gas Cherenkov detector utilizing its intrinsic threshold effect. This study presents a Geant4 simulation of gamma-ray spectra from deuterium–tritium (DT) and proton–deuteron (pD) implosions on the 100-kJ laser facility. The forward predicted DT gamma profiles are presented and validated against experimental signals from a gas Cherenkov detector. The measured gamma and neutron bang times show agreement within a standard deviation of 20 ps in low areal-density direct-drive implosions, demonstrating the capability of the gas Cherenkov detector for precise gamma bang time measurements. For pD implosions, a bimodal fitting algorithm successfully extracts the pure gamma signal from the precursor background, achieving a signal-to-noise ratio (SNR) of ~ 4:1. These results are helpful for characterizing DT implosion performance and advancing the understanding of laser-driven pD reactions.",
+"arxiv": "",
+"journal_version": false,
+"created": "2026-09-30",
+"fit": 0.0,
+"gate": 1.0,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [],
+"isme": false,
+"coauthors": [],
+"your_topics": [],
+"parts": [
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+],
+"score": 0.0,
+"nrefs": 27
+},
+{
+"id": "W7223030235",
+"doi": "10.1016/j.physletb.2026.141290",
+"title": "Fluctuations of v2 versus fluctuations of ε2: Beyond linear and cubic response",
+"date": "2026-12-24",
+"type": "article",
+"venue": "Physics Letters B",
+"url": "https://doi.org/10.1016/j.physletb.2026.141290",
+"authors": [
+"Andreas Kirchner",
+"Mubarak Alqahtani",
+"Jean-Yves Ollitrault"
+],
+"author_ids": [
+"A5102821999",
+"A5037969690",
+"A5063919867"
+],
+"topics": [
+[
+"T10527",
+"High-Energy Particle Collisions Research",
+0.9990000128746033
+],
+[
+"T10093",
+"Nuclear physics research studies",
+0.00019999999494757503
+],
+[
+"T10224",
+"Quantum Chromodynamics and Particle Interactions",
+9.999999747378752e-05
+]
+],
+"abstract": "Elliptic flow ( v 2 ) is the most prominent signature of collective flow in heavy-ion collisions. Its event-by-event fluctuations are accurately measured in Pb+Pb collisions at the LHC. They originate from the early stages of the collision, and are usually understood in terms of linear response to the initial anisotropy ε 2 , with a small cubic correction. We reveal deviations from this scenario on the basis of extensive event-by-event hydrodynamic simulations. We analyze the hydrodynamic response order by order in the cumulant expansion of ε 2 and v 2 fluctuations. We carry out this expansion in the “intrinsic frame” where the magnitude and direction of the impact parameter are fixed. We find that the asymmetry of v 2 fluctuations is opposite to that of ε 2 fluctuations. We also find that the response to ε 2 fluctuations is larger by ≈ 10 − 20 % than the response to the average geometry. This effect, which is not explained by the cubic response, increases the splitting between v 2 {2} and v 2 {4}.",
+"arxiv": "2610.26621",
+"journal_version": true,
+"created": "2026-10-21",
+"fit": 0.0,
+"gate": 1.0,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [],
+"isme": false,
+"coauthors": [],
+"your_topics": [],
+"parts": [
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+],
+"score": 0.0,
+"nrefs": 68
+},
+{
+"id": "W7225302280",
+"doi": "10.1016/j.physletb.2026.141289",
+"title": "Quasinormal modes of magnetically charged de Sitter black holes and strong cosmic censorship in conformal Killing gravity",
+"date": "2026-12-24",
+"type": "article",
+"venue": "Physics Letters B",
+"url": "https://doi.org/10.1016/j.physletb.2026.141289",
+"authors": [
+"Gao-Ming Deng",
+"Zong-Yao Zhang",
+"Yiwen Liu",
+"Siyuan Pan"
+],
+"author_ids": [
+"A5064419041",
+"A5160825925",
+"A5147274040",
+"A5101970340"
+],
+"topics": [
+[
+"T10025",
+"Black Holes and Theoretical Physics",
+0.9940999746322632
+],
+[
+"T10095",
+"Cosmology and Gravitation Theories",
+0.0015999999595806003
+],
+[
+"T10744",
+"Astrophysical Phenomena and Observations",
+0.0006000000284984708
+]
+],
+"abstract": "In recent years, counterexamples to the strong cosmic censorship conjecture have been reported in general relativity, especially for de Sitter black hole spacetimes. It seems to undermine the confidence in the conjecture. Can the fate of the strong cosmic censorship conjecture be rescued by both gravitational and electromagnetic interaction modifications? Motivated by this interesting question, we extend the study to conformal Killing gravity, a novel extended theory of Einstein’s general relativity, to explicitly investigate the validity of the Christodoulou’s formulation of strong cosmic censorship conjecture. Considering massless scalar perturbations for magnetically charged de Sitter black holes, we not only shed light on the quasinormal mode spectrum, but also clarify whether the modifications simultaneously from conformal Killing gravity and nonlinear electrodynamics can restore the strong cosmic censorship conjecture, and further analyze how the characteristic parameters affect its validity. As the first instance for investigating the strong cosmic censorship conjecture in the framework of conformal Killing gravity, this work not only provides new insights into the conjecture beyond Einstein’s theory, but also contributes to deeper understanding the fascinating gravity theory.",
+"arxiv": "2611.06510",
+"journal_version": true,
+"created": "2026-11-06",
+"fit": 0.0,
+"gate": 1.0,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [],
+"isme": false,
+"coauthors": [],
+"your_topics": [],
+"parts": [
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+],
+"score": 0.0,
+"nrefs": 48
+},
+{
+"id": "W7225318113",
+"doi": "10.1063/5.0353467",
+"title": "High-transformer-ratio plasma-based afterburner for extending X-ray free-electron laser photon energies to ≳50 keV",
+"date": "2026-12-24",
+"type": "article",
+"venue": "Matter and Radiation at Extremes",
+"url": "https://doi.org/10.1063/5.0353467",
+"authors": [
+"Songtang Han",
+"Letian Liu",
+"Zhiyan Yang",
+"Zhuo Pan",
+"Xueqing Yan",
+"Xinlu Xu"
+],
+"author_ids": [
+"A5160947778",
+"A5160968521",
+"A5100526340",
+"A5160967670",
+"A5086235306",
+"A5078223387"
+],
+"topics": [
+[
+"T10384",
+"Laser-Plasma Interactions and Diagnostics",
+0.7720000147819519
+],
+[
+"T10559",
+"Particle Accelerators and Free-Electron Lasers",
+0.1817999929189682
+],
+[
+"T11367",
+"Particle accelerators and beam dynamics",
+0.016899999231100082
+]
+],
+"abstract": "Bright coherent X rays in the ≳50 keV range are highly desirable for applications in materials science, high-energy-density physics, and nuclear physics, but are difficult to obtain from present X-ray free-electron laser (XFEL) facilities. Plasma-based afterburners offer a compact route to increasing the electron-beam energy, but high transformer ratio (TR) operation is vulnerable to hosing instability, which can severely degrade the witness beam quality. We propose using a transversely elliptical driver beam to excite an elliptical nonlinear plasma wake with an axially varying focusing gradient, thereby suppressing the witness beam hosing through betatron decoherence. Three-dimensional particle-in-cell simulations show that for a 3 kA driver and a 2.35 kA witness beam with a root-mean-square length of 4 μm and a beam separation of 94 μm (TR ≈ 3), this scheme can accelerate an 8 GeV witness beam to ∼30 GeV while nearly half of the electrons meet the XFEL requirements. Start-to-end simulations show that the resulting beam can drive ≳50 keV XFEL radiation with peak powers of ∼10 GW and durations of ∼10 fs, even when quantum diffusion is included, offering a compact route to extend existing XFEL facilities to higher photon energies.",
+"arxiv": "2611.05957",
+"journal_version": true,
+"created": "2026-11-06",
+"fit": 0.0,
+"gate": 1.0,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [],
+"isme": false,
+"coauthors": [],
+"your_topics": [],
+"parts": [
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+],
+"score": 0.0,
+"nrefs": 75
+},
+{
 "id": "W7254355064",
 "doi": "10.1088/1741-4326/aec4ee",
 "title": "High performance ELM-free, partially detached inductive scenario sustained at high-current in JET DTE3",
@@ -13112,344 +13532,6 @@
 "nrefs": 60
 },
 {
-"id": "W7254655060",
-"doi": "10.5281/zenodo.25613322",
-"title": "Engineering Design and Spectral Detection Algorithms of a Resonant Metric Interferometer for Probing Quantized Spacetime Boundaries",
-"date": "2026-12-24",
-"type": "preprint",
-"venue": "Zenodo (CERN European Organization for Nuclear Research)",
-"url": "https://doi.org/10.5281/zenodo.25613322",
-"authors": [
-"Hassan Shteim"
-],
-"author_ids": [
-"A5130322941"
-],
-"topics": [
-[
-"T11415",
-"Noncommutative and Quantum Gravity Theories",
-0.9574999809265137
-],
-[
-"T11449",
-"Mechanical and Optical Resonators",
-0.021199999377131462
-],
-[
-"T11960",
-"Relativity and Gravitational Theory",
-0.004800000227987766
-]
-],
-"abstract": "Probing the discrete, quantized structure of spacetime near the Planck scale (lP ≈ 1.616 ×10−35 m) remains one of the foremost experimental challenges in modern physics. Building upon our previously established theoretical framework of quantized spacetime curvature and singularity suppression via an intrinsic Braking Wall, this paper presents a complete, manufacturable engineering blueprint for a tabletop Resonant Metric Interferometer (Metric Microscope). Because direct optical imaging at the Planck length triggers a localized geometric Braking Wall that prevents direct horizon penetration, the proposed instrument operates as an indirect resonant spectral amplifier. We detail the six core hardware subsystems—combining cryogenic ultra-high vacuum isolation, orthogonal optomechanical cavities with nanomechanical Si3N4 membranes, 15 dB squeezed quantum light, electro-optic frequency sweeping, balanced homodyne detection, and real-time FPGA signal processing—alongside the dual-arm cross-correlation and spectral cut- off algorithms designed to detect the ℏ4 quantization signature.",
-"arxiv": "",
-"journal_version": false,
-"created": "2026-12-26",
-"fit": 0.0,
-"gate": 1.0,
-"citR": [],
-"citE": [],
-"topR": [],
-"topE": [],
-"isme": false,
-"coauthors": [],
-"your_topics": [],
-"parts": [
-0.0,
-0.0,
-0.0,
-0.0,
-0.0
-],
-"score": 0.0,
-"nrefs": 6
-},
-{
-"id": "W7254715976",
-"doi": "10.48550/arxiv.2612.41109",
-"title": "The Analytic Structure of Celestial Amplitudes: Conformal Partial Waves and Light-Ray Blocks",
-"date": "2026-12-24",
-"type": "preprint",
-"venue": "arXiv",
-"url": "https://arxiv.org/abs/2612.41109",
-"authors": [
-"Ugo Moschella",
-"Charlotte Sleight",
-"Massimo Taronna"
-],
-"author_ids": [
-"A5076851192",
-"A5014377942",
-"A5030425722"
-],
-"topics": [
-[
-"T10025",
-"Black Holes and Theoretical Physics",
-0.9961000084877014
-],
-[
-"T10287",
-"Algebraic structures and combinatorial models",
-0.000699999975040555
-],
-[
-"T11960",
-"Relativity and Gravitational Theory",
-0.00019999999494757503
-]
-],
-"abstract": "We study celestial amplitudes of massive and massless scalar fields in $(d+2)$-dimensional Minkowski space using the hyperbolic slicing. In this slicing the conformal change of basis admits a simple interpretation as a radial Mellin transform of the free Wightman function, whose two orderings fix the $iε$ prescriptions for incoming and outgoing particles. We derive the conformal partial wave expansion of four-point contact and exchange amplitudes and show how these prescriptions determine the sheets on which the partial waves are evaluated. Although the celestial sphere is Euclidean, we encounter the same monodromy of conformal blocks that governs the Regge limit of Lorentzian conformal correlators. This accounts for the appearance of light-ray contributions of complex spin and their dependence on the choice of OPE channel. We also study the discrete conformal block expansions obtained by deforming the spectral contour and analyse their domains of convergence. The poles contributing to the scalar block expansion are interpreted as analogues of quasi-normal frequencies for dilatations on the celestial sphere.",
-"arxiv": "2612.41109",
-"journal_version": false,
-"created": "2026-12-26",
-"fit": 0.0,
-"gate": 1.0,
-"citR": [],
-"citE": [],
-"topR": [],
-"topE": [],
-"isme": false,
-"coauthors": [],
-"your_topics": [],
-"parts": [
-0.0,
-0.0,
-0.0,
-0.0,
-0.0
-],
-"score": 0.0,
-"nrefs": 49
-},
-{
-"id": "W7254716391",
-"doi": "10.5281/zenodo.25615106",
-"title": "The spectral gap of two-dimensional SU(2) lattice Yang–Mills theory on tori",
-"date": "2026-12-24",
-"type": "preprint",
-"venue": "Zenodo (CERN European Organization for Nuclear Research)",
-"url": "https://doi.org/10.5281/zenodo.25615106",
-"authors": [
-"Alexander Ross Cohen"
-],
-"author_ids": [
-"A5163103925"
-],
-"topics": [
-[
-"T10224",
-"Quantum Chromodynamics and Particle Interactions",
-0.5131999850273132
-],
-[
-"T11152",
-"Stochastic processes and statistical mechanics",
-0.2175000011920929
-],
-[
-"T11022",
-"Spectral Theory in Mathematical Physics",
-0.05400000140070915
-]
-],
-"abstract": "We study the Langevin dynamics of the two-dimensional SU(2) lattice Yang–Mills measure with Wilson action on a torus of l × L plaquettes, l ≤ L, at inverse coupling b. The known results on tori are an upper bound for the spectral gap and log-Sobolev inequalities on square tori whose constants grow with the coupling (Piazza and Shen; Pei). We prove bounds with constants independent of the coupling: for b ≥ 1 the gap equals min{1, max{l/L, l^2/b}} up to absolute constants on every torus, and for b < 1 it is bounded below by an absolute constant. The lower bounds hold on all functions, not only gauge-invariant ones. Some constants are explicit, from weights certified in ball arithmetic: on every square torus, of any size and at any coupling, the gap is at least 6.1 × 10^(−6); on every torus with at most 30 max(b,1) plaquettes, at least l/L divided by 4.1 × 10^6; along the continuum scaling l^2 = 2b, l ≥ 2, at least 3.0 × 10^(−5). The general lower bound has no explicit constant: it rests on a Poincaré inequality for a rectangle with frozen boundary, proved by compactness. On thin tori L/l times the gap converges to t times the gap of a Brownian loop of length t conditioned to stay in (0, 2π) when the number of plaquettes divided by b tends to t, and to 1/8 when it tends to 0. The lattice Langevin dynamic of Chevyrev and Shen, a gauge-fixed form of which they proved to converge to the continuum one, has a gap of at least 1.2 × 10^(−4), uniformly in the lattice spacing; the continuum process inherits this bound under one convergence hypothesis, stated here and not proved. For U(1) at coupling β the law fails: on tori with between 30β + 1 and e^β plaquettes the gap is at most 9β e^(−β). The proofs were found and written by AI agents of one model family (Claude). A model of another family checked the results of version 1 and confirmed its explicit bounds; two gaps that it found are repaired here (Section 13). The parts new in this version (frozen rectangles, the flow, thin tori, b < 1) were each derived at least twice within that family; the other family has checked all of them and found three steps that did not hold as written; the repairs hold on its re-checks. No person has checked any of this. Nothing here concerns Yang–Mills theory in three or four dimensions.",
-"arxiv": "",
-"journal_version": false,
-"created": "2026-12-26",
-"fit": 0.0,
-"gate": 1.0,
-"citR": [],
-"citE": [],
-"topR": [],
-"topE": [],
-"isme": false,
-"coauthors": [],
-"your_topics": [],
-"parts": [
-0.0,
-0.0,
-0.0,
-0.0,
-0.0
-],
-"score": 0.0,
-"nrefs": 28
-},
-{
-"id": "W7213595435",
-"doi": "10.1016/j.physletb.2026.141287",
-"title": "Line shapes of Ω(2012) production in the ΞK¯ and ΞπK¯ decay channels",
-"date": "2026-12-24",
-"type": "article",
-"venue": "Physics Letters B",
-"url": "https://doi.org/10.1016/j.physletb.2026.141287",
-"authors": [
-"Natsumi Ikeno",
-"Eulogio Oset"
-],
-"author_ids": [
-"A5001313112",
-"A5057100848"
-],
-"topics": [
-[
-"T10224",
-"Quantum Chromodynamics and Particle Interactions",
-0.9937000274658203
-],
-[
-"T10093",
-"Nuclear physics research studies",
-0.0008999999845400453
-],
-[
-"T10048",
-"Particle physics theoretical and experimental studies",
-0.0007999999797903001
-]
-],
-"abstract": "We theoretically study the line shape of the experiment for Ω(2012) production in the Ξ − π + K − and Ξ 0 K − decay modes, reflecting the Ξ * K ¯ and Ξ K ¯ decay modes, from the perspective that the Ω(2012) is a molecular state dynamically generated from the interaction of the Ξ * K ¯ and Ω η , coupled channels with Ξ K ¯ as a decay channel. We show the consistency of the picture with the experimental mass distributions, giving support to the molecular picture for the Ω(2012) state. We also call the attention to the sensitivity of the results to the cut imposed on the π Ξ invariant mass, and suggest a different method to obtain the ratio R Ξ K ¯ Ξ π K ¯ of the three-body to two-body decay widths used so far as a test of the molecular picture. We stress that the direct comparison with the experimental mass distributions done here is a more stringent test of the molecular nature of the Ω(2012) state than the comparison of the ratio R Ξ K ¯ Ξ π K ¯ which has been so far obtained using different criteria.",
-"arxiv": "2609.20654",
-"journal_version": true,
-"created": "2026-09-19",
-"fit": 0.0,
-"gate": 1.0,
-"citR": [],
-"citE": [],
-"topR": [],
-"topE": [],
-"isme": false,
-"coauthors": [],
-"your_topics": [
-"Particle physics theoretical and experimental studies"
-],
-"parts": [
-0.0,
-0.0,
-0.0,
-0.0,
-0.0
-],
-"score": 0.0,
-"nrefs": 40
-},
-{
-"id": "W7225302280",
-"doi": "10.1016/j.physletb.2026.141289",
-"title": "Quasinormal modes of magnetically charged de Sitter black holes and strong cosmic censorship in conformal Killing gravity",
-"date": "2026-12-24",
-"type": "article",
-"venue": "Physics Letters B",
-"url": "https://doi.org/10.1016/j.physletb.2026.141289",
-"authors": [
-"Gao-Ming Deng",
-"Zong-Yao Zhang",
-"Yiwen Liu",
-"Siyuan Pan"
-],
-"author_ids": [
-"A5064419041",
-"A5160825925",
-"A5147274040",
-"A5101970340"
-],
-"topics": [
-[
-"T10025",
-"Black Holes and Theoretical Physics",
-0.9940999746322632
-],
-[
-"T10095",
-"Cosmology and Gravitation Theories",
-0.0015999999595806003
-],
-[
-"T10744",
-"Astrophysical Phenomena and Observations",
-0.0006000000284984708
-]
-],
-"abstract": "In recent years, counterexamples to the strong cosmic censorship conjecture have been reported in general relativity, especially for de Sitter black hole spacetimes. It seems to undermine the confidence in the conjecture. Can the fate of the strong cosmic censorship conjecture be rescued by both gravitational and electromagnetic interaction modifications? Motivated by this interesting question, we extend the study to conformal Killing gravity, a novel extended theory of Einstein’s general relativity, to explicitly investigate the validity of the Christodoulou’s formulation of strong cosmic censorship conjecture. Considering massless scalar perturbations for magnetically charged de Sitter black holes, we not only shed light on the quasinormal mode spectrum, but also clarify whether the modifications simultaneously from conformal Killing gravity and nonlinear electrodynamics can restore the strong cosmic censorship conjecture, and further analyze how the characteristic parameters affect its validity. As the first instance for investigating the strong cosmic censorship conjecture in the framework of conformal Killing gravity, this work not only provides new insights into the conjecture beyond Einstein’s theory, but also contributes to deeper understanding the fascinating gravity theory.",
-"arxiv": "2611.06510",
-"journal_version": true,
-"created": "2026-11-06",
-"fit": 0.0,
-"gate": 1.0,
-"citR": [],
-"citE": [],
-"topR": [],
-"topE": [],
-"isme": false,
-"coauthors": [],
-"your_topics": [],
-"parts": [
-0.0,
-0.0,
-0.0,
-0.0,
-0.0
-],
-"score": 0.0,
-"nrefs": 48
-},
-{
-"id": "W7254295841",
-"doi": "10.5281/zenodo.25606172",
-"title": "Area as a link count: three of Jacobson's four conditions for the Einstein equation on causal sets",
-"date": "2026-12-24",
-"type": "article",
-"venue": "Zenodo (CERN European Organization for Nuclear Research)",
-"url": "https://doi.org/10.5281/zenodo.25606172",
-"authors": [
-"R. Erices"
-],
-"author_ids": [
-"A5169561103"
-],
-"topics": [
-[
-"T11415",
-"Noncommutative and Quantum Gravity Theories",
-0.9491999745368958
-],
-[
-"T10025",
-"Black Holes and Theoretical Physics",
-0.02500000037252903
-],
-[
-"T11960",
-"Relativity and Gravitational Theory",
-0.010499999858438969
-]
-],
-"abstract": "AbstractJacobson showed that the Einstein equation follows if four conditions hold: an area law forvacuum entanglement, a local modular Hamiltonian, entanglement equilibrium in every smallball, and the validity of all three for every local observer. In earlier work, entanglement fabricsin which area is the number of identical threads crossing a surface met the first three in a staticframe and gave the weak-field Schwarzschild metric. Here we show why such fabrics cannotmeet the fourth, and test the conditions on sprinkled causal sets instead. In a fabric of finitevalency, a light cone generated by local hops is a first-passage front: its speed grows with scale,the number of events in causal intervals depends on the boost by up to 23% at tens of latticespacings, and pruning a causal set into a local fabric in each observer’s frame makes matterentanglement depend on that frame, more strongly the more local the pruning (8% to 29%),whereas pruning by an invariant criterion, keeping the links of shortest proper time, preservesboth the form of the propagator and the boost independence of matter entanglement. This agreeswith the theorem that no finite-valency graph can be associated with a Poisson sprinkling in aLorentz-invariant way. On causal sets, with area counted by horizon molecules: (i) the count isproportional to the length of the waist of a causal diamond in 2+1 dimensions, with a coefficientthat converges as ℓ/l → 0 to its analytic value 0.2189 (to 1.0009 ± 0.0018 of it), and does notdepend on the boost; (ii) under a conformal curvature it follows the physical waist with its boostdependence, to 0.94 ± 0.03 of the prediction, which through the geometric identity carries thestructure −Gabuaub; the fixed volume can be taken as the number of elements of the diamond,which keeps this observer-dependent part exactly and adds only a term in R that is the samefor every observer, so that, as in the unimodular reading of Jacobson’s argument, the trace-freepart of the Einstein equation follows and the trace is fixed by energy conservation up to Λ; (iii)the spacetime entanglement entropy of a scalar field in a diamond grows with volume, but itsfirst-law variation under a change of state converges with density in 1+1 dimensions, approachesa finite value in 2+1, and is localised in the diamond. The fourth condition, equilibrium, isreduced to an action principle. Averaging the smeared Benincasa–Dowker–Glaser action exactlyover sprinklings, we find that the mean action of a causal diamond in 2+1 dimensions tends,to within 0.5%, to its waist length in discreteness units plus the Einstein–Hilbert term, thatis, to about 1/a3 = 4.57 times its number of horizon molecules plus the Einstein–Hilbert term;for diamonds of 672 discreteness lengths this is confirmed to 1–3% under two curvatures, onewith vanishing scalar curvature, and to 7% under a third in which the boundary and bulk termsnearly cancel, while sprinkled diamonds of about 10 lengths are far from this limit. If the fabric’sdynamics is the stationarity of this action with a stiffness κs, the Einstein equation follows withG = ℓ/(8πκs), and Jacobson’s equilibrium follows from it, given the local modular Hamiltonian,when the entropy per molecule is s = 2πκs/a3:",
-"arxiv": "",
-"journal_version": false,
-"created": "2026-12-25",
-"fit": 0.0,
-"gate": 1.0,
-"citR": [],
-"citE": [],
-"topR": [],
-"topE": [],
-"isme": false,
-"coauthors": [],
-"your_topics": [],
-"parts": [
-0.0,
-0.0,
-0.0,
-0.0,
-0.0
-],
-"score": 0.0,
-"nrefs": 28
-},
-{
 "id": "W7254489205",
 "doi": "10.48550/arxiv.2612.41172",
 "title": "M2/M5-brane indices on orbifolds",
@@ -13510,6 +13592,60 @@
 "nrefs": 55
 },
 {
+"id": "W7254574619",
+"doi": "10.48550/arxiv.2612.41294",
+"title": "A Sharp Threshold for Extremal Characteristic Gluing",
+"date": "2026-12-24",
+"type": "preprint",
+"venue": "arXiv",
+"url": "https://arxiv.org/abs/2612.41294",
+"authors": [
+"Junwoo Lee"
+],
+"author_ids": [
+"A5152480779"
+],
+"topics": [
+[
+"T10025",
+"Black Holes and Theoretical Physics",
+0.9976000189781189
+],
+[
+"T11960",
+"Relativity and Gravitational Theory",
+0.00039999998989515007
+],
+[
+"T10744",
+"Astrophysical Phenomena and Observations",
+0.00019999999494757503
+]
+],
+"abstract": "Characteristic gluing to extremal Reissner-Nordström black holes has been an active area of research, particularly in connection with the third law of black hole mechanics. In this paper, we establish a sharp threshold for characteristic gluing in the spherically symmetric Einstein-Maxwell-charged Klein-Gordon system. We prove that characteristic gluing from a prescribed sphere in the Schwarzschild exterior to the horizon of an extremal Reissner-Nordström black hole is possible at every finite order of regularity if and only if \\( (e^2-m^2)M^2>1/4 \\), where \\( M \\) is the mass of the extremal black hole and \\( e \\) and \\( m \\) are the charge and mass parameters of the scalar field, respectively. This threshold agrees with the bound conjectured by Hod and Piran for dynamical formation of extremal black holes and coincides with the condition for violation of the Breitenlohner-Freedman bound in the near-horizon geometry of extremal Reissner-Nordström.",
+"arxiv": "2612.41294",
+"journal_version": false,
+"created": "2026-12-26",
+"fit": 0.0,
+"gate": 1.0,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [],
+"isme": false,
+"coauthors": [],
+"your_topics": [],
+"parts": [
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+],
+"score": 0.0,
+"nrefs": 15
+},
+{
 "id": "W7254644844",
 "doi": "10.48550/arxiv.2612.41312",
 "title": "Accelerating, Rotating Eight-Charge Dyonic AdS Black Holes in Gauged STU Supergravity",
@@ -13562,6 +13698,60 @@
 ],
 "score": 0.0,
 "nrefs": 34
+},
+{
+"id": "W7254921947",
+"doi": "10.48550/arxiv.2612.41508",
+"title": "The Vacuum Violates Holographic Entropy Inequalities",
+"date": "2026-12-24",
+"type": "preprint",
+"venue": "arXiv",
+"url": "https://arxiv.org/abs/2612.41508",
+"authors": [
+"Houssam Ennoura"
+],
+"author_ids": [
+"A5169357582"
+],
+"topics": [
+[
+"T10025",
+"Black Holes and Theoretical Physics",
+0.9965999722480774
+],
+[
+"T11415",
+"Noncommutative and Quantum Gravity Theories",
+0.0005000000237487257
+],
+[
+"T10095",
+"Cosmology and Gravitation Theories",
+0.0003000000142492354
+]
+],
+"abstract": "Evidence had suggested that all static holographic entropy inequalities hold at unequal times. They do not, even in the vacuum dual to empty anti-de Sitter space in four or more bulk dimensions. One such inequality, for five boundary regions, bounds a correlation by the sum of three others. In the vacuum all four can take any positive values independently. The violation comes from the shear of bulk light rays, which enters the correlation through its square. The holographic entropy cone at unequal times is therefore strictly larger than the static one.",
+"arxiv": "2612.41508",
+"journal_version": false,
+"created": "2026-12-29",
+"fit": 0.0,
+"gate": 1.0,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [],
+"isme": false,
+"coauthors": [],
+"your_topics": [],
+"parts": [
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+],
+"score": 0.0,
+"nrefs": 26
 },
 {
 "id": "W7168158673",
@@ -15489,6 +15679,62 @@
 "nrefs": 28
 },
 {
+"id": "W7254262778",
+"doi": "10.1016/j.jheap.2026.100806",
+"title": "On the predictability of AGN flare peak flux from Fermi-LAT data",
+"date": "2026-12-24",
+"type": "article",
+"venue": "Journal of High Energy Astrophysics",
+"url": "https://doi.org/10.1016/j.jheap.2026.100806",
+"authors": [
+"Nijil Mankuzhiyil",
+"Chinmay Borwankar"
+],
+"author_ids": [
+"A5111994881",
+"A5091186514"
+],
+"topics": [
+[
+"T10818",
+"Astrophysics and Cosmic Phenomena",
+0.9678000211715698
+],
+[
+"T11323",
+"Gamma-ray bursts and supernovae",
+0.020800000056624413
+],
+[
+"T10744",
+"Astrophysical Phenomena and Observations",
+0.006000000052154064
+]
+],
+"abstract": "",
+"arxiv": "",
+"journal_version": false,
+"created": "2026-12-25",
+"fit": 0.0,
+"gate": 1.0,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [],
+"isme": false,
+"coauthors": [],
+"your_topics": [],
+"parts": [
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+],
+"score": 0.0,
+"nrefs": 26
+},
+{
 "id": "W7254264704",
 "doi": "10.5281/zenodo.25580590",
 "title": "Every causal-set d'Alembertian with two extra layers is unstable in six to eleven dimensions: a computer-assisted proof, and a graph-built operator that is stable in four dimensions but not in five",
@@ -17161,6 +17407,62 @@
 "nrefs": 0
 },
 {
+"id": "W7254316966",
+"doi": "10.1016/j.nima.2026.172341",
+"title": "Pixel readout circuit with an integrated RISC-V core",
+"date": "2026-12-24",
+"type": "article",
+"venue": "Nuclear Instruments and Methods in Physics Research Section A: Accelerators, Spectrometers, Detectors and Associated Equipment",
+"url": "https://doi.org/10.1016/j.nima.2026.172341",
+"authors": [
+"Paweł Skrzypiec",
+"Robert Szczygieł"
+],
+"author_ids": [
+"A5033114078",
+"A5042247728"
+],
+"topics": [
+[
+"T11044",
+"Particle Detector Development and Performance",
+0.9848999977111816
+],
+[
+"T11992",
+"CCD and CMOS Imaging Sensors",
+0.005200000014156103
+],
+[
+"T12941",
+"Embedded Systems and FPGA Design",
+0.0024999999441206455
+]
+],
+"abstract": "",
+"arxiv": "",
+"journal_version": false,
+"created": "2026-12-25",
+"fit": 0.0,
+"gate": 1.0,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [],
+"isme": false,
+"coauthors": [],
+"your_topics": [],
+"parts": [
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+],
+"score": 0.0,
+"nrefs": 18
+},
+{
 "id": "W7254324309",
 "doi": "10.5281/zenodo.25585818",
 "title": "Arithmetic Divergence at Compact Misner Horizons",
@@ -17602,7 +17904,7 @@
 0.0
 ],
 "score": 0.0,
-"nrefs": 23
+"nrefs": 27
 },
 {
 "id": "W7254338685",
@@ -19571,60 +19873,6 @@
 "nrefs": 65
 },
 {
-"id": "W7254574619",
-"doi": "10.48550/arxiv.2612.41294",
-"title": "A Sharp Threshold for Extremal Characteristic Gluing",
-"date": "2026-12-24",
-"type": "preprint",
-"venue": "arXiv",
-"url": "https://arxiv.org/abs/2612.41294",
-"authors": [
-"Junwoo Lee"
-],
-"author_ids": [
-"A5152480779"
-],
-"topics": [
-[
-"T10025",
-"Black Holes and Theoretical Physics",
-0.9976000189781189
-],
-[
-"T11960",
-"Relativity and Gravitational Theory",
-0.00039999998989515007
-],
-[
-"T10744",
-"Astrophysical Phenomena and Observations",
-0.00019999999494757503
-]
-],
-"abstract": "Characteristic gluing to extremal Reissner-Nordström black holes has been an active area of research, particularly in connection with the third law of black hole mechanics. In this paper, we establish a sharp threshold for characteristic gluing in the spherically symmetric Einstein-Maxwell-charged Klein-Gordon system. We prove that characteristic gluing from a prescribed sphere in the Schwarzschild exterior to the horizon of an extremal Reissner-Nordström black hole is possible at every finite order of regularity if and only if \\( (e^2-m^2)M^2>1/4 \\), where \\( M \\) is the mass of the extremal black hole and \\( e \\) and \\( m \\) are the charge and mass parameters of the scalar field, respectively. This threshold agrees with the bound conjectured by Hod and Piran for dynamical formation of extremal black holes and coincides with the condition for violation of the Breitenlohner-Freedman bound in the near-horizon geometry of extremal Reissner-Nordström.",
-"arxiv": "2612.41294",
-"journal_version": false,
-"created": "2026-12-26",
-"fit": 0.0,
-"gate": 1.0,
-"citR": [],
-"citE": [],
-"topR": [],
-"topE": [],
-"isme": false,
-"coauthors": [],
-"your_topics": [],
-"parts": [
-0.0,
-0.0,
-0.0,
-0.0,
-0.0
-],
-"score": 0.0,
-"nrefs": 15
-},
-{
 "id": "W7254625432",
 "doi": "10.5281/zenodo.25617663",
 "title": "Do All BCFW Tilings Have Equally Many Faces? Three Totals for Tilings of the m = 4 Amplituhedron",
@@ -19868,20 +20116,20 @@
 [
 "T10025",
 "Black Holes and Theoretical Physics",
-0.7666000127792358
+0.7559000253677368
 ],
 [
 "T11415",
 "Noncommutative and Quantum Gravity Theories",
-0.22470000386238098
+0.23440000414848328
 ],
 [
-"T10048",
-"Particle physics theoretical and experimental studies",
-0.000699999975040555
+"T10287",
+"Algebraic structures and combinatorial models",
+0.0007999999797903001
 ]
 ],
-"abstract": "In this brief note, we show that the fuzzy sphere solutions exhaust all nontrivial local minima of the classical bosonic action of the polarized IKKT matrix model. Consequently, all classical vacua preserve sixteen supersymmetries and are classified, up to unitary equivalence, by integer partitions of the matrix dimension. Our result establishes the completeness of the matrix-side vacuum classification used in the proposed correspondence with supersymmetric solutions of Euclidean type IIB supergravity.",
+"abstract": "In this brief note, we show that the fuzzy sphere solutions exhaust all nontrivial local minima of the classical bosonic action of the polarized IKKT matrix model. Consequently, all classical vacua preserve $16$ supersymmetries and are classified, up to unitary equivalence, by integer partitions of the matrix dimension. Our result completes the matrix-side vacuum classification used in the correspondence with supersymmetric solutions of Euclidean type IIB supergravity.",
 "arxiv": "2612.41214",
 "journal_version": false,
 "created": "2026-12-26",
@@ -19893,9 +20141,7 @@
 "topE": [],
 "isme": false,
 "coauthors": [],
-"your_topics": [
-"Particle physics theoretical and experimental studies"
-],
+"your_topics": [],
 "parts": [
 0.0,
 0.0,
@@ -20163,60 +20409,6 @@
 "nrefs": 95
 },
 {
-"id": "W7254921947",
-"doi": "10.48550/arxiv.2612.41508",
-"title": "The Vacuum Violates Holographic Entropy Inequalities",
-"date": "2026-12-24",
-"type": "preprint",
-"venue": "arXiv",
-"url": "https://arxiv.org/abs/2612.41508",
-"authors": [
-"Houssam Ennoura"
-],
-"author_ids": [
-"A5169357582"
-],
-"topics": [
-[
-"T10025",
-"Black Holes and Theoretical Physics",
-0.9965999722480774
-],
-[
-"T11415",
-"Noncommutative and Quantum Gravity Theories",
-0.0005000000237487257
-],
-[
-"T10095",
-"Cosmology and Gravitation Theories",
-0.0003000000142492354
-]
-],
-"abstract": "Evidence had suggested that all static holographic entropy inequalities hold at unequal times. They do not, even in the vacuum dual to empty anti-de Sitter space in four or more bulk dimensions. One such inequality, for five boundary regions, bounds a correlation by the sum of three others. In the vacuum all four can take any positive values independently. The violation comes from the shear of bulk light rays, which enters the correlation through its square. The holographic entropy cone at unequal times is therefore strictly larger than the static one.",
-"arxiv": "2612.41508",
-"journal_version": false,
-"created": "2026-12-29",
-"fit": 0.0,
-"gate": 1.0,
-"citR": [],
-"citE": [],
-"topR": [],
-"topE": [],
-"isme": false,
-"coauthors": [],
-"your_topics": [],
-"parts": [
-0.0,
-0.0,
-0.0,
-0.0,
-0.0
-],
-"score": 0.0,
-"nrefs": 26
-},
-{
 "id": "W7254922434",
 "doi": "10.48550/arxiv.2612.41546",
 "title": "Towards a Universal Photon-Hadron Discriminant for Surface Detector Arrays",
@@ -20316,15 +20508,15 @@
 "topR": [],
 "topE": [
 [
-0.0341976673065619,
+0.03357117823711614,
 "W4412900192"
 ],
 [
-0.013579426913422005,
+0.013330656655078562,
 "W3186509996"
 ],
 [
-0.013517264955587471,
+0.01326963348214329,
 "W3121089064"
 ]
 ],
@@ -20339,7 +20531,7 @@
 0.0
 ],
 "score": 0.0,
-"nrefs": 27
+"nrefs": 28
 },
 {
 "id": "W7255052802",
@@ -20510,17 +20702,17 @@
 [
 "T10224",
 "Quantum Chromodynamics and Particle Interactions",
-0.4359999895095825
-],
-[
-"T10048",
-"Particle physics theoretical and experimental studies",
-0.36329999566078186
+0.7002000212669373
 ],
 [
 "T10527",
 "High-Energy Particle Collisions Research",
-0.08129999786615372
+0.24740000069141388
+],
+[
+"T10093",
+"Nuclear physics research studies",
+0.016300000250339508
 ]
 ],
 "abstract": "",
@@ -20548,17 +20740,15 @@
 ],
 "isme": false,
 "coauthors": [],
-"your_topics": [
-"Particle physics theoretical and experimental studies"
-],
+"your_topics": [],
 "parts": [
 0.0,
 0.0,
 0.16,
 0.0,
-0.41
+0.0
 ],
-"score": 4.9,
+"score": 1.8,
 "late": true,
 "nrefs": 5
 },
@@ -20703,7 +20893,7 @@
 0.01510000042617321
 ]
 ],
-"abstract": "We observed production of the unstable 42Ar nuclide (t1/2 = 33 y) in a Discovery Science symcap implosion (N221002) of a DT-filled capsule doped with 0.1% natural argon (2.5 × 101540Ar atoms) at the National Ignition Facility. Argon reaction products were collected with the Radiochemical Analysis of Gaseous Samples (RAGS) using the rare stable 38Ar isotope as a tracer. The experiment was designed to detect long-lived 39Ar (268 y) and 42Ar by Noble Gas Accelerator Mass Spectrometry (NOGAMS) at Argonne National Laboratory. NOGAMS determination of the isotopic abundances 39Ar/38Ar and 42Ar/38Ar [1.76(6) × 10−10 and 1.2(3) × 10−14, respectively] in the same sample, together with the known 38Ar tracer volume, determines the total 39,42Ar yields in the shot. 41Ar (110 min) was detected by γ-spectrometry immediately after the shot [2.0(1) × 107 atoms]. The observed yield of 42Ar [1.9(6) × 10642Ar atoms] is interpreted as originating mainly from a 40Ar(t,p)42Ar reaction-in-flight. The energetic triton necessary for this reaction is produced by a preceding elastic knock-on reaction-in-flight of a triton by a fast neutron from DT fusion. Semi-analytical calculations support the above-mentioned scenario, but quantitative confirmation will require detailed simulations. The (t,p) reaction yield is expected to provide a direct observable for the study of hot dense plasma stopping power acting on the knocked-on triton.",
+"abstract": "We observed production of the unstable 42Ar nuclide (t1/2 = 33 y) in a Discovery Science symcap implosion (N221002) of a DT-filled capsule doped with 0.1% natural argon (2.5 × 101540Ar atoms) at the National Ignition Facility. Argon reaction products were collected with the Radiochemical Analysis of Gaseous Samples (RAGS) using the rare stable 38Ar isotope as a tracer. The experiment was designed to detect long-lived 39Ar (268 y) and 42Ar by Noble Gas Accelerator Mass Spectrometry (NOGAMS) at Argonne National Laboratory. NOGAMS determination of the isotopic abundances 39Ar/38Ar and 42Ar/38Ar [1.76(6) × 10-10 and 1.2(3) × 10-14, respectively] in the same sample, together with the known 38Ar tracer volume, determines the total 39,42Ar yields in the shot. 41Ar (110 min) was detected by γ-spectrometry immediately after the shot [2.0(1) × 107 atoms]. The observed yield of 42Ar [1.9(6) × 10642Ar atoms] is interpreted as originating mainly from a 40Ar(t,p)42Ar reaction-in-flight. The energetic triton necessary for this reaction is produced by a preceding elastic knock-on reaction-in-flight of a triton by a fast neutron from DT fusion. Semi-analytical calculations support the above-mentioned scenario, but quantitative confirmation will require detailed simulations. The (t,p) reaction yield is expected to provide a direct observable for the study of hot dense plasma stopping power acting on the knocked-on triton.",
 "arxiv": "",
 "journal_version": false,
 "created": "2026-12-30",
@@ -20988,15 +21178,15 @@
 "topR": [],
 "topE": [
 [
-0.02652565747126824,
+0.026230074666583444,
 "W4412900192"
 ],
 [
-0.014115619202969604,
+0.013958324918430355,
 "W3175916245"
 ],
 [
-0.010532976525344377,
+0.010415604628100634,
 "W3186509996"
 ]
 ],
@@ -21006,13 +21196,13 @@
 "parts": [
 0.0,
 0.0,
-0.08,
+0.07,
 0.0,
 0.0
 ],
 "score": 0.1,
 "late": true,
-"nrefs": 45
+"nrefs": 46
 },
 {
 "id": "W7255095687",
@@ -22357,7 +22547,7 @@
 },
 {
 "id": "W7255102363",
-"doi": "",
+"doi": "10.48550/arxiv.2612.45507",
 "title": "Accretion and Scalar Ringdown Signatures of Regular Black Holes in Nonminimal Einstein Yang Mills Gravity",
 "date": "2026-12-12",
 "type": "preprint",
@@ -22398,7 +22588,7 @@
 ],
 "abstract": "We study the thermodynamics, thin-disk accretion, and massless scalar ringdown of static, spherically symmetric regular black holes in nonminimal Einstein--Yang--Mills (EYM) theory. The stationary black hole branch ends at a degenerate horizon with vanishing Hawking temperature and positive fixed-charge heat capacity just above extremality. Over the parameter range studied, increasing the effective coupling at fixed magnetic charge shifts the disk inner edge inward and increases the Novikov--Thorne efficiency and peak flux. In a separate finite, optically thin disk model, the direct image dominates the face-on flux, while the relative contributions of the lensed and photon rings depend on the emissivity and disk outer edge. We fit the scalar potential locally with a Rosen--Morse barrier and independently compute the fundamental frequencies by direct integration of the wave equation. Stronger coupling increases the scalar oscillation frequencies and reduces the damping rates for the cases examined.",
 "arxiv": "2612.45507",
-"journal_version": true,
+"journal_version": false,
 "created": "2026-12-30",
 "fit": 0.003,
 "gate": 0.03,
