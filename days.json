@@ -1,9 +1,48 @@
 [
  {
+  "date": "2026-12-28",
+  "from": "2026-12-26",
+  "page": "day-2026-12-28.html",
+  "built": "2027-01-01",
+  "code": "9e2b90db464b",
+  "late": [
+   "W7255370283",
+   "W7255374562",
+   "W7255386545",
+   "W7255392847",
+   "W7255399724",
+   "W7255406844",
+   "W7255416573",
+   "W7255435970",
+   "W7255436433"
+  ],
+  "nlist": 966,
+  "nrel": 48,
+  "nlate": 9,
+  "nlate_rel": 0,
+  "top": [
+   {
+    "title": "Scotogenic Dark Matter under Kination: Muon Collider Signatures",
+    "score": 67.9,
+    "url": "https://doi.org/10.48550/arxiv.2612.44711"
+   },
+   {
+    "title": "Light neutralino dark matter in the pMSSM beyond standard cosmology",
+    "score": 51.9,
+    "url": "https://doi.org/10.48550/arxiv.2612.44219"
+   },
+   {
+    "title": "Unified 11D Topological T^5 × (T^6/Z_3) Cosmology, Double Fibonacci Z^R_60 Flavor-Anomaly Structure, and Mini-Split Phenomenology",
+    "score": 50.4,
+    "url": "https://doi.org/10.5281/zenodo.25657290"
+   }
+  ]
+ },
+ {
   "date": "2026-12-25",
   "from": "2026-12-25",
   "page": "day-2026-12-25.html",
-  "built": "2026-12-31",
+  "built": "2027-01-01",
   "code": "9e2b90db464b",
   "late": [
    "W7255190747",
@@ -334,47 +373,6 @@
     "title": "Probing the inert scalar sector of the Inert Doublet Model via Vector-Boson Fusion at a muon Collider",
     "score": 57.4,
     "url": "https://doi.org/10.1007/jhep12(2026)233"
-   }
-  ]
- },
- {
-  "date": "2026-12-21",
-  "from": "2026-12-19",
-  "page": "day-2026-12-21.html",
-  "built": "2026-12-30",
-  "code": "9e2b90db464b",
-  "late": [
-   "W7254245319",
-   "W7254255390",
-   "W7254262330",
-   "W7254262778",
-   "W7254267592",
-   "W7254314510",
-   "W7254316966",
-   "W7254329514",
-   "W7254333783",
-   "W7254347965",
-   "W7254357041"
-  ],
-  "nlist": 782,
-  "nrel": 45,
-  "nlate": 11,
-  "nlate_rel": 0,
-  "top": [
-   {
-    "title": "Kinematic Footprints of New Physics in the Four-Fold Angular Distribution of $B^-\\to D^{*0}(\\to Dπ)\\,τ^-\\barν_τ$",
-    "score": 72.9,
-    "url": "https://doi.org/10.48550/arxiv.2612.32037"
-   },
-   {
-    "title": "Matching scotogenic seesaw model onto SMEFT extended with new light particles",
-    "score": 62.7,
-    "url": "https://doi.org/10.48550/arxiv.2612.33051"
-   },
-   {
-    "title": "Large Neutrino Magnetic Moments from Inverse Seesaw with Novel Horizontal Symmetry",
-    "score": 61.9,
-    "url": "https://doi.org/10.48550/arxiv.2612.35055"
    }
   ]
  }

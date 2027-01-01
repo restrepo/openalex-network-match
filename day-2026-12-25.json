@@ -70,7 +70,7 @@
 "W4406785210"
 ],
 [
-0.0927942214458821,
+0.09279422144588212,
 "W4414282557"
 ]
 ],
@@ -140,7 +140,7 @@
 ],
 "topR": [
 [
-0.019636748722429407,
+0.01963674872242941,
 "W4409501049"
 ],
 [
@@ -154,7 +154,7 @@
 ],
 "topE": [
 [
-0.1578391922190146,
+0.15783919221901457,
 "W7212004725"
 ],
 [
@@ -229,14 +229,14 @@
 "W4401211033",
 "W2159449603",
 "W2110999179",
-"W2102639000",
 "W2167727518",
+"W2102639000",
 "W1858542512",
 "W4288079944"
 ],
 "topR": [
 [
-0.0464528555940122,
+0.046452855594012195,
 "W2742667923"
 ],
 [
@@ -254,11 +254,11 @@
 "W7162027516"
 ],
 [
-0.06498802291616818,
+0.06498802291616816,
 "W7236616828"
 ],
 [
-0.06031898015900742,
+0.06031898015900739,
 "W4410431682"
 ]
 ],
@@ -343,7 +343,7 @@
 ],
 "topE": [
 [
-0.1318926604096496,
+0.13189266040964956,
 "W3122349657"
 ],
 [
@@ -509,7 +509,7 @@
 ],
 "topR": [
 [
-0.10506493887468618,
+0.1050649388746862,
 "W2629818931"
 ],
 [
@@ -531,7 +531,7 @@
 "W4391450537"
 ],
 [
-0.15120699921611241,
+0.15120699921611244,
 "W4402984395"
 ]
 ],
@@ -638,7 +638,7 @@
 {
 "id": "W7254921747",
 "doi": "10.48550/arxiv.2612.41994",
-"title": "Modular $A_5$ Inverse Seesaw Model for Neutrinos",
+"title": "Neutrino Masses and Mixing in $A_5$ Modular Flavor Model with Inverse Seesaw",
 "date": "2026-12-25",
 "type": "preprint",
 "venue": "arXiv",
@@ -655,20 +655,20 @@
 [
 "T10921",
 "Neutrino Physics Research",
-0.6195999979972839
+0.49709999561309814
 ],
 [
 "T10048",
 "Particle physics theoretical and experimental studies",
-0.37279999256134033
+0.49540001153945923
 ],
 [
 "T12516",
 "Advanced Mathematical Theories and Applications",
-0.0007999999797903001
+0.000699999975040555
 ]
 ],
-"abstract": "We perform a detailed study of neutrino masses and lepton mixing in the framework of modular $A_5$ flavor symmetry realized through the inverse seesaw mechanism. The construction of the weight-2 quintet modular forms of level 5 in terms of Dedekind eta-functions gives the modular structure needed to describe the flavor dependent Yukawa couplings. The inverse seesaw mechanism naturally allows for small active neutrino masses, while permitting an extended neutral fermion sector. We perform a numerical analysis to study the phenomenological viability of the model taking into account the present $3σ$ ranges of the neutrino oscillation data and the cosmological constraint on the sum of the absolute neutrino masses. We show that our numerical results reproduce the observed neutrino mixing parameters in the normal mass ordering with a minimum chi-square value of $χ_{\\min}^{2}\\simeq 1.48$. We also investigate the dependence of the neutrino mixing observables and the Dirac CP-violating phase on the complex modulus parameter \\(τ\\). Finally we discuss implications of the model for neutrinoless double beta decay and study the correlation between the effective Majorana mass $\\lvert m_{ee}\\rvert$ and the lightest active neutrino mass.",
+"abstract": "We present a detailed study of neutrino masses and lepton mixing in the framework of modular $A_5$ flavor symmetry framework incorporating the inverse seesaw mechanism. The construction of the weight-2 quintet modular forms of level 5 in terms of Dedekind eta-functions, providing the modular structure required to describe the flavor dependent Yukawa couplings. The inverse seesaw mechanism naturally accounts for small active neutrino masses, while permitting an extended neutral fermion sector. We investigate the phenomenologically viability of the model through a numerical analysis, taking into account the current $3σ$ ranges of the neutrino oscillation data and the cosmological constraint on the sum of neutrino masses. We show that our numerical results reproduce the observed neutrino mixing parameters in the normal mass ordering with a minimum chi-square value of $χ_{\\min}^{2}\\simeq 1.48$. We further test the dependence of the neutrino mixing observables and the Dirac CP-violating phase on the complex modulus parameter \\(τ\\). Finally, we discuss implications of the model for neutrinoless double beta decay and study the correlation between the effective Majorana mass $\\lvert m_{ee}\\rvert$ and the lightest active neutrino mass.",
 "arxiv": "2612.41994",
 "journal_version": false,
 "created": "2026-12-29",
@@ -717,9 +717,9 @@
 0.07,
 0.4,
 0.0,
-0.53
+0.62
 ],
-"score": 14.9,
+"score": 15.8,
 "nrefs": 25
 },
 {
@@ -1599,7 +1599,7 @@
 },
 {
 "id": "W7255280685",
-"doi": "",
+"doi": "10.48550/arxiv.2612.47846",
 "title": "Higgs model induced by quantum fluctuations of fermionic matter fields",
 "date": "2026-12-25",
 "type": "preprint",
@@ -1632,7 +1632,7 @@
 ],
 "abstract": "We consider fermions coupled to bosonic background fields, which are treated throughout as classical, and employ the heat kernel expansion of the fermionic determinant, truncated at the lowest orders (weak and slowly varying backgrounds), to supply effective dynamics to the bosons. In particular, for the leptonic sector of electroweak theory we show that the fermionic Lagrangian (with standard coupling to scalar and gauge fields) induces gauge kinetic terms as well as the Higgs Lagrangian, i.e., the scalar kinetic term and the Mexican-hat potential. The chiral nature of the couplings turns out to be essential, since the gauge and scalar sectors are then generated by the same fermion loop. The induced parameters are determined by the fermionic sector and by the ultraviolet and infrared regulators; at leading logarithmic accuracy the regulators drop out of the ratios of the induced couplings, which can therefore be read as conditions on the couplings at the cutoff scale. For one generation of leptons we find $\\sin^2θ_W=1/4$ and $λ=16πα/3\\simeq0.12$, where $λ$ is the Higgs quartic coupling. These values are close to the experimental values 0.24 and 0.13 For several generations $\\sin^2θ_W=1/4$ persists, whereas $λ$ depends on the mass hierarchy of the fermions.",
 "arxiv": "2612.47846",
-"journal_version": true,
+"journal_version": false,
 "created": "2026-12-31",
 "fit": 0.039,
 "gate": 0.39,
@@ -1685,7 +1685,7 @@
 },
 {
 "id": "W7255281176",
-"doi": "",
+"doi": "10.48550/arxiv.2612.47840",
 "title": "Primordial Black Holes and Antimatter in the Universe and Milky Way",
 "date": "2026-12-25",
 "type": "preprint",
@@ -1716,7 +1716,7 @@
 ],
 "abstract": "Possible existence of antimatter in the universe is considered. The necessary conditions for generation of charge asymmetry at cosmologically large scales are analyzed. The problems of domain walls and spontaneous symmetry breaking are described. The prediction of a considerable amount of antimatter in the Milky Way and its observational confirmations are discussed.",
 "arxiv": "2612.47840",
-"journal_version": true,
+"journal_version": false,
 "created": "2026-12-31",
 "fit": 0.055,
 "gate": 0.55,
@@ -3224,7 +3224,7 @@
 "topR": [],
 "topE": [
 [
-0.03888424377778792,
+0.038884243777787916,
 "W2781849668"
 ],
 [
@@ -4078,7 +4078,7 @@
 "topR": [],
 "topE": [
 [
-0.08175124938932431,
+0.08175124938932433,
 "W4407385499"
 ],
 [
@@ -4104,6 +4104,127 @@
 ],
 "score": 0.6,
 "nrefs": 199
+},
+{
+"id": "W7254797555",
+"doi": "10.5281/zenodo.25626319",
+"title": "Which Amplituhedron Residues Survive?",
+"date": "2026-12-25",
+"type": "preprint",
+"venue": "Hexagon",
+"url": "https://hexagonmath.org/2612.09097",
+"authors": [
+"Adam Guetz"
+],
+"author_ids": [
+"A5081210713"
+],
+"topics": [
+[
+"T10025",
+"Black Holes and Theoretical Physics",
+0.8101000189781189
+],
+[
+"T10948",
+"Advanced Combinatorial Mathematics",
+0.055399999022483826
+],
+[
+"T10048",
+"Particle physics theoretical and experimental studies",
+0.04729999974370003
+]
+],
+"abstract": "The amplituhedron is a geometric object whose canonical form encodes the tree amplitudes of planar N = 4 super Yang–Mills theory. For n labels the form has one possible pole for each diagonal of an n-gon whose sides are the labels. The paper takes residues along up to k of these poles, one after another. It says which of these residues are not zero, and what is left. Each cut splits one region of the polygon in two, and the residue has one factor for each region. A region with r corners carries the form of a smaller amplituhedron with r labels. For four corners this form is the constant 1. It has no pole, so a further cut there gives 0. The residue is also 0 if two clusters of cuts cross, where a cluster is a maximal set of s cuts with exactly s + 3 labels, or if the regions are too small for the remaining degree. In all other cases it is not 0. After k cuts a surviving residue is the canonical form of a single positroid cell, with coefficient 1 or −1. The order of the cuts matters. The amplituhedron itself splits in the same way, and a residue survives exactly if the faces of the successive cuts are nonempty and nested. There is a mechanical picture of the rule. Take the labels as rigid bars, hinged to a polygon, and each cut as one more bar. If the cuts have a face, the residue survives exactly if each new bar takes one freedom from the motions of this linkage. The residues for all sets of k independent cuts, in all orders, determine the form. The statements are about m = 4 and about the main component of each intersection of poles. They rest on the tilings of Even-Zohar, Lakrec and Tessler and on two properties of the form, which are stated in Section 3 and argued in the companion paper \"The amplituhedron form does not depend on the tiling\" (10.5281/zenodo.25626799). The results are proof candidates pending external review. The ZIP has the source of the paper and the programs that test the statements in finitely many cases.",
+"arxiv": "",
+"journal_version": false,
+"created": "2026-12-27",
+"fit": 0.0,
+"gate": 1.0,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [],
+"isme": false,
+"coauthors": [],
+"your_topics": [
+"Particle physics theoretical and experimental studies"
+],
+"parts": [
+0.0,
+0.0,
+0.0,
+0.0,
+0.05
+],
+"score": 0.5,
+"nrefs": 33
+},
+{
+"id": "W7254921758",
+"doi": "10.48550/arxiv.2612.42170",
+"title": "Bootstrapping Lattice Yang-Mills Theory in Hamiltonian Formalism",
+"date": "2026-12-25",
+"type": "preprint",
+"venue": "arXiv",
+"url": "https://arxiv.org/abs/2612.42170",
+"authors": [
+"Xizhe Liu",
+"Changqi Wu",
+"Gang Yang"
+],
+"author_ids": [
+"A5063946200",
+"A5171000589",
+"A5170978445"
+],
+"topics": [
+[
+"T10224",
+"Quantum Chromodynamics and Particle Interactions",
+0.9868000149726868
+],
+[
+"T10048",
+"Particle physics theoretical and experimental studies",
+0.0035000001080334187
+],
+[
+"T11804",
+"Quantum many-body systems",
+0.00139999995008111
+]
+],
+"abstract": "We develop a systematic bootstrap framework for lattice Yang-Mills theory in the Hamiltonian formalism. Working directly on the infinite spatial lattice without truncating the local Hilbert space, we combine Hamiltonian loop equations and Gauss-law constraints with positivity conditions, including ground-state and spatial reflection positivity. A key ingredient is a set of reduction identities that leave only loop operators with an even number of electric-field insertions as independent bootstrap variables. We benchmark the method against exactly solvable single-plaquette models, obtaining high-precision results for both ground-state and lowest excited-state energies. For (2+1)-dimensional U(1) and SU(2) lattice gauge theories, we obtain rigorous lower and upper bounds on the ground-state energy density--with tight lower bounds across all couplings--as well as upper bounds on the nearest-neighbor static-charge potential and the mass gap. The framework extends naturally to higher dimensions and general gauge groups.",
+"arxiv": "2612.42170",
+"journal_version": false,
+"created": "2026-12-29",
+"fit": 0.0,
+"gate": 1.0,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [
+[
+0.011684532116139665,
+"W7206169807"
+]
+],
+"isme": false,
+"coauthors": [],
+"your_topics": [
+"Particle physics theoretical and experimental studies"
+],
+"parts": [
+0.0,
+0.0,
+0.03,
+0.0,
+0.0
+],
+"score": 0.5,
+"nrefs": 118
 },
 {
 "id": "W7220694076",
@@ -4231,127 +4352,6 @@
 ],
 "score": 0.5,
 "nrefs": 0
-},
-{
-"id": "W7254797555",
-"doi": "10.5281/zenodo.25626319",
-"title": "Which Amplituhedron Residues Survive?",
-"date": "2026-12-25",
-"type": "preprint",
-"venue": "Hexagon",
-"url": "https://hexagonmath.org/2612.09097",
-"authors": [
-"Adam Guetz"
-],
-"author_ids": [
-"A5081210713"
-],
-"topics": [
-[
-"T10025",
-"Black Holes and Theoretical Physics",
-0.8101000189781189
-],
-[
-"T10948",
-"Advanced Combinatorial Mathematics",
-0.055399999022483826
-],
-[
-"T10048",
-"Particle physics theoretical and experimental studies",
-0.04729999974370003
-]
-],
-"abstract": "The amplituhedron is a geometric object whose canonical form encodes the tree amplitudes of planar N = 4 super Yang–Mills theory. For n labels the form has one possible pole for each diagonal of an n-gon whose sides are the labels. The paper takes residues along up to k of these poles, one after another. It says which of these residues are not zero, and what is left. Each cut splits one region of the polygon in two, and the residue has one factor for each region. A region with r corners carries the form of a smaller amplituhedron with r labels. For four corners this form is the constant 1. It has no pole, so a further cut there gives 0. The residue is also 0 if two clusters of cuts cross, where a cluster is a maximal set of s cuts with exactly s + 3 labels, or if the regions are too small for the remaining degree. In all other cases it is not 0. After k cuts a surviving residue is the canonical form of a single positroid cell, with coefficient 1 or −1. The order of the cuts matters. The amplituhedron itself splits in the same way, and a residue survives exactly if the faces of the successive cuts are nonempty and nested. There is a mechanical picture of the rule. Take the labels as rigid bars, hinged to a polygon, and each cut as one more bar. If the cuts have a face, the residue survives exactly if each new bar takes one freedom from the motions of this linkage. The residues for all sets of k independent cuts, in all orders, determine the form. The statements are about m = 4 and about the main component of each intersection of poles. They rest on the tilings of Even-Zohar, Lakrec and Tessler and on two properties of the form, which are stated in Section 3 and argued in the companion paper \"The amplituhedron form does not depend on the tiling\" (10.5281/zenodo.25626799). The results are proof candidates pending external review. The ZIP has the source of the paper and the programs that test the statements in finitely many cases.",
-"arxiv": "",
-"journal_version": false,
-"created": "2026-12-27",
-"fit": 0.0,
-"gate": 1.0,
-"citR": [],
-"citE": [],
-"topR": [],
-"topE": [],
-"isme": false,
-"coauthors": [],
-"your_topics": [
-"Particle physics theoretical and experimental studies"
-],
-"parts": [
-0.0,
-0.0,
-0.0,
-0.0,
-0.05
-],
-"score": 0.5,
-"nrefs": 33
-},
-{
-"id": "W7254921758",
-"doi": "10.48550/arxiv.2612.42170",
-"title": "Bootstrapping Lattice Yang-Mills Theory in Hamiltonian Formalism",
-"date": "2026-12-25",
-"type": "preprint",
-"venue": "arXiv",
-"url": "https://arxiv.org/abs/2612.42170",
-"authors": [
-"Xizhe Liu",
-"Changqi Wu",
-"Gang Yang"
-],
-"author_ids": [
-"A5063946200",
-"A5171000589",
-"A5170978445"
-],
-"topics": [
-[
-"T10224",
-"Quantum Chromodynamics and Particle Interactions",
-0.9868000149726868
-],
-[
-"T10048",
-"Particle physics theoretical and experimental studies",
-0.0035000001080334187
-],
-[
-"T11804",
-"Quantum many-body systems",
-0.00139999995008111
-]
-],
-"abstract": "We develop a systematic bootstrap framework for lattice Yang-Mills theory in the Hamiltonian formalism. Working directly on the infinite spatial lattice without truncating the local Hilbert space, we combine Hamiltonian loop equations and Gauss-law constraints with positivity conditions, including ground-state and spatial reflection positivity. A key ingredient is a set of reduction identities that leave only loop operators with an even number of electric-field insertions as independent bootstrap variables. We benchmark the method against exactly solvable single-plaquette models, obtaining high-precision results for both ground-state and lowest excited-state energies. For (2+1)-dimensional U(1) and SU(2) lattice gauge theories, we obtain rigorous lower and upper bounds on the ground-state energy density--with tight lower bounds across all couplings--as well as upper bounds on the nearest-neighbor static-charge potential and the mass gap. The framework extends naturally to higher dimensions and general gauge groups.",
-"arxiv": "2612.42170",
-"journal_version": false,
-"created": "2026-12-29",
-"fit": 0.0,
-"gate": 1.0,
-"citR": [],
-"citE": [],
-"topR": [],
-"topE": [
-[
-0.011684532116139665,
-"W7206169807"
-]
-],
-"isme": false,
-"coauthors": [],
-"your_topics": [
-"Particle physics theoretical and experimental studies"
-],
-"parts": [
-0.0,
-0.0,
-0.03,
-0.0,
-0.0
-],
-"score": 0.5,
-"nrefs": 118
 },
 {
 "id": "W7165664774",
@@ -6034,6 +6034,78 @@
 "nrefs": 68
 },
 {
+"id": "W7254466020",
+"doi": "10.5281/zenodo.25628663",
+"title": "One-Loop Logarithmic Black Hole Entropy in a 6-DOF Cosserat Continuum: Exact Heat-Kernel Spectrum, Pure-Gravity Benchmark +106/45, and Falsifiable Signatures",
+"date": "2026-12-25",
+"type": "preprint",
+"venue": "Zenodo (CERN European Organization for Nuclear Research)",
+"url": "https://doi.org/10.5281/zenodo.25628663",
+"authors": [
+"Chou Cosmo"
+],
+"author_ids": [
+"A5140109693"
+],
+"topics": [
+[
+"T10025",
+"Black Holes and Theoretical Physics",
+0.9901999831199646
+],
+[
+"T11415",
+"Noncommutative and Quantum Gravity Theories",
+0.004399999976158142
+],
+[
+"T11960",
+"Relativity and Gravitational Theory",
+0.000699999975040555
+]
+],
+"abstract": "We upgrade the leading-order acoustic horizon framework of Helical Holographic Quantum Mechanics (H3QM) to one-loop quantum gravity by deriving the exact logarithmic black hole entropy coefficient $c_{\\log}^{(A)} \\ln(\\mathcal{A}/4)$ for a 6-DOF Cosserat micropolar continuum on 4D Ricci-flat Euclidean Schwarzschild geometry ($R_{\\mu\\nu}=0$, $R=0$, $\\chi=2$, $\\int R_{\\mu\\nu\\rho\\sigma}^2\\sqrt{g}\\,d^4x = 64\\pi^2$). From first-principles Seeley-DeWitt $a_4$ traces and Faddeev-Popov ghost subtractions across all five spins $(+2/90, -26/90, +7/90, -233/180, +424/90)$ with $c_{\\log}^{(A)} = \\frac{1}{2}C_{\\mathrm{local}}$, we reproduce pure-gravity benchmarks $+106/45$ (mixed), $+167/90$ (Kerr microcanonical), and $+77/90$ (Schwarzschild microcanonical). Under a strict epistemic firewall (Tier 1 vs. H1-H3), we prove unconditionally that a naive 6-scalar acoustic baseline (Model B3) yields $+1/15$, missing $+106/45$ by $-103/45$, whereas a conditional 4D diffeomorphism-covariant spin-2 lift (H1) generates the strictly ordered falsifiable spectrum $1/15 < 37/24 < 31/15 < 199/90 < 67/30 < 106/45 < 71/30 < 12/5$. We further exhibit a top-down weak-field 3+1 Cosserat reduction of a ghost-free 4D Poincare Gauge Theory (PGT) $0^\\pm$ torsion action, bound non-zero background torsion $a_4$ shifts at macroscopic horizons, prove $\\partial_\\xi c_{\\log}^{(A)} = 0$ on $R=0$ and exponential IR decoupling ($m_\\theta \\gg T_H$), and cross-check all branches on extremal Reissner-Nordstrom ($\\mathrm{AdS}_2 \\times S^2$) geometry, uncovering a scalar monotonicity sign-flip ($+1/90$ vs. $-1/180$). All 36 exact rational identities and five negative controls (NC1-NC5) pass in < 1 ms via pure Python fractions. Fraction arithmetic.",
+"arxiv": "",
+"journal_version": false,
+"created": "2026-12-26",
+"fit": 0.003,
+"gate": 0.03,
+"citR": [],
+"citE": [],
+"topR": [
+[
+0.019509407762952048,
+"W4289526938"
+]
+],
+"topE": [
+[
+0.07317524150855247,
+"W4412900192"
+],
+[
+0.024219726215636995,
+"W2949650893"
+],
+[
+0.011495025004745436,
+"W3186509996"
+]
+],
+"isme": false,
+"coauthors": [],
+"your_topics": [],
+"parts": [
+0.0,
+0.05,
+0.21,
+0.0,
+0.0
+],
+"score": 0.1,
+"nrefs": 38
+},
+{
 "id": "W7254609363",
 "doi": "10.5281/zenodo.25638540",
 "title": "Midpoint Free Energy of Global Center Transport on the Wilson Lattice: An Endpoint Obstruction and Localized Conditional Criterion",
@@ -6817,6 +6889,168 @@
 "nrefs": 21
 },
 {
+"id": "W7254527938",
+"doi": "10.5281/zenodo.25615040",
+"title": "Curvature coupling and the null energy condition in anti-de Sitter space: thermal states, averaged positivity and the allowed range of couplings",
+"date": "2026-12-25",
+"type": "preprint",
+"venue": "Zenodo (CERN European Organization for Nuclear Research)",
+"url": "https://doi.org/10.5281/zenodo.25615040",
+"authors": [
+"Philippe Vourc'h"
+],
+"author_ids": [
+"A5163111461"
+],
+"topics": [
+[
+"T10025",
+"Black Holes and Theoretical Physics",
+0.9707000255584717
+],
+[
+"T10095",
+"Cosmology and Gravitation Theories",
+0.01769999973475933
+],
+[
+"T11415",
+"Noncommutative and Quantum Gravity Theories",
+0.0020000000949949026
+]
+],
+"abstract": "We study the null energy condition ⟨Tₖₖ⟩ ≥ 0 for a free scalar field of dimension Δ, coupled to the curvature by ξ, on a fixed AdSd+1 with d ≥ 2 and either invariant boundary condition. (i) All thermal states, at any temperature and any rotation, obey it at every point if and only if −Δ/2 ≤ ξ ≤ ξ₊ = Δ/(2(2Δ + 1)). The upper bound is exact for each state, the lower one for the family. The interval does not depend on d, and contains the conformal coupling if and only if Δ ≥ (d − 1)/2. (ii) For ξ ≥ 0 the allowed couplings are the same, [0, ξ₊], for every state at rest in which the modes of equal frequency are equally occupied, whatever the occupations. Without this equality only ξ = 0 remains. (iii) For ξ > ξ₊ we give a ball around the centre in which no thermal state violates the condition, and show that it is the largest one when ξ ≤ 1/2 or Δ ≥ (d − 1)/2. In a state at rest of inverse temperature β, for ξ > 1/4 and large Δ, the violation begins at the area radius r = coth(β/2)/√(4ξ − 1), in units of the AdS radius; if the gas is hot, its local temperature there is (1/2)√(4ξ − 1) in units of the inverse AdS radius, whatever the temperature of the gas. In the flat limit no coupling is excluded in a region of fixed size. (iv) In the thermal states the averaged condition holds along every complete null geodesic, for every ξ. This is a particular case of known results, and contradicts a published statement that rests on circular null geodesics, which AdS does not have. No experiment tests these statements. The archive Vourch_2026_curvature_coupling_null_energy_code.zip contains the Python program behind the note, with the output it printed (MIT license); its README describes the program in English. The note has not been peer reviewed; it declares the use of a generative artificial-intelligence tool. Résumé en français. Nous étudions la condition d'énergie nulle ⟨Tₖₖ⟩ ≥ 0 pour un champ scalaire libre de dimension Δ, couplé à la courbure par ξ, sur un AdSd+1 fixe avec d ≥ 2 et l'une ou l'autre des conditions au bord invariantes. (i) Tous les états thermiques, à toute température et pour toute rotation, la respectent en tout point si et seulement si −Δ/2 ≤ ξ ≤ ξ₊ = Δ/(2(2Δ + 1)). La borne supérieure est exacte pour chaque état, la borne inférieure pour la famille. L'intervalle ne dépend pas de d, et contient le couplage conforme si et seulement si Δ ≥ (d − 1)/2. (ii) Pour ξ ≥ 0, les couplages permis sont les mêmes, [0, ξ₊], pour tout état au repos où les modes de même fréquence ont la même occupation, quelles que soient les occupations. Sans cette égalité, il ne reste que ξ = 0. (iii) Pour ξ > ξ₊, nous donnons une boule autour du centre où aucun état thermique ne viole la condition, et montrons que c'est la plus grande quand ξ ≤ 1/2 ou Δ ≥ (d − 1)/2. Dans un état au repos de température inverse β, pour ξ > 1/4 et Δ grand, la violation commence au rayon d'aire r = coth(β/2)/√(4ξ − 1), en unités du rayon d'AdS ; si le gaz est chaud, sa température locale y vaut (1/2)√(4ξ − 1) en unités de l'inverse du rayon d'AdS, quelle que soit la température du gaz. Dans la limite plate, aucun couplage n'est exclu dans une région de taille fixée. (iv) Dans les états thermiques, la condition moyennée est vraie le long de toute géodésique nulle complète, pour tout ξ. C'est un cas particulier de résultats connus, et cela contredit un énoncé publié qui s'appuie sur des géodésiques nulles circulaires, qu'AdS n'a pas. Aucune expérience ne teste ces énoncés.",
+"arxiv": "",
+"journal_version": false,
+"created": "2026-12-26",
+"fit": 0.0,
+"gate": 1.0,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [],
+"isme": false,
+"coauthors": [],
+"your_topics": [],
+"parts": [
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+],
+"score": 0.0,
+"nrefs": 19
+},
+{
+"id": "W7254535026",
+"doi": "10.5281/zenodo.25615033",
+"title": "The gravitational delay of a light ray in AdS₃ as a quantum operator: chiral momenta, commutators, positivity and fluctuations",
+"date": "2026-12-25",
+"type": "preprint",
+"venue": "Zenodo (CERN European Organization for Nuclear Research)",
+"url": "https://doi.org/10.5281/zenodo.25615033",
+"authors": [
+"Philippe Vourc'h"
+],
+"author_ids": [
+"A5163111461"
+],
+"topics": [
+[
+"T10025",
+"Black Holes and Theoretical Physics",
+0.9980000257492065
+],
+[
+"T11415",
+"Noncommutative and Quantum Gravity Theories",
+0.00039999998989515007
+],
+[
+"T11960",
+"Relativity and Gravitational Theory",
+0.00019999999494757503
+]
+],
+"abstract": "In AdS₃ all the complete light rays that leave a boundary point meet again at the antipodal point after a time π. Matter shifts their arrival. (i) At first order in the Newton constant and without any symmetry, we write this shift as an integral of the null energy received by the rays of the same start. (ii) For a free scalar field of dimension Δ ≥ 1, the null energy of a ray is diagonal in the two chiral momenta x, y attached to its start, and the delay of a ray of zero angular momentum is the positive operator min(x, y), summed over the particles. (iii) The null energies of two rays commute if and only if the rays leave the same boundary point, up to the antipodal map, and so do their delays. We give in closed form the mean, in the ground state, of the product of two null energies at zero angular momentum. (iv) One particle can hide its delay from any two starts, but not from three starts in general position: the sum of the mean delays then has a positive lower bound, close to the classical one when Δ is large. (v) In a rotating thermal gas the delay follows a compound Poisson law; we give its variance and its limits at high temperature and at fast rotation. (vi) For N free fields of any dimensions Δᵢ ≥ 1, where thermal AdS₃ has a smaller action than the BTZ black hole, the relative standard deviation ς of the delay obeys Nς² ≥ 48π/(π − 3) > 1065 at first order, whatever the Newton constant: with fewer fields the mean geometry does not describe one measurement of the delay. No experiment tests these statements. The archive Vourch_2026_light_ray_delay_operator_code.zip contains the Python program behind the note, with the output it printed (MIT license); its README describes the program in English. The note has not been peer reviewed; it declares the use of a generative artificial-intelligence tool. Résumé en français. Dans AdS₃, tous les rayons de lumière complets partis d'un point du bord se retrouvent au point antipodal au bout du temps π. La matière décale leur arrivée. (i) Au premier ordre en la constante de Newton et sans aucune symétrie, nous écrivons ce décalage comme une intégrale de l'énergie nulle reçue par les rayons de même départ. (ii) Pour un champ scalaire libre de dimension Δ ≥ 1, l'énergie nulle d'un rayon est diagonale dans les deux impulsions chirales x, y attachées à son départ, et le retard d'un rayon de moment angulaire nul est l'opérateur positif min(x, y), sommé sur les particules. (iii) Les énergies nulles de deux rayons commutent si et seulement si les rayons partent du même point du bord, à l'application antipodale près, et de même pour leurs retards. Nous donnons sous forme close la moyenne, dans l'état fondamental, du produit de deux énergies nulles à moment angulaire nul. (iv) Une particule peut cacher son retard à deux départs quelconques, mais pas à trois départs en position générale : la somme des retards moyens a alors un minorant positif, proche de la valeur classique quand Δ est grand. (v) Dans un gaz thermique en rotation, le retard suit une loi de Poisson composée ; nous donnons sa variance et ses limites à haute température et en rotation rapide. (vi) Pour N champs libres de dimensions Δᵢ ≥ 1 quelconques, là où l'AdS₃ thermique a une action plus petite que le trou noir BTZ, l'écart type relatif ς du retard vérifie Nς² ≥ 48π/(π − 3) > 1065 au premier ordre, quelle que soit la constante de Newton : avec moins de champs, la géométrie moyenne ne décrit pas une mesure unique du retard. Aucune expérience ne teste ces énoncés.",
+"arxiv": "",
+"journal_version": false,
+"created": "2026-12-26",
+"fit": 0.0,
+"gate": 1.0,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [],
+"isme": false,
+"coauthors": [],
+"your_topics": [],
+"parts": [
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+],
+"score": 0.0,
+"nrefs": 32
+},
+{
+"id": "W7254584709",
+"doi": "10.5281/zenodo.25623673",
+"title": "Can Curvature Distinguish Two Preparations of the Same Quantum State?: A Single Clock and a Passive Reflector in a Lorentzian D4 Regge–Rotor Model",
+"date": "2026-12-25",
+"type": "preprint",
+"venue": "Zenodo (CERN European Organization for Nuclear Research)",
+"url": "https://doi.org/10.5281/zenodo.25623673",
+"authors": [
+"Pandor A Vox"
+],
+"author_ids": [
+"A5152800920"
+],
+"topics": [
+[
+"T11415",
+"Noncommutative and Quantum Gravity Theories",
+0.649399995803833
+],
+[
+"T11960",
+"Relativity and Gravitational Theory",
+0.30709999799728394
+],
+[
+"T10622",
+"Quantum Mechanics and Applications",
+0.01269999984651804
+]
+],
+"abstract": "",
+"arxiv": "",
+"journal_version": false,
+"created": "2026-12-26",
+"fit": 0.0,
+"gate": 1.0,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [],
+"isme": false,
+"coauthors": [],
+"your_topics": [],
+"parts": [
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+],
+"score": 0.0,
+"nrefs": 7
+},
+{
 "id": "W7254585953",
 "doi": "10.5281/zenodo.25626527",
 "title": "Non-Perturbative 4D Euclidean Z^4-Kuhn Regge MCMC Phase-Diagram Pilot on T^4 (L = 3, 32 Replicas, 83-Color Sweeps) (P1-D1 v2, Benchmark B233)",
@@ -7141,114 +7375,6 @@
 "nrefs": 0
 },
 {
-"id": "W7254527938",
-"doi": "10.5281/zenodo.25615040",
-"title": "Curvature coupling and the null energy condition in anti-de Sitter space: thermal states, averaged positivity and the allowed range of couplings",
-"date": "2026-12-25",
-"type": "preprint",
-"venue": "Zenodo (CERN European Organization for Nuclear Research)",
-"url": "https://doi.org/10.5281/zenodo.25615040",
-"authors": [
-"Philippe Vourc'h"
-],
-"author_ids": [
-"A5163111461"
-],
-"topics": [
-[
-"T10025",
-"Black Holes and Theoretical Physics",
-0.9707000255584717
-],
-[
-"T10095",
-"Cosmology and Gravitation Theories",
-0.01769999973475933
-],
-[
-"T11415",
-"Noncommutative and Quantum Gravity Theories",
-0.0020000000949949026
-]
-],
-"abstract": "We study the null energy condition ⟨Tₖₖ⟩ ≥ 0 for a free scalar field of dimension Δ, coupled to the curvature by ξ, on a fixed AdSd+1 with d ≥ 2 and either invariant boundary condition. (i) All thermal states, at any temperature and any rotation, obey it at every point if and only if −Δ/2 ≤ ξ ≤ ξ₊ = Δ/(2(2Δ + 1)). The upper bound is exact for each state, the lower one for the family. The interval does not depend on d, and contains the conformal coupling if and only if Δ ≥ (d − 1)/2. (ii) For ξ ≥ 0 the allowed couplings are the same, [0, ξ₊], for every state at rest in which the modes of equal frequency are equally occupied, whatever the occupations. Without this equality only ξ = 0 remains. (iii) For ξ > ξ₊ we give a ball around the centre in which no thermal state violates the condition, and show that it is the largest one when ξ ≤ 1/2 or Δ ≥ (d − 1)/2. In a state at rest of inverse temperature β, for ξ > 1/4 and large Δ, the violation begins at the area radius r = coth(β/2)/√(4ξ − 1), in units of the AdS radius; if the gas is hot, its local temperature there is (1/2)√(4ξ − 1) in units of the inverse AdS radius, whatever the temperature of the gas. In the flat limit no coupling is excluded in a region of fixed size. (iv) In the thermal states the averaged condition holds along every complete null geodesic, for every ξ. This is a particular case of known results, and contradicts a published statement that rests on circular null geodesics, which AdS does not have. No experiment tests these statements. The archive Vourch_2026_curvature_coupling_null_energy_code.zip contains the Python program behind the note, with the output it printed (MIT license); its README describes the program in English. The note has not been peer reviewed; it declares the use of a generative artificial-intelligence tool. Résumé en français. Nous étudions la condition d'énergie nulle ⟨Tₖₖ⟩ ≥ 0 pour un champ scalaire libre de dimension Δ, couplé à la courbure par ξ, sur un AdSd+1 fixe avec d ≥ 2 et l'une ou l'autre des conditions au bord invariantes. (i) Tous les états thermiques, à toute température et pour toute rotation, la respectent en tout point si et seulement si −Δ/2 ≤ ξ ≤ ξ₊ = Δ/(2(2Δ + 1)). La borne supérieure est exacte pour chaque état, la borne inférieure pour la famille. L'intervalle ne dépend pas de d, et contient le couplage conforme si et seulement si Δ ≥ (d − 1)/2. (ii) Pour ξ ≥ 0, les couplages permis sont les mêmes, [0, ξ₊], pour tout état au repos où les modes de même fréquence ont la même occupation, quelles que soient les occupations. Sans cette égalité, il ne reste que ξ = 0. (iii) Pour ξ > ξ₊, nous donnons une boule autour du centre où aucun état thermique ne viole la condition, et montrons que c'est la plus grande quand ξ ≤ 1/2 ou Δ ≥ (d − 1)/2. Dans un état au repos de température inverse β, pour ξ > 1/4 et Δ grand, la violation commence au rayon d'aire r = coth(β/2)/√(4ξ − 1), en unités du rayon d'AdS ; si le gaz est chaud, sa température locale y vaut (1/2)√(4ξ − 1) en unités de l'inverse du rayon d'AdS, quelle que soit la température du gaz. Dans la limite plate, aucun couplage n'est exclu dans une région de taille fixée. (iv) Dans les états thermiques, la condition moyennée est vraie le long de toute géodésique nulle complète, pour tout ξ. C'est un cas particulier de résultats connus, et cela contredit un énoncé publié qui s'appuie sur des géodésiques nulles circulaires, qu'AdS n'a pas. Aucune expérience ne teste ces énoncés.",
-"arxiv": "",
-"journal_version": false,
-"created": "2026-12-26",
-"fit": 0.0,
-"gate": 1.0,
-"citR": [],
-"citE": [],
-"topR": [],
-"topE": [],
-"isme": false,
-"coauthors": [],
-"your_topics": [],
-"parts": [
-0.0,
-0.0,
-0.0,
-0.0,
-0.0
-],
-"score": 0.0,
-"nrefs": 19
-},
-{
-"id": "W7254535026",
-"doi": "10.5281/zenodo.25615033",
-"title": "The gravitational delay of a light ray in AdS₃ as a quantum operator: chiral momenta, commutators, positivity and fluctuations",
-"date": "2026-12-25",
-"type": "preprint",
-"venue": "Zenodo (CERN European Organization for Nuclear Research)",
-"url": "https://doi.org/10.5281/zenodo.25615033",
-"authors": [
-"Philippe Vourc'h"
-],
-"author_ids": [
-"A5163111461"
-],
-"topics": [
-[
-"T10025",
-"Black Holes and Theoretical Physics",
-0.9980000257492065
-],
-[
-"T11415",
-"Noncommutative and Quantum Gravity Theories",
-0.00039999998989515007
-],
-[
-"T11960",
-"Relativity and Gravitational Theory",
-0.00019999999494757503
-]
-],
-"abstract": "In AdS₃ all the complete light rays that leave a boundary point meet again at the antipodal point after a time π. Matter shifts their arrival. (i) At first order in the Newton constant and without any symmetry, we write this shift as an integral of the null energy received by the rays of the same start. (ii) For a free scalar field of dimension Δ ≥ 1, the null energy of a ray is diagonal in the two chiral momenta x, y attached to its start, and the delay of a ray of zero angular momentum is the positive operator min(x, y), summed over the particles. (iii) The null energies of two rays commute if and only if the rays leave the same boundary point, up to the antipodal map, and so do their delays. We give in closed form the mean, in the ground state, of the product of two null energies at zero angular momentum. (iv) One particle can hide its delay from any two starts, but not from three starts in general position: the sum of the mean delays then has a positive lower bound, close to the classical one when Δ is large. (v) In a rotating thermal gas the delay follows a compound Poisson law; we give its variance and its limits at high temperature and at fast rotation. (vi) For N free fields of any dimensions Δᵢ ≥ 1, where thermal AdS₃ has a smaller action than the BTZ black hole, the relative standard deviation ς of the delay obeys Nς² ≥ 48π/(π − 3) > 1065 at first order, whatever the Newton constant: with fewer fields the mean geometry does not describe one measurement of the delay. No experiment tests these statements. The archive Vourch_2026_light_ray_delay_operator_code.zip contains the Python program behind the note, with the output it printed (MIT license); its README describes the program in English. The note has not been peer reviewed; it declares the use of a generative artificial-intelligence tool. Résumé en français. Dans AdS₃, tous les rayons de lumière complets partis d'un point du bord se retrouvent au point antipodal au bout du temps π. La matière décale leur arrivée. (i) Au premier ordre en la constante de Newton et sans aucune symétrie, nous écrivons ce décalage comme une intégrale de l'énergie nulle reçue par les rayons de même départ. (ii) Pour un champ scalaire libre de dimension Δ ≥ 1, l'énergie nulle d'un rayon est diagonale dans les deux impulsions chirales x, y attachées à son départ, et le retard d'un rayon de moment angulaire nul est l'opérateur positif min(x, y), sommé sur les particules. (iii) Les énergies nulles de deux rayons commutent si et seulement si les rayons partent du même point du bord, à l'application antipodale près, et de même pour leurs retards. Nous donnons sous forme close la moyenne, dans l'état fondamental, du produit de deux énergies nulles à moment angulaire nul. (iv) Une particule peut cacher son retard à deux départs quelconques, mais pas à trois départs en position générale : la somme des retards moyens a alors un minorant positif, proche de la valeur classique quand Δ est grand. (v) Dans un gaz thermique en rotation, le retard suit une loi de Poisson composée ; nous donnons sa variance et ses limites à haute température et en rotation rapide. (vi) Pour N champs libres de dimensions Δᵢ ≥ 1 quelconques, là où l'AdS₃ thermique a une action plus petite que le trou noir BTZ, l'écart type relatif ς du retard vérifie Nς² ≥ 48π/(π − 3) > 1065 au premier ordre, quelle que soit la constante de Newton : avec moins de champs, la géométrie moyenne ne décrit pas une mesure unique du retard. Aucune expérience ne teste ces énoncés.",
-"arxiv": "",
-"journal_version": false,
-"created": "2026-12-26",
-"fit": 0.0,
-"gate": 1.0,
-"citR": [],
-"citE": [],
-"topR": [],
-"topE": [],
-"isme": false,
-"coauthors": [],
-"your_topics": [],
-"parts": [
-0.0,
-0.0,
-0.0,
-0.0,
-0.0
-],
-"score": 0.0,
-"nrefs": 32
-},
-{
 "id": "W7254542704",
 "doi": "10.5281/zenodo.25639453",
 "title": "Ultra-Local (|Delta t| <= 1), W(F_4)-Invariant Deep-Hole Scalar-Curvature-Squared Conformal Stabilization of Euclidean D_4 Regge Gravity (gamma_crit = 1/48, Zero TT Leakage, 0/15 OS RP Violations, and Non-GI Schur Obstructions; P1-E18, Benchmark B243)",
@@ -7463,60 +7589,6 @@
 ],
 "score": 0.0,
 "nrefs": 9
-},
-{
-"id": "W7254584709",
-"doi": "10.5281/zenodo.25623673",
-"title": "Can Curvature Distinguish Two Preparations of the Same Quantum State?: A Single Clock and a Passive Reflector in a Lorentzian D4 Regge–Rotor Model",
-"date": "2026-12-25",
-"type": "preprint",
-"venue": "Zenodo (CERN European Organization for Nuclear Research)",
-"url": "https://doi.org/10.5281/zenodo.25623673",
-"authors": [
-"Pandor A Vox"
-],
-"author_ids": [
-"A5152800920"
-],
-"topics": [
-[
-"T11415",
-"Noncommutative and Quantum Gravity Theories",
-0.649399995803833
-],
-[
-"T11960",
-"Relativity and Gravitational Theory",
-0.30709999799728394
-],
-[
-"T10622",
-"Quantum Mechanics and Applications",
-0.01269999984651804
-]
-],
-"abstract": "",
-"arxiv": "",
-"journal_version": false,
-"created": "2026-12-26",
-"fit": 0.0,
-"gate": 1.0,
-"citR": [],
-"citE": [],
-"topR": [],
-"topE": [],
-"isme": false,
-"coauthors": [],
-"your_topics": [],
-"parts": [
-0.0,
-0.0,
-0.0,
-0.0,
-0.0
-],
-"score": 0.0,
-"nrefs": 7
 },
 {
 "id": "W7254658555",
@@ -8010,60 +8082,6 @@
 ]
 ],
 "abstract": "For Kerr-de Sitter black holes with cosmological constant times mass squared equal to 0.06 and every spin a/M from 0.2571 to 1.02235, we prove that generic smooth initial data give linear scalar waves that are not in H^1 near the part of the Cauchy horizon that the data control. A computer-assisted proof in interval arithmetic gives a continuous branch of quasinormal modes whose decay rate, divided by the surface gravity of the Cauchy horizon, stays between 0.0046 and 0.4945. The theorem does not cover the extremal limit.",
-"arxiv": "",
-"journal_version": false,
-"created": "2026-12-26",
-"fit": 0.0,
-"gate": 1.0,
-"citR": [],
-"citE": [],
-"topR": [],
-"topE": [],
-"isme": false,
-"coauthors": [],
-"your_topics": [],
-"parts": [
-0.0,
-0.0,
-0.0,
-0.0,
-0.0
-],
-"score": 0.0,
-"nrefs": 0
-},
-{
-"id": "W7254466020",
-"doi": "10.5281/zenodo.25628663",
-"title": "One-Loop Logarithmic Black Hole Entropy in a 6-DOF Cosserat Continuum: Exact Heat-Kernel Spectrum, Pure-Gravity Benchmark +106/45, and Falsifiable Signatures",
-"date": "2026-12-25",
-"type": "preprint",
-"venue": "Zenodo (CERN European Organization for Nuclear Research)",
-"url": "https://doi.org/10.5281/zenodo.25628663",
-"authors": [
-"Chou Cosmo"
-],
-"author_ids": [
-"A5140109693"
-],
-"topics": [
-[
-"T10025",
-"Black Holes and Theoretical Physics",
-0.9901999831199646
-],
-[
-"T11415",
-"Noncommutative and Quantum Gravity Theories",
-0.004399999976158142
-],
-[
-"T11960",
-"Relativity and Gravitational Theory",
-0.000699999975040555
-]
-],
-"abstract": "We upgrade the leading-order acoustic horizon framework of Helical Holographic Quantum Mechanics (H3QM) to one-loop quantum gravity by deriving the exact logarithmic black hole entropy coefficient $c_{\\log}^{(A)} \\ln(\\mathcal{A}/4)$ for a 6-DOF Cosserat micropolar continuum on 4D Ricci-flat Euclidean Schwarzschild geometry ($R_{\\mu\\nu}=0$, $R=0$, $\\chi=2$, $\\int R_{\\mu\\nu\\rho\\sigma}^2\\sqrt{g}\\,d^4x = 64\\pi^2$). From first-principles Seeley-DeWitt $a_4$ traces and Faddeev-Popov ghost subtractions across all five spins $(+2/90, -26/90, +7/90, -233/180, +424/90)$ with $c_{\\log}^{(A)} = \\frac{1}{2}C_{\\mathrm{local}}$, we reproduce pure-gravity benchmarks $+106/45$ (mixed), $+167/90$ (Kerr microcanonical), and $+77/90$ (Schwarzschild microcanonical). Under a strict epistemic firewall (Tier 1 vs. H1-H3), we prove unconditionally that a naive 6-scalar acoustic baseline (Model B3) yields $+1/15$, missing $+106/45$ by $-103/45$, whereas a conditional 4D diffeomorphism-covariant spin-2 lift (H1) generates the strictly ordered falsifiable spectrum $1/15 < 37/24 < 31/15 < 199/90 < 67/30 < 106/45 < 71/30 < 12/5$. We further exhibit a top-down weak-field 3+1 Cosserat reduction of a ghost-free 4D Poincare Gauge Theory (PGT) $0^\\pm$ torsion action, bound non-zero background torsion $a_4$ shifts at macroscopic horizons, prove $\\partial_\\xi c_{\\log}^{(A)} = 0$ on $R=0$ and exponential IR decoupling ($m_\\theta \\gg T_H$), and cross-check all branches on extremal Reissner-Nordstrom ($\\mathrm{AdS}_2 \\times S^2$) geometry, uncovering a scalar monotonicity sign-flip ($+1/90$ vs. $-1/180$). All 36 exact rational identities and five negative controls (NC1-NC5) pass in < 1 ms via pure Python fractions. Fraction arithmetic.",
 "arxiv": "",
 "journal_version": false,
 "created": "2026-12-26",
@@ -12575,7 +12593,7 @@
 },
 {
 "id": "W7255280467",
-"doi": "",
+"doi": "10.48550/arxiv.2612.47267",
 "title": "On the Min-Cut Map of Jackiw-Teitelboim Gravity",
 "date": "2026-12-25",
 "type": "preprint",
@@ -12606,7 +12624,7 @@
 ],
 "abstract": "Two Hilbert spaces arise naturally in Jackiw-Teitelboim (JT) gravity, the Marolf-Maxfield Hilbert space defined by the gravitational path integral and the canonically quantised Hilbert space. Penington and Witten defined the min-cut map perturbatively from the former to the latter, proved that it is an isometry order by order (perturbatively), and conjectured that its non-perturbative extension is an isomorphism. This paper proposes perturbative (recursive) and non-perturbative algorithms to calculate the min-cut map for closed universe JT gravity. The latter is best formulated in the long-time limit of JT gravity. It gives a non-perturbative definition of the min-cut map, and evidence that the map is an isomorphism. Properties and applications of the min-cut map are then studied. Specifically, it can be used to study non-commutative algebras of observables and the factorization puzzle in quantum gravity. Extensions of the non-perturbative algorithm to open universe JT and to full JT (without taking the long-time limit) are also explored.",
 "arxiv": "2612.47267",
-"journal_version": true,
+"journal_version": false,
 "created": "2026-12-31",
 "fit": 0.0,
 "gate": 1.0,
@@ -12702,7 +12720,7 @@
 "W1859677373"
 ],
 [
-0.01271276913951821,
+0.012712769139518212,
 "W3214194901"
 ]
 ],
@@ -13146,7 +13164,7 @@
 ],
 "score": 0.0,
 "late": true,
-"nrefs": 0
+"nrefs": 59
 },
 {
 "id": "W7255196144",
