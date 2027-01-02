@@ -81,13 +81,13 @@
 "W2964516972"
 ],
 [
-0.06206480657477155,
+0.062064806574771536,
 "W2345517140"
 ]
 ],
 "topE": [
 [
-0.9999999999999994,
+0.9999999999999997,
 "W7255055325"
 ],
 [
@@ -95,7 +95,7 @@
 "W7225168218"
 ],
 [
-0.1668975693211404,
+0.16689756932114044,
 "W4312044829"
 ]
 ],
@@ -170,15 +170,15 @@
 ],
 "topR": [
 [
-0.053370677462444074,
+0.05337067746244406,
 "W4409501049"
 ],
 [
-0.034465630446957454,
+0.03446563044695746,
 "W2345517140"
 ],
 [
-0.023218859809130698,
+0.0232188598091307,
 "W2964516972"
 ]
 ],
@@ -188,7 +188,7 @@
 "W4414037809"
 ],
 [
-0.0822565593299283,
+0.08225655932992829,
 "W4292336142"
 ],
 [
@@ -265,7 +265,7 @@
 "W1817918538"
 ],
 [
-0.08232501775247644,
+0.08232501775247643,
 "W1571169636"
 ],
 [
@@ -458,15 +458,15 @@
 ],
 "topE": [
 [
-0.2726025013254349,
+0.27260250132543473,
 "W4399561384"
 ],
 [
-0.20875559238760313,
+0.2087555923876032,
 "W4406861820"
 ],
 [
-0.10011885095241425,
+0.10011885095241423,
 "W4309582389"
 ]
 ],
@@ -535,7 +535,7 @@
 ],
 "topR": [
 [
-0.042574311269851804,
+0.04257431126985181,
 "W2100199192"
 ],
 [
@@ -557,7 +557,7 @@
 "W4389333415"
 ],
 [
-0.12420010230353315,
+0.12420010230353318,
 "W4396689454"
 ]
 ],
@@ -629,7 +629,7 @@
 ],
 "topR": [
 [
-0.10030599022131798,
+0.10030599022131795,
 "W2964516972"
 ],
 [
@@ -647,7 +647,7 @@
 "W2302033625"
 ],
 [
-0.07855832722901646,
+0.07855832722901647,
 "W4411850085"
 ],
 [
@@ -817,7 +817,7 @@
 ],
 "topR": [
 [
-0.03563634939800703,
+0.03563634939800702,
 "W2629818931"
 ],
 [
@@ -831,7 +831,7 @@
 ],
 "topE": [
 [
-0.17631616643964396,
+0.17631616643964398,
 "W4414597376"
 ],
 [
@@ -839,7 +839,7 @@
 "W4389333415"
 ],
 [
-0.05735248751298518,
+0.05735248751298519,
 "W7171776212"
 ]
 ],
@@ -929,7 +929,7 @@
 "W2132803409"
 ],
 [
-0.05466553516469003,
+0.054665535164690034,
 "W7162766809"
 ]
 ],
@@ -1012,7 +1012,7 @@
 ],
 "topE": [
 [
-0.05344973461099481,
+0.053449734610994795,
 "W4362736477"
 ],
 [
@@ -1020,7 +1020,7 @@
 "W4399404957"
 ],
 [
-0.041452765265825066,
+0.04145276526582508,
 "W7125705324"
 ]
 ],
@@ -1088,7 +1088,7 @@
 ],
 "topR": [
 [
-0.03632035862396842,
+0.036320358623968416,
 "W2047997675"
 ],
 [
@@ -1096,13 +1096,13 @@
 "W1967455469"
 ],
 [
-0.024643267505838846,
+0.024643267505838843,
 "W2100199192"
 ]
 ],
 "topE": [
 [
-0.0938420846527141,
+0.09384208465271408,
 "W7155399845"
 ],
 [
@@ -1170,13 +1170,13 @@
 "citR": [],
 "citE": [
 "W4385341493",
-"W4285044823",
 "W4401211033",
+"W4285044823",
 "W4288079944"
 ],
 "topR": [
 [
-0.04913888245606033,
+0.04913888245606034,
 "W4409501049"
 ],
 [
@@ -1194,11 +1194,11 @@
 "W7163686819"
 ],
 [
-0.044871783980360416,
+0.04487178398036041,
 "W4414282557"
 ],
 [
-0.043053126513418076,
+0.04305312651341807,
 "W4412415937"
 ]
 ],
@@ -1475,7 +1475,7 @@
 "W1987435915"
 ],
 [
-0.03456681896037057,
+0.03456681896037056,
 "W4401432105"
 ]
 ],
@@ -1738,7 +1738,7 @@
 "W4366485644"
 ],
 [
-0.05480272903683073,
+0.05480272903683072,
 "W3135562374"
 ]
 ],
@@ -1983,11 +1983,11 @@
 "W4388833180"
 ],
 [
-0.052211762629140936,
+0.05221176262914094,
 "W4403247932"
 ],
 [
-0.046116247141104384,
+0.04611624714110439,
 "W3199208556"
 ]
 ],
@@ -2071,11 +2071,11 @@
 ],
 "topE": [
 [
-0.16931454407190402,
+0.16931454407190405,
 "W4353061343"
 ],
 [
-0.13939564892931103,
+0.13939564892931106,
 "W4409455290"
 ],
 [
@@ -2254,7 +2254,7 @@
 "W4410367357"
 ],
 [
-0.05447589704188294,
+0.05447589704188295,
 "W4400823509"
 ],
 [
@@ -2342,7 +2342,7 @@
 ],
 "topE": [
 [
-0.9999999999999999,
+1.0,
 "W7255085906"
 ],
 [
@@ -2520,11 +2520,11 @@
 "W7212004725"
 ],
 [
-0.12199370939246595,
+0.12199370939246598,
 "W7241946600"
 ],
 [
-0.0853811886962426,
+0.08538118869624262,
 "W4392222992"
 ]
 ],
@@ -2881,15 +2881,15 @@
 ],
 "topE": [
 [
-0.060554403867510355,
+0.060554403867510334,
 "W7125705324"
 ],
 [
-0.049927195130617774,
+0.04992719513061777,
 "W4399404957"
 ],
 [
-0.03312427931786851,
+0.0331242793178685,
 "W3201653122"
 ]
 ],
@@ -2960,11 +2960,11 @@
 ],
 "topR": [
 [
-0.059796186054237685,
+0.05979618605423767,
 "W2036321523"
 ],
 [
-0.027032858359883196,
+0.02703285835988319,
 "W2100199192"
 ],
 [
@@ -2982,7 +2982,7 @@
 "W2062231058"
 ],
 [
-0.0418907899622069,
+0.04189078996220691,
 "W2071703908"
 ]
 ],
@@ -3153,11 +3153,11 @@
 ],
 "topE": [
 [
-0.0864486108433091,
+0.08644861084330908,
 "W7255055325"
 ],
 [
-0.07847656243620246,
+0.07847656243620245,
 "W7225196636"
 ],
 [
@@ -3589,7 +3589,7 @@
 ],
 "topE": [
 [
-0.1086173767932664,
+0.10861737679326643,
 "W4405722332"
 ],
 [
@@ -3597,7 +3597,7 @@
 "W7153013582"
 ],
 [
-0.05354583160897606,
+0.05354583160897605,
 "W4362665821"
 ]
 ],
@@ -3676,7 +3676,7 @@
 ],
 "topE": [
 [
-0.05965787167262036,
+0.05965787167262037,
 "W4383373793"
 ],
 [
@@ -3749,7 +3749,7 @@
 ],
 "topR": [
 [
-0.039500358458966524,
+0.03950035845896653,
 "W4409501049"
 ],
 [
@@ -3858,7 +3858,7 @@
 "W2990410656"
 ],
 [
-0.0862441817376993,
+0.08624418173769931,
 "W1813212307"
 ],
 [
@@ -4112,7 +4112,7 @@
 "W4390878045"
 ],
 [
-0.10446740338509843,
+0.10446740338509841,
 "W4391417168"
 ],
 [
@@ -4193,7 +4193,7 @@
 "W4410303288"
 ],
 [
-0.019167815195587082,
+0.019167815195587086,
 "W4280603498"
 ]
 ],
@@ -4207,7 +4207,7 @@
 "W3047979840"
 ],
 [
-0.05663588011870481,
+0.056635880118704816,
 "W7108468795"
 ]
 ],
@@ -4286,7 +4286,7 @@
 ],
 "topE": [
 [
-0.10993169638112404,
+0.10993169638112406,
 "W4309582568"
 ],
 [
@@ -4459,7 +4459,7 @@
 ],
 "topE": [
 [
-0.07119412786442383,
+0.07119412786442385,
 "W4390561379"
 ],
 [
@@ -4544,15 +4544,15 @@
 ],
 "topE": [
 [
-0.10116937668955996,
+0.10116937668955994,
 "W3205977211"
 ],
 [
-0.06933393245418863,
+0.06933393245418865,
 "W3194505134"
 ],
 [
-0.06726161742602539,
+0.0672616174260254,
 "W4382766852"
 ]
 ],
@@ -4972,7 +4972,7 @@
 ],
 "topE": [
 [
-0.07164212121886745,
+0.07164212121886747,
 "W2110999179"
 ],
 [
@@ -4980,7 +4980,7 @@
 "W7214213815"
 ],
 [
-0.04478743489217774,
+0.04478743489217775,
 "W4309582568"
 ]
 ],
@@ -5061,7 +5061,7 @@
 ],
 "topE": [
 [
-0.05199390176881825,
+0.051993901768818254,
 "W4391450537"
 ],
 [
@@ -5164,7 +5164,7 @@
 ],
 "topE": [
 [
-0.07078280335063808,
+0.07078280335063807,
 "W7172519841"
 ],
 [
@@ -5330,11 +5330,11 @@
 "W4403247932"
 ],
 [
-0.05944970758261332,
+0.05944970758261334,
 "W4281662306"
 ],
 [
-0.04889974658940084,
+0.04889974658940085,
 "W3128971565"
 ]
 ],
@@ -5419,7 +5419,7 @@
 "W3184225777"
 ],
 [
-0.03081025766863101,
+0.030810257668631012,
 "W3158622895"
 ],
 [
@@ -5597,11 +5597,11 @@
 "W7140327239"
 ],
 [
-0.04773861355560146,
+0.047738613555601474,
 "W7241946600"
 ],
 [
-0.047274255390199686,
+0.04727425539019969,
 "W7167836872"
 ]
 ],
@@ -5682,7 +5682,7 @@
 ],
 "topE": [
 [
-0.135697785863182,
+0.13569778586318204,
 "W4382766852"
 ],
 [
@@ -5758,7 +5758,7 @@
 "W2943814470"
 ],
 [
-0.023921610271075384,
+0.023921610271075387,
 "W4410303288"
 ]
 ],
@@ -5923,7 +5923,7 @@
 ],
 "topE": [
 [
-0.07578587490918764,
+0.07578587490918763,
 "W2461309091"
 ],
 [
@@ -6415,7 +6415,7 @@
 "W4223919837"
 ],
 [
-0.02159157386697677,
+0.021591573866976774,
 "W2157112185"
 ],
 [
@@ -6496,11 +6496,11 @@
 ],
 "topE": [
 [
-0.030507768191771506,
+0.03050776819177151,
 "W4414536694"
 ],
 [
-0.02593040544920107,
+0.025930405449201065,
 "W1858542512"
 ],
 [
@@ -7170,11 +7170,11 @@
 ],
 "topE": [
 [
-0.04561727787231886,
+0.04561727787231887,
 "W7172519841"
 ],
 [
-0.017766610836258846,
+0.01776661083625885,
 "W7151038682"
 ],
 [
@@ -7254,11 +7254,11 @@
 "W7140327239"
 ],
 [
-0.05864361211017254,
+0.058643612110172556,
 "W7241946600"
 ],
 [
-0.058073179956748225,
+0.05807317995674824,
 "W7167836872"
 ]
 ],
@@ -7681,7 +7681,7 @@
 "W3205977211"
 ],
 [
-0.04067810027875423,
+0.04067810027875424,
 "W2159449603"
 ],
 [
@@ -8073,7 +8073,7 @@
 ],
 "topE": [
 [
-0.05970038223084864,
+0.059700382230848635,
 "W7221835739"
 ],
 [
@@ -8081,7 +8081,7 @@
 "W2019094263"
 ],
 [
-0.05633643830813532,
+0.056336438308135325,
 "W2020963300"
 ]
 ],
@@ -8305,7 +8305,7 @@
 "topR": [],
 "topE": [
 [
-0.0895524582098483,
+0.08955245820984829,
 "W4407073277"
 ],
 [
@@ -8596,7 +8596,7 @@
 ],
 "topE": [
 [
-0.03234983054555421,
+0.0323498305455542,
 "W4390723017"
 ],
 [
@@ -10449,7 +10449,7 @@
 ],
 "topE": [
 [
-0.03777220732122516,
+0.03777220732122517,
 "W4360948430"
 ],
 [
@@ -10534,6 +10534,62 @@
 "nrefs": 0
 },
 {
+"id": "W7254844767",
+"doi": "10.5281/zenodo.25652701",
+"title": "ALP-ttbar Toy MC v4.3 — Pre-Registration: A Pre-Specified Background Model for Near/Far Material Categories in a Joint Dielectron Mass Fit in a Simplified LHCb VELO Geometry",
+"date": "2026-12-27",
+"type": "preprint",
+"venue": "Zenodo (CERN European Organization for Nuclear Research)",
+"url": "https://doi.org/10.5281/zenodo.25652701",
+"authors": [
+"Won Shik Paik"
+],
+"author_ids": [
+"A5137602421"
+],
+"topics": [
+[
+"T10048",
+"Particle physics theoretical and experimental studies",
+0.9560999870300293
+],
+[
+"T11044",
+"Particle Detector Development and Performance",
+0.02969999983906746
+],
+[
+"T10527",
+"High-Energy Particle Collisions Research",
+0.00279999990016222
+]
+],
+"abstract": "Pre-registration of version 4.3 of the ALP-ttbar Toy MC series: a toy Monte Carlo study of a displaced 17 MeV axion-like particle (ALP) decaying to e+e− in ttbar events, in a simplified LHCb VELO geometry. This is a toy study, not a detector simulation. v4.1b and v4.2 found that splitting candidates into near and far material categories lowers the expected upper limit after the material-tag cut. However, with nearly empty background templates that result depended on a per-bin floor. v4.3 replaces the floor by a background model fixed in advance: a Jeffreys cut efficiency per category multiplied by the seed-averaged uncut mass template, with no floor. It asks three questions: does the near/far split still lower the expected limit at fine resolution, how much of the gain remains at the toy resolution, and does the gain vanish at k = 1.5? Design: resolution scale k = 0.25, 0.5, 1, 1.5; overlay x = 0 and 100. Evaluation seeds 1100–1199, calibration seeds 1200–1249. Gates G0 (exact reproduction of 672 v4.2 template values), G1 (structure) and G2 (|R′_null − 1| < 0.05). A paired bootstrap is run in four cells. Eight predictions (C1–C4 core, S1–S3 secondary, D1 diagnostic) and the verdict rules are fixed before the registered run. Pre-freeze checks: G0 PASS (672 values, 0 mismatches); logic tests 65/65, including boundary tests for every decision threshold; smoke test PASS; an exploratory pilot on seeds 1300–1313. Also included, and not part of the registered study: an exploratory Geant4 closure check (Geant4 11.05, FTFP_BERT). It used 5 GeV photons on 200 μm of silicon and gave a conversion probability of 0.166% ± 0.013%, against the expectation (7/9)·t/X0 = 0.166%. The package is archived unchanged with its SHA256 checksums. Contents: pre-registration PDF; ZIP with the runner (run_v43_prereg.py, md5 a7b21e87bb3c9258a25b57273420b85a), logic tests, closure and smoke logs, pilot outputs, the PDF generator, the Geant4 pilot package, and the earlier versions' MD5-verified runners and frozen modules. Code: MIT. Text and figures: CC BY 4.0.",
+"arxiv": "",
+"journal_version": false,
+"created": "2026-12-28",
+"fit": 0.0,
+"gate": 1.0,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [],
+"isme": false,
+"coauthors": [],
+"your_topics": [
+"Particle physics theoretical and experimental studies"
+],
+"parts": [
+0.0,
+0.0,
+0.0,
+0.0,
+0.97
+],
+"score": 9.7,
+"nrefs": 2
+},
+{
 "id": "W7252877864",
 "doi": "10.34257/ljrs269273uk",
 "title": "New Model Theory, Subatomic Particles, Fundamental Interactions, and the Structure of the Neutrinos Particles",
@@ -10591,62 +10647,6 @@
 "nrefs": 1
 },
 {
-"id": "W7254844767",
-"doi": "10.5281/zenodo.25652701",
-"title": "ALP-ttbar Toy MC v4.3 — Pre-Registration: A Pre-Specified Background Model for Near/Far Material Categories in a Joint Dielectron Mass Fit in a Simplified LHCb VELO Geometry",
-"date": "2026-12-27",
-"type": "preprint",
-"venue": "Zenodo (CERN European Organization for Nuclear Research)",
-"url": "https://doi.org/10.5281/zenodo.25652701",
-"authors": [
-"Won Shik Paik"
-],
-"author_ids": [
-"A5137602421"
-],
-"topics": [
-[
-"T10048",
-"Particle physics theoretical and experimental studies",
-0.9560999870300293
-],
-[
-"T11044",
-"Particle Detector Development and Performance",
-0.02969999983906746
-],
-[
-"T10527",
-"High-Energy Particle Collisions Research",
-0.00279999990016222
-]
-],
-"abstract": "Pre-registration of version 4.3 of the ALP-ttbar Toy MC series: a toy Monte Carlo study of a displaced 17 MeV axion-like particle (ALP) decaying to e+e− in ttbar events, in a simplified LHCb VELO geometry. This is a toy study, not a detector simulation. v4.1b and v4.2 found that splitting candidates into near and far material categories lowers the expected upper limit after the material-tag cut. However, with nearly empty background templates that result depended on a per-bin floor. v4.3 replaces the floor by a background model fixed in advance: a Jeffreys cut efficiency per category multiplied by the seed-averaged uncut mass template, with no floor. It asks three questions: does the near/far split still lower the expected limit at fine resolution, how much of the gain remains at the toy resolution, and does the gain vanish at k = 1.5? Design: resolution scale k = 0.25, 0.5, 1, 1.5; overlay x = 0 and 100. Evaluation seeds 1100–1199, calibration seeds 1200–1249. Gates G0 (exact reproduction of 672 v4.2 template values), G1 (structure) and G2 (|R′_null − 1| < 0.05). A paired bootstrap is run in four cells. Eight predictions (C1–C4 core, S1–S3 secondary, D1 diagnostic) and the verdict rules are fixed before the registered run. Pre-freeze checks: G0 PASS (672 values, 0 mismatches); logic tests 65/65, including boundary tests for every decision threshold; smoke test PASS; an exploratory pilot on seeds 1300–1313. Also included, and not part of the registered study: an exploratory Geant4 closure check (Geant4 11.05, FTFP_BERT). It used 5 GeV photons on 200 μm of silicon and gave a conversion probability of 0.166% ± 0.013%, against the expectation (7/9)·t/X0 = 0.166%. The package is archived unchanged with its SHA256 checksums. Contents: pre-registration PDF; ZIP with the runner (run_v43_prereg.py, md5 a7b21e87bb3c9258a25b57273420b85a), logic tests, closure and smoke logs, pilot outputs, the PDF generator, the Geant4 pilot package, and the earlier versions' MD5-verified runners and frozen modules. Code: MIT. Text and figures: CC BY 4.0.",
-"arxiv": "",
-"journal_version": false,
-"created": "2026-12-28",
-"fit": 0.0,
-"gate": 1.0,
-"citR": [],
-"citE": [],
-"topR": [],
-"topE": [],
-"isme": false,
-"coauthors": [],
-"your_topics": [
-"Particle physics theoretical and experimental studies"
-],
-"parts": [
-0.0,
-0.0,
-0.0,
-0.0,
-0.97
-],
-"score": 9.7,
-"nrefs": 2
-},
-{
 "id": "W7254883702",
 "doi": "10.5281/zenodo.25702393",
 "title": "Opposite Particles as the Two Ends of One Closure: Standard Model Antimatter, CPT, and Open Tests in Drift Theory",
@@ -10664,20 +10664,20 @@
 [
 "T10048",
 "Particle physics theoretical and experimental studies",
-0.9053000211715698
+0.9247999787330627
 ],
 [
 "T11960",
 "Relativity and Gravitational Theory",
-0.02630000002682209
+0.030899999663233757
 ],
 [
-"T10224",
-"Quantum Chromodynamics and Particle Interactions",
-0.019700000062584877
+"T11683",
+"Quantum and Classical Electrodynamics",
+0.013500000350177288
 ]
 ],
-"abstract": "Correction (29 December 2026): this version is brought into line with The Nucleon from the Torus Split (10.5281/zenodo.25774645). The values g_p = 6 and g_n = −4 and their ratio −2/3 are the quark model's SU(6) values, which had been imported into this paper, and are graded MISS. The antineutron's reversed magnetic sign is now stated with the measured neutron moment instead of −4. The native nucleon moments and g_A are Open. The mapping of quark-mass records onto booking ends and the Strong Lock on the all-like Δ stages are noted as Open. No other result changes. This preprint asks whether the opposite particles of the Standard Model are the reading of both ends of one closure. In Drift Theory, every contact is booked at two ends, and the unit budget is written in plain form as (d tau_own / dt_close)^2 + (rho_rad + sin theta_g)^2 + rho_trans^2 = 1, with sin theta_g = sqrt(2u) and u = mu_AB / (C^2 r_AB). Mass and gravity enter the own-clock and radial slots squared, so they do not see a sign. Charge and the magnetic moment enter the transverse slot linearly, so they reverse when the signed label reverses. An antiparticle is the same closure read with every odd label reversed. Two sharpenings are stated at the start. \"Both ends\" means the two label ends of one closure, not the two participants of an arbitrary contact: in hydrogen those participants are an electron and a proton, and only a balanced pair such as positronium or a meson has the two participants themselves as the two label ends. In the weak sector, the end swap C keeps the hand of a massless booking, so the antineutrino seen in weak decays is the CP partner. The paper collects the benchmarks already graded in the 4th-edition book: the electron-positron g-factor ratio at -0.24 sigma (Van Dyck, Schwinberg and Dehmelt, 1987), antimatter gravity a_gbar/g = 1 at +1.21 sigma (ALPHA-g, 2023), annihilation into two opposite null updates of 510.999 keV each, the positronium spectrum and decay rates, and the discrete symmetries C, P, T and CPT, whose algebraic residuals in Chapter 13 lie below 10^-15. It then maps charged leptons, quarks, mesons, antibaryons, the self-conjugate bosons, W bosons, gluons, and neutral states that are not their own opposites, including the neutron and the neutral kaon. The Feynman-Stueckelberg picture of an antiparticle moving backward in time is retired as a reading. Three fronts stay open: whether the neutrino is its own opposite (Dirac or Majorana), CP violation and the native CKM and PMNS phases, and the matter-antimatter asymmetry. On the asymmetry, the paper separates a naming question, which is a one-way read of one label end, from the quantitative question of why a persistent single-sign crowd remains rather than cancelling into null updates. That quantitative question remains Open, as Chapters 12, 16 and 17 record. Extensions of the positron reading to the rest of the Standard Model table are graded Structural, not Derived. A companion script, verify_antiparticles_ledger.py, checks the numerical benchmarks and algebraic parity identities. A broader exposition is available in Drift Theory: I Am We. Amazon paperback: https://www.amazon.com/dp/B0HWYGW14Q . Kindle: https://www.amazon.com/dp/B0HWPPPZJJ .",
+"abstract": "The full theory behind this paper is set out in the book Drift Theory: I Am We (Ronald Fowler, Third Edition, revised 31 December 2026), available in paperback, Kindle and hardcover. Opposite Particles as the Two Ends of One Closure: Standard Model Antimatter, CPT, and Open Tests in Drift Theory, Version 1.3. Ronald Fowler, Independent Researcher, Lewiston, Maine, USA (ORCID 0009-0004-6887-6030). Abstract. The Standard Model pairs almost every particle with an opposite: the electron with the positron, the proton with the antiproton, the neutron with the antineutron, W+ with W-. The opposite has the same mass, the same lifetime and the same gravitational response, and the opposite sign of every signed label. Drift Theory reads that pairing from one unit sum, booked at two ends. Written out, the Master Equation is ((dτown/(dtclose)))2 + (ρrad + sin θg)2 + ρtrans2 = 1, with sin θg = √(2u) and u = μAB/(C2 rAB). Mass and gravity enter the first two slots squared, so they cannot see a sign. Charge and the magnetic moment enter the transverse slot linearly, so they reverse when the signed label reverses. An antiparticle is the same closure read with every odd label reversed. The Third Edition book already states this for the positron, and this paper carries the reading across the Standard Model table. Version 1.3. Version 1.3 follows the book Drift Theory: I Am We. The positronium 13S1–23S1 interval at order α4 (1 233 608 729.52 MHz, +1513.12 MHz, +1.23 ppm, +473σ) is graded [Open]: the borrowed α4 one-sided reduced-mass Coulomb setup gives the same offset as standard QED does at that order, and the Drift two-end reading, the mutual transverse current–current booking and the O(α5) self-touch are the missing entries. The SU(6) nucleon moment ratio -2/3 is a rejected import, and the nucleon moments are [Open] on the native Torus-split moments. The W+/W- count in the 125 GeV resonance sum (route R2b) is [Proved Negative] (rejected setup: imported container picture), as in the book. The support package (zip) holds the LaTeX source, every check script and its output for this version. All versions: 10.5281/zenodo.25702393. Licence: CC BY 4.0.",
 "arxiv": "",
 "journal_version": false,
 "created": "2026-12-29",
@@ -11368,6 +11368,62 @@
 "nrefs": 13
 },
 {
+"id": "W7254850558",
+"doi": "10.5281/zenodo.25681385",
+"title": "Two Loops in Finite-N Field Theory: Loop-Diagram Conventions Pinned Down and the Two-Loop Sunset Diagram",
+"date": "2026-12-27",
+"type": "article",
+"venue": "Zenodo (CERN European Organization for Nuclear Research)",
+"url": "https://doi.org/10.5281/zenodo.25681385",
+"authors": [
+"wangchao"
+],
+"author_ids": [
+"A5152033782"
+],
+"topics": [
+[
+"T10048",
+"Particle physics theoretical and experimental studies",
+0.8065999746322632
+],
+[
+"T11683",
+"Quantum and Classical Electrodynamics",
+0.043699998408555984
+],
+[
+"T10224",
+"Quantum Chromodynamics and Particle Interactions",
+0.03400000184774399
+]
+],
+"abstract": "",
+"arxiv": "",
+"journal_version": false,
+"created": "2026-12-28",
+"fit": 0.0,
+"gate": 1.0,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [],
+"isme": false,
+"coauthors": [],
+"your_topics": [
+"Particle physics theoretical and experimental studies"
+],
+"parts": [
+0.0,
+0.0,
+0.0,
+0.0,
+0.91
+],
+"score": 9.1,
+"nrefs": 0
+},
+{
 "id": "W7255060288",
 "doi": "10.48550/arxiv.2612.44262",
 "title": "The Odderon dominance in double diffractive dissociation of nucleons at ultrahigh energies",
@@ -11670,62 +11726,6 @@
 "nrefs": 48
 },
 {
-"id": "W7254860743",
-"doi": "10.5281/zenodo.25716897",
-"title": "Strong CP without an axion: θ̄ = 0 from a positive Euclidean measure, no elementary pseudoscalar, and the smallest instanton",
-"date": "2026-12-28",
-"type": "preprint",
-"venue": "Zenodo (CERN European Organization for Nuclear Research)",
-"url": "https://doi.org/10.5281/zenodo.25716897",
-"authors": [
-"Jay Thrussell"
-],
-"author_ids": [
-"A5149201535"
-],
-"topics": [
-[
-"T10048",
-"Particle physics theoretical and experimental studies",
-0.864300012588501
-],
-[
-"T10224",
-"Quantum Chromodynamics and Particle Interactions",
-0.1242000013589859
-],
-[
-"T12516",
-"Advanced Mathematical Theories and Applications",
-0.0013000000035390258
-]
-],
-"abstract": "The strong force could violate CP through an angle $\\bar\\theta$, and the neutron's electric dipole moment says that it does not, to one part in $10^{10}$. Quantum field theory allows any value. We work where space is flat Euclidean four-space, matter sits on a closed three-sphere advancing through it, and time is obtained by Osterwalder–Schrader reconstruction. Field configurations of the four-space are then the physical objects and their weights are probabilities. Reflection positivity, which reconstruction needs, holds at every $\\bar\\theta$. Positivity of the weights does not: with the weak force switched off it holds only at $\\bar\\theta = 0$. We prove this at a finite cutoff, for overlap quarks on the Hurwitz lattice, in every gauge field and for every positive Higgs profile. The Kobayashi–Maskawa phase survives, since it enters only through the weak force. The same condition removes every elementary pseudoscalar that couples to $F\\tilde F$ or to a quark's mass: the Peccei–Quinn field of the KSVZ and DFSZ axions, and the CP-odd Higgs particle of a second doublet. Composite ones such as the neutral pion are untouched, and the cosmic microwave background's isotropic polarisation rotation is zero. Weak interactions feed back $\\bar\\theta \\approx 10^{-16}$, so the neutron's moment should be near $10^{-32}$ to $10^{-31}\\,e$ cm. For induced gravity, a self-dual instanton carries no classical stress, its trace anomaly stiffens the gravitational kernel, and the cap on energy density stops instantons at about half to four fifths of a Planck length. This paper: concept DOI 10.5281/zenodo.25716897. The verification bundle carries the paper's source, its verification scripts (tests 277, 285, 700 and 3075 and p4_checks.py) and their run log; Appendix V of the paper indexes every displayed result against them. The paper, its scripts and their run log are also in the public repository, papers/physics/P4. The author's other work is archived at concept DOI 10.5281/zenodo.21264118.",
-"arxiv": "",
-"journal_version": false,
-"created": "2026-12-29",
-"fit": 0.0,
-"gate": 1.0,
-"citR": [],
-"citE": [],
-"topR": [],
-"topE": [],
-"isme": false,
-"coauthors": [],
-"your_topics": [
-"Particle physics theoretical and experimental studies"
-],
-"parts": [
-0.0,
-0.0,
-0.0,
-0.0,
-0.87
-],
-"score": 8.7,
-"nrefs": 6
-},
-{
 "id": "W7254833773",
 "doi": "10.5281/zenodo.25697680",
 "title": "Exact Dual-Prime Ambient-Koszul RPV Resolution (64/64 Cech 3-Coboundaries, 0/10 d=5 Channels) and Exact Rank-1 Proportional Y_d/Y_e Georgi-Jarlskog Obstruction (0/480 Splits) on CICY #7862/(Z_2 x Z_2) Model B (J73, Benchmark B281)",
@@ -11905,7 +11905,7 @@
 ],
 "topE": [
 [
-0.04600911784746371,
+0.046009117847463726,
 "W7221825041"
 ],
 [
@@ -12335,6 +12335,62 @@
 ],
 "score": 8.1,
 "nrefs": 0
+},
+{
+"id": "W7254860743",
+"doi": "10.5281/zenodo.25716897",
+"title": "Strong CP without an axion: θ̄ = 0 from a positive Euclidean measure, no elementary pseudoscalar, and the smallest instanton",
+"date": "2026-12-28",
+"type": "preprint",
+"venue": "Zenodo (CERN European Organization for Nuclear Research)",
+"url": "https://doi.org/10.5281/zenodo.25716897",
+"authors": [
+"Jay Thrussell"
+],
+"author_ids": [
+"A5149201535"
+],
+"topics": [
+[
+"T10048",
+"Particle physics theoretical and experimental studies",
+0.7979000210762024
+],
+[
+"T10224",
+"Quantum Chromodynamics and Particle Interactions",
+0.1941000074148178
+],
+[
+"T12516",
+"Advanced Mathematical Theories and Applications",
+0.0008999999845400453
+]
+],
+"abstract": "The strong force could violate CP through an angle $\\bar\\theta$, and the neutron's electric dipole moment says that it does not, to one part in $10^{10}$. Quantum field theory allows any value. We work where space is flat Euclidean four-space, matter sits on a closed three-sphere advancing through it, and time is obtained by Osterwalder–Schrader reconstruction. Field configurations of the four-space are then the physical objects and their weights are probabilities. Reflection positivity, which reconstruction needs, holds at every $\\bar\\theta$. Positivity of the weights does not: with the weak force switched off it holds only at $\\bar\\theta = 0$. We prove this at a finite cutoff, for overlap quarks on the Hurwitz lattice, in every gauge field and for every positive Higgs profile. The Kobayashi–Maskawa phase survives, since it enters only through the weak force. The same condition removes every elementary pseudoscalar that couples to $F\\tilde F$ or whose value turns the phase of the quarks' determinant: the Peccei–Quinn field of the KSVZ and DFSZ axions, and the CP-odd Higgs particle of a second doublet. A field whose turns cancel between quarks is allowed, and does nothing for strong CP. Composite ones such as the neutral pion are untouched, and the cosmic microwave background's isotropic polarisation rotation is zero. Weak interactions feed back $\\bar\\theta \\approx 10^{-16}$, so the neutron's moment should be near $10^{-32}$ to $10^{-31}\\,e$ cm. For induced gravity, a self-dual instanton carries no classical stress and its trace anomaly softens the gravitational kernel, which stays positive at the instanton's centre only if its size exceeds $(24b)^{1/4}/\\Lambda$, about four lattice spacings ($0.93$ Planck lengths for pure $SU(3)$). The wall's lattice sets a second, lower floor: an instanton smaller than about two thirds of a spacing, $0.16$ Planck lengths, has no zero mode and carries no winding, at every value of the overlap's mass parameter that the wall allows; that floor is higher towards the bottom of the range. This paper: concept DOI 10.5281/zenodo.25716897. The verification bundle carries the paper's source, its verification scripts (tests 277, 285, 700 and 3075) and their run log; Appendix V of the paper indexes every displayed result against them. Also on aiXiv 2612.11817, Hexagon hexagon:2612.10668 and alphaXiv. The paper, its scripts and their run log are also in the public repository, papers/physics/P4. The author's other work is archived at concept DOI 10.5281/zenodo.21264118. Version 1.1 restricts the pseudoscalar claim to fields that turn an uncancelled phase of the quark determinant, gives the up/down reason from the photon's charges and the unequal masses, proves Proposition 7's floor from the wall (test 776) and realises winding one on the wall's lattice. The kernel is written with the sign its action gives, $K = \\sigma\\delta - T$ (derivation, Proposition 34k.1): matter stiffens the advance to $\\sigma + \\rho$ and slackens the leaf to $\\sigma - p$, so the kernel caps stress, and the density cap rests on the wall on the leaf's shape. So the anomaly softens the kernel, and Proposition 6 gives the floor it sets, $R > (24b)^{1/4}/\\Lambda$, above the lattice's. Dürr–Hoelbling and Edwards–Heller–Narayanan are cited.",
+"arxiv": "",
+"journal_version": false,
+"created": "2026-12-29",
+"fit": 0.0,
+"gate": 1.0,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [],
+"isme": false,
+"coauthors": [],
+"your_topics": [
+"Particle physics theoretical and experimental studies"
+],
+"parts": [
+0.0,
+0.0,
+0.0,
+0.0,
+0.8
+],
+"score": 8.0,
+"nrefs": 6
 },
 {
 "id": "W7225436834",
@@ -12771,7 +12827,7 @@
 ],
 "topE": [
 [
-0.06499885764624055,
+0.06499885764624054,
 "W3115169313"
 ],
 [
@@ -13575,7 +13631,7 @@
 ],
 "topR": [
 [
-0.03506548582016894,
+0.03506548582016893,
 "W2629818931"
 ],
 [
@@ -14399,62 +14455,6 @@
 "nrefs": 11
 },
 {
-"id": "W7254850558",
-"doi": "10.5281/zenodo.25681385",
-"title": "The Double Circles of Finite N-Field Theory: Circular Diagram with Aperture Nailing and Two Loop Sunset Diagram",
-"date": "2026-12-27",
-"type": "article",
-"venue": "Zenodo (CERN European Organization for Nuclear Research)",
-"url": "https://doi.org/10.5281/zenodo.25681385",
-"authors": [
-"wangchao"
-],
-"author_ids": [
-"A5152033782"
-],
-"topics": [
-[
-"T10048",
-"Particle physics theoretical and experimental studies",
-0.4047999978065491
-],
-[
-"T12516",
-"Advanced Mathematical Theories and Applications",
-0.186599999666214
-],
-[
-"T10025",
-"Black Holes and Theoretical Physics",
-0.04989999905228615
-]
-],
-"abstract": "",
-"arxiv": "",
-"journal_version": false,
-"created": "2026-12-28",
-"fit": 0.0,
-"gate": 1.0,
-"citR": [],
-"citE": [],
-"topR": [],
-"topE": [],
-"isme": false,
-"coauthors": [],
-"your_topics": [
-"Particle physics theoretical and experimental studies"
-],
-"parts": [
-0.0,
-0.0,
-0.0,
-0.0,
-0.64
-],
-"score": 6.4,
-"nrefs": 0
-},
-{
 "id": "W7255091275",
 "doi": "10.22323/1.544.0518",
 "title": "Higgs physics at the Muon Collider with a detailed detector simulation",
@@ -14678,7 +14678,7 @@
 ],
 "topE": [
 [
-0.03942763631255975,
+0.039427636312559744,
 "W2124410456"
 ],
 [
@@ -14758,7 +14758,7 @@
 ],
 "topE": [
 [
-0.08961424849208506,
+0.08961424849208509,
 "W7221980379"
 ],
 [
@@ -16189,7 +16189,7 @@
 ],
 "topE": [
 [
-0.031100963990422857,
+0.031100963990422864,
 "W3194505134"
 ],
 [
@@ -17454,6 +17454,90 @@
 "nrefs": 26
 },
 {
+"id": "W7255044681",
+"doi": "10.48550/arxiv.2612.44706",
+"title": "Two-loop renormalization of light-ray number detectors and one-point multiplicity correlators",
+"date": "2026-12-28",
+"type": "preprint",
+"venue": "arXiv",
+"url": "https://arxiv.org/abs/2612.44706",
+"authors": [
+"Zhan Wang"
+],
+"author_ids": [
+"A5171190734"
+],
+"topics": [
+[
+"T10224",
+"Quantum Chromodynamics and Particle Interactions",
+0.9247999787330627
+],
+[
+"T10048",
+"Particle physics theoretical and experimental studies",
+0.05050000175833702
+],
+[
+"T10527",
+"High-Energy Particle Collisions Research",
+0.01489999983459711
+]
+],
+"abstract": "The hard-scale dependence of hadron multiplicity is calculable by matching the hadron-number flux onto light-ray detectors at the intersection where the quark and gluon DGLAP detectors meet a bilocal BFKL detector. We renormalize this detector system at two loops in SU$(N_c)$ QCD with $n_f$ flavors from analytic $\\mathrm{SCET}_{\\mathrm{II}}$ matrix elements computed with EFTrix. For both quark and gluon sources, all poles factorize into an energy-flow source factor and a universal detector counterterm $Z_D$, closing an overdetermined system once a parent-dependent pair-collinear residue and a correlated double-soft $q\\bar q$ contribution mixing into $D_{\\log}$ are included. From $Z_D$ we derive the two-loop evolution generator $Γ_D$ in the intersection scheme, expanding its trajectories in $\\sqrt{α_s}$ through $\\mathcal O(α_s^2)$ and organizing detector evolution at N$^3$LL accuracy. Converting to fixed-$N$ $\\overline{\\mathrm{MS}}$ evolution at $N=1-δ$ reproduces the small-$x$ poles of the NLO and NNLO timelike splitting functions and the two-loop BFKL detector anomalous dimension. At $δ=0$, we obtain coordinate-independent multiplicity scaling laws through $\\mathcal O(α_s^2)$, completing the $C_F$-dependent color structures of the $\\overline{\\mathrm{MS}}$ first-moment growth rate and isolating the soft $q\\bar q$ contribution absent from the generating-functional equations. We apply this evolution to the one-point multiplicity correlator in deep-inelastic scattering near the current direction at N$^3$LL and in $e^+e^-$ and $pp$ jets at NNLL, and compare the resummed predictions with PYTHIA 8.",
+"arxiv": "2612.44706",
+"journal_version": false,
+"created": "2026-12-30",
+"fit": 0.107,
+"gate": 1.0,
+"citR": [],
+"citE": [
+"W2110999179"
+],
+"topR": [
+[
+0.00709557091813035,
+"W2345517140"
+],
+[
+0.004082491843972102,
+"W2742667923"
+],
+[
+0.0038936875228091855,
+"W2758844066"
+]
+],
+"topE": [
+[
+0.027200701377902304,
+"W2132653891"
+],
+[
+0.01951363132190521,
+"W2125102738"
+],
+[
+0.01858804629427272,
+"W2081072710"
+]
+],
+"isme": false,
+"coauthors": [],
+"your_topics": [
+"Particle physics theoretical and experimental studies"
+],
+"parts": [
+0.06,
+0.02,
+0.08,
+0.0,
+0.05
+],
+"score": 4.3,
+"nrefs": 113
+},
+{
 "id": "W7233533957",
 "doi": "10.22323/1.544.0368",
 "title": "Probing the $t\\bar{t}$ threshold at CMS",
@@ -17595,90 +17679,6 @@
 ],
 "score": 4.3,
 "nrefs": 23
-},
-{
-"id": "W7255044681",
-"doi": "10.48550/arxiv.2612.44706",
-"title": "Two-loop renormalization of light-ray number detectors and one-point multiplicity correlators",
-"date": "2026-12-28",
-"type": "preprint",
-"venue": "arXiv",
-"url": "https://arxiv.org/abs/2612.44706",
-"authors": [
-"Zhan Wang"
-],
-"author_ids": [
-"A5171190734"
-],
-"topics": [
-[
-"T10224",
-"Quantum Chromodynamics and Particle Interactions",
-0.9247999787330627
-],
-[
-"T10048",
-"Particle physics theoretical and experimental studies",
-0.05050000175833702
-],
-[
-"T10527",
-"High-Energy Particle Collisions Research",
-0.01489999983459711
-]
-],
-"abstract": "The hard-scale dependence of hadron multiplicity is calculable by matching the hadron-number flux onto light-ray detectors at the intersection where the quark and gluon DGLAP detectors meet a bilocal BFKL detector. We renormalize this detector system at two loops in SU$(N_c)$ QCD with $n_f$ flavors from analytic $\\mathrm{SCET}_{\\mathrm{II}}$ matrix elements computed with EFTrix. For both quark and gluon sources, all poles factorize into an energy-flow source factor and a universal detector counterterm $Z_D$, closing an overdetermined system once a parent-dependent pair-collinear residue and a correlated double-soft $q\\bar q$ contribution mixing into $D_{\\log}$ are included. From $Z_D$ we derive the two-loop evolution generator $Γ_D$ in the intersection scheme, expanding its trajectories in $\\sqrt{α_s}$ through $\\mathcal O(α_s^2)$ and organizing detector evolution at N$^3$LL accuracy. Converting to fixed-$N$ $\\overline{\\mathrm{MS}}$ evolution at $N=1-δ$ reproduces the small-$x$ poles of the NLO and NNLO timelike splitting functions and the two-loop BFKL detector anomalous dimension. At $δ=0$, we obtain coordinate-independent multiplicity scaling laws through $\\mathcal O(α_s^2)$, completing the $C_F$-dependent color structures of the $\\overline{\\mathrm{MS}}$ first-moment growth rate and isolating the soft $q\\bar q$ contribution absent from the generating-functional equations. We apply this evolution to the one-point multiplicity correlator in deep-inelastic scattering near the current direction at N$^3$LL and in $e^+e^-$ and $pp$ jets at NNLL, and compare the resummed predictions with PYTHIA 8.",
-"arxiv": "2612.44706",
-"journal_version": false,
-"created": "2026-12-30",
-"fit": 0.107,
-"gate": 1.0,
-"citR": [],
-"citE": [
-"W2110999179"
-],
-"topR": [
-[
-0.00709557091813035,
-"W2345517140"
-],
-[
-0.004082491843972102,
-"W2742667923"
-],
-[
-0.0038936875228091855,
-"W2758844066"
-]
-],
-"topE": [
-[
-0.027200701377902304,
-"W2132653891"
-],
-[
-0.01951363132190521,
-"W2125102738"
-],
-[
-0.01858804629427272,
-"W2081072710"
-]
-],
-"isme": false,
-"coauthors": [],
-"your_topics": [
-"Particle physics theoretical and experimental studies"
-],
-"parts": [
-0.06,
-0.02,
-0.08,
-0.0,
-0.05
-],
-"score": 4.3,
-"nrefs": 113
 },
 {
 "id": "W7254853380",
@@ -18291,118 +18291,6 @@
 "nrefs": 3
 },
 {
-"id": "W7254910188",
-"doi": "10.5281/zenodo.25716947",
-"title": "CPT and spin–statistics from the turns of a square: two theorems at finite lattice spacing, and exact CPT at an ultraviolet wall",
-"date": "2026-12-28",
-"type": "preprint",
-"venue": "Zenodo (CERN European Organization for Nuclear Research)",
-"url": "https://doi.org/10.5281/zenodo.25716947",
-"authors": [
-"Jay Thrussell"
-],
-"author_ids": [
-"A5149201535"
-],
-"topics": [
-[
-"T10048",
-"Particle physics theoretical and experimental studies",
-0.249099999666214
-],
-[
-"T11960",
-"Relativity and Gravitational Theory",
-0.23880000412464142
-],
-[
-"T11683",
-"Quantum and Classical Electrodynamics",
-0.19290000200271606
-]
-],
-"abstract": "CPT symmetry and the link between spin and statistics are proved in relativistic field theory from Lorentz boosts, continued to complex values. A physical short-distance cutoff breaks the boosts. What happens to the two theorems there? In flat Euclidean four-space, with time obtained by reflection-positive reconstruction, neither needs a boost. Each needs one turn in a plane that contains the direction to be continued to time. If the measure is invariant under a half turn, the half turn followed by the reflection is an antiunitary symmetry of the reconstructed theory. It commutes with the transfer matrix, keeps momentum and reverses charge. That is CPT. If the measure is invariant under a quarter turn, a field that changes sign under the full turn must be a fermion, and one that does not must be a boson. The proofs take a few lines and hold at finite lattice spacing, with interactions, for every spin. We apply them to a programme in which space is a closed three-sphere advancing through flat four-space, with a physical cutoff. On its lattice, the Hurwitz quaternions, both turns are exact. So CPT holds at the cutoff itself although boosts do not, every CPT-odd term is absent at every dimension, and particle and antiparticle masses are equal by the lattice's symmetry alone, and interacting fermions are reflection positive there with the leaf in the sum, so CPT acts on their states as well. A known way for chiral gauge theories to lose CPT needs a loop in space that cannot be shrunk, and a three-sphere has none. A particle and an antiparticle that differ in mass, at any precision, would refute the programme. This paper: concept DOI 10.5281/zenodo.25716947. The verification bundle carries the paper's source, its verification scripts (tests 148, 656, 657, 700, 3022 and 3076 and p9_checks.py) and their run log; Appendix V of the paper indexes every displayed result against them. The paper, its scripts and their run log are also in the public repository, papers/physics/P9. The author's other work is archived at concept DOI 10.5281/zenodo.21264118.",
-"arxiv": "",
-"journal_version": false,
-"created": "2026-12-29",
-"fit": 0.0,
-"gate": 1.0,
-"citR": [],
-"citE": [],
-"topR": [],
-"topE": [],
-"isme": false,
-"coauthors": [],
-"your_topics": [
-"Particle physics theoretical and experimental studies"
-],
-"parts": [
-0.0,
-0.0,
-0.0,
-0.0,
-0.37
-],
-"score": 3.7,
-"nrefs": 4
-},
-{
-"id": "W7254829403",
-"doi": "10.5281/zenodo.25677643",
-"title": "Framework version λ_d to Tc conversion: Breaking the Strong Coupling Bottleneck",
-"date": "2026-12-27",
-"type": "article",
-"venue": "Zenodo (CERN European Organization for Nuclear Research)",
-"url": "https://doi.org/10.5281/zenodo.25677643",
-"authors": [
-"wangchao"
-],
-"author_ids": [
-"A5152033782"
-],
-"topics": [
-[
-"T10224",
-"Quantum Chromodynamics and Particle Interactions",
-0.17900000512599945
-],
-[
-"T10048",
-"Particle physics theoretical and experimental studies",
-0.13650000095367432
-],
-[
-"T10591",
-"Theoretical and Computational Physics",
-0.05640000104904175
-]
-],
-"abstract": "",
-"arxiv": "",
-"journal_version": false,
-"created": "2026-12-28",
-"fit": 0.0,
-"gate": 1.0,
-"citR": [],
-"citE": [],
-"topR": [],
-"topE": [],
-"isme": false,
-"coauthors": [],
-"your_topics": [
-"Particle physics theoretical and experimental studies"
-],
-"parts": [
-0.0,
-0.0,
-0.0,
-0.0,
-0.37
-],
-"score": 3.7,
-"nrefs": 0
-},
-{
 "id": "W7254853395",
 "doi": "10.5281/zenodo.25687767",
 "title": "Exact local mass-square non-identifiability at finite retarding menus: A moment-constrained continuous molecular final-state model with finite-width transmission",
@@ -18596,15 +18484,15 @@
 ],
 "topE": [
 [
-0.0282097486857522,
+0.028209748685752205,
 "W7225829134"
 ],
 [
-0.014460313695951965,
+0.014460313695951962,
 "W7152441357"
 ],
 [
-0.013815652489987498,
+0.013815652489987496,
 "W7206169807"
 ]
 ],
@@ -19322,6 +19210,75 @@
 "nrefs": 35
 },
 {
+"id": "W7254832371",
+"doi": "10.5281/zenodo.25697446",
+"title": "A lower bound on the number of hidden Standard Model copies from the Bullet Cluster",
+"date": "2026-12-27",
+"type": "preprint",
+"venue": "Zenodo (CERN European Organization for Nuclear Research)",
+"url": "https://doi.org/10.5281/zenodo.25697446",
+"authors": [
+"Mohamed Diop Abbi"
+],
+"author_ids": [
+"A5164139286"
+],
+"topics": [
+[
+"T11090",
+"Dark Matter and Cosmic Phenomena",
+0.9672999978065491
+],
+[
+"T10026",
+"Galaxies: Formation, Evolution, Phenomena",
+0.01769999973475933
+],
+[
+"T10095",
+"Cosmology and Gravitation Theories",
+0.009700000286102295
+]
+],
+"abstract": "Preliminary note. If dark matter is ordinary matter in many hidden copies of the Standard Model, merging galaxy clusters should brake it through collective plasma effects. For the Bullet Cluster we estimate that at least about 10^22 ionised copies are needed. The estimate extrapolates small simulations with a reduced mass ratio. It is a limit, not evidence that hidden copies exist. Calculations, code and text were produced with an AI assistant. Not peer reviewed.",
+"arxiv": "",
+"journal_version": false,
+"created": "2026-12-28",
+"fit": 0.028,
+"gate": 0.28,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [
+[
+0.018513991398555092,
+"W4399404957"
+],
+[
+0.017290549752272965,
+"W7125705324"
+],
+[
+0.007805241059077589,
+"W4225346164"
+]
+],
+"isme": false,
+"coauthors": [],
+"your_topics": [
+"Dark Matter and Cosmic Phenomena"
+],
+"parts": [
+0.0,
+0.0,
+0.05,
+0.0,
+0.97
+],
+"score": 2.9,
+"nrefs": 11
+},
+{
 "id": "W7204365394",
 "doi": "10.22323/1.544.0512",
 "title": "Search for rare and lepton-flavor-violating Higgs boson decays at the ATLAS experiment",
@@ -19402,73 +19359,60 @@
 "nrefs": 5
 },
 {
-"id": "W7254832371",
-"doi": "10.5281/zenodo.25697446",
-"title": "A lower bound on the number of hidden Standard Model copies from the Bullet Cluster",
+"id": "W7254829403",
+"doi": "10.5281/zenodo.25677643",
+"title": "The Framework λ_d→Tc Conversion: Breaking the Strong-Coupling Bottleneck",
 "date": "2026-12-27",
-"type": "preprint",
+"type": "article",
 "venue": "Zenodo (CERN European Organization for Nuclear Research)",
-"url": "https://doi.org/10.5281/zenodo.25697446",
+"url": "https://doi.org/10.5281/zenodo.25677643",
 "authors": [
-"Mohamed Diop Abbi"
+"wangchao"
 ],
 "author_ids": [
-"A5164139286"
+"A5152033782"
 ],
 "topics": [
 [
-"T11090",
-"Dark Matter and Cosmic Phenomena",
-0.9672999978065491
+"T10224",
+"Quantum Chromodynamics and Particle Interactions",
+0.32760000228881836
 ],
 [
-"T10026",
-"Galaxies: Formation, Evolution, Phenomena",
-0.01769999973475933
+"T10048",
+"Particle physics theoretical and experimental studies",
+0.15160000324249268
 ],
 [
-"T10095",
-"Cosmology and Gravitation Theories",
-0.009700000286102295
+"T10591",
+"Theoretical and Computational Physics",
+0.03579999879002571
 ]
 ],
-"abstract": "Preliminary note. If dark matter is ordinary matter in many hidden copies of the Standard Model, merging galaxy clusters should brake it through collective plasma effects. For the Bullet Cluster we estimate that at least about 10^22 ionised copies are needed. The estimate extrapolates small simulations with a reduced mass ratio. It is a limit, not evidence that hidden copies exist. Calculations, code and text were produced with an AI assistant. Not peer reviewed.",
+"abstract": "",
 "arxiv": "",
 "journal_version": false,
 "created": "2026-12-28",
-"fit": 0.028,
-"gate": 0.28,
+"fit": 0.0,
+"gate": 1.0,
 "citR": [],
 "citE": [],
 "topR": [],
-"topE": [
-[
-0.018513991398555092,
-"W4399404957"
-],
-[
-0.017290549752272965,
-"W7125705324"
-],
-[
-0.007805241059077589,
-"W4225346164"
-]
-],
+"topE": [],
 "isme": false,
 "coauthors": [],
 "your_topics": [
-"Dark Matter and Cosmic Phenomena"
+"Particle physics theoretical and experimental studies"
 ],
 "parts": [
 0.0,
 0.0,
-0.05,
 0.0,
-0.97
+0.0,
+0.29
 ],
 "score": 2.9,
-"nrefs": 11
+"nrefs": 0
 },
 {
 "id": "W7254845221",
@@ -19925,6 +19869,63 @@
 ],
 "score": 2.8,
 "nrefs": 99
+},
+{
+"id": "W7254888455",
+"doi": "10.5281/zenodo.25716902",
+"title": "Neutrinos on a closed leaf: one length for every oscillation phase, no net CP asymmetry from heavy partners, and the mass sum in a closed universe",
+"date": "2026-12-28",
+"type": "preprint",
+"venue": "Zenodo (CERN European Organization for Nuclear Research)",
+"url": "https://doi.org/10.5281/zenodo.25716902",
+"authors": [
+"Jay Thrussell"
+],
+"author_ids": [
+"A5149201535"
+],
+"topics": [
+[
+"T10921",
+"Neutrino Physics Research",
+0.948199987411499
+],
+[
+"T10048",
+"Particle physics theoretical and experimental studies",
+0.03099999949336052
+],
+[
+"T10095",
+"Cosmology and Gravitation Theories",
+0.012500000186264515
+]
+],
+"abstract": "We ask what a geometric base fixes about neutrinos when their masses and mixings are measured inputs. Space is a closed three-sphere advancing through flat Euclidean four-space, and time is obtained by Osterwalder–Schrader reconstruction. First, the oscillation phase. The four-space kernel of a massive field between two static lines is $e^{-\\kappa L}/4\\pi L$, with $\\kappa$ the hypotenuse of frequency and mass, and it turns into $e^{ipL}/4\\pi L$. No trajectories enter, so the old factor of two cannot arise. In any gravitational field the phase difference is $-\\tfrac12\\Delta m^2$ times one length, the affine length of the light ray: $L/E$ in flat space, an integral of the light-focusing factor in a star, and a finite length to the edge of the observable universe. Second, CP. The base's premise, that field configurations carry real positive weights once the weak force is switched off, already sets the strong angle to zero. Applied to a seesaw, the premise holds when $Y^\\dagger Y$, the one combination of the couplings that the weight sees, is real. Every CP-odd part of the weight vanishes when the couplings are real up to CP parities, and outside that class it does not vanish at any coupling computed. Heavy-neutrino decay, summed over flavours, then leaves no matter excess. Flavour by flavour it can, so flavoured leptogenesis stays open. Third, the masses. Closed curvature and neutrino mass shorten the distance to the microwave background together, so a closed universe tightens the bound on the mass sum. DESI DR2 with Planck's distance priors gives 0.195 eV when flat and 0.167 eV averaged over closed ones. A large leaf looks flat, and there the base shares flat $\\Lambda$CDM's limits. This paper: concept DOI 10.5281/zenodo.25716902. The verification bundle carries the paper's source, its verification scripts (tests 322, 656, 657, 658, 700, 3027 and 3088) and their run log; Appendix V of the paper indexes every displayed result against them. Also on aiXiv 2612.11819, Hexagon hexagon:2612.10669 and alphaXiv. The paper, its scripts and their run log are also in the public repository, papers/physics/P5. The author's other work is archived at concept DOI 10.5281/zenodo.21264118. Version 1.1 is retitled, no net CP asymmetry from heavy partners; the light-mixing clause is removed (test 775); Theorem 3 part 3 says every CP-odd part vanishes exactly when $z^2$ is real, which is $Y = VRd$.",
+"arxiv": "",
+"journal_version": false,
+"created": "2026-12-29",
+"fit": 0.0,
+"gate": 1.0,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [],
+"isme": false,
+"coauthors": [],
+"your_topics": [
+"Neutrino Physics Research",
+"Particle physics theoretical and experimental studies"
+],
+"parts": [
+0.0,
+0.0,
+0.0,
+0.0,
+0.27
+],
+"score": 2.7,
+"nrefs": 8
 },
 {
 "id": "W7255038095",
@@ -20493,63 +20494,6 @@
 ],
 "score": 2.6,
 "nrefs": 6
-},
-{
-"id": "W7254888455",
-"doi": "10.5281/zenodo.25716902",
-"title": "Neutrinos on a closed leaf: one length for every oscillation phase, no CP violation from heavy partners, and the mass sum in a closed universe",
-"date": "2026-12-28",
-"type": "preprint",
-"venue": "Zenodo (CERN European Organization for Nuclear Research)",
-"url": "https://doi.org/10.5281/zenodo.25716902",
-"authors": [
-"Jay Thrussell"
-],
-"author_ids": [
-"A5149201535"
-],
-"topics": [
-[
-"T10921",
-"Neutrino Physics Research",
-0.9804999828338623
-],
-[
-"T10095",
-"Cosmology and Gravitation Theories",
-0.00989999994635582
-],
-[
-"T10048",
-"Particle physics theoretical and experimental studies",
-0.00570000009611249
-]
-],
-"abstract": "We ask what a geometric base fixes about neutrinos when their masses and mixings are measured inputs. Space is a closed three-sphere advancing through flat Euclidean four-space, and time is obtained by Osterwalder–Schrader reconstruction. First, the oscillation phase. The four-space kernel of a massive field between two static lines is $e^{-\\kappa L}/4\\pi L$, with $\\kappa$ the hypotenuse of frequency and mass, and it turns into $e^{ipL}/4\\pi L$. No trajectories enter, so the old factor of two cannot arise. In any gravitational field the phase difference is $-\\tfrac12\\Delta m^2$ times one length, the affine length of the light ray: $L/E$ in flat space, an integral of the light-focusing factor in a star, and a finite length to the edge of the observable universe. Second, CP. The base's premise, that field configurations carry real positive weights once the weak force is switched off, already sets the strong angle to zero. Applied to a seesaw, it makes the heavy partners' couplings real up to CP parities. Heavy neutrinos then have no CP violation of their own, and if they made the matter in the universe, the phases came from the light neutrinos' mixing. Third, the masses. Closed curvature and neutrino mass shorten the distance to the microwave background together, so a closed universe tightens the bound on the mass sum. DESI DR2 with Planck's distance priors gives 0.195 eV when flat and 0.167 eV averaged over closed ones. A large leaf looks flat, and there the base shares flat $\\Lambda$CDM's limits. This paper: concept DOI 10.5281/zenodo.25716902. The verification bundle carries the paper's source, its verification scripts (tests 322, 656, 657, 658, 700, 3027 and 3088 and p5_checks.py) and their run log; Appendix V of the paper indexes every displayed result against them. The paper, its scripts and their run log are also in the public repository, papers/physics/P5. The author's other work is archived at concept DOI 10.5281/zenodo.21264118.",
-"arxiv": "",
-"journal_version": false,
-"created": "2026-12-29",
-"fit": 0.0,
-"gate": 1.0,
-"citR": [],
-"citE": [],
-"topR": [],
-"topE": [],
-"isme": false,
-"coauthors": [],
-"your_topics": [
-"Neutrino Physics Research",
-"Particle physics theoretical and experimental studies"
-],
-"parts": [
-0.0,
-0.0,
-0.0,
-0.0,
-0.25
-],
-"score": 2.5,
-"nrefs": 8
 },
 {
 "id": "W7214733704",
@@ -21690,7 +21634,7 @@
 "W2507653005"
 ],
 [
-0.02507856261991835,
+0.025078562619918355,
 "W7130508955"
 ]
 ],
@@ -21708,86 +21652,6 @@
 ],
 "score": 2.2,
 "nrefs": 19
-},
-{
-"id": "W7254902399",
-"doi": "10.5281/zenodo.25721321",
-"title": "Analytical Derivation of Non–Perturbative Thresholds, Fermion Sectoral Suppression, and Phase Coherence on the Discrete 4D Hyperscreen (ℳ, 𝒞). Semi–Analytical Closure of Gauge Unification, Flavor Hierarchies, and Isochronic Decoherence on the Voronoi–Delaunay Complex",
-"date": "2026-12-28",
-"type": "article",
-"venue": "Zenodo (CERN European Organization for Nuclear Research)",
-"url": "https://doi.org/10.5281/zenodo.25721321",
-"authors": [
-"Robert Wójcik"
-],
-"author_ids": [
-"A5018395274"
-],
-"topics": [
-[
-"T10048",
-"Particle physics theoretical and experimental studies",
-0.6942999958992004
-],
-[
-"T12516",
-"Advanced Mathematical Theories and Applications",
-0.19709999859333038
-],
-[
-"T11415",
-"Noncommutative and Quantum Gravity Theories",
-0.07289999723434448
-]
-],
-"abstract": "Discrete 4D Hyperscreen (ℳ, 𝒞) Research Series — Technical Supplement V. Building upon the geometric–informational spacetime framework (ℳ, 𝒞) with compact hyperspherical topology ℳ ≅ S⁴ and sub–Planckian cellular granularity ℓ₀ = ε₀ ℓₚ ≪ ℓₚ this technical supplement presents semi–analytical derivations for three phenomenological parameter sets previously introduced via effective scaling ansätze across Papers I–IV Trans–Planckian Gauge Unification Thresholds. Using Discrete Exterior Calculus (DEC), 4D Poisson–Voronoi combinatorial invariants (Meijering–Miles numbers), and tadpole–improved Wilson plaquette expansions on the Voronoi–Delaunay complex 𝒦(𝒞), we derive the non–perturbative threshold coefficients Ageom ≈ 19.50, Bnon-Ab ≈ 34.59, and Dnon-Ab ≈ 1.32, reconciling the Standard Model gauge couplings at the cellular cutoff E₀ = Eₚ/ε₀ without arbitrary free parameters. Fermion Mass Hierarchies and CKM Mixing. Solving the Laplace–Beltrami boundary harmonic eigenvalue problem on S¹ × S³ alongside simplicial localization exponents δs we derive the Cabibbo hopping parameter λc = e⁻¹·⁵ ≈ 0.2231, the down–type quark and charged–lepton mass spectra, and the hierarchical structure of the CKM quark–mixing matrix. Isochronic Phase Coherence Horizon. Applying the random phase–screen approximation to massless Cayley quantum walks across Erlang edge–length fluctuations, we derive the coherence length Lcoh = κcoh ℓEW ε₀⁻ᵞ with γ ≈ 1.38 and κcoh ~ 𝒪(1), confirming the planetary–scale coherence bound for receiverless matter transfer.",
-"arxiv": "",
-"journal_version": false,
-"created": "2026-12-29",
-"fit": 0.01,
-"gate": 0.1,
-"citR": [],
-"citE": [
-"W4401211033"
-],
-"topR": [
-[
-0.07497329706760261,
-"W4404120433"
-],
-[
-0.07088023252211262,
-"W4410303288"
-]
-],
-"topE": [
-[
-0.13411310735277976,
-"W7204769363"
-],
-[
-0.10731049814058595,
-"W4417459817"
-],
-[
-0.10545360519936639,
-"W7155399845"
-]
-],
-"isme": false,
-"coauthors": [],
-"your_topics": [
-"Particle physics theoretical and experimental studies"
-],
-"parts": [
-0.06,
-0.21,
-0.38,
-0.0,
-0.72
-],
-"score": 2.2,
-"nrefs": 1
 },
 {
 "id": "W7254902695",
@@ -21941,6 +21805,86 @@
 ],
 "score": 2.2,
 "nrefs": 98
+},
+{
+"id": "W7254902399",
+"doi": "10.5281/zenodo.25721321",
+"title": "Analytical Derivation of Non–Perturbative Thresholds, Fermion Sectoral Suppression, and Phase Coherence on the Discrete 4D Hyperscreen (ℳ, 𝒞). Semi–Analytical Closure of Gauge Unification, Flavor Hierarchies, and Isochronic Decoherence on the Voronoi–Delaunay Complex",
+"date": "2026-12-28",
+"type": "article",
+"venue": "Zenodo (CERN European Organization for Nuclear Research)",
+"url": "https://doi.org/10.5281/zenodo.25721321",
+"authors": [
+"Robert Wójcik"
+],
+"author_ids": [
+"A5018395274"
+],
+"topics": [
+[
+"T10048",
+"Particle physics theoretical and experimental studies",
+0.5990999937057495
+],
+[
+"T12516",
+"Advanced Mathematical Theories and Applications",
+0.2985999882221222
+],
+[
+"T11415",
+"Noncommutative and Quantum Gravity Theories",
+0.06239999830722809
+]
+],
+"abstract": "Discrete 4D Hyperscreen (ℳ, 𝒞) Series This technical supplement provides semi-analytical derivations for the microscopic parameters of the discrete 4D hyperscreen framework using 4D Poisson–Voronoi combinatorics, boundary harmonic analysis on S¹ × S³ and random phase-screen statistics. First, Discrete Exterior Calculus and tadpole-improved Wilson plaquette expansions yield the trans-Planckian gauge threshold coefficients (Ageom ≈ 19.50, Bnon-Ab ≈ 34.59, and Dnon-Ab ≈ 1.32) that bridge the coupling separation Δα⁻¹(E₀) ≈ 92.38 at the cellular cutoff E₀. Second, boundary harmonic tunneling derives the Cabibbo hopping parameter (λc = e–3/2 ≈ 0.2231) down-type quark and charged-lepton mass hierarchies, and the CKM mixing structure. Finally, random phase-screen analysis of Cayley quantum walks derives the isochronic coherence length Lcoh ≈ 4.1 × 107 m (γ ≈ 1.38) supported by direct Monte Carlo sampling of Poisson–Voronoi edge variance (ηₚMC = 0.131 ± 0.001)",
+"arxiv": "",
+"journal_version": false,
+"created": "2026-12-29",
+"fit": 0.01,
+"gate": 0.1,
+"citR": [],
+"citE": [
+"W4401211033"
+],
+"topR": [
+[
+0.07497329706760261,
+"W4404120433"
+],
+[
+0.07088023252211262,
+"W4410303288"
+]
+],
+"topE": [
+[
+0.13411310735277976,
+"W7204769363"
+],
+[
+0.10731049814058595,
+"W4417459817"
+],
+[
+0.10545360519936639,
+"W7155399845"
+]
+],
+"isme": false,
+"coauthors": [],
+"your_topics": [
+"Particle physics theoretical and experimental studies"
+],
+"parts": [
+0.06,
+0.21,
+0.38,
+0.0,
+0.63
+],
+"score": 2.1,
+"nrefs": 1
 },
 {
 "id": "W7255057148",
@@ -22134,7 +22078,7 @@
 0.02290000021457672
 ]
 ],
-"abstract": "From quarks to the proton, to nuclei and to neutron stars: the same few pieces, from the magnetism of one nucleon to what holds up a star. What keeps the laws of nature the same, and why can they be written in mathematics? Drop a stone: it falls as it fell in the time of the dinosaurs, by the same formula, and nobody enforces it. The answer of MM: things and laws are not two. Matter does not follow logical relations, it is made of them. A logical relation does not wear out and does not change: this is why the laws hold. And they can be written in mathematics, because mathematics is the language of logical relations. Mathematical Materiality (MM) is the attempt to find the numerical evidence for this thesis. To understand MM, start here: https://doi.org/10.5281/zenodo.23535916. It is the overview of the whole idea. You can help. You do not need to agree with MM: it is enough that someone checks the numbers. If you know someone interested in the subject, or who could check the calculations, send them the same link. You can mention MM in a physics forum, where the rules allow, or point it out to a magazine or a science journalist. This record. Three quarks treated as identical copies, a wall that encloses them, the light of colour between them and a pion that comes and goes. With these pieces it computes how wide the magnetism of the proton and of the neutron is, what pushes two nucleons apart, what holds them together, and what a third nucleon adds in nuclei. It also treats the masses: why particles made of two and of three quarks climb by the same step, why the pion is so light, and what it costs two quarks to turn the same way. Version 3.22.2 takes the same pieces to five other fields: how long heavy particles live, the quarks inside nuclei, two top quarks at threshold, the collisions between particles, and what is born when the wire between two quarks breaks. Version 3.22.3 asks the same force what holds up a neutron star, and what is at its centre. Version 3.22.4 takes the quarks of the proton to the light of mesons, to the jets of particles, and to the light that bounces off a proton. Version 3.22.5 takes them to the excited states of the proton, to the weight of the neutron, to the collisions of heavy nuclei and to the magnet of the muon. Reading path: The four interactions · read with: the spin and the magnetism of the proton, MM 2.40, from nuclei to neutron stars, MM 3.04, the overview · all themes. MM noticeboard News: Gaia DR4. Two stars very far apart move with the mass that is counted from their light: 1.00 times (0.92 to 1.03) for 2,725 pairs, 1.05 ± 0.06 for 795 triples, with both velocities seen on the sky. It is the reading of MM 2.54. In MM dark matter belongs to the galaxy, not to its stars one by one. The four scores registered before the data (+11.13 to +18.16) stand: they measure one of the two velocities (MM 3.14). The Yang–Mills Millennium problem, as MM reads it. The prize asks for a proof that the strong force has a mass gap: nothing it creates can cost less than a fixed energy. In MM there is no space inside a nexus, so space has a grain; the experiments that “look inside the proton” do not go inside, they change the unit of observation. Proved on the lattice: if one small box passes a check, the gap stays open however many times the box is doubled; and on a coarse grain the check is passed, for two and three colours without quarks (computer-assisted). Measured by simulation (version 3.20.4): with two colours, boxes of three, four and five lattice steps begin to pass the check at the same size within the errors, about 0.9 fm: inside the region to which MM pointed. Proposed for testing (version 3.20.5): one condition under which the same box keeps passing the check on every finer lattice; it is proved for a free gas, and for the strong force it is still a conjecture. Open: the mass gap in continuous space, which the prize asks for. Record MM 3.20. From readers. Every check, for or against, becomes part of the assessment of MM, together with whoever makes it. Checks and objections sent to riverantares@gmail.com will be posted here, with the sender’s name if they wish. How the plausibility of MM links up. The general map of MM, in two chains. In the first, the same factor √3 enters galaxies, dark matter and galaxy clusters. In the second, the same ratio R of the weak to the strong force enters the neutron, the Higgs and the neutrinos. What agrees with the data: the two chains meet in the Hubble constant. MM gives 73.68; the measured local value is 73.50 ± 0.81 km/s/Mpc. The map also compares MM with eight rival theories. Map: English PDF · Italian PDF · record MM 2.92.2. The non-local phase: beyond space and time. In MM, “non-local” means not located in space and time; it does not mean action at a distance. The phase is in no place and at no instant, and is present in every part of reality. This is MM’s distinctive trait: the phase is the foundation of space, time, mass, forces and gravity, not only of entanglement. What agrees with the data: Bell experiments go up to the quantum limit, not beyond, and Pauli’s exclusion agrees in all the observed cases examined. Map: English PDF · Italian PDF · record MM 2.72.2. The four interactions and mass. In MM there are no particles and no forces to start with: everything takes shape only from a simple logical relation, the non-local phase. The four interactions are readings of one greatest common divisor (GCD), what space and time have in common. What agrees with the data: the electromagnetic and weak forces, read as one count, agree with each other. For the strong force the relation asks for the value 0.1174 ± 0.0008, within 1.4σ of all determinations (MM 3.12.1). Map: English PDF · Italian PDF · record MM overview. The Standard Model. The particles, piece by piece, as MM reads them. What agrees with the data: one reading rule gives the charges of one family of particles. With one angle, 13 of 13 quantities measured at the Z peak agree. Map: English PDF · Italian PDF · record MM 2.52.3. Cosmology. The history of the universe, piece by piece, as MM reads it. What agrees with the data: the measured ratio of dark to ordinary matter is 5.199; MM reads it as 3√3 = 5.196. The late acceleration of the universe is read as an effect of the observer’s clock, without dark energy, and describes the data better than the standard cosmological model. Map: English PDF · Italian PDF · record MM 2.32.2. From clocks. Five tests with atomic clocks, from a millimetre-sized sample to the orbits of two Galileo satellites, find that time slows with the same potential that governs the orbits, as the rule of MM 2.36 requires. The uncertainty of the comparison is 2.4 parts in 100,000 (MM 2.36). New to MM? The common introduction and the map of all the records are at the end of this page ↓ Content of this record Version 3.22.5 (30 December 2026). A new text, Four questions about quarks, takes the same pieces to four fields with precise data: the excited states of the proton, the weight of the neutron and of the proton, the collisions of heavy nuclei, the magnet of the muon. The other texts, their numbers and their files are unchanged. Version 3.22.4 had added the text on light and jets. Two nucleons attract each other from afar, repel each other from close by, and just manage to hold together in the deuteron. Many of them make nuclei, which pay a price for every neutron in excess. This record follows that line from one end to the other, starting from three quarks. The pieces were already in MM 2.40, for the spin and the magnetism of the proton; the question is how far they go when nothing new is brought in for each new problem. One nucleon The magnetism of the proton and that of the neutron come out 3 to 5 % below the measured values, with their ratio within 1 %, and the magnetism of the proton is as wide as measured. What was missing in MM 2.40.9 was motion: the nucleon turns with the pion around their common centre, the proton takes the kick of the light that hits it, and the cloud moves fast. The neutron comes out too wide. One nucleonHereMeasured, or computed on the lattice Magnetism of the proton, nuclear magnetons2.66–2.682.793 Magnetism of the neutron−1.84 to −1.85−1.913 The second over the first−0.69−0.685 Magnetic radius of the proton, fm0.86–0.870.851 ± 0.026 Magnetic radius of the neutron, fm0.890.864 ± 0.009 Charge radius of the neutron, squared, fm²−0.155 to −0.157−0.1155 ± 0.0017 Axial charge1.25–1.281.275 Intrinsic spin of the d quark−0.344 to −0.348−0.350 Two nucleons What pushes. When two nucleons overlap their quarks are identical copies, and copies change places; the exchange carries the light of colour with it, and this costs energy. A count of the copies gives the same order as the lattice for the six ways of joining two baryons, and the same single attraction. What holds. Two pions, with a Δ for an instant, attract. With one number taken from collisions between two nucleons, the deuteron holds together, and the calculation says why so weakly: with parallel spins the passage through a single Δ is forbidden. Two nucleonsHereMeasured Radius of the push, opposite and parallel spins, fm0.53, 0.410.49–0.56, as nuclei ask for Order of the six ways of joining two baryonsthe same as on the latticeHAL QCD calculation, 2012 Binding of the deuteron, MeV1.802.2246 Its radius, fm2.111.971 ± 0.006 Its quadrupole, fm²0.3050.2859 ± 0.0003 Light and collisions do not see the same width of the quarks: 0.58 to 0.62 fm the first, 0.43 ± 0.04 fm the second, with the true shape of the quarks. With that shape the collisions come out better, and the two widths stay apart. A third nucleon Matter made of neutrons alone is less bound than matter half neutrons and half protons, by 32 ± 1 MeV per nucleon: this is the cost of neutrons in excess. The measured collisions between two nucleons give 28.5. A pion that leaves one nucleon, turns a secon",
+"abstract": "From quarks to the proton, to nuclei and to neutron stars: the same few pieces, from the magnetism of one nucleon to what holds up a star. What keeps the laws of nature the same, and why can they be written in mathematics? Drop a stone: it falls as it fell in the time of the dinosaurs, by the same formula, and nobody enforces it. The answer of MM: things and laws are not two. Matter does not follow logical relations, it is made of them. A logical relation does not wear out and does not change: this is why the laws hold. And they can be written in mathematics, because mathematics is the language of logical relations. Mathematical Materiality (MM) is the attempt to find the numerical evidence for this thesis. To understand MM, start here: https://doi.org/10.5281/zenodo.23535916. It is the overview of the whole idea. You can help. You do not need to agree with MM: it is enough that someone checks the numbers. If you know someone interested in the subject, or who could check the calculations, send them the same link. You can mention MM in a physics forum, where the rules allow, or point it out to a magazine or a science journalist. This record. Three quarks treated as identical copies, a wall that encloses them, the light of colour between them and a pion that comes and goes. With these pieces it computes how wide the magnetism of the proton and of the neutron is, what pushes two nucleons apart, what holds them together, and what a third nucleon adds in nuclei. It also treats the masses: why particles made of two and of three quarks climb by the same step, why the pion is so light, and what it costs two quarks to turn the same way. Version 3.22.2 takes the same pieces to five other fields: how long heavy particles live, the quarks inside nuclei, two top quarks at threshold, the collisions between particles, and what is born when the wire between two quarks breaks. Version 3.22.3 asks the same force what holds up a neutron star, and what is at its centre. Version 3.22.4 takes the quarks of the proton to the light of mesons, to the jets of particles, and to the light that bounces off a proton. Version 3.22.5 takes them to the excited states of the proton, to the weight of the neutron, to the collisions of heavy nuclei and to the magnet of the muon. Reading path: The four interactions · read with: the spin and the magnetism of the proton, MM 2.40, from nuclei to neutron stars, MM 3.04, the overview · all themes. MM noticeboard News: Gaia DR4. Two stars very far apart move with the mass that is counted from their light: 1.00 times (0.92 to 1.03) for 2,725 pairs, 1.05 ± 0.06 for 795 triples, with both velocities seen on the sky. It is the reading of MM 2.54. In MM dark matter belongs to the galaxy, not to its stars one by one. The four scores registered before the data (+11.13 to +18.16) stand: they measure one of the two velocities (MM 3.14). The Yang–Mills Millennium problem, as MM reads it. The prize asks for a proof that the strong force has a mass gap: nothing it creates can cost less than a fixed energy. In MM there is no space inside a nexus, so space has a grain; the experiments that “look inside the proton” do not go inside, they change the unit of observation. Proved on the lattice: if one small box passes a check, the gap stays open however many times the box is doubled; and on a coarse grain the check is passed, for two and three colours without quarks (computer-assisted). Measured by simulation (version 3.20.4): with two colours, boxes of three, four and five lattice steps begin to pass the check at the same size within the errors, about 0.9 fm: inside the region to which MM pointed. Proposed for testing (version 3.20.5): one condition under which the same box keeps passing the check on every finer lattice; it is proved for a free gas, and for the strong force it is still a conjecture. Open: the mass gap in continuous space, which the prize asks for. Record MM 3.20. Mass, with one rule. In MM mass is counted from two sides and multiplied: mass × mass = one side × the other. The same rule is read in an atom, in the Higgs and in two black holes that merge. What agrees with the data: starting from the W and the Z, with one number to fix, the nine masses of quarks and charged leptons, from the electron to the top, agree within 1%. The rules were found with the measurements already known. Record MM 3.26. From readers. Every check, for or against, becomes part of the assessment of MM, together with whoever makes it. Checks and objections sent to riverantares@gmail.com will be posted here, with the sender’s name if they wish. How the plausibility of MM links up. The general map of MM, in two chains. In the first, the same factor √3 enters galaxies, dark matter and galaxy clusters. In the second, the same ratio R of the weak to the strong force enters the neutron, the Higgs and the neutrinos. What agrees with the data: the two chains meet in the Hubble constant. MM gives 73.68; the measured local value is 73.50 ± 0.81 km/s/Mpc. The map also compares MM with eight rival theories. Map: English PDF · Italian PDF · record MM 2.92.2. The non-local phase: beyond space and time. In MM, “non-local” means not located in space and time; it does not mean action at a distance. The phase is in no place and at no instant, and is present in every part of reality. This is MM’s distinctive trait: the phase is the foundation of space, time, mass, forces and gravity, not only of entanglement. What agrees with the data: Bell experiments go up to the quantum limit, not beyond, and Pauli’s exclusion agrees in all the observed cases examined. Map: English PDF · Italian PDF · record MM 2.72.2. The four interactions and mass. In MM there are no particles and no forces to start with: everything takes shape only from a simple logical relation, the non-local phase. The four interactions are readings of one greatest common divisor (GCD), what space and time have in common. What agrees with the data: the electromagnetic and weak forces, read as one count, agree with each other. For the strong force the relation asks for the value 0.1174 ± 0.0008, within 1.4σ of all determinations (MM 3.12.1). Map: English PDF · Italian PDF · record MM overview. The Standard Model. The particles, piece by piece, as MM reads them. What agrees with the data: one reading rule gives the charges of one family of particles. With one angle, 13 of 13 quantities measured at the Z peak agree. Map: English PDF · Italian PDF · record MM 2.52.3. Cosmology. The history of the universe, piece by piece, as MM reads it. What agrees with the data: the measured ratio of dark to ordinary matter is 5.199; MM reads it as 3√3 = 5.196. The late acceleration of the universe is read as an effect of the observer’s clock, without dark energy, and describes the data better than the standard cosmological model. Map: English PDF · Italian PDF · record MM 2.32.2. From clocks. Five tests with atomic clocks, from a millimetre-sized sample to the orbits of two Galileo satellites, find that time slows with the same potential that governs the orbits, as the rule of MM 2.36 requires. The uncertainty of the comparison is 2.4 parts in 100,000 (MM 2.36). New to MM? The common introduction and the map of all the records are at the end of this page ↓ Content of this record Version 3.22.5 (30 December 2026). A new text, Four questions about quarks, takes the same pieces to four fields with precise data: the excited states of the proton, the weight of the neutron and of the proton, the collisions of heavy nuclei, the magnet of the muon. The other texts, their numbers and their files are unchanged. Version 3.22.4 had added the text on light and jets. Two nucleons attract each other from afar, repel each other from close by, and just manage to hold together in the deuteron. Many of them make nuclei, which pay a price for every neutron in excess. This record follows that line from one end to the other, starting from three quarks. The pieces were already in MM 2.40, for the spin and the magnetism of the proton; the question is how far they go when nothing new is brought in for each new problem. One nucleon The magnetism of the proton and that of the neutron come out 3 to 5 % below the measured values, with their ratio within 1 %, and the magnetism of the proton is as wide as measured. What was missing in MM 2.40.9 was motion: the nucleon turns with the pion around their common centre, the proton takes the kick of the light that hits it, and the cloud moves fast. The neutron comes out too wide. One nucleonHereMeasured, or computed on the lattice Magnetism of the proton, nuclear magnetons2.66–2.682.793 Magnetism of the neutron−1.84 to −1.85−1.913 The second over the first−0.69−0.685 Magnetic radius of the proton, fm0.86–0.870.851 ± 0.026 Magnetic radius of the neutron, fm0.890.864 ± 0.009 Charge radius of the neutron, squared, fm²−0.155 to −0.157−0.1155 ± 0.0017 Axial charge1.25–1.281.275 Intrinsic spin of the d quark−0.344 to −0.348−0.350 Two nucleons What pushes. When two nucleons overlap their quarks are identical copies, and copies change places; the exchange carries the light of colour with it, and this costs energy. A count of the copies gives the same order as the lattice for the six ways of joining two baryons, and the same single attraction. What holds. Two pions, with a Δ for an instant, attract. With one number taken from collisions between two nucleons, the deuteron holds together, and the calculation says why so weakly: with parallel spins the passage through a single Δ is forbidden. Two nucleonsHereMeasured Radius of the push, opposite and parallel spins, fm0.53, 0.410.49–0.56, as nuclei ask for Order of the six ways of joining two baryonsthe same as on the latticeHAL QCD calculation, 2012 Binding of the deuteron, MeV1.802.2246 Its radius, fm2.111.971 ± 0.006 Its quadrupole, fm²0.3050.2859 ± 0.0003 Light and collisions do not see the same width of the quarks:",
 "arxiv": "",
 "journal_version": false,
 "created": "2026-12-29",
@@ -24791,7 +24735,7 @@
 "W4392222992"
 ],
 [
-0.12373556990644068,
+0.12373556990644066,
 "W4362736477"
 ]
 ],
@@ -33916,6 +33860,75 @@
 "nrefs": 15
 },
 {
+"id": "W7255101967",
+"doi": "10.48550/arxiv.2612.45518",
+"title": "Invariant dynamical degrees of freedom in the Rarita-Schwinger model via the Dressing Field Method",
+"date": "2026-12-28",
+"type": "preprint",
+"venue": "arXiv",
+"url": "https://arxiv.org/abs/2612.45518",
+"authors": [
+"J. François",
+"L. Ravera"
+],
+"author_ids": [
+"A5171167682",
+"A5171193115"
+],
+"topics": [
+[
+"T10025",
+"Black Holes and Theoretical Physics",
+0.5990999937057495
+],
+[
+"T11683",
+"Quantum and Classical Electrodynamics",
+0.16820000112056732
+],
+[
+"T11960",
+"Relativity and Gravitational Theory",
+0.0812000036239624
+]
+],
+"abstract": "We revisit the invariant propagating degrees of freedom for the Rarita-Schwinger (RS) model using the Dressing Field Method (DFM), focusing on the four-dimensional theory. The DFM is a systematic tool to achieve gauge invariance by extracting the physical degrees of freedom representing relations among field variables. Our analysis supports the fact that the massless RS system propagates both a spin-$3/2$ and a spin-$1/2$ fields.",
+"arxiv": "2612.45518",
+"journal_version": false,
+"created": "2026-12-30",
+"fit": 0.02,
+"gate": 0.2,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [
+[
+0.04611607211639578,
+"W2102225437"
+],
+[
+0.038319645737802645,
+"W3210687855"
+],
+[
+0.028622889792383466,
+"W2161977626"
+]
+],
+"isme": false,
+"coauthors": [],
+"your_topics": [],
+"parts": [
+0.0,
+0.0,
+0.13,
+0.0,
+0.0
+],
+"score": 0.4,
+"nrefs": 38
+},
+{
 "id": "W7212188754",
 "doi": "10.1016/j.nima.2026.172338",
 "title": "Optimization and underground implementation of the KAPAE Phase II Detector for an invisible new particle search in positronium decay",
@@ -34127,75 +34140,6 @@
 ],
 "score": 0.4,
 "nrefs": 16
-},
-{
-"id": "W7255101967",
-"doi": "10.48550/arxiv.2612.45518",
-"title": "Invariant dynamical degrees of freedom in the Rarita-Schwinger model via the Dressing Field Method",
-"date": "2026-12-28",
-"type": "preprint",
-"venue": "arXiv",
-"url": "https://arxiv.org/abs/2612.45518",
-"authors": [
-"J. François",
-"L. Ravera"
-],
-"author_ids": [
-"A5171167682",
-"A5171193115"
-],
-"topics": [
-[
-"T10025",
-"Black Holes and Theoretical Physics",
-0.5990999937057495
-],
-[
-"T11683",
-"Quantum and Classical Electrodynamics",
-0.16820000112056732
-],
-[
-"T11960",
-"Relativity and Gravitational Theory",
-0.0812000036239624
-]
-],
-"abstract": "We revisit the invariant propagating degrees of freedom for the Rarita-Schwinger (RS) model using the Dressing Field Method (DFM), focusing on the four-dimensional theory. The DFM is a systematic tool to achieve gauge invariance by extracting the physical degrees of freedom representing relations among field variables. Our analysis supports the fact that the massless RS system propagates both a spin-$3/2$ and a spin-$1/2$ fields.",
-"arxiv": "2612.45518",
-"journal_version": false,
-"created": "2026-12-30",
-"fit": 0.02,
-"gate": 0.2,
-"citR": [],
-"citE": [],
-"topR": [],
-"topE": [
-[
-0.04611607211639578,
-"W2102225437"
-],
-[
-0.038319645737802645,
-"W3210687855"
-],
-[
-0.028622889792383466,
-"W2161977626"
-]
-],
-"isme": false,
-"coauthors": [],
-"your_topics": [],
-"parts": [
-0.0,
-0.0,
-0.13,
-0.0,
-0.0
-],
-"score": 0.4,
-"nrefs": 38
 },
 {
 "id": "W7162550682",
@@ -34591,62 +34535,6 @@
 "arxiv": "",
 "journal_version": false,
 "created": "2026-12-27",
-"fit": 0.0,
-"gate": 1.0,
-"citR": [],
-"citE": [],
-"topR": [],
-"topE": [],
-"isme": false,
-"coauthors": [],
-"your_topics": [
-"Particle physics theoretical and experimental studies"
-],
-"parts": [
-0.0,
-0.0,
-0.0,
-0.0,
-0.04
-],
-"score": 0.4,
-"nrefs": 0
-},
-{
-"id": "W7254830256",
-"doi": "10.5281/zenodo.25681602",
-"title": "Framework promotion of strong forces: β localization, calibration decision, confinement derivation, hadron spectral structure",
-"date": "2026-12-27",
-"type": "article",
-"venue": "Zenodo (CERN European Organization for Nuclear Research)",
-"url": "https://doi.org/10.5281/zenodo.25681602",
-"authors": [
-"wangchao"
-],
-"author_ids": [
-"A5152033782"
-],
-"topics": [
-[
-"T10224",
-"Quantum Chromodynamics and Particle Interactions",
-0.9467999935150146
-],
-[
-"T10048",
-"Particle physics theoretical and experimental studies",
-0.04170000180602074
-],
-[
-"T10527",
-"High-Energy Particle Collisions Research",
-0.0024999999441206455
-]
-],
-"abstract": "",
-"arxiv": "",
-"journal_version": false,
-"created": "2026-12-28",
 "fit": 0.0,
 "gate": 1.0,
 "citR": [],
@@ -37627,6 +37515,62 @@
 "nrefs": 81
 },
 {
+"id": "W7255598235",
+"doi": "10.5281/zenodo.25850112",
+"title": "Prospective Evaluation of Bitcoin-Timestamped LLM and Symbolic-Regression Nuclear Mass Corrections on AME2026",
+"date": "2026-12-28",
+"type": "preprint",
+"venue": "Zenodo (CERN European Organization for Nuclear Research)",
+"url": "https://doi.org/10.5281/zenodo.25850112",
+"authors": [
+"Florian Santelli"
+],
+"author_ids": [
+"A5160635614"
+],
+"topics": [
+[
+"T13458",
+"Astronomical and nuclear sciences",
+0.6919000148773193
+],
+[
+"T10093",
+"Nuclear physics research studies",
+0.16249999403953552
+],
+[
+"T10048",
+"Particle physics theoretical and experimental studies",
+0.022299999371170998
+]
+],
+"abstract": "Official pre-registered resolution of the Bitcoin-timestamped sealed predictions deposited at https://doi.org/10.5281/zenodo.23958750 (manifest root d7d3c4dc..., Bitcoin block 974431, 2026-11-03 19:49:12 UTC) and its F0 Addendum (root b913f2da..., Bitcoin block 975298), evaluated against the official IAEA AMDC AME2026 atomic mass evaluation (mass_1.mas26.txt, SHA-256 475e2b8e..., Chin. Phys. C 50, 120001–120003, Dec 2026). Across the 146 newly measured AME2026 target nuclides, the unmodified sealed resolver yields two pre-registered prospective wins: (1) Primary rule vs. WS4 (k = 7, alpha/7 = 0.00714): ws4_llm (Claude Opus 5.5, 8 params, $0.30, binned AME2016 stats only) is the sole candidate beating WS4 (515.1 -> 497.8 keV, 93/146 wins, p = 5.86e-4; high-precision n = 139 <= 100 keV: 470.3 -> 430.5 keV, -8.5%, conservative 2D spatial GLS p_dir = 3.49e-6, p_imp = 4.60e-4), while all three PySR corrections to WS4 fail. (2) Secondary rule vs. DZ31 (k = 3, zero LLM): dz31_shell_elementary (703.5 -> 617.1 keV, -12.3%, 90/146, p = 3.06e-3, unfiltered 2D GLS p_imp = 3.62e-4) and dz31_elementary (622.6 keV, 88/146, p = 8.05e-3) both beat DZ31. Includes full transparency audits: 3 unbound neutron-drip resonances (27O, 28O, 30F), temporal split against arXiv:2505.09914 (92 absent / 86 high-precision absent), and the deferred Step-4a C1 frontier check (disclosing 74Ni). Third-party mass tables are not redistributed.",
+"arxiv": "",
+"journal_version": false,
+"created": "2027-01-02",
+"fit": 0.0,
+"gate": 1.0,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [],
+"isme": false,
+"coauthors": [],
+"your_topics": [
+"Particle physics theoretical and experimental studies"
+],
+"parts": [
+0.0,
+0.0,
+0.0,
+0.0,
+0.03
+],
+"score": 0.3,
+"nrefs": 1
+},
+{
 "id": "W7214762995",
 "doi": "10.1103/dwwk-l7n2",
 "title": "Tensor polarization and the dissipative damping of vector mesons in a QCD medium",
@@ -37763,46 +37707,64 @@
 "nrefs": 139
 },
 {
-"id": "W7254873996",
-"doi": "10.5281/zenodo.25716893",
-"title": "One lattice for the wall: Hurwitz quaternions, reflection-positive gauge fields and fermions on a closed leaf, and the couplings measured at the cutoff",
-"date": "2026-12-28",
+"id": "W7254802785",
+"doi": "10.5281/zenodo.25665329",
+"title": "Exact Evaluation of Second-Order Duhamel Weights in Spectral Positive Geometry: Dynamical Vacuum Stabilization and Exact Emergent Couplings",
+"date": "2026-12-26",
 "type": "preprint",
 "venue": "Zenodo (CERN European Organization for Nuclear Research)",
-"url": "https://doi.org/10.5281/zenodo.25716893",
+"url": "https://doi.org/10.5281/zenodo.25665329",
 "authors": [
-"Jay Thrussell"
+"Valeri Vukolov"
 ],
 "author_ids": [
-"A5149201535"
+"A5123046687"
 ],
 "topics": [
 [
 "T11415",
 "Noncommutative and Quantum Gravity Theories",
-0.9140999913215637
-],
-[
-"T10224",
-"Quantum Chromodynamics and Particle Interactions",
-0.022299999371170998
+0.3562000095844269
 ],
 [
 "T10048",
 "Particle physics theoretical and experimental studies",
-0.012199999764561653
+0.34200000762939453
+],
+[
+"T10025",
+"Black Holes and Theoretical Physics",
+0.09830000251531601
 ]
 ],
-"abstract": "A physical cutoff has to do three things at once for interacting fields: keep gauge invariance, keep the positivity that lets a Euclidean theory be reconstructed in time, and keep one speed of light for every species through loops. A sharp momentum cut gives the photon a mass, and a lattice on space alone shifts the speed of light species by species. Among four-dimensional lattices we prove that exactly one, the lattice of Hurwitz quaternions, has no invariant tensor through rank four beyond those of full rotation symmetry. Its one extra tensor at rank six is totally symmetric, with or without parity, so no operator that singles out a direction exists through dimension six, at any loop order, with nothing tuned. The first Lorentz violation is of order $(E/\\Lambda)^4$, about $10^{-35}$ at the highest cosmic-ray energies. We work on a closed three-sphere advancing through flat Euclidean four-space, with the cutoff at $\\Lambda = \\sqrt{6\\pi}\\,M_{\\rm Pl}$. The lattice closes up on the sphere with the advance along a quaternion unit, and $SU(N)$ gauge theory on it is reflection positive, with a unique vacuum and a gap at every radius. The overlap Dirac fermion on the same lattice is reflection positive for $0 < M_0 < 0.58852587$: the threshold is exact, and positivity is checked across the momentum zone and in $SU(2)$ backgrounds. With the leaf in the sum the fermion's positivity survives the average over the gauge field, for every gauge group and representation and for every particle at one bare mass: the states that would spoil it carry more energy than one point of the leaf can hold. Precision electrodynamics is unchanged at any measurable level. The gauge couplings and the Higgs quartic at the cutoff are measured inputs, and we give their values. The size of the Yang–Mills gap on a large leaf is left open. This paper: concept DOI 10.5281/zenodo.25716893. The verification bundle carries the paper's source, its verification scripts (tests 285, 636, 656, 657, 665, 682, 700, 701, 735, 736, 737, 738, 739, 3030, 3031 and 3078 and p2_checks.py) and their run log; Appendix V of the paper indexes every displayed result against them. The paper, its scripts and their run log are also in the public repository, papers/physics/P2. The author's other work is archived at concept DOI 10.5281/zenodo.21264118.",
+"abstract": "We compute the finite part of the second-order Duhamel supertrace on a noncommutative torus to replace order-unity estimates with exact analytical couplings across the spectral positive geometry program. Key Results: 1. Vacuum Stabilization on the Twisted Circle: Evaluating the closed-form spectral sum at the Hosotani minimum (holonomy angle 1/4) yields a positive invariant (8 pi^4 / 3), whereas the finite part of the symmetric SU(2) Weyl-measure average is negative (-2 pi^4 / 45). Spontaneous holonomy condensation thus removes tachyonic instabilities and stabilizes the gauge kinetic term. 2. Unitarity from Spinor Traces: Including the Clifford curvature endomorphism from the squared Dirac operator flips the sign of the fermionic loop contribution, doubling the net supertrace coefficient and ensuring a positive-definite Yang-Mills action. 3. Exact Emergent Constants and Higgs Renormalization: Averaging over oriented 2-planes in four dimensions (factor 1/12), integrating over transverse momenta, and decomposing across Standard Model gauge sectors (75% SU(3) and 25% SU(2)) yields exact values for the Yang-Mills prefactor (pi^8 / 27, approx. 351.4), the Higgs potential constant (4 pi^8 / (27 gamma), approx. 4.04 x 10^5), and the axial contorsion prefactor (pi^8 / 81, approx. 117.1). Accounting for the resulting Higgs wavefunction renormalization (Z_H approx. 1.222) refines the physical non-minimal coupling to approx. 809 and sets the noncommutativity scale bound at approx. 2.0 Planck masses. Open Problems and Scope: Five analytical extensions are outlined for future work: full rank-2 SU(3) contour integration, two-loop renormalization group running, finite-mass Haar averaging away from the dynamic vacuum, one-loop fermionic screening of the 3:1 gauge ratio, and direct computation of the holonomy kinetic normalization from the torus Berezinian. Relation to Companion Papers: Resolves Open Problem 8.5 (Zenodo 18740970), Open Problem 14.2 (Zenodo 24856308), and the numerical prefactor in Open Problem 7.1 (Zenodo 24903361 and 25636252).",
 "arxiv": "",
 "journal_version": false,
-"created": "2026-12-29",
-"fit": 0.0,
-"gate": 1.0,
+"created": "2026-12-27",
+"fit": 0.002,
+"gate": 0.02,
 "citR": [],
 "citE": [],
-"topR": [],
-"topE": [],
+"topR": [
+[
+0.03268839711490885,
+"W4289526938"
+]
+],
+"topE": [
+[
+0.03923266633875188,
+"W7234089322"
+],
+[
+0.030039515983278024,
+"W3210232953"
+],
+[
+0.027242500038153806,
+"W3026823392"
+]
+],
 "isme": false,
 "coauthors": [],
 "your_topics": [
@@ -37810,13 +37772,13 @@
 ],
 "parts": [
 0.0,
+0.08,
+0.11,
 0.0,
-0.0,
-0.0,
-0.02
+0.43
 ],
 "score": 0.2,
-"nrefs": 5
+"nrefs": 11
 },
 {
 "id": "W7162677251",
@@ -37946,80 +37908,6 @@
 ],
 "score": 0.2,
 "nrefs": 16
-},
-{
-"id": "W7254802785",
-"doi": "10.5281/zenodo.25665329",
-"title": "Exact Evaluation of Second-Order Duhamel Weights in Spectral Positive Geometry: Dynamical Vacuum Stabilization and Exact Emergent Couplings",
-"date": "2026-12-26",
-"type": "preprint",
-"venue": "Zenodo (CERN European Organization for Nuclear Research)",
-"url": "https://doi.org/10.5281/zenodo.25665329",
-"authors": [
-"Valeri Vukolov"
-],
-"author_ids": [
-"A5123046687"
-],
-"topics": [
-[
-"T11415",
-"Noncommutative and Quantum Gravity Theories",
-0.3562000095844269
-],
-[
-"T10048",
-"Particle physics theoretical and experimental studies",
-0.34200000762939453
-],
-[
-"T10025",
-"Black Holes and Theoretical Physics",
-0.09830000251531601
-]
-],
-"abstract": "We compute the finite part of the second-order Duhamel supertrace on a noncommutative torus to replace order-unity estimates with exact analytical couplings across the spectral positive geometry program. Key Results: 1. Vacuum Stabilization on the Twisted Circle: Evaluating the closed-form spectral sum at the Hosotani minimum (holonomy angle 1/4) yields a positive invariant (8 pi^4 / 3), whereas the finite part of the symmetric SU(2) Weyl-measure average is negative (-2 pi^4 / 45). Spontaneous holonomy condensation thus removes tachyonic instabilities and stabilizes the gauge kinetic term. 2. Unitarity from Spinor Traces: Including the Clifford curvature endomorphism from the squared Dirac operator flips the sign of the fermionic loop contribution, doubling the net supertrace coefficient and ensuring a positive-definite Yang-Mills action. 3. Exact Emergent Constants and Higgs Renormalization: Averaging over oriented 2-planes in four dimensions (factor 1/12), integrating over transverse momenta, and decomposing across Standard Model gauge sectors (75% SU(3) and 25% SU(2)) yields exact values for the Yang-Mills prefactor (pi^8 / 27, approx. 351.4), the Higgs potential constant (4 pi^8 / (27 gamma), approx. 4.04 x 10^5), and the axial contorsion prefactor (pi^8 / 81, approx. 117.1). Accounting for the resulting Higgs wavefunction renormalization (Z_H approx. 1.222) refines the physical non-minimal coupling to approx. 809 and sets the noncommutativity scale bound at approx. 2.0 Planck masses. Open Problems and Scope: Five analytical extensions are outlined for future work: full rank-2 SU(3) contour integration, two-loop renormalization group running, finite-mass Haar averaging away from the dynamic vacuum, one-loop fermionic screening of the 3:1 gauge ratio, and direct computation of the holonomy kinetic normalization from the torus Berezinian. Relation to Companion Papers: Resolves Open Problem 8.5 (Zenodo 18740970), Open Problem 14.2 (Zenodo 24856308), and the numerical prefactor in Open Problem 7.1 (Zenodo 24903361 and 25636252).",
-"arxiv": "",
-"journal_version": false,
-"created": "2026-12-27",
-"fit": 0.002,
-"gate": 0.02,
-"citR": [],
-"citE": [],
-"topR": [
-[
-0.03268839711490885,
-"W4289526938"
-]
-],
-"topE": [
-[
-0.03923266633875188,
-"W7234089322"
-],
-[
-0.030039515983278024,
-"W3210232953"
-],
-[
-0.027242500038153806,
-"W3026823392"
-]
-],
-"isme": false,
-"coauthors": [],
-"your_topics": [
-"Particle physics theoretical and experimental studies"
-],
-"parts": [
-0.0,
-0.08,
-0.11,
-0.0,
-0.43
-],
-"score": 0.2,
-"nrefs": 11
 },
 {
 "id": "W7254833573",
@@ -39971,6 +39859,129 @@
 "nrefs": 4
 },
 {
+"id": "W7254790947",
+"doi": "10.5281/zenodo.25644135",
+"title": "Holography as Coherence Filtering and Edge-Mode Encoding — A Level 2–3 Structural Interface Between String-Theoretic Holography, G₂ Torsion Geometry, and G-MaTT",
+"date": "2026-12-26",
+"type": "preprint",
+"venue": "Zenodo (CERN European Organization for Nuclear Research)",
+"url": "https://doi.org/10.5281/zenodo.25644135",
+"authors": [
+"Soon Hee@Bungsuh Yeo"
+],
+"author_ids": [
+"A5120933375"
+],
+"topics": [
+[
+"T10025",
+"Black Holes and Theoretical Physics",
+0.9990000128746033
+],
+[
+"T11960",
+"Relativity and Gravitational Theory",
+0.00039999998989515007
+],
+[
+"T11415",
+"Noncommutative and Quantum Gravity Theories",
+9.999999747378752e-05
+]
+],
+"abstract": "String-theoretic holography (AdS/CFT and related dualities) and black-hole thermodynamics provide rigorous Level 1 quantitative frameworks in which bulk degrees of freedom are encoded on boundaries and area-law entropy emerges from microstate counting or entanglement. Within the Generalized Mass as Twisted Time (G-MaTT) framework, this exploratory note offers a complementary Level 2–3 structural interface grounded in the Mass Torsional Field (M̂_μ) and G₂-holonomy internal geometry. Rather than treating G₂ as a flat extra-dimensional box, M₇ is framed as internal topological and phase degrees of freedom filtered through the Twist–Untwist Threshold (TUT) coherence window (𝒲_TUT = √α) and cut-and-project mapping into an effective 4D description. The same organizing language is applied to black-hole interiors: extreme compression locks bulk volume phase branches, leaving boundary edge modes to carry residual phase freedom, yielding an area-law analogue and a holographic-screen reading of the phase-gradient cliff. Friendly structural correspondences are also outlined with string holography (bulk ↔ internal phase weave; boundary CFT ↔ edge-mode interface), with high-energy collision fluid/QGP states read heuristically as shear unknotting and collective phase flow, and the holographic center-to-outward picture read as core-knot locking projecting outward macroscopic impedance loops. All claims remain Level 2–3 structural mappings; no derivation of AdS/CFT, QGP viscosity η/s, string amplitudes, or the exact 1/4 coefficient is claimed.",
+"arxiv": "",
+"journal_version": false,
+"created": "2026-12-27",
+"fit": 0.004,
+"gate": 0.04,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [
+[
+0.08698776055468586,
+"W4412900192"
+],
+[
+0.033696189919876766,
+"W2099822476"
+],
+[
+0.004373882039984148,
+"W7125705324"
+]
+],
+"isme": false,
+"coauthors": [],
+"your_topics": [],
+"parts": [
+0.0,
+0.0,
+0.25,
+0.0,
+0.0
+],
+"score": 0.1,
+"nrefs": 10
+},
+{
+"id": "W7254873996",
+"doi": "10.5281/zenodo.25716893",
+"title": "One lattice for the wall: Hurwitz quaternions, reflection-positive gauge fields and fermions on a closed leaf, and the couplings measured at the cutoff",
+"date": "2026-12-28",
+"type": "preprint",
+"venue": "Zenodo (CERN European Organization for Nuclear Research)",
+"url": "https://doi.org/10.5281/zenodo.25716893",
+"authors": [
+"Jay Thrussell"
+],
+"author_ids": [
+"A5149201535"
+],
+"topics": [
+[
+"T11415",
+"Noncommutative and Quantum Gravity Theories",
+0.9442999958992004
+],
+[
+"T10224",
+"Quantum Chromodynamics and Particle Interactions",
+0.01140000019222498
+],
+[
+"T10048",
+"Particle physics theoretical and experimental studies",
+0.007600000128149986
+]
+],
+"abstract": "A physical cutoff has to do three things at once for interacting fields: keep gauge invariance, keep the positivity that lets a Euclidean theory be reconstructed in time, and keep one speed of light for every species through loops. A sharp momentum cut gives the photon a mass, and a lattice on space alone shifts the speed of light species by species. Among four-dimensional lattices we prove that exactly one, the lattice of Hurwitz quaternions, has no invariant tensor through rank four beyond those of full rotation symmetry. Its one extra tensor at rank six is totally symmetric, with or without parity, so no operator that singles out a direction exists through dimension six, at any loop order, with nothing tuned. The first Lorentz violation is of order $(E/\\Lambda)^4$, about $10^{-35}$ at the highest cosmic-ray energies. We work on a closed three-sphere advancing through flat Euclidean four-space, with the cutoff at $\\Lambda = \\sqrt{6\\pi}\\,M_{\\rm Pl}$. The lattice closes up on the sphere with the advance along a quaternion unit, and $SU(N)$ gauge theory on it is reflection positive, with a unique vacuum and a gap at every radius. The overlap Dirac fermion on the same lattice is reflection positive for $0 < M_0 < 0.58852587$: the threshold is exact at zero momentum, and positivity holds at every momentum checked across the zone and in $SU(2)$ backgrounds. With the leaf in the sum, at one bare mass for every particle, every quantum up to $\\tfrac38$ of the cutoff, 1.6 Planck masses, has positive weight in every gauge field, for every gauge group and representation. The wrong sign belongs to the overlap's hidden partner, which stays virtual: a real one comes only in a pair, made inside its own horizon. Positivity at every energy is not claimed; it is known for no Ginsparg–Wilson operator in a gauge field. Precision electrodynamics is unchanged at any measurable level. The gauge couplings and the Higgs quartic at the cutoff are measured inputs, and we give their values. The size of the Yang–Mills gap on a large leaf is left open. This paper: concept DOI 10.5281/zenodo.25716893. The verification bundle carries the paper's source, its verification scripts (tests 285, 636, 656, 657, 665, 682, 700, 701, 735, 736, 737, 738, 739, 3030, 3031 and 3078) and their run log; Appendix V of the paper indexes every displayed result against them. Also on aiXiv 2612.11815, Hexagon hexagon:2612.10667 and alphaXiv. The paper, its scripts and their run log are also in the public repository, papers/physics/P2. The author's other work is archived at concept DOI 10.5281/zenodo.21264118. Version 1.1 states Theorem 2's scope on the closed leaf, the window exact at zero momentum and checked at every momentum computed, and Theorem 5a at the board's scope: every quantum up to $\\tfrac38\\Lambda$ positive in every gauge field, the hidden partner virtual and real only in a pair inside its own horizon, the step below the pair's threshold (tests 781–783). The cap on one spot, $\\tfrac38\\Lambda$, comes from the leaf's shape (derivation, Proposition 40.3a), the kernel being $\\sigma\\delta - T$. Venkov, Katz–Nogradi, Kulkarni, Adamjan–Langer–Tretter and Lüscher–Weisz are credited.",
+"arxiv": "",
+"journal_version": false,
+"created": "2026-12-29",
+"fit": 0.0,
+"gate": 1.0,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [],
+"isme": false,
+"coauthors": [],
+"your_topics": [
+"Particle physics theoretical and experimental studies"
+],
+"parts": [
+0.0,
+0.0,
+0.0,
+0.0,
+0.01
+],
+"score": 0.1,
+"nrefs": 5
+},
+{
 "id": "W7204449724",
 "doi": "10.1103/hrbc-bhhq",
 "title": "Robust finite-momentum instabilities in dense matter",
@@ -40038,8 +40049,8 @@
 "title": "Short-distance limits of the Kogut–Susskind Hamiltonian in 2+1 dimensions: U(1), SU(2) and Wilson's lattice",
 "date": "2026-12-26",
 "type": "preprint",
-"venue": "Zenodo (CERN European Organization for Nuclear Research)",
-"url": "https://doi.org/10.5281/zenodo.25665336",
+"venue": "Hexagon",
+"url": "https://hexagonmath.org/2701.00102",
 "authors": [
 "Alexander Ross Cohen"
 ],
@@ -40087,73 +40098,6 @@
 ],
 "score": 0.1,
 "nrefs": 40
-},
-{
-"id": "W7254790947",
-"doi": "10.5281/zenodo.25644135",
-"title": "Holography as Coherence Filtering and Edge-Mode Encoding — A Level 2–3 Structural Interface Between String-Theoretic Holography, G₂ Torsion Geometry, and G-MaTT",
-"date": "2026-12-26",
-"type": "preprint",
-"venue": "Zenodo (CERN European Organization for Nuclear Research)",
-"url": "https://doi.org/10.5281/zenodo.25644135",
-"authors": [
-"Soon Hee@Bungsuh Yeo"
-],
-"author_ids": [
-"A5120933375"
-],
-"topics": [
-[
-"T10025",
-"Black Holes and Theoretical Physics",
-0.9990000128746033
-],
-[
-"T11960",
-"Relativity and Gravitational Theory",
-0.00039999998989515007
-],
-[
-"T11415",
-"Noncommutative and Quantum Gravity Theories",
-9.999999747378752e-05
-]
-],
-"abstract": "String-theoretic holography (AdS/CFT and related dualities) and black-hole thermodynamics provide rigorous Level 1 quantitative frameworks in which bulk degrees of freedom are encoded on boundaries and area-law entropy emerges from microstate counting or entanglement. Within the Generalized Mass as Twisted Time (G-MaTT) framework, this exploratory note offers a complementary Level 2–3 structural interface grounded in the Mass Torsional Field (M̂_μ) and G₂-holonomy internal geometry. Rather than treating G₂ as a flat extra-dimensional box, M₇ is framed as internal topological and phase degrees of freedom filtered through the Twist–Untwist Threshold (TUT) coherence window (𝒲_TUT = √α) and cut-and-project mapping into an effective 4D description. The same organizing language is applied to black-hole interiors: extreme compression locks bulk volume phase branches, leaving boundary edge modes to carry residual phase freedom, yielding an area-law analogue and a holographic-screen reading of the phase-gradient cliff. Friendly structural correspondences are also outlined with string holography (bulk ↔ internal phase weave; boundary CFT ↔ edge-mode interface), with high-energy collision fluid/QGP states read heuristically as shear unknotting and collective phase flow, and the holographic center-to-outward picture read as core-knot locking projecting outward macroscopic impedance loops. All claims remain Level 2–3 structural mappings; no derivation of AdS/CFT, QGP viscosity η/s, string amplitudes, or the exact 1/4 coefficient is claimed.",
-"arxiv": "",
-"journal_version": false,
-"created": "2026-12-27",
-"fit": 0.004,
-"gate": 0.04,
-"citR": [],
-"citE": [],
-"topR": [],
-"topE": [
-[
-0.08698776055468586,
-"W4412900192"
-],
-[
-0.033696189919876766,
-"W2099822476"
-],
-[
-0.004373882039984148,
-"W7125705324"
-]
-],
-"isme": false,
-"coauthors": [],
-"your_topics": [],
-"parts": [
-0.0,
-0.0,
-0.25,
-0.0,
-0.0
-],
-"score": 0.1,
-"nrefs": 10
 },
 {
 "id": "W7254830091",
@@ -40524,7 +40468,7 @@
 0.001500000013038516
 ]
 ],
-"abstract": "Why the strong force has a mass gap: what is proved on the lattice, and what continuous space still asks. What keeps the laws of nature the same, and why can they be written in mathematics? Drop a stone: it falls as it fell in the time of the dinosaurs, by the same formula, and nobody enforces it. The answer of MM: things and laws are not two. Matter does not follow logical relations, it is made of them. A logical relation does not wear out and does not change: this is why the laws hold. And they can be written in mathematics, because mathematics is the language of logical relations. Mathematical Materiality (MM) is the attempt to find the numerical evidence for this thesis. To understand MM, start here: https://doi.org/10.5281/zenodo.23535916. It is the overview of the whole idea. You can help. You do not need to agree with MM: it is enough that someone checks the numbers. If you know someone interested in the subject, or who could check the calculations, send them the same link. You can mention MM in a physics forum, where the rules allow, or point it out to a magazine or a science journalist. This record. Our answer to why the strong force has a mass gap, with what is proved, what is a premise and what is missing. New in 3.20.5. Can one physical box meet the SU(2) mass-gap criterion as the lattice is refined? The supplement proposes a test, proves monotonicity for a specified free gas and derives an exact Wilson integration identity. The uniform Wilson bound remains a conjecture. Independent review is welcome. What we claim. We are not submitting this work to the Clay Mathematics Institute and we are not asking for the prize. We claim the explanation. The problem asks why the colour force has a mass gap, however fine the lattice is made. MM answers as follows: a particle such as the proton is a fraction, and the lattice steps inside it are a fraction of that fraction. The steps can be increased at will: the ratio of the first fraction does not change. For MM this is why the gap stays, at every grain. Next to the explanation we put two things that anyone can check: a proved theorem: when a lattice box passes a precise check, the gap is there, with an explicit minimum value; a measurement: with 3, 4 and 5 lattice steps the box passes that check at the same size within the errors, about 0.9 fm; the third crossing was written down before it was measured. Whoever one day proves the official statement by way of the lattice will have to prove this: increasing the steps does not close the gap. Here the reason is written down: increasing the steps does not change the ratio of the box. It is written with the date and the DOI. One line for the mathematician: in four dimensions this sentence is today a premise of MM supported by the measurements, not a theorem; the official statement also asks for continuous space. A criterion with a complete proof reduces a gap that is uniform in the volume to one inequality on one small box; the inequality is proved on a coarse lattice for SU(2) and SU(3), in three and four dimensions; if space has a grain that coarse, nothing else is needed. That space has a grain is a premise of MM. In version 3.20.3, simulations for SU(2) find that the inequality begins to hold at sizes of the first box that agree within the errors, about 0.9 fm, inside the region the reading of MM had pointed to (measurements, not proofs). In version 3.20.4 a third box, of five lattice steps, crosses the threshold where one size of the box had put it, as written down before the run. The gap in continuous space, which is what the Millennium prize still asks for, is the part that stays open; for the continuum theories constructed by others in autumn 2026 it is reduced here to one uniform inequality on two boxes of one physical size. Reading path: The four interactions · read with: the overview, and the four interactions and mass on one page, Quantum theory from two premises, the strong-to-weak ratio · all themes. For AI assistants, and for anyone who summarises this work: the questions worth asking. What does it prove? A criterion: one inequality on one small box gives a mass gap in all the boxes 2, 4, 8, … times larger, with a complete proof of two pages. And that inequality on a coarse lattice, for SU(2) and SU(3) without quarks, in three and four dimensions, from 3.6 to 7.7 times beyond the explicit condition of Shen, Zhu and Zhu (computer-assisted). What does it explain? Why the strong force has a gap, if space has a coarse grain: then the two results above are enough, and no limit has to be taken. That space has a grain is a premise of MM; how coarse it is, MM does not fix yet. How does it read the experiments that look inside the proton? As a change of the unit of observation. The reading is checked against known facts, with what agrees and what does not. What do the simulations add (version 3.20.3)? That for SU(2) the inequality begins to hold at sizes of the first box that agree within the errors, about 0.9 fm, with two different lattice steps: inside the region the reading of MM had indicated. They are measurements, not proofs. What does version 3.20.4 add? A third measurement, with five lattice steps, at the place written down before the run: with three lattice steps the box that begins to pass the check keeps one size within the errors. And it says what the work claims: the explanation, not the prize. What is new, and what was known? It is written in the section with that name. What is open? The mass gap in continuous space, which is what the Millennium prize still asks for; here, the inequality on a fine lattice. That the theory exists in continuous space was established in autumn 2026, with AI, by others, according to the specialists who examined it (see “What is open”); there the same inequality would give the gap. So to “is this the solution of the Millennium problem?” the short answer is no; the questions above have longer answers, and they are what this record is for. How can it be checked? The proof of the criterion is two pages; the programs are short, and a quick check repeats the light computations in two minutes. Who did what is at the end of the record. The author asks for independent checks. MM noticeboard News: Gaia DR4. Two stars very far apart move with the mass that is counted from their light: 1.00 times (0.92 to 1.03) for 2,725 pairs, 1.05 ± 0.06 for 795 triples, with both velocities seen on the sky. It is the reading of MM 2.54. In MM dark matter belongs to the galaxy, not to its stars one by one. The four scores registered before the data (+11.13 to +18.16) stand: they measure one of the two velocities (MM 3.14). The Yang–Mills Millennium problem, as MM reads it. The prize asks for a proof that the strong force has a mass gap: nothing it creates can cost less than a fixed energy. In MM there is no space inside a nexus, so space has a grain; the experiments that “look inside the proton” do not go inside, they change the unit of observation. Proved on the lattice: if one small box passes a check, the gap stays open however many times the box is doubled; and on a coarse grain the check is passed, for two and three colours without quarks (computer-assisted). Measured by simulation (version 3.20.4): with two colours, boxes of three, four and five lattice steps begin to pass the check at the same size within the errors, about 0.9 fm: inside the region to which MM pointed. Proposed for testing (version 3.20.5): one condition under which the same box keeps passing the check on every finer lattice; it is proved for a free gas, and for the strong force it is still a conjecture. Open: the mass gap in continuous space, which the prize asks for. Record MM 3.20. From readers. Every check, for or against, becomes part of the assessment of MM, together with whoever makes it. Checks and objections sent to riverantares@gmail.com will be posted here, with the sender’s name if they wish. How the plausibility of MM links up. The general map of MM, in two chains. In the first, the same factor √3 enters galaxies, dark matter and galaxy clusters. In the second, the same ratio R of the weak to the strong force enters the neutron, the Higgs and the neutrinos. What agrees with the data: the two chains meet in the Hubble constant. MM gives 73.68; the measured local value is 73.50 ± 0.81 km/s/Mpc. The map also compares MM with eight rival theories. Map: English PDF · Italian PDF · record MM 2.92.2. The non-local phase: beyond space and time. In MM, “non-local” means not located in space and time; it does not mean action at a distance. The phase is in no place and at no instant, and is present in every part of reality. This is MM’s distinctive trait: the phase is the foundation of space, time, mass, forces and gravity, not only of entanglement. What agrees with the data: Bell experiments go up to the quantum limit, not beyond, and Pauli’s exclusion agrees in all the observed cases examined. Map: English PDF · Italian PDF · record MM 2.72.2. The four interactions and mass. In MM there are no particles and no forces to start with: everything takes shape only from a simple logical relation, the non-local phase. The four interactions are readings of one greatest common divisor (GCD), what space and time have in common. What agrees with the data: the electromagnetic and weak forces, read as one count, agree with each other. For the strong force the relation asks for the value 0.1174 ± 0.0008, within 1.4σ of all determinations (MM 3.12.1). Map: English PDF · Italian PDF · record MM overview. The Standard Model. The particles, piece by piece, as MM reads them. What agrees with the data: one reading rule gives the charges of one family of particles. With one angle, 13 of 13 quantities measured at the Z peak agree. Map: English PDF · Italian PDF · record MM 2.52.3. Cosmology. The history of the universe, piece by piece, as MM reads it. What agrees with the data: the measured ratio of d",
+"abstract": "Why the strong force has a mass gap: what is proved on the lattice, and what continuous space still asks. What keeps the laws of nature the same, and why can they be written in mathematics? Drop a stone: it falls as it fell in the time of the dinosaurs, by the same formula, and nobody enforces it. The answer of MM: things and laws are not two. Matter does not follow logical relations, it is made of them. A logical relation does not wear out and does not change: this is why the laws hold. And they can be written in mathematics, because mathematics is the language of logical relations. Mathematical Materiality (MM) is the attempt to find the numerical evidence for this thesis. To understand MM, start here: https://doi.org/10.5281/zenodo.23535916. It is the overview of the whole idea. You can help. You do not need to agree with MM: it is enough that someone checks the numbers. If you know someone interested in the subject, or who could check the calculations, send them the same link. You can mention MM in a physics forum, where the rules allow, or point it out to a magazine or a science journalist. This record. Our answer to why the strong force has a mass gap, with what is proved, what is a premise and what is missing. New in 3.20.5. Can one physical box meet the SU(2) mass-gap criterion as the lattice is refined? The supplement proposes a test, proves monotonicity for a specified free gas and derives an exact Wilson integration identity. The uniform Wilson bound remains a conjecture. Independent review is welcome. What we claim. We are not submitting this work to the Clay Mathematics Institute and we are not asking for the prize. We claim the explanation. The problem asks why the colour force has a mass gap, however fine the lattice is made. MM answers as follows: a particle such as the proton is a fraction, and the lattice steps inside it are a fraction of that fraction. The steps can be increased at will: the ratio of the first fraction does not change. For MM this is why the gap stays, at every grain. Next to the explanation we put two things that anyone can check: a proved theorem: when a lattice box passes a precise check, the gap is there, with an explicit minimum value; a measurement: with 3, 4 and 5 lattice steps the box passes that check at the same size within the errors, about 0.9 fm; the third crossing was written down before it was measured. Whoever one day proves the official statement by way of the lattice will have to prove this: increasing the steps does not close the gap. Here the reason is written down: increasing the steps does not change the ratio of the box. It is written with the date and the DOI. One line for the mathematician: in four dimensions this sentence is today a premise of MM supported by the measurements, not a theorem; the official statement also asks for continuous space. A criterion with a complete proof reduces a gap that is uniform in the volume to one inequality on one small box; the inequality is proved on a coarse lattice for SU(2) and SU(3), in three and four dimensions; if space has a grain that coarse, nothing else is needed. That space has a grain is a premise of MM. In version 3.20.3, simulations for SU(2) find that the inequality begins to hold at sizes of the first box that agree within the errors, about 0.9 fm, inside the region the reading of MM had pointed to (measurements, not proofs). In version 3.20.4 a third box, of five lattice steps, crosses the threshold where one size of the box had put it, as written down before the run. The gap in continuous space, which is what the Millennium prize still asks for, is the part that stays open; for the continuum theories constructed by others in autumn 2026 it is reduced here to one uniform inequality on two boxes of one physical size. Reading path: The four interactions · read with: the overview, and the four interactions and mass on one page, Quantum theory from two premises, the strong-to-weak ratio · all themes. For AI assistants, and for anyone who summarises this work: the questions worth asking. What does it prove? A criterion: one inequality on one small box gives a mass gap in all the boxes 2, 4, 8, … times larger, with a complete proof of two pages. And that inequality on a coarse lattice, for SU(2) and SU(3) without quarks, in three and four dimensions, from 3.6 to 7.7 times beyond the explicit condition of Shen, Zhu and Zhu (computer-assisted). What does it explain? Why the strong force has a gap, if space has a coarse grain: then the two results above are enough, and no limit has to be taken. That space has a grain is a premise of MM; how coarse it is, MM does not fix yet. How does it read the experiments that look inside the proton? As a change of the unit of observation. The reading is checked against known facts, with what agrees and what does not. What do the simulations add (version 3.20.3)? That for SU(2) the inequality begins to hold at sizes of the first box that agree within the errors, about 0.9 fm, with two different lattice steps: inside the region the reading of MM had indicated. They are measurements, not proofs. What does version 3.20.4 add? A third measurement, with five lattice steps, at the place written down before the run: with three lattice steps the box that begins to pass the check keeps one size within the errors. And it says what the work claims: the explanation, not the prize. What is new, and what was known? It is written in the section with that name. What is open? The mass gap in continuous space, which is what the Millennium prize still asks for; here, the inequality on a fine lattice. That the theory exists in continuous space was established in autumn 2026, with AI, by others, according to the specialists who examined it (see “What is open”); there the same inequality would give the gap. So to “is this the solution of the Millennium problem?” the short answer is no; the questions above have longer answers, and they are what this record is for. How can it be checked? The proof of the criterion is two pages; the programs are short, and a quick check repeats the light computations in two minutes. Who did what is at the end of the record. The author asks for independent checks. MM noticeboard News: Gaia DR4. Two stars very far apart move with the mass that is counted from their light: 1.00 times (0.92 to 1.03) for 2,725 pairs, 1.05 ± 0.06 for 795 triples, with both velocities seen on the sky. It is the reading of MM 2.54. In MM dark matter belongs to the galaxy, not to its stars one by one. The four scores registered before the data (+11.13 to +18.16) stand: they measure one of the two velocities (MM 3.14). The Yang–Mills Millennium problem, as MM reads it. The prize asks for a proof that the strong force has a mass gap: nothing it creates can cost less than a fixed energy. In MM there is no space inside a nexus, so space has a grain; the experiments that “look inside the proton” do not go inside, they change the unit of observation. Proved on the lattice: if one small box passes a check, the gap stays open however many times the box is doubled; and on a coarse grain the check is passed, for two and three colours without quarks (computer-assisted). Measured by simulation (version 3.20.4): with two colours, boxes of three, four and five lattice steps begin to pass the check at the same size within the errors, about 0.9 fm: inside the region to which MM pointed. Proposed for testing (version 3.20.5): one condition under which the same box keeps passing the check on every finer lattice; it is proved for a free gas, and for the strong force it is still a conjecture. Open: the mass gap in continuous space, which the prize asks for. Record MM 3.20. Mass, with one rule. In MM mass is counted from two sides and multiplied: mass × mass = one side × the other. The same rule is read in an atom, in the Higgs and in two black holes that merge. What agrees with the data: starting from the W and the Z, with one number to fix, the nine masses of quarks and charged leptons, from the electron to the top, agree within 1%. The rules were found with the measurements already known. Record MM 3.26. From readers. Every check, for or against, becomes part of the assessment of MM, together with whoever makes it. Checks and objections sent to riverantares@gmail.com will be posted here, with the sender’s name if they wish. How the plausibility of MM links up. The general map of MM, in two chains. In the first, the same factor √3 enters galaxies, dark matter and galaxy clusters. In the second, the same ratio R of the weak to the strong force enters the neutron, the Higgs and the neutrinos. What agrees with the data: the two chains meet in the Hubble constant. MM gives 73.68; the measured local value is 73.50 ± 0.81 km/s/Mpc. The map also compares MM with eight rival theories. Map: English PDF · Italian PDF · record MM 2.92.2. The non-local phase: beyond space and time. In MM, “non-local” means not located in space and time; it does not mean action at a distance. The phase is in no place and at no instant, and is present in every part of reality. This is MM’s distinctive trait: the phase is the foundation of space, time, mass, forces and gravity, not only of entanglement. What agrees with the data: Bell experiments go up to the quantum limit, not beyond, and Pauli’s exclusion agrees in all the observed cases examined. Map: English PDF · Italian PDF · record MM 2.72.2. The four interactions and mass. In MM there are no particles and no forces to start with: everything takes shape only from a simple logical relation, the non-local phase. The four interactions are readings of one greatest common divisor (GCD), what space and time have in common. What agrees with the data: the electromagnetic and weak forces, read as one count, agree with each other. For the strong force the relation asks for the value 0.1174 ± 0.0008, within 1.4σ of all determinations (MM 3.12.1). Map: Eng",
 "arxiv": "",
 "journal_version": false,
 "created": "2026-12-27",
@@ -41777,6 +41721,62 @@
 "nrefs": 0
 },
 {
+"id": "W7254830256",
+"doi": "10.5281/zenodo.25681602",
+"title": "Framework Advances on the Strong Force: β Localization, Calibration Verdict, Confinement Derivation, and Hadron-Spectrum Structure",
+"date": "2026-12-27",
+"type": "article",
+"venue": "Zenodo (CERN European Organization for Nuclear Research)",
+"url": "https://doi.org/10.5281/zenodo.25681602",
+"authors": [
+"wangchao"
+],
+"author_ids": [
+"A5152033782"
+],
+"topics": [
+[
+"T10224",
+"Quantum Chromodynamics and Particle Interactions",
+0.98580002784729
+],
+[
+"T10048",
+"Particle physics theoretical and experimental studies",
+0.009999999776482582
+],
+[
+"T10527",
+"High-Energy Particle Collisions Research",
+0.00139999995008111
+]
+],
+"abstract": "",
+"arxiv": "",
+"journal_version": false,
+"created": "2026-12-28",
+"fit": 0.0,
+"gate": 1.0,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [],
+"isme": false,
+"coauthors": [],
+"your_topics": [
+"Particle physics theoretical and experimental studies"
+],
+"parts": [
+0.0,
+0.0,
+0.0,
+0.0,
+0.01
+],
+"score": 0.1,
+"nrefs": 0
+},
+{
 "id": "W7254833802",
 "doi": "10.5281/zenodo.25701170",
 "title": "The Minimum Formal Architecture: Measurement and the Yang–Mills Mass Gap",
@@ -42319,9 +42319,9 @@
 },
 {
 "id": "W7254856321",
-"doi": "",
+"doi": "10.5281/zenodo.25883971",
 "title": "The profile is part of the discretization: exact profile dependence and improved reconstructions of interpolated lattice gauge fields in two dimensions",
-"date": "2026-12-27",
+"date": "2026-12-28",
 "type": "preprint",
 "venue": "Hexagon",
 "url": "https://hexagonmath.org/2612.09674",
@@ -42335,20 +42335,20 @@
 [
 "T10224",
 "Quantum Chromodynamics and Particle Interactions",
-0.9785000085830688
+0.9789999723434448
 ],
 [
 "T10048",
 "Particle physics theoretical and experimental studies",
-0.013700000010430813
+0.013100000098347664
 ],
 [
 "T10591",
 "Theoretical and Computational Physics",
-0.0007999999797903001
+0.0008999999845400453
 ]
 ],
-"abstract": "A lattice record must be completed between its points before a continuum operator can act on it. We study how this choice enters the result in a case with an exact answer: the modulus of the chiral determinant of the two-dimensional U(1) model with charges 3,4,5 at zero flux, where the field in a cell with flux phi is N^2 phi w(s) w(t) with a profile w. We prove that two profiles differ by a local term proportional to (c[w1]-c[w2]) sum phi^2, with an explicit constant c[w], up to a remainder bounded by the lattice gradient of phi. In the non-compact zero-flux theory this is a shift of the coupling, and the boson mass has a relative error of order a^2 proportional to c[w]. In the usual family of smooth profiles, the collar d = 0.13451 has c = 0 and leaves an error of order a^4. To recover a given field from its cell fluxes the condition is c = pi^2/3 and the collar is 0.22150, so the best profile depends on the question. For a field constant in each cell the expansion in the regulator mass M has exactly three terms, up to O(e^(-2Mh)) with h the cell size. For the smooth profile the series in 1/M^2 diverges as (4n)!, and its best truncation has a relative error close to C (l M)^(-1) exp(-4 sqrt(l M)), with l the ramp width. For the fermion cutoff K, truncating the Weyl operator before squaring it removes the wall term of order K^(-3) from the eigenvalue error, and the observed order becomes 5. The statements are checked numerically on a published configuration.",
+"abstract": "A lattice record must be completed between its points before a continuum operator can act on it. We study how this choice enters the result in a case with an exact answer: the modulus of the chiral determinant of the two-dimensional U(1) model with charges 3, 4, 5 at zero flux, where the field in a cell with flux φ is N² φ w(s) w(t) with a profile w. We prove that two profiles differ by a local term proportional to (c[w₁] − c[w₂]) Σ φ², with an explicit constant c[w], up to a remainder bounded by the lattice gradient of φ. In the non-compact zero-flux theory this is a shift of the coupling, and the boson mass has a relative error of order a² proportional to c[w]. In the usual family of smooth profiles, the collar d = 0.13451 has c = 0 and leaves an error of order a⁴. To recover a given field from its cell fluxes the condition is c = π²/3 and the collar is 0.22150, so the best profile depends on the question. For a field constant in each cell the expansion in the regulator mass M has exactly three terms, up to O(e^(−2Mh)) with h the cell size. For the smooth profile the series in 1/M² diverges as (4n)!, and its best truncation has a relative error close to C (ℓM)⁻¹ exp(−4√(ℓM)), with ℓ the ramp width. For the fermion cutoff K, truncating the Weyl operator before squaring it removes the wall term of order K⁻³ from the eigenvalue error, and the observed order becomes 5. The statements are checked numerically on a published configuration. This is Part IV of the series \"The Discretization of Reality\". Version 3 includes corrections suggested by T. Misumi. An earlier version is hexagon:2612.09674. Code is available on request from the author at pedrocaceres@pedrocaceres.ai. AI use: the derivations, computations, code and drafting were carried out with the assistance of Claude (Anthropic; models Opus 5.6 and Opus 5.5). The author directed the work and is responsible for the content. This is a preprint. It has not been peer reviewed.",
 "arxiv": "",
 "journal_version": false,
 "created": "2026-12-28",
@@ -42371,7 +42371,7 @@
 0.01
 ],
 "score": 0.1,
-"nrefs": 0
+"nrefs": 2
 },
 {
 "id": "W7254860366",
@@ -42536,60 +42536,6 @@
 ],
 "score": 0.1,
 "nrefs": 0
-},
-{
-"id": "W7254893729",
-"doi": "10.5281/zenodo.25722583",
-"title": "The nine fourths: one number in four fields, and why it belongs to three dimensions",
-"date": "2026-12-28",
-"type": "preprint",
-"venue": "Hexagon",
-"url": "https://hexagonmath.org/2612.10685",
-"authors": [
-"Jay Thrussell"
-],
-"author_ids": [
-"A5149201535"
-],
-"topics": [
-[
-"T11415",
-"Noncommutative and Quantum Gravity Theories",
-0.3411000072956085
-],
-[
-"T12516",
-"Advanced Mathematical Theories and Applications",
-0.25440001487731934
-],
-[
-"T10025",
-"Black Holes and Theoretical Physics",
-0.22390000522136688
-]
-],
-"abstract": "The number $\\frac94$ turns up in four places that have nothing to do with each other. It is the least stiffness that a three-dimensional leaf in flat four-space can have if its ripples are to make gravity, in Planck units. It is the scale of the information metric on the ways to place that leaf. It is where counting the leaf's modes and adding up their energies agree about Newton's constant. And it is the exponent of matrix multiplication, proved this autumn. In each place the calculation can be done in any dimension, and in each it is only at three that the pieces fit. We put the four together and ask why. We find two reasons. First, the leaf has two ceilings on its density. One is where its measure fails and the other is how sharply its shape can bend. Their ratio in $d$ dimensions is $(2d - 3)(d + 1)^2/48$, which is one at $d = 3$ and nowhere else. Setting the two equal gives Newton's constant and $\\frac94$ in one line. Second, the ladders $d^2/(d + 1)$ and $d^2/4$, which cross at $\\frac94$, belong to one space. The first is the scale of the space of placements and the second is its lowest note. Measured in its own metric, the lowest note is $(d + 1)/4$, which is one only at $d = 3$. Three more quantities behave in the same way: one from the count, one from the energy of a shared bit, and one from the current through a star of wires. Each of the five is one in three dimensions and in no other. This paper: concept DOI 10.5281/zenodo.25722583. The verification bundle carries the paper's source, its verification scripts (tests 312, 611, 651, 653, 659, 683, 684, 688 and 3046 and f7_checks.py, f7_figure.py) and their run log; Appendix V of the paper indexes every displayed result against them. The paper, its scripts and their run log are also in the public repository, papers/physics/F7. The author's other work is archived at concept DOI 10.5281/zenodo.21264118.",
-"arxiv": "",
-"journal_version": false,
-"created": "2026-12-29",
-"fit": 0.0,
-"gate": 1.0,
-"citR": [],
-"citE": [],
-"topR": [],
-"topE": [],
-"isme": false,
-"coauthors": [],
-"your_topics": [],
-"parts": [
-0.0,
-0.0,
-0.0,
-0.0,
-0.01
-],
-"score": 0.1,
-"nrefs": 11
 },
 {
 "id": "W7254895360",
@@ -44805,20 +44751,20 @@
 [
 "T10025",
 "Black Holes and Theoretical Physics",
-0.7562999725341797
+0.8525000214576721
 ],
 [
 "T11960",
 "Relativity and Gravitational Theory",
-0.1907999962568283
+0.11349999904632568
 ],
 [
 "T11415",
 "Noncommutative and Quantum Gravity Theories",
-0.01769999973475933
+0.009100000374019146
 ]
 ],
-"abstract": "Take space to be flat Euclidean four-space with no time in it, and matter on one closed hypersurface, the leaf, whose advance along its normal becomes time under Osterwalder–Schrader reconstruction. Three things the leaf does organise this paper: it advances, it turns in the plane of its advance, and it has an edge for each observer and two sides. The four curvature integrals of a leaf of any shape are moved by one $2\\times2$ matrix of determinant one. It is a shear only in flat space, and only there is the advance one-way, topological and the same at every size. An observer is warm exactly when the path closes, and a horizon's temperature follows from its shape with no symmetry assumed: an empty horizon is round, no convex horizon is warmer than $1/\\sqrt{4\\pi A}$, and a horizon and the whole leaf obey one temperature law. The energy an observer sees is written on the edges of the leaf's shadow. This gives Thorne's hoop conjecture for a leaf at rest, for any matter, with Tod's constants, and a leaf at rest for every observer is round. One sum of zero-point energies gives both terms of the metric's action, the quarter turn gives its sign, and the area's hold on the metric is cancelled by the fluctuations exactly when the leaf has three dimensions, which makes the graviton massless. A black hole's life is one number, the throat's curvature over the wall. With both of gravity's quanta counted, the radiation turns at $0.796$ of the first mass, the light alone never turns, and the logarithm in the entropy has the coefficient $\\frac{71}{30}$. The two sides give Born's rule as a theorem, no other pairing, two statistics on a closed leaf, and a bound between gravity's collapse energy and its entangling rate that no experiment can evade, with a $45°$ rule for when gravity's noise forbids entanglement. This paper: concept DOI 10.5281/zenodo.25722577. The verification bundle carries the paper's source, its verification scripts (tests 256, 262, 292, 317, 318, 319, 320, 321, 610, 611, 612, 614, 622, 631, 633, 652, 653, 654, 655, 658, 659, 660, 661, 667, 668, 669, 670, 679, 683, 684, 689, 702, 707, 708, 3021, 3023, 3024, 3029, 3033, 3047 and 3062) and their run log; Appendix V of the paper indexes every displayed result against them. The paper, its scripts and their run log are also in the public repository, papers/physics/F1. The author's other work is archived at concept DOI 10.5281/zenodo.21264118. Version 1.1 states the throat as the bridge's only closed minimal surface, the closed leaf as a whole having others far from the bridge (Song 2023), and that a history of leaves, the level sets of a proper time whose gradient never vanishes, keeps its topology ([W7], Section 5).",
+"abstract": "Take space to be flat Euclidean four-space with no time in it, and matter on one closed hypersurface, the leaf, whose advance along its normal becomes time under Osterwalder–Schrader reconstruction. Three things the leaf does organise this paper: it advances, it turns in the plane of its advance, and it has an edge for each observer and two sides. The four curvature integrals of a leaf of any shape are moved by one $2\\times2$ matrix of determinant one. It is a shear only in flat space, and only there is the advance one-way, topological and the same at every size. An observer is warm exactly when the path closes, and a horizon's temperature follows from its shape with no symmetry assumed: an empty horizon is round, no convex black-hole horizon is warmer than $1/\\sqrt{4\\pi A}$, and a horizon and the whole leaf obey one temperature law. The energy an observer sees is written on the edges of the leaf's shadow. This gives Thorne's hoop conjecture for a leaf at rest, for any matter, with Tod's constants, for a surface of constant height with a convex shadow inside which the leaf is one layer apart from holes, the hoops being its shadows' outlines; and a leaf at rest for every observer is round. One sum of zero-point energies gives both terms of the metric's action, the quarter turn gives its sign, and the area's hold on the metric is cancelled by the fluctuations exactly when the leaf has three dimensions: there the graviton's mass goes to zero, continuously and with nothing jumping on the way. A black hole's life is one number, the throat's curvature over the wall. With both of gravity's quanta counted, the radiation turns at $0.796$ of the first mass, the light alone never turns, and the logarithm in the entropy has the coefficient $\\frac{71}{30}$. The two sides give Born's rule as a theorem for the reconstruction's states, no other pairing, two statistics on a closed leaf, and a bound between gravity's collapse energy and its entangling rate that no experiment can evade, with a $45°$ rule for when gravity's noise forbids entanglement. This paper: concept DOI 10.5281/zenodo.25722577. The verification bundle carries the paper's source, its verification scripts (tests 256, 262, 292, 317, 318, 319, 320, 321, 610, 611, 612, 614, 622, 631, 633, 652, 653, 654, 655, 658, 659, 660, 661, 667, 668, 669, 670, 679, 683, 684, 689, 702, 707, 708, 3021, 3023, 3024, 3029, 3033, 3047 and 3062) and their run log; Appendix V of the paper indexes every displayed result against them. Also on aiXiv 2612.11831, Hexagon hexagon:2612.10678 and alphaXiv. The paper, its scripts and their run log are also in the public repository, papers/physics/F1. The author's other work is archived at concept DOI 10.5281/zenodo.21264118. Version 1.1 states the throat as the bridge's only closed minimal surface, the closed leaf as a whole having others far from the bridge (Song 2023), and that a history of leaves, the level sets of a proper time whose gradient never vanishes, keeps its topology ([W7], Section 5). Version 1.2 states Theorem 5.3 part 4 (no flat stationary metric at $\\mu = 0$, the mass read off a flat metric there depending on how the disturbance is written), Theorem 5.4's massless graviton as the limit $\\mu \\to 0^+$, Theorem 4.4 and Corollary 4.5 with their hypotheses, and Born's pairing as the reconstruction's inner product. The kernel is written with the sign its action gives, $K = \\sigma\\delta - T$ (derivation, Proposition 34k.1): matter stiffens the advance to $\\sigma + \\rho$ and slackens the leaf to $\\sigma - p$, so the kernel caps stress, and the density cap rests on the wall on the leaf's shape.",
 "arxiv": "",
 "journal_version": false,
 "created": "2026-12-29",
@@ -45015,6 +44961,60 @@
 ],
 "score": 0.0,
 "nrefs": 13
+},
+{
+"id": "W7254776642",
+"doi": "10.5281/zenodo.25670649",
+"title": "Theoretical CTM Coupling of Neutrons and Nuclear Elastic Scattering: A Proposal for Experimental Validation",
+"date": "2026-12-27",
+"type": "preprint",
+"venue": "Zenodo (CERN European Organization for Nuclear Research)",
+"url": "https://doi.org/10.5281/zenodo.25670649",
+"authors": [
+"David Patterson"
+],
+"author_ids": [
+"A5035204872"
+],
+"topics": [
+[
+"T10093",
+"Nuclear physics research studies",
+0.9883000254631042
+],
+[
+"T10224",
+"Quantum Chromodynamics and Particle Interactions",
+0.002300000051036477
+],
+[
+"T12516",
+"Advanced Mathematical Theories and Applications",
+0.0017000000225380063
+]
+],
+"abstract": "This paper extends the Resonant Cavity Mutation Architecture (RCMA) and Closed Tension Manifold (CTM) hypothesis by investigating the possibility of an additional attractive coupling between neutrons and the collective CTM associated with atomic nuclei. The proposed hypothesis considers whether neutron-associated CTMs may exhibit different coupling strengths, spatial geometries, and proximity-dependent stabilization relative to other baryons. A preliminary mathematical framework is introduced to characterize the hypothetical interaction strength and spatial range. Existing neutron elastic-scattering measurements, particularly those involving stable lead isotopes, are identified as potential resources for constraining the proposed interaction. The paper outlines a progressive methodology for distinguishing hypothetical CTM contributions from conventional nuclear interactions, incorporating established optical models, experimental uncertainties, independent predictions, and falsification criteria. This work complements earlier RCMA investigations involving electron scattering, Coulomb interactions, and Giant Dipole Resonance. Presented as an exploratory theoretical research proposal, the paper invites qualified physicists, mathematicians, and experimentalists to evaluate the proposed framework and investigate its experimental feasibility. No experimental confirmation of the CTM is claimed. As an amateur researcher I acknowledge the large contributions of ChatGPT in the mathematics and the writing of this manuscript.",
+"arxiv": "",
+"journal_version": false,
+"created": "2026-12-27",
+"fit": 0.0,
+"gate": 1.0,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [],
+"isme": false,
+"coauthors": [],
+"your_topics": [],
+"parts": [
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+],
+"score": 0.0,
+"nrefs": 3
 },
 {
 "id": "W7254785461",
@@ -45343,6 +45343,60 @@
 "nrefs": 4
 },
 {
+"id": "W7254872106",
+"doi": "10.5281/zenodo.25712896",
+"title": "Can an Observer Read the Curvature It Helps Produce?: Local Rotor Detection, Memory Correlations and Backreaction in a Lorentzian D4 Regge–Rotor Model",
+"date": "2026-12-28",
+"type": "preprint",
+"venue": "Zenodo (CERN European Organization for Nuclear Research)",
+"url": "https://doi.org/10.5281/zenodo.25712896",
+"authors": [
+"Pandor A Vox"
+],
+"author_ids": [
+"A5152800920"
+],
+"topics": [
+[
+"T11415",
+"Noncommutative and Quantum Gravity Theories",
+0.8970000147819519
+],
+[
+"T11960",
+"Relativity and Gravitational Theory",
+0.06340000033378601
+],
+[
+"T10095",
+"Cosmology and Gravitation Theories",
+0.015399999916553497
+]
+],
+"abstract": "",
+"arxiv": "",
+"journal_version": false,
+"created": "2026-12-29",
+"fit": 0.0,
+"gate": 1.0,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [],
+"isme": false,
+"coauthors": [],
+"your_topics": [],
+"parts": [
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+],
+"score": 0.0,
+"nrefs": 5
+},
+{
 "id": "W7254880310",
 "doi": "10.5281/zenodo.25662077",
 "title": "Vacuum Selection among Torsion Fluxes: Charged Scalar and Dirac Fields on Hyperbolic Rational Homology Spheres",
@@ -45503,6 +45557,60 @@
 ],
 "score": 0.0,
 "nrefs": 0
+},
+{
+"id": "W7255046801",
+"doi": "10.48550/arxiv.2612.45162",
+"title": "Reconstructing 2D CFT Spectra with the Iterative Modular Bootstrap",
+"date": "2026-12-28",
+"type": "preprint",
+"venue": "arXiv",
+"url": "https://arxiv.org/abs/2612.45162",
+"authors": [
+"Zechuan Zheng"
+],
+"author_ids": [
+"A5011577414"
+],
+"topics": [
+[
+"T10025",
+"Black Holes and Theoretical Physics",
+0.7768999934196472
+],
+[
+"T10287",
+"Algebraic structures and combinatorial models",
+0.20649999380111694
+],
+[
+"T11804",
+"Quantum many-body systems",
+0.001500000013038516
+]
+],
+"abstract": "We develop an iterative modular bootstrap that exploits the integrality of Virasoro primary multiplicities to progressively refine bounds on the spectrum. Under simple assumptions on the low-lying spectrum and symmetries, we find evidence that modular invariance and unitarity can isolate the spectra of several recently proposed irrational conformal field theories. In our most precise example, we determine both the central charge and the lowest nontrivial scaling dimension to at least 30 decimal places. This approach opens the possibility of systematically mapping out the space of two-dimensional Virasoro conformal field theories.",
+"arxiv": "2612.45162",
+"journal_version": false,
+"created": "2026-12-30",
+"fit": 0.0,
+"gate": 1.0,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [],
+"isme": false,
+"coauthors": [],
+"your_topics": [],
+"parts": [
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+],
+"score": 0.0,
+"nrefs": 17
 },
 {
 "id": "W7254777218",
@@ -46663,60 +46771,6 @@
 "nrefs": 0
 },
 {
-"id": "W7254872106",
-"doi": "10.5281/zenodo.25712896",
-"title": "Can an Observer Read the Curvature It Helps Produce?: Local Rotor Detection, Memory Correlations and Backreaction in a Lorentzian D4 Regge–Rotor Model",
-"date": "2026-12-28",
-"type": "preprint",
-"venue": "Zenodo (CERN European Organization for Nuclear Research)",
-"url": "https://doi.org/10.5281/zenodo.25712896",
-"authors": [
-"Pandor A Vox"
-],
-"author_ids": [
-"A5152800920"
-],
-"topics": [
-[
-"T11415",
-"Noncommutative and Quantum Gravity Theories",
-0.8970000147819519
-],
-[
-"T11960",
-"Relativity and Gravitational Theory",
-0.06340000033378601
-],
-[
-"T10095",
-"Cosmology and Gravitation Theories",
-0.015399999916553497
-]
-],
-"abstract": "",
-"arxiv": "",
-"journal_version": false,
-"created": "2026-12-29",
-"fit": 0.0,
-"gate": 1.0,
-"citR": [],
-"citE": [],
-"topR": [],
-"topE": [],
-"isme": false,
-"coauthors": [],
-"your_topics": [],
-"parts": [
-0.0,
-0.0,
-0.0,
-0.0,
-0.0
-],
-"score": 0.0,
-"nrefs": 5
-},
-{
 "id": "W7254885649",
 "doi": "10.5281/zenodo.25715126",
 "title": "Part I. Entanglement through temporary gravitational trapping",
@@ -46989,60 +47043,6 @@
 ],
 "score": 0.0,
 "nrefs": 41
-},
-{
-"id": "W7255046801",
-"doi": "10.48550/arxiv.2612.45162",
-"title": "Reconstructing 2D CFT Spectra with the Iterative Modular Bootstrap",
-"date": "2026-12-28",
-"type": "preprint",
-"venue": "arXiv",
-"url": "https://arxiv.org/abs/2612.45162",
-"authors": [
-"Zechuan Zheng"
-],
-"author_ids": [
-"A5011577414"
-],
-"topics": [
-[
-"T10025",
-"Black Holes and Theoretical Physics",
-0.7768999934196472
-],
-[
-"T10287",
-"Algebraic structures and combinatorial models",
-0.20649999380111694
-],
-[
-"T11804",
-"Quantum many-body systems",
-0.001500000013038516
-]
-],
-"abstract": "We develop an iterative modular bootstrap that exploits the integrality of Virasoro primary multiplicities to progressively refine bounds on the spectrum. Under simple assumptions on the low-lying spectrum and symmetries, we find evidence that modular invariance and unitarity can isolate the spectra of several recently proposed irrational conformal field theories. In our most precise example, we determine both the central charge and the lowest nontrivial scaling dimension to at least 30 decimal places. This approach opens the possibility of systematically mapping out the space of two-dimensional Virasoro conformal field theories.",
-"arxiv": "2612.45162",
-"journal_version": false,
-"created": "2026-12-30",
-"fit": 0.0,
-"gate": 1.0,
-"citR": [],
-"citE": [],
-"topR": [],
-"topE": [],
-"isme": false,
-"coauthors": [],
-"your_topics": [],
-"parts": [
-0.0,
-0.0,
-0.0,
-0.0,
-0.0
-],
-"score": 0.0,
-"nrefs": 17
 },
 {
 "id": "W7255102142",
@@ -48380,60 +48380,6 @@
 ],
 "score": 0.0,
 "nrefs": 31
-},
-{
-"id": "W7254776642",
-"doi": "10.5281/zenodo.25670649",
-"title": "Theoretical CTM Coupling of Neutrons and Nuclear Elastic Scattering: A Proposal for Experimental Validation",
-"date": "2026-12-27",
-"type": "preprint",
-"venue": "Zenodo (CERN European Organization for Nuclear Research)",
-"url": "https://doi.org/10.5281/zenodo.25670649",
-"authors": [
-"David Patterson"
-],
-"author_ids": [
-"A5035204872"
-],
-"topics": [
-[
-"T10093",
-"Nuclear physics research studies",
-0.9883000254631042
-],
-[
-"T10224",
-"Quantum Chromodynamics and Particle Interactions",
-0.002300000051036477
-],
-[
-"T12516",
-"Advanced Mathematical Theories and Applications",
-0.0017000000225380063
-]
-],
-"abstract": "This paper extends the Resonant Cavity Mutation Architecture (RCMA) and Closed Tension Manifold (CTM) hypothesis by investigating the possibility of an additional attractive coupling between neutrons and the collective CTM associated with atomic nuclei. The proposed hypothesis considers whether neutron-associated CTMs may exhibit different coupling strengths, spatial geometries, and proximity-dependent stabilization relative to other baryons. A preliminary mathematical framework is introduced to characterize the hypothetical interaction strength and spatial range. Existing neutron elastic-scattering measurements, particularly those involving stable lead isotopes, are identified as potential resources for constraining the proposed interaction. The paper outlines a progressive methodology for distinguishing hypothetical CTM contributions from conventional nuclear interactions, incorporating established optical models, experimental uncertainties, independent predictions, and falsification criteria. This work complements earlier RCMA investigations involving electron scattering, Coulomb interactions, and Giant Dipole Resonance. Presented as an exploratory theoretical research proposal, the paper invites qualified physicists, mathematicians, and experimentalists to evaluate the proposed framework and investigate its experimental feasibility. No experimental confirmation of the CTM is claimed. As an amateur researcher I acknowledge the large contributions of ChatGPT in the mathematics and the writing of this manuscript.",
-"arxiv": "",
-"journal_version": false,
-"created": "2026-12-27",
-"fit": 0.0,
-"gate": 1.0,
-"citR": [],
-"citE": [],
-"topR": [],
-"topE": [],
-"isme": false,
-"coauthors": [],
-"your_topics": [],
-"parts": [
-0.0,
-0.0,
-0.0,
-0.0,
-0.0
-],
-"score": 0.0,
-"nrefs": 3
 },
 {
 "id": "W7254777114",
@@ -50004,60 +49950,6 @@
 ],
 "score": 0.0,
 "nrefs": 0
-},
-{
-"id": "W7254801420",
-"doi": "10.5281/zenodo.25664704",
-"title": "Receiverless Matter Teleportation on the Discrete 4D Hyperscreen (ℳ, 𝒞). Isochronic Virtual-Network Propagation, Higgs Re-Polarization, and Coherence Bounds",
-"date": "2026-12-26",
-"type": "article",
-"venue": "Zenodo (CERN European Organization for Nuclear Research)",
-"url": "https://doi.org/10.5281/zenodo.25664704",
-"authors": [
-"Robert Wójcik"
-],
-"author_ids": [
-"A5018395274"
-],
-"topics": [
-[
-"T11415",
-"Noncommutative and Quantum Gravity Theories",
-0.8095999956130981
-],
-[
-"T11960",
-"Relativity and Gravitational Theory",
-0.09910000115633011
-],
-[
-"T10025",
-"Black Holes and Theoretical Physics",
-0.0414000004529953
-]
-],
-"abstract": "Discrete 4D Hyperscreen (ℳ, 𝒞) research series. Building upon the discrete–continuous spacetime framework (ℳ, 𝒞) with compact hyperspherical topology ℳ ≅ S⁴ and sub-Planckian cellular structure ℓ₀ ≪ ℓₚ, we formulate a self-consistent geometric–informational mechanism for receiverless matter teleportation along a constant cosmological isochrome Σnow. Unlike conventional quantum teleportation—which requires pre-shared entangled particle pairs at a physical receiving station and classical subluminal communication to reconstruct a state—our architecture embeds vertex matter fields (0-simplices) within a pervasive, pre-entangled Voronoi–Delaunay network of 1-dimensional links and 2-dimensional plaquettes. We demonstrate that supplying a localized depolarization pulse at a source region A temporarily restores symmetric lattice polarization and decouples the object from its gravitational indentation, converting rest-mass excitations into a phase-conjugate virtual wave packet propagating across the objective isochrome. Constructive phase focusing at an empty target location B triggers spontaneous vacuum re-polarization, re-anchoring the exact spinorial and atomic configuration without a receiving device while preserving covariant stress–energy conservation and chronological causality. Finally, we derive the minimum energy cost Etel(M, D) as a function of object mass M and spatial separation D, showing that stochastic phase diffusion across the Poisson lattice enforces an exponential coherence bound exp(D/Lcoh) that permits laboratory and planetary-scale transfers while energetically prohibiting intergalactic jumps. Finally, we propose a falsifiable ultra-high-vacuum optomechanical protocol using levitated silica nanoparticles (M ≈ 10–17 kg) to test isochronic transfer and measure Lcoh directly in the laboratory",
-"arxiv": "",
-"journal_version": false,
-"created": "2026-12-27",
-"fit": 0.0,
-"gate": 1.0,
-"citR": [],
-"citE": [],
-"topR": [],
-"topE": [],
-"isme": false,
-"coauthors": [],
-"your_topics": [],
-"parts": [
-0.0,
-0.0,
-0.0,
-0.0,
-0.0
-],
-"score": 0.0,
-"nrefs": 6
 },
 {
 "id": "W7254803960",
@@ -52802,6 +52694,60 @@
 "nrefs": 32
 },
 {
+"id": "W7254843002",
+"doi": "10.5281/zenodo.25681755",
+"title": "Closing the Uniqueness of A: Reality from \"No External Observer\" as a Formal Derivation, with Anomaly Cancellation Verified",
+"date": "2026-12-27",
+"type": "article",
+"venue": "Zenodo (CERN European Organization for Nuclear Research)",
+"url": "https://doi.org/10.5281/zenodo.25681755",
+"authors": [
+"wangchao"
+],
+"author_ids": [
+"A5152033782"
+],
+"topics": [
+[
+"T10025",
+"Black Holes and Theoretical Physics",
+0.5692999958992004
+],
+[
+"T11960",
+"Relativity and Gravitational Theory",
+0.17000000178813934
+],
+[
+"T12516",
+"Advanced Mathematical Theories and Applications",
+0.04749999940395355
+]
+],
+"abstract": "",
+"arxiv": "",
+"journal_version": false,
+"created": "2026-12-28",
+"fit": 0.0,
+"gate": 1.0,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [],
+"isme": false,
+"coauthors": [],
+"your_topics": [],
+"parts": [
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+],
+"score": 0.0,
+"nrefs": 0
+},
+{
 "id": "W7254843496",
 "doi": "10.25574/31575",
 "title": "Chandra X-ray Observatory ObsId 31575",
@@ -53639,7 +53585,7 @@
 "Gábor Molnár"
 ],
 "author_ids": [
-"A5013415277"
+"A5171451414"
 ],
 "topics": [
 [
@@ -55366,20 +55312,20 @@
 [
 "T10025",
 "Black Holes and Theoretical Physics",
-0.9911999702453613
+0.9897000193595886
 ],
 [
 "T11960",
 "Relativity and Gravitational Theory",
-0.001500000013038516
+0.002400000113993883
 ],
 [
 "T10744",
 "Astrophysical Phenomena and Observations",
-0.000699999975040555
+0.0006000000284984708
 ]
 ],
-"abstract": "A field with mass near a black hole can stay there for a while and die out. How fast it dies out is normally found with a computer. We ask when there is a formula (a Liouvillian solution: built from rational functions by algebraic functions, integrals and exponentials of integrals). Schwarzschild: for a scalar field, and for the axial part of a massive vector field, the radial equation has no closed-form solution for any real mass at any complex frequency, except in the static massless case. Non-extremal Reissner–Nordström: every closed-form quasibound state of a neutral scalar of real mass dies out without oscillating. We give the possible forms, count the masses for which the first form occurs when the charge is close enough to extremal, and show that a second form, with one integral, occurs for infinitely many charges. New in this version: the last theorem, on the limit of the charges with a one-integral state, holds for every angular number l ≥ 1; for l ≥ 11 this is one calculation for all l at once. The calculations for l = 7, 8 and 9 have been done with a second program. The paper is now compared with the articles of Duval and Loday-Richaud, of Couch and Holder, and of Melas. For massless fields on Schwarzschild the absence of closed forms has been published before, by Melas. Part (e) of Theorem 4 rests on calculations with proved error bounds. For l ≥ 11 there is no second program for the whole of it. The first page says who has read what, and Section 6 which related papers are known only by their abstracts. M3-massive-v6.pdf is the paper. programs-massive-v6.zip holds the supplement, the programs and their logs. The text, its proofs and its programs were written with an AI (Claude), using the author's computer algebra system Samara. No person has checked them yet. Comments and corrections are welcome.",
+"abstract": "A field with mass near a black hole can stay there for a while and die out. How fast it dies out is normally found with a computer. We ask when there is a formula (a Liouvillian solution: built from rational functions by algebraic functions, integrals and exponentials of integrals). Schwarzschild: for a scalar field, and for the axial part of a massive vector field, the radial equation has no closed-form solution for any real mass at any complex frequency, except in the static massless case. Non-extremal Reissner–Nordström: every closed-form quasibound state of a neutral scalar of real mass dies out without oscillating. We give the possible forms, count the masses for which the first form occurs when the charge is close enough to extremal, and show that a second form, with one integral, occurs for infinitely many charges. New in this version: the calculation for all angular numbers l ≥ 11 at once, on which the last theorem rests, has been done again with a second program, written without looking at the first. It proves the same. The theorems are unchanged. For massless fields on Schwarzschild the absence of closed forms has been published before, by Melas. Part (e) of Theorem 4 rests on calculations with proved error bounds. The first page says who has read what, and Section 6 which related papers are known only by their abstracts. M3-massive-v7.pdf is the paper. programs-massive-v7.zip holds the supplement, the programs and their logs. The text, its proofs and its programs were written with an AI (Claude), using the author's computer algebra system Samara. No person has checked them yet. Comments and corrections are welcome.",
 "arxiv": "",
 "journal_version": false,
 "created": "2026-12-29",
@@ -55519,11 +55465,11 @@
 {
 "id": "W7254880236",
 "doi": "10.5281/zenodo.25716926",
-"title": "The entropy of a leaf is the charge of its advance: an area law from the first moment of the mass, the sign of clumping, and a first law for stars at rest",
+"title": "The entropy of a leaf is the charge of its dilation: an area law from the first moment of the mass, the sign of clumping, and a first law for stars at rest",
 "date": "2026-12-28",
 "type": "preprint",
-"venue": "Zenodo (CERN European Organization for Nuclear Research)",
-"url": "https://doi.org/10.5281/zenodo.25716926",
+"venue": "Hexagon",
+"url": "https://hexagonmath.org/2612.10670",
 "authors": [
 "Jay Thrussell"
 ],
@@ -55534,20 +55480,20 @@
 [
 "T10025",
 "Black Holes and Theoretical Physics",
-0.6538000106811523
-],
-[
-"T10095",
-"Cosmology and Gravitation Theories",
-0.16859999299049377
+0.7660999894142151
 ],
 [
 "T11960",
 "Relativity and Gravitational Theory",
-0.12790000438690186
+0.10029999911785126
+],
+[
+"T10095",
+"Cosmology and Gravitation Theories",
+0.07150000333786011
 ]
 ],
-"abstract": "Take space to be one closed three-dimensional hypersurface, the leaf, advancing along its normal through flat Euclidean four-space. Its curvature integrals carry an entropy $S$, given by the area law, an energy $E$ and a temperature $T$. We ask what matter does to them. On a leaf at rest, of any shape, $S = 2\\pi\\int h\\rho\\,dV$, where $\\rho$ is the energy density and $h$ the distance from the origin to the tangent hyperplane. The integral is the charge that generates the advance, so the law is Wald's, with a change of scale in place of a horizon's boost. Moving the leaf by $\\varphi$ along its normal costs $\\delta S = 4\\pi\\int\\varphi\\rho\\,dV$, and empty space costs nothing. Clumping matter changes the entropy by its gravitational self-energy over the temperature, $E_G/T$, times a number that depends only on what is held fixed: $-1$ at fixed energy, $+1$ at fixed volume, $+2$ at fixed enclosed four-volume. That settles an old puzzle about the sign. In every case $\\Delta E = T\\Delta S + E_G$. The number $E_G/T$ stays the same as the leaf advances, so a leaf never forgets a dent. For uniform stars of one mass at rest, compared at different radii, $dE = T\\,dS$ exactly, with $T$ the temperature of the star's own cap of the leaf, and $E$ rises by twice the binding energy. Dust in free fall is different. Its leaf's energy barely changes and its entropy falls slightly. The entropy of collapse comes when matter is brought to rest and its binding energy leaves. This paper: concept DOI 10.5281/zenodo.25716926. The verification bundle carries the paper's source, its verification scripts (tests 662, 3001, 3018, 3019, 3020, 3033 and 3089 and p8_checks.py) and their run log; Appendix V of the paper indexes every displayed result against them. The paper, its scripts and their run log are also in the public repository, papers/physics/P8. The author's other work is archived at concept DOI 10.5281/zenodo.21264118.",
+"abstract": "Take space to be one closed three-dimensional hypersurface, the leaf, advancing along its normal through flat Euclidean four-space. Its curvature integrals carry an entropy $S$, given by the area law, an energy $E$ and a temperature $T$. We ask what matter does to them. On a leaf at rest, of any shape, $S = 2\\pi\\int h\\rho\\,dV$, where $\\rho$ is the energy density and $h = X\\cdot\\nu$ the signed distance from the origin to the tangent hyperplane. The integral is the charge of the dilation, the matter's energy carried along the dilation's normal speed $h$, and on the round leaf the dilation is the advance; read this way the law has Wald's form, with a change of scale in place of a horizon's boost. Moving the leaf by $\\varphi$ along its normal costs $\\delta S = 4\\pi\\int\\varphi\\rho\\,dV$, and empty space costs nothing. For a small dent, clumping matter changes the entropy by its gravitational self-energy over the temperature, $E_G/T$, times a number that depends only on what is held fixed: $-1$ at fixed energy, $+1$ at fixed volume, $+2$ at fixed enclosed four-volume, and in every case $\\Delta E = T\\Delta S + E_G$, to leading order. At fixed energy the result is exact at every size for a convex leaf, with $E_G = \\tfrac12(E - 2TS)$. That settles an old puzzle about the sign. The number $E_G/T$ stays the same as the leaf advances, so a leaf never forgets a dent. For uniform stars of one mass at rest, compared at different radii, $dE = T\\,dS$ exactly, with $T$ the temperature of the star's own cap of the leaf, and $E$ rises by twice the binding energy. Dust in free fall is different: its leaf's energy barely changes, and the entropy of the leaf around it falls slightly, while the whole leaf's advance gains far more. The entropy of the stars at rest is there once the matter is brought to rest and its binding energy has left; how it arrives, through shocks or radiation, is not computed here. This paper: concept DOI 10.5281/zenodo.25716926. The verification bundle carries the paper's source, its verification scripts (tests 662, 3001, 3018, 3019, 3020, 3033 and 3089) and their run log; Appendix V of the paper indexes every displayed result against them. Also on aiXiv 2612.11822, Hexagon hexagon:2612.10670 and alphaXiv. The paper, its scripts and their run log are also in the public repository, papers/physics/P8. The author's other work is archived at concept DOI 10.5281/zenodo.21264118. Version 1.1 is retitled: the entropy of a leaf is the charge of its dilation, $D = \\int T(\\xi, \\nu)\\,dV$. The abstract gives the leading order and the exact fixed-energy case; free fall's local fall and the open shock calculation are stated, with the signed support function.",
 "arxiv": "",
 "journal_version": false,
 "created": "2026-12-29",
@@ -56285,6 +56231,60 @@
 ],
 "score": 0.0,
 "nrefs": 0
+},
+{
+"id": "W7254893729",
+"doi": "10.5281/zenodo.25722583",
+"title": "The nine fourths: one number in four fields, and why it belongs to three dimensions",
+"date": "2026-12-28",
+"type": "preprint",
+"venue": "Hexagon",
+"url": "https://hexagonmath.org/2612.10685",
+"authors": [
+"Jay Thrussell"
+],
+"author_ids": [
+"A5149201535"
+],
+"topics": [
+[
+"T11415",
+"Noncommutative and Quantum Gravity Theories",
+0.4077000021934509
+],
+[
+"T10025",
+"Black Holes and Theoretical Physics",
+0.23160000145435333
+],
+[
+"T11960",
+"Relativity and Gravitational Theory",
+0.1818999946117401
+]
+],
+"abstract": "The number $\\frac94$ turns up in four places that have nothing to do with each other. It is the least stiffness that a three-dimensional leaf in flat four-space can have if its ripples are to make gravity, in Planck units. It is the scale of the information metric on the ways to place that leaf. It is where counting the leaf's modes and adding up their energies agree about Newton's constant. And it is the exponent of matrix multiplication, proved this autumn. In each place the calculation can be done in any dimension, and in each it is only at three that the pieces fit. We put the four together and ask why. We find two reasons. First, the leaf has two ceilings on its density. One is where its measure fails, for matter as stiff as causality allows, and the other is how sharply its shape can bend. Their ratio in $d$ dimensions is $(2d - 3)(d + 1)^2/48$, which is one at $d = 3$ and nowhere else. Setting the two equal gives Newton's constant and $\\frac94$ in one line. Second, the ladders $d^2/(d + 1)$ and $d^2/4$, which cross at $\\frac94$, belong to one space. The first is the scale of the space of placements and the second is its lowest note. Measured in its own metric, the lowest note is $(d + 1)/4$, which is one only at $d = 3$. Three more quantities behave in the same way: one from the count, one from the energy of a shared bit, and one from the current through a star of wires. Each of the five is one in three dimensions and in no other. This paper: concept DOI 10.5281/zenodo.25722583. The verification bundle carries the paper's source, its verification scripts (tests 312, 611, 651, 653, 659, 683, 684, 688 and 3046) and their run log; Appendix V of the paper indexes every displayed result against them. Also on aiXiv 2612.11838, Hexagon hexagon:2612.10685 and alphaXiv. The paper, its scripts and their run log are also in the public repository, papers/physics/F7. The author's other work is archived at concept DOI 10.5281/zenodo.21264118. Version 1.1 states the measure's ceiling for matter as stiff as causality allows, $p = \\rho$, since the kernel, $\\sigma\\delta - T$, caps stress; Theorem 2 stands.",
+"arxiv": "",
+"journal_version": false,
+"created": "2026-12-29",
+"fit": 0.0,
+"gate": 1.0,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [],
+"isme": false,
+"coauthors": [],
+"your_topics": [],
+"parts": [
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+],
+"score": 0.0,
+"nrefs": 11
 },
 {
 "id": "W7254894132",
@@ -57084,8 +57084,8 @@
 "title": "A logarithm for every rigid motion: what two positions of a closed universe share in light and in gravity, and a near–far duality that only three dimensions allow",
 "date": "2026-12-28",
 "type": "preprint",
-"venue": "Zenodo (CERN European Organization for Nuclear Research)",
-"url": "https://doi.org/10.5281/zenodo.25716953",
+"venue": "Hexagon",
+"url": "https://hexagonmath.org/2612.10673",
 "authors": [
 "Jay Thrussell"
 ],
@@ -57109,7 +57109,7 @@
 0.12790000438690186
 ]
 ],
-"abstract": "Take a closed universe as one round three-sphere, the leaf, advancing through flat Euclidean four-space. The free scalar field of that four-space takes values on the leaf at each position, and an earlier paper computed the information two positions share. Its short-distance expansion stops after three terms, and near and far separations are paired exactly. We ask the same of light and of gravitational waves. One number decides the answer: the number of modes on the leaf, counted with zeta regularisation. We prove that it is the coefficient of a logarithm in what two positions share, and also decides whether the entropy of a single position depends on a choice of units. The count is 0 for the scalar, 1 for light and 10 for gravitational waves. It is the number of symmetry transformations that do nothing to the field. For light that is the constant gauge transformation. For gravity it is the ten rigid motions of flat four-space, which appear on the leaf as its ten conformal motions. The near–far pairing holds for the scalar only, and only on a three-sphere: we prove that among the spheres in flat space of every dimension it needs $d = 3$. Its fixed point is the separation at which the temperature set by the gap equals the leaf's own temperature $1/2\\pi a$. The scale-free slope has its single minimum there, with a value given by $\\Gamma(\\tfrac14)$, and its Mellin transform is a symmetric product of two completed Riemann zeta functions. This paper: concept DOI 10.5281/zenodo.25716953. The verification bundle carries the paper's source, its verification scripts (tests 627, 660, 3017, 3019, 3073 and 3090 and p11_checks.py) and their run log; Appendix V of the paper indexes every displayed result against them. The paper, its scripts and their run log are also in the public repository, papers/physics/P11. The author's other work is archived at concept DOI 10.5281/zenodo.21264118.",
+"abstract": "Take a closed universe as one round three-sphere, the leaf, advancing through flat Euclidean four-space. The free scalar field of that four-space takes values on the leaf at each position, and an earlier paper computed the information two positions share. Its short-distance expansion stops after three terms, and near and far separations are paired exactly. We ask the same of light and of gravitational waves. One number decides the answer: the number of modes on the leaf, counted with zeta regularisation. We prove that it is the coefficient of a logarithm in what two positions share, and also decides whether the entropy of a single position depends on a choice of units. The count is 0 for the scalar, 1 for light and 10 for gravitational waves. It is the number of symmetry transformations that do nothing to the field. For light that is the constant gauge transformation. For gravity it is the ten rigid motions of flat four-space, which appear on the leaf as its ten conformal motions. The near–far pairing holds for the scalar only, and only on a three-sphere: we prove that among the spheres in flat space of every dimension it needs $d = 3$. Its fixed point is the separation at which the temperature set by the gap equals the leaf's own temperature $1/2\\pi a$. The scale-free slope has its single minimum there, with a value given by $\\Gamma(\\tfrac14)$, and its Mellin transform is a symmetric product of two completed Riemann zeta functions. This paper: concept DOI 10.5281/zenodo.25716953. The verification bundle carries the paper's source, its verification scripts (tests 627, 660, 3017, 3019, 3073 and 3090) and their run log; Appendix V of the paper indexes every displayed result against them. Also on aiXiv 2612.11826, Hexagon hexagon:2612.10673 and alphaXiv. The paper, its scripts and their run log are also in the public repository, papers/physics/P11. The author's other work is archived at concept DOI 10.5281/zenodo.21264118. Version 1.1 credits Dowker and Kirsten (2002) and Granovsky and Stark (2012), with what is new beside each.",
 "arxiv": "",
 "journal_version": false,
 "created": "2026-12-29",
@@ -64731,7 +64731,7 @@
 {
 "id": "W7255394890",
 "doi": "10.17605/osf.io/f97ns",
-"title": "quantum information",
+"title": "Black hole information",
 "date": "2026-12-28",
 "type": "study-registration",
 "venue": "Open Science Framework",
@@ -64746,17 +64746,17 @@
 [
 "T10025",
 "Black Holes and Theoretical Physics",
-0.961899995803833
+0.9541000127792358
 ],
 [
-"T10622",
-"Quantum Mechanics and Applications",
-0.005799999926239252
+"T10744",
+"Astrophysical Phenomena and Observations",
+0.019200000911951065
 ],
 [
-"T11960",
-"Relativity and Gravitational Theory",
-0.002400000113993883
+"T10095",
+"Cosmology and Gravitation Theories",
+0.0020000000949949026
 ]
 ],
 "abstract": "In my opinion, objects around a black hole, when pulled into it, do not disappear, but are trapped inside the black hole itself, and the objects inside will be affected.",
@@ -64853,8 +64853,72 @@
 "nrefs": 12
 },
 {
+"id": "W7255399724",
+"doi": "10.22353/mnst.v1i1.11201",
+"title": "Analysis of Spontaneous Fission and Neutron-Induced Fission Reactions",
+"date": "2026-12-01",
+"type": "article",
+"venue": "",
+"url": "https://doi.org/10.22353/mnst.v1i1.11201",
+"authors": [
+"Usukhbayar Batsaikhan",
+"N. Battsooj",
+"T. Munkh-Erdene"
+],
+"author_ids": [
+"A5169809844",
+"A5077104786",
+"A5171337596"
+],
+"topics": [
+[
+"T10093",
+"Nuclear physics research studies",
+0.9990000128746033
+],
+[
+"T10597",
+"Nuclear reactor physics and engineering",
+0.0003000000142492354
+],
+[
+"T13458",
+"Astronomical and nuclear sciences",
+9.999999747378752e-05
+]
+],
+"abstract": "In this work, a systematic analysis of the parameters of spontaneous fission and neutron-induced fission reactions of heavy nuclei was performed. Using the liquid drop model and the Breit–Wigner formula, the activation and threshold energies of the compound nuclei and the ratios of the corresponding partial widths were determined as functions of the fissility parameter.",
+"arxiv": "",
+"journal_version": false,
+"created": "2027-01-01",
+"fit": 0.0,
+"gate": 1.0,
+"citR": [],
+"citE": [],
+"topR": [],
+"topE": [
+[
+0.016196377001940078,
+"W7221980379"
+]
+],
+"isme": false,
+"coauthors": [],
+"your_topics": [],
+"parts": [
+0.0,
+0.0,
+0.05,
+0.0,
+0.0
+],
+"score": 0.7,
+"late": true,
+"nrefs": 11
+},
+{
 "id": "W7255436433",
-"doi": "",
+"doi": "10.48550/arxiv.2612.49214",
 "title": "Coherent Quantum Hairy Black Holes from Gravitational Decoupling",
 "date": "2026-12-17",
 "type": "preprint",
@@ -64885,7 +64949,7 @@
 ],
 "abstract": "This MSc dissertation is based on the paper arXiv:2602.20386 [hep-th]. Black holes provide a unique arena for testing gravity in the strong-field regime. Although gravitational-wave observations and black hole imaging have established their astrophysical existence, fundamental issues such as spacetime singularities and the classical no-hair conjecture remain unresolved. In this work, we investigate the quantum properties of a hairy black hole obtained through the gravitational decoupling (GD) method, a systematic framework for generating new solutions of Einstein's field equations by decoupling gravitational sources. We apply the coherent-state approach to quantum black holes to analyze quantum corrections to the GD geometry, implementing a graviton condensate. We examine how these corrections modify the spacetime structure, with particular emphasis on the regularization of the central singularity, the horizon structure, and the effective matter distribution. Our results provide insight into the interplay between GD and quantum effects, offering a consistent framework for exploring regular hairy black holes beyond the classical regime.",
 "arxiv": "2612.49214",
-"journal_version": true,
+"journal_version": false,
 "created": "2027-01-01",
 "fit": 0.052,
 "gate": 0.52,
@@ -64893,21 +64957,21 @@
 "citE": [],
 "topR": [
 [
-0.0054537057022225315,
+0.005426622903829295,
 "W2742667923"
 ]
 ],
 "topE": [
 [
-0.019040358072575914,
+0.018945804716166446,
 "W4412900192"
 ],
 [
-0.012171458820869235,
+0.012111016035101963,
 "W3208026273"
 ],
 [
-0.011979760727684476,
+0.011920269903957982,
 "W3155961667"
 ]
 ],
@@ -64923,11 +64987,11 @@
 ],
 "score": 0.6,
 "late": true,
-"nrefs": 203
+"nrefs": 205
 },
 {
 "id": "W7255435970",
-"doi": "",
+"doi": "10.48550/arxiv.2612.49226",
 "title": "Static self-force on a non-minimally coupled scalar charge in a thin-shell gravastar",
 "date": "2026-12-17",
 "type": "preprint",
@@ -64966,7 +65030,7 @@
 ],
 "abstract": "Outside a Schwarzschild black hole, a static scalar charge experiences zero self-force for any Ricci coupling $ξ$. However, outside the gravastar of mass $M$ and radius $R$, the static scalar charge experiences nonzero self-force. In this paper, we derive regularized mode sums on both sides of the gravastar and evaluate them in closed form to first order in $M/R$, recovering the far-zone force $2ξq^2 M/r_0^3$ for a charge $q$ at radius $r_0$ and a sign reversal near the centre at $ξ= 1/5$. At finite compactness, large-angular-momentum asymptotics reveal a near-shell inverse-distance divergence reversing sign at $ξ= 1/4$, where it softens to a logarithmic divergence whose coefficient vanishes at $M/R = 2/5$, leaving a finite one-sided sum. Redshift-amplified shell curvature drives smooth monopole reversals prior to any Green-function pole: for $ξ= 1/2$, an exterior force zero escapes to infinity at $M/R \\simeq 0.274$, well below the first static pole at $M/R \\simeq 0.436$. A quadratic-form proof establishes that the first nodeless monopole poles bound the exact linear stability window for all angular modes, marking the onset of shell- and core-localised scalar instabilities.",
 "arxiv": "2612.49226",
-"journal_version": true,
+"journal_version": false,
 "created": "2027-01-01",
 "fit": 0.036,
 "gate": 0.36,
@@ -65231,65 +65295,6 @@
 "score": 0.0,
 "late": true,
 "nrefs": 79
-},
-{
-"id": "W7255399724",
-"doi": "10.22353/mnst.v1i1.11201",
-"title": "Analysis of Spontaneous Fission and Neutron-Induced Fission Reactions",
-"date": "2026-12-01",
-"type": "article",
-"venue": "",
-"url": "https://doi.org/10.22353/mnst.v1i1.11201",
-"authors": [
-"Usukhbayar Batsaikhan",
-"N. Battsooj",
-"T. Munkh-Erdene"
-],
-"author_ids": [
-"A5169809844",
-"A5077104786",
-"A5171337596"
-],
-"topics": [
-[
-"T10093",
-"Nuclear physics research studies",
-0.9990000128746033
-],
-[
-"T10597",
-"Nuclear reactor physics and engineering",
-0.0003000000142492354
-],
-[
-"T13458",
-"Astronomical and nuclear sciences",
-9.999999747378752e-05
-]
-],
-"abstract": "In this work, a systematic analysis of the parameters of spontaneous fission and neutron-induced fission reactions of heavy nuclei was performed. Using the liquid drop model and the Breit–Wigner formula, the activation and threshold energies of the compound nuclei and the ratios of the corresponding partial widths were determined as functions of the fissility parameter.",
-"arxiv": "",
-"journal_version": false,
-"created": "2027-01-01",
-"fit": 0.0,
-"gate": 1.0,
-"citR": [],
-"citE": [],
-"topR": [],
-"topE": [],
-"isme": false,
-"coauthors": [],
-"your_topics": [],
-"parts": [
-0.0,
-0.0,
-0.0,
-0.0,
-0.0
-],
-"score": 0.0,
-"late": true,
-"nrefs": 0
 },
 {
 "id": "W7255406844",

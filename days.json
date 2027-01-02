@@ -1,9 +1,46 @@
 [
  {
+  "date": "2026-12-29",
+  "from": "2026-12-29",
+  "page": "day-2026-12-29.html",
+  "built": "2027-01-02",
+  "code": "9e2b90db464b",
+  "late": [
+   "W7255598407",
+   "W7255605102",
+   "W7255731895",
+   "W7255737536",
+   "W7255750533",
+   "W7255764510",
+   "W7255777825"
+  ],
+  "nlist": 407,
+  "nrel": 21,
+  "nlate": 7,
+  "nlate_rel": 0,
+  "top": [
+   {
+    "title": "Inelastic Signatures of Electroweak Dark Matter",
+    "score": 66.9,
+    "url": "https://doi.org/10.1103/yw24-xqlk"
+   },
+   {
+    "title": "Flavor hierarchies, dark matter, and gravitational waves from a family-dependent $U(1)_R$ gauge symmetry",
+    "score": 54.1,
+    "url": "https://doi.org/10.48550/arxiv.2612.46285"
+   },
+   {
+    "title": "Phenomenology of the flavor-dependent $U(1)_X$ model with an additional Higgs doublet",
+    "score": 53.2,
+    "url": "https://doi.org/10.48550/arxiv.2612.46259"
+   }
+  ]
+ },
+ {
   "date": "2026-12-28",
   "from": "2026-12-26",
   "page": "day-2026-12-28.html",
-  "built": "2027-01-01",
+  "built": "2027-01-02",
   "code": "9e2b90db464b",
   "late": [
    "W7255370283",
@@ -325,54 +362,6 @@
     "title": "Pseudo-Goldstone Dark Matter from an O(N) multiplet",
     "score": 35.5,
     "url": "https://doi.org/10.48550/arxiv.2612.39021"
-   }
-  ]
- },
- {
-  "date": "2026-12-22",
-  "from": "2026-12-22",
-  "page": "day-2026-12-22.html",
-  "built": "2026-12-30",
-  "code": "9e2b90db464b",
-  "late": [
-   "W7254444198",
-   "W7254496039",
-   "W7254527204",
-   "W7254660266",
-   "W7254785430",
-   "W7254795170",
-   "W7254807702",
-   "W7254809177",
-   "W7254832301",
-   "W7254834984",
-   "W7254836337",
-   "W7254842388",
-   "W7254842973",
-   "W7254847251",
-   "W7254848710",
-   "W7254849123",
-   "W7254851943",
-   "W7254854197"
-  ],
-  "nlist": 501,
-  "nrel": 21,
-  "nlate": 18,
-  "nlate_rel": 0,
-  "top": [
-   {
-    "title": "One-loop scotogenic models with a $\\mathbb{Z}_N$ symmetry",
-    "score": 81.8,
-    "url": "https://doi.org/10.48550/arxiv.2612.37160"
-   },
-   {
-    "title": "Mixing-suppressed inelastic dark matter: A minimal model for the LZ 248 keV event",
-    "score": 65.4,
-    "url": "https://doi.org/10.1103/dtls-gx2m"
-   },
-   {
-    "title": "Probing the inert scalar sector of the Inert Doublet Model via Vector-Boson Fusion at a muon Collider",
-    "score": 57.4,
-    "url": "https://doi.org/10.1007/jhep12(2026)233"
    }
   ]
  }
